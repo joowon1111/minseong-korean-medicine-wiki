@@ -1,0 +1,1471 @@
+{
+  "core": [
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "사군자탕",
+      "page": "formulas/sijunzi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/sijunzi-tang/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sijunzi-guofang",
+          "label": "사군자탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/sijunzi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/sijunzi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "사물탕",
+      "page": "formulas/siwu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/siwu-tang/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#siwu-guofang",
+          "label": "사물탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/siwu-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/siwu-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "팔물탕",
+      "page": "formulas/bazhen-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/bazhen-tang/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bazhen-wanbing",
+          "label": "팔진탕 — 만병회춘 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/bazhen-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/bazhen-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "십전대보탕",
+      "page": "formulas/shi-quan-da-bu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shi-quan-da-bu-tang/",
+      "variants": [
+        {
+          "herb_count": 10,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shiquan-guofang",
+          "label": "십전대보탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/shi-quan-da-bu-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/shi-quan-da-bu-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "보중익기탕",
+      "page": "formulas/buzhong-yiqi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/buzhong-yiqi-tang/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-piwei",
+          "label": "보중익기탕 — 비위론 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/buzhong-yiqi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/buzhong-yiqi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "귀비탕",
+      "page": "formulas/guibi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/guibi-tang/",
+      "variants": [
+        {
+          "herb_count": 12,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guibi-donguibogam",
+          "label": "귀비탕 — 동의보감 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/guibi-tang/#donguibogam-version"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/guibi-tang/#donguibogam-version"
+        },
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guibi-jisheng",
+          "label": "귀비탕 — 제생방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/guibi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/guibi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "생맥산",
+      "page": "formulas/shengmai-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shengmai-san/",
+      "variants": [
+        {
+          "herb_count": 3,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengmai-donguibogam",
+          "label": "생맥산 — 동의보감 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/shengmai-san/#donguibogam-version"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/shengmai-san/#donguibogam-version"
+        },
+        {
+          "herb_count": 3,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengmai-yixuexinwu",
+          "label": "생맥산 — 의학심오 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/shengmai-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/shengmai-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "당귀보혈탕",
+      "page": "formulas/danggui-buxue-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/danggui-buxue-tang/",
+      "variants": [
+        {
+          "herb_count": 2,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#danggui-buxue-neiwaishang",
+          "label": "당귀보혈탕 — 내외상변혹론 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/danggui-buxue-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/danggui-buxue-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "인삼양영탕",
+      "page": "formulas/renshen-yangrong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/renshen-yangrong-tang/",
+      "variants": [
+        {
+          "herb_count": 14,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-yangrong-guofang",
+          "label": "인삼양영탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/renshen-yangrong-tang/#fatigue-original-ratio",
+            "https://wiki.minseong.co.kr/formulas/renshen-yangrong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/renshen-yangrong-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "쌍화탕",
+      "page": "formulas/ssanghwa-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/ssanghwa-tang/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ssanghwa-guofang",
+          "label": "쌍화탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/ssanghwa-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/ssanghwa-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "옥병풍산",
+      "page": "formulas/yupingfeng-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/",
+      "variants": [
+        {
+          "herb_count": 3,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-danxi",
+          "label": "옥병풍산 — 단계심법 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": false,
+      "label": "보폐탕",
+      "page": "formulas/bufei-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/bufei-tang/",
+      "variants": []
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": false,
+      "label": "자감초탕",
+      "page": "formulas/zhigancao-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/zhigancao-tang/",
+      "variants": []
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "황기계지오물탕",
+      "page": "formulas/huangqi-guizhi-wuwu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/huangqi-guizhi-wuwu-tang/",
+      "variants": [
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huangqi-guizhi-wuwu-jinkui",
+          "label": "황기계지오물탕 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/huangqi-guizhi-wuwu-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/huangqi-guizhi-wuwu-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "공진단",
+      "page": "formulas/gongjin-dan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/gongjin-dan/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gongjin-shizhai",
+          "label": "공진단 — 시재백일선방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/gongjin-dan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/gongjin-dan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보기·기혈·회복 16선",
+      "has_composition_records": true,
+      "label": "경옥고",
+      "page": "formulas/gyeongok-go.md",
+      "url": "https://wiki.minseong.co.kr/formulas/gyeongok-go/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gyeongok-donguibogam-ipmun",
+          "label": "경옥고 — 동의보감 입문 인용 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/gyeongok-go/#donguibogam-variants"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/gyeongok-go/#donguibogam-variants"
+        },
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gyeongok-donguibogam-wisaeng",
+          "label": "경옥고 — 동의보감 위생방 별기 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/gyeongok-go/#donguibogam-variants"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/gyeongok-go/#donguibogam-variants"
+        },
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gyeongok-hongshi",
+          "label": "경옥고 — 홍씨집험방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/gyeongok-go/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/gyeongok-go/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보음·보양·신허 6선",
+      "has_composition_records": true,
+      "label": "육미지황환",
+      "page": "formulas/liuwei-dihuang-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/liuwei-dihuang-wan/",
+      "variants": [
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuwei-xiaoer",
+          "label": "지황환(육미지황환) — 소아약증직결 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/liuwei-dihuang-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/liuwei-dihuang-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보음·보양·신허 6선",
+      "has_composition_records": true,
+      "label": "팔미지황환",
+      "page": "formulas/bawei-dihuang-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/bawei-dihuang-wan/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shenqi-jinkui",
+          "label": "신기환·팔미신기환 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/bawei-dihuang-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/bawei-dihuang-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보음·보양·신허 6선",
+      "has_composition_records": true,
+      "label": "좌귀환",
+      "page": "formulas/zuogui-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/zuogui-wan/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#zuogui-jingyue",
+          "label": "좌귀환 — 경악전서 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/zuogui-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/zuogui-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보음·보양·신허 6선",
+      "has_composition_records": true,
+      "label": "우귀환",
+      "page": "formulas/yougui-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/yougui-wan/",
+      "variants": [
+        {
+          "herb_count": 10,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yougui-jingyue",
+          "label": "우귀환 — 경악전서 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/yougui-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/yougui-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "보음·보양·신허 6선",
+      "has_composition_records": false,
+      "label": "자음강화탕",
+      "page": "formulas/ziyin-jianghuo-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/",
+      "variants": []
+    },
+    {
+      "group": "보음·보양·신허 6선",
+      "has_composition_records": false,
+      "label": "청심연자음",
+      "page": "formulas/qingxin-lianzi-yin.md",
+      "url": "https://wiki.minseong.co.kr/formulas/qingxin-lianzi-yin/",
+      "variants": []
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "육군자탕",
+      "page": "formulas/liujunzi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/liujunzi-tang/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liujunzi-yixuexinwu",
+          "label": "육군자탕 — 의학심오 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/liujunzi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/liujunzi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "평위산",
+      "page": "formulas/pingwei-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/pingwei-san/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#pingwei-guofang",
+          "label": "평위산 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/pingwei-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/pingwei-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "향사육군자탕",
+      "page": "formulas/xiangsha-liujunzi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiangsha-liujunzi-tang/",
+      "variants": [
+        {
+          "herb_count": 10,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiangsha-liujunzi-shifang",
+          "label": "향사육군자탕 — 시방가괄 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiangsha-liujunzi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiangsha-liujunzi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": false,
+      "label": "향사양위탕",
+      "page": "formulas/xiangsha-yangwei-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiangsha-yangwei-tang/",
+      "variants": []
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "삼령백출산",
+      "page": "formulas/shenling-baizhu-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shenling-baizhu-san/",
+      "variants": [
+        {
+          "herb_count": 10,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shenling-baizhu-guofang",
+          "label": "삼령백출산 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/shenling-baizhu-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/shenling-baizhu-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "곽향정기산",
+      "page": "formulas/huoxiang-zhengqi-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/huoxiang-zhengqi-san/",
+      "variants": [
+        {
+          "herb_count": 11,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huoxiang-zhengqi-guofang",
+          "label": "곽향정기산 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/huoxiang-zhengqi-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/huoxiang-zhengqi-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "반하사심탕",
+      "page": "formulas/banxia-xiexin-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/banxia-xiexin-tang/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#banxia-xiexin-shanghan",
+          "label": "반하사심탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/banxia-xiexin-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/banxia-xiexin-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "보화환",
+      "page": "formulas/baohe-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/baohe-wan/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#baohe-danxi",
+          "label": "보화환 — 단계심법 7미 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/baohe-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/baohe-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "이중탕",
+      "page": "formulas/lizhong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/lizhong-tang/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#lizhong-shanghan",
+          "label": "이중환 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/lizhong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/lizhong-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "소건중탕",
+      "page": "formulas/xiaojianzhong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/",
+      "variants": [
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaojianzhong-jinkui",
+          "label": "소건중탕 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#source-dose-original"
+        },
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaojianzhong-shanghan",
+          "label": "소건중탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": true,
+      "label": "황기건중탕",
+      "page": "formulas/huangqi-jianzhong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/huangqi-jianzhong-tang/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huangqi-jianzhong-jinkui",
+          "label": "황기건중탕 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/huangqi-jianzhong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/huangqi-jianzhong-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": false,
+      "label": "대건중탕",
+      "page": "formulas/dajianzhong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/dajianzhong-tang/",
+      "variants": []
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": false,
+      "label": "제천전",
+      "page": "formulas/jichuan-jian.md",
+      "url": "https://wiki.minseong.co.kr/formulas/jichuan-jian/",
+      "variants": []
+    },
+    {
+      "group": "비위·소화·온중·변비 14선",
+      "has_composition_records": false,
+      "label": "마자인환",
+      "page": "formulas/mazi-ren-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/mazi-ren-wan/",
+      "variants": []
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "이진탕",
+      "page": "formulas/erchen-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/erchen-tang/",
+      "variants": [
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#erchen-guofang",
+          "label": "이진탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/erchen-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/erchen-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "온담탕",
+      "page": "formulas/wendan-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/wendan-tang/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#wendan-sanyin",
+          "label": "온담탕 — 삼인극일병증방론 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/wendan-tang/#preparation-and-dose",
+            "https://wiki.minseong.co.kr/formulas/wendan-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/wendan-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "반하백출천마탕",
+      "page": "formulas/banxia-baizhu-tianma-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/banxia-baizhu-tianma-tang/",
+      "variants": [
+        {
+          "herb_count": 13,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#banxia-baizhu-tianma-piwei",
+          "label": "반하백출천마탕 — 비위론 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/banxia-baizhu-tianma-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/banxia-baizhu-tianma-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": false,
+      "label": "도담탕",
+      "page": "formulas/daotan-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/daotan-tang/",
+      "variants": []
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "가미온담탕",
+      "page": "formulas/jiawei-wendan-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/",
+      "variants": [
+        {
+          "herb_count": 13,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jiawei-wendan-bangyak",
+          "label": "가미온담탕 — 방약합편 향부자·맥문동 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#_3"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#_3"
+        },
+        {
+          "herb_count": 13,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jiawei-wendan-wanbing",
+          "label": "가미온담탕 — 만병회춘 허번 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "반하후박탕",
+      "page": "formulas/banxia-houpo-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/banxia-houpo-tang/",
+      "variants": [
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#banxia-houpo-jinkui",
+          "label": "반하후박탕 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/banxia-houpo-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/banxia-houpo-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "소요산",
+      "page": "formulas/xiaoyao-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiaoyao-san/",
+      "variants": [
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaoyao-guofang",
+          "label": "소요산 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiaoyao-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiaoyao-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "시호소간산",
+      "page": "formulas/chaihu-shugan-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/chaihu-shugan-san/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chaihu-shugan-jingyue",
+          "label": "시호소간산 — 경악전서 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/chaihu-shugan-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/chaihu-shugan-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "월국환",
+      "page": "formulas/yueju-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/yueju-wan/",
+      "variants": [
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yueju-yifang",
+          "label": "월국환 — 의방집해 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/yueju-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/yueju-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": false,
+      "label": "억간산",
+      "page": "formulas/yigan-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/yigan-san/",
+      "variants": []
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "산조인탕",
+      "page": "formulas/suanzaoren-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/suanzaoren-tang/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#suanzaoren-donguibogam",
+          "label": "산조인탕 — 동의보감 몽문 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/suanzaoren-tang/#donguibogam-version"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/suanzaoren-tang/#donguibogam-version"
+        },
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#suanzaoren-jinkui",
+          "label": "산조인탕 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/suanzaoren-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/suanzaoren-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "담음·기체·안신 12선",
+      "has_composition_records": true,
+      "label": "천왕보심단",
+      "page": "formulas/tianwang-buxin-dan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/tianwang-buxin-dan/",
+      "variants": [
+        {
+          "herb_count": 14,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tianwang-buxin-yifang",
+          "label": "천왕보심단 — 의방집해 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/tianwang-buxin-dan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/tianwang-buxin-dan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": true,
+      "label": "계지탕",
+      "page": "formulas/guizhi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/guizhi-tang/",
+      "variants": [
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-shanghan",
+          "label": "계지탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/guizhi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/guizhi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "마황탕",
+      "page": "formulas/mahuang-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/mahuang-tang/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": true,
+      "label": "갈근탕",
+      "page": "formulas/gegen-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/gegen-tang/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gegen-shanghan",
+          "label": "갈근탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/gegen-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/gegen-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": true,
+      "label": "소청룡탕",
+      "page": "formulas/xiaoqinglong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiaoqinglong-tang/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaoqinglong-shanghan",
+          "label": "소청룡탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiaoqinglong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiaoqinglong-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "삼소음",
+      "page": "formulas/renshen-suyin.md",
+      "url": "https://wiki.minseong.co.kr/formulas/renshen-suyin/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "은교산",
+      "page": "formulas/yinqiao-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/yinqiao-san/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "상국음",
+      "page": "formulas/sangju-yin.md",
+      "url": "https://wiki.minseong.co.kr/formulas/sangju-yin/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "형개연교탕",
+      "page": "formulas/jingjie-lianqiao-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/jingjie-lianqiao-tang/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "마행감석탕",
+      "page": "formulas/maxing-ganshi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/maxing-ganshi-tang/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "정천탕",
+      "page": "formulas/dingchuan-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/dingchuan-tang/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "소자강기탕",
+      "page": "formulas/suzi-jiangqi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/suzi-jiangqi-tang/",
+      "variants": []
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": true,
+      "label": "맥문동탕",
+      "page": "formulas/maidong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/maidong-tang/",
+      "variants": [
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#maimendong-jinkui",
+          "label": "맥문동탕 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/maidong-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/maidong-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "외감·호흡·이비인후 13선",
+      "has_composition_records": false,
+      "label": "창이자산",
+      "page": "formulas/cangerzi-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/cangerzi-san/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": true,
+      "label": "황련해독탕",
+      "page": "formulas/huanglian-jiedu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/huanglian-jiedu-tang/",
+      "variants": [
+        {
+          "herb_count": 4,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-jiedu-yifang",
+          "label": "황련해독탕 — 의방집해 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/huanglian-jiedu-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/huanglian-jiedu-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "용담사간탕",
+      "page": "formulas/longdan-xiegan-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/longdan-xiegan-tang/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "백호탕",
+      "page": "formulas/baihu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/baihu-tang/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "갈근금련탕",
+      "page": "formulas/gegen-qinlian-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/gegen-qinlian-tang/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "죽엽석고탕",
+      "page": "formulas/zhuye-shigao-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/zhuye-shigao-tang/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "청영탕",
+      "page": "formulas/qingying-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/qingying-tang/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "삼인탕",
+      "page": "formulas/sanren-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/sanren-tang/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "감로소독단",
+      "page": "formulas/ganlu-xiaodu-dan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/ganlu-xiaodu-dan/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "방풍통성산",
+      "page": "formulas/fangfeng-tongsheng-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/fangfeng-tongsheng-san/",
+      "variants": []
+    },
+    {
+      "group": "청열·습열·온병·피부 10선",
+      "has_composition_records": false,
+      "label": "소풍산",
+      "page": "formulas/xiaofeng-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiaofeng-san/",
+      "variants": []
+    },
+    {
+      "group": "수습·부종·배뇨 6선",
+      "has_composition_records": true,
+      "label": "오령산",
+      "page": "formulas/wuling-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/wuling-san/",
+      "variants": [
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#wuling-shanghan",
+          "label": "오령산 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/wuling-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/wuling-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "수습·부종·배뇨 6선",
+      "has_composition_records": false,
+      "label": "저령탕",
+      "page": "formulas/zhuling-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/zhuling-tang/",
+      "variants": []
+    },
+    {
+      "group": "수습·부종·배뇨 6선",
+      "has_composition_records": false,
+      "label": "진무탕",
+      "page": "formulas/zhenwu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/zhenwu-tang/",
+      "variants": []
+    },
+    {
+      "group": "수습·부종·배뇨 6선",
+      "has_composition_records": false,
+      "label": "영계출감탕",
+      "page": "formulas/linggui-zhugan-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/linggui-zhugan-tang/",
+      "variants": []
+    },
+    {
+      "group": "수습·부종·배뇨 6선",
+      "has_composition_records": false,
+      "label": "방기황기탕",
+      "page": "formulas/fangji-huangqi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/fangji-huangqi-tang/",
+      "variants": []
+    },
+    {
+      "group": "수습·부종·배뇨 6선",
+      "has_composition_records": false,
+      "label": "팔정산",
+      "page": "formulas/bazheng-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/bazheng-san/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": true,
+      "label": "당귀작약산",
+      "page": "formulas/danggui-shaoyao-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/danggui-shaoyao-san/",
+      "variants": [
+        {
+          "herb_count": 6,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#danggui-shaoyao-jinkui",
+          "label": "당귀작약산 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/danggui-shaoyao-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/danggui-shaoyao-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": true,
+      "label": "계지복령환",
+      "page": "formulas/guizhi-fuling-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/guizhi-fuling-wan/",
+      "variants": [
+        {
+          "herb_count": 5,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-fuling-jinkui",
+          "label": "계지복령환 — 금궤요략 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/guizhi-fuling-wan/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/guizhi-fuling-wan/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "온경탕",
+      "page": "formulas/wenjing-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/wenjing-tang/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": true,
+      "label": "가미소요산",
+      "page": "formulas/jiawei-xiaoyao-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/jiawei-xiaoyao-san/",
+      "variants": [
+        {
+          "herb_count": 8,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jiawei-xiaoyao-neike",
+          "label": "가미소요산 — 내과적요 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/jiawei-xiaoyao-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/jiawei-xiaoyao-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "소복축어탕",
+      "page": "formulas/shaofu-zhuyu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shaofu-zhuyu-tang/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "교애탕",
+      "page": "formulas/jiaoai-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/jiaoai-tang/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "완대탕",
+      "page": "formulas/wandai-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/wandai-tang/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "조경종옥탕",
+      "page": "formulas/tiaojing-zhongyu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "수태환",
+      "page": "formulas/shoutai-wan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shoutai-wan/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "불수산",
+      "page": "formulas/bulsu-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/bulsu-san/",
+      "variants": []
+    },
+    {
+      "group": "여성·임신·산후 11선",
+      "has_composition_records": false,
+      "label": "생화탕",
+      "page": "formulas/saenghwa-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/saenghwa-tang/",
+      "variants": []
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": false,
+      "label": "회수산",
+      "page": "formulas/huishou-san.md",
+      "url": "https://wiki.minseong.co.kr/formulas/huishou-san/",
+      "variants": []
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": false,
+      "label": "당귀수산",
+      "page": "formulas/danggui-susan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/danggui-susan/",
+      "variants": []
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": false,
+      "label": "오적산",
+      "page": "formulas/wujisan.md",
+      "url": "https://wiki.minseong.co.kr/formulas/wujisan/",
+      "variants": []
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": true,
+      "label": "소경활혈탕",
+      "page": "formulas/shujing-huoxue-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shujing-huoxue-tang/",
+      "variants": [
+        {
+          "herb_count": 16,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shujing-huoxue-wanbing",
+          "label": "소경활혈탕 — 만병회춘 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/shujing-huoxue-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/shujing-huoxue-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": true,
+      "label": "작약감초탕",
+      "page": "formulas/shaoyao-gancao-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/shaoyao-gancao-tang/",
+      "variants": [
+        {
+          "herb_count": 2,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shaoyao-gancao-shanghan",
+          "label": "작약감초탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/shaoyao-gancao-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/shaoyao-gancao-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": false,
+      "label": "청상견통탕",
+      "page": "formulas/qingshang-juantong-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/qingshang-juantong-tang/",
+      "variants": []
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": true,
+      "label": "독활기생탕",
+      "page": "formulas/duhuo-jisheng-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/duhuo-jisheng-tang/",
+      "variants": [
+        {
+          "herb_count": 15,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#duhuo-jisheng-qianjin",
+          "label": "독활기생탕 — 비급천금요방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/duhuo-jisheng-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/duhuo-jisheng-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": false,
+      "label": "혈부축어탕",
+      "page": "formulas/xuefu-zhuyu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xuefu-zhuyu-tang/",
+      "variants": []
+    },
+    {
+      "group": "통증·풍습·활혈 9선",
+      "has_composition_records": false,
+      "label": "보양환오탕",
+      "page": "formulas/buyang-huanwu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/buyang-huanwu-tang/",
+      "variants": []
+    },
+    {
+      "group": "화해·공하 3선",
+      "has_composition_records": true,
+      "label": "소시호탕",
+      "page": "formulas/xiaochaihu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/xiaochaihu-tang/",
+      "variants": [
+        {
+          "herb_count": 7,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaochaihu-shanghan",
+          "label": "소시호탕 — 상한론 송본 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiaochaihu-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiaochaihu-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "group": "화해·공하 3선",
+      "has_composition_records": false,
+      "label": "대시호탕",
+      "page": "formulas/dachaihu-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/dachaihu-tang/",
+      "variants": []
+    },
+    {
+      "group": "화해·공하 3선",
+      "has_composition_records": false,
+      "label": "대승기탕",
+      "page": "formulas/dachengqi-tang.md",
+      "url": "https://wiki.minseong.co.kr/formulas/dachengqi-tang/",
+      "variants": []
+    }
+  ],
+  "counting_rule": "Exact document URLs; explicit containsHerb statements only. Registration does not establish composition completeness or clinical efficacy.",
+  "other_registered": [
+    {
+      "url": "https://wiki.minseong.co.kr/formulas/jeongjeon-gami-ijin-tang/",
+      "variants": [
+        {
+          "herb_count": 14,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jiawei-erchen-yixuezhengzhuan",
+          "label": "정전가미이진탕 — 의학정전 도담보비 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/jeongjeon-gami-ijin-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/jeongjeon-gami-ijin-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "url": "https://wiki.minseong.co.kr/formulas/renshen-yangwei-tang/",
+      "variants": [
+        {
+          "herb_count": 11,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-yangwei-guofang",
+          "label": "인삼양위탕 — 국방 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/renshen-yangwei-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/renshen-yangwei-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "url": "https://wiki.minseong.co.kr/formulas/samchul-geonbi-tang/",
+      "variants": [
+        {
+          "herb_count": 14,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#samchul-geonbi-donguibogam",
+          "label": "삼출건비탕 — 동의보감 집략 인용 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/samchul-geonbi-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/samchul-geonbi-tang/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "url": "https://wiki.minseong.co.kr/formulas/xiangsha-pingwei-san/",
+      "variants": [
+        {
+          "herb_count": 10,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiangsha-pingwei-donguibogam",
+          "label": "향사평위산 — 동의보감 회춘 인용 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/xiangsha-pingwei-san/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/xiangsha-pingwei-san/#source-dose-original"
+        }
+      ]
+    },
+    {
+      "url": "https://wiki.minseong.co.kr/formulas/yukwul-tang/",
+      "variants": [
+        {
+          "herb_count": 13,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-donguibogam-uigam",
+          "label": "육울탕 — 동의보감 의감 인용 12미 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/yukwul-tang/#donguibogam-uigam-version"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#donguibogam-uigam-version"
+        },
+        {
+          "herb_count": 10,
+          "id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-yixuerumen",
+          "label": "육울탕 — 의학입문 9미 수록형",
+          "sources": [
+            "https://wiki.minseong.co.kr/formulas/yukwul-tang/#source-dose-original"
+          ],
+          "url": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#source-dose-original"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "source": "https://wiki.minseong.co.kr/herbal-integrated/general-formulary/#core-formulas-100",
+  "summary": {
+    "all_registered_documents": 56,
+    "core_pending": 49,
+    "core_registered": 51,
+    "core_total": 100,
+    "other_registered_documents": 5,
+    "registered_variants": 64
+  }
+}
