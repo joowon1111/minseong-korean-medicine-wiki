@@ -6360,6 +6360,50 @@
       "aliases": [
         "溫中解表·化濕"
       ]
+    },
+    {
+      "id": "arisaema",
+      "type": "Herb",
+      "label": "천남성",
+      "page": "herbs/arisaema.md",
+      "definition": "처방의 天南星 약미와 천남성 본초를 연결한다. 炮·去皮 등 원문의 포제와 생품·제남성·담남성의 규격을 구분한다.",
+      "aliases": [
+        "天南星"
+      ]
+    },
+    {
+      "id": "uncaria",
+      "type": "Herb",
+      "label": "조구등",
+      "page": "herbs/uncaria.md",
+      "definition": "갈고리가 달린 가지를 쓰는 조구등의 처방 구성 개념. 鉤藤鉤 등 원문 약명과 약용 부위·후하 여부는 해당 출전에서 확인한다.",
+      "aliases": [
+        "鉤藤鉤",
+        "釣鉤藤"
+      ]
+    },
+    {
+      "id": "daotan-jisheng",
+      "type": "Formula",
+      "label": "도담탕 — 엄씨제생방 수록형",
+      "page": "formulas/daotan-tang.md#source-dose-original",
+      "definition": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "aliases": [
+        "도담탕",
+        "導痰湯"
+      ]
+    },
+    {
+      "id": "yigan-baoying",
+      "type": "Formula",
+      "label": "억간산 — 보영촬요 수록형",
+      "page": "formulas/yigan-san.md#source-dose-original",
+      "definition": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "aliases": [
+        "억간산",
+        "抑肝散",
+        "Yokukansan"
+      ]
     }
   ],
   "predicates": {
@@ -14695,6 +14739,132 @@
       "source": "formulas/renshen-yangwei-tang.md#traditional-pattern-care",
       "scope": "원문의 주치와 실제 약미 배치에 대한 후대 치법 해설. 해당 수록형의 적용 맥락과 증상·식사·배변의 경과를 함께 확인한다.",
       "quote": "이 배합의 전통 치법은 **온중해표·화습(溫中解表·化濕)**로 설명합니다."
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--pinellia",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "pinellia",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [반하](../herbs/pinellia.md) · 半夏 | 4량 | 뜨거운 물에 7회 담금 | 화담·강역으로 담습과 오심을 함께 다룸 |"
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--arisaema",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "arisaema",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [천남성](../herbs/arisaema.md) · 天南星 | 1량 | 포(가열 포제)·껍질 제거 | 법제를 전제로 조습·화담·식풍을 맡음 |"
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--citrus-red-peel",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "citrus-red-peel",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [귤홍](../herbs/citrus-peel.md) · 橘紅 | 1량 | 별도 포제 표기 없음 | 이기·조습으로 팽만과 담습을 조절 |"
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--citrus-immature",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "citrus-immature",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [지실](../herbs/citrus-immature.md) · 枳實 | 1량 | 속살 제거·밀기울로 볶음 | 기체·비만·담적을 내려 풀어 주는 축 |"
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--red-poria",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "red-poria",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [적복령](../herbs/poria.md) · 赤茯苓 | 1량 | 껍질 제거 | 건비·삼습으로 수습의 정체를 조절 |"
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--licorice",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 반량 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |"
+    },
+    {
+      "id": "daotan-jisheng--containsHerb--fresh-ginger",
+      "subject": "daotan-jisheng",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/daotan-tang.md#source-dose-original",
+      "scope": "엄씨제생방 도담탕 기본 6미의 제조 배합. 半夏 湯泡七次 四兩, 天南星 炮去皮·橘紅·枳實 去瓤麩炒·赤茯苓 去皮 각 一兩, 甘草 炙 半兩. 上㕮咀·每服四錢·水二盞·生薑十片·煎至八分·去滓溫服食後를 보존한다. 생강 十片은 매회 전탕 추가재료이며 제조 총량·현대 1일량과 구분한다. 지각·백복령·생남성 또는 담남성으로 원문 약명을 바꾸지 않는다.",
+      "quote": "| [생강](../herbs/fresh-ginger.md) · 生薑 | 十片 | 매회 전탕할 때 더함 | 기본 6미와 구분하는 전탕 추가재료 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--bupleurum",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "bupleurum",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [시호](../herbs/bupleurum.md) · 軟柴胡 | 五分 | 별도 포제 표기 없음 | 소양·간울의 기기 조절을 맡음 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--licorice",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 五分 | 별도 포제 표기 없음 | 중초를 돕고 완급·배합 조화를 맡음 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--chuanxiong",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [천궁](../herbs/chuanxiong.md) · 川芎 | 八分 | 별도 포제 표기 없음 | 혈분의 정체와 기체를 함께 풀어 줌 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--angelica",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [당귀](../herbs/angelica.md) · 當歸 | 1전 | 별도 포제 표기 없음 | 혈을 기르면서 혈행을 조절 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--atractylodes",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | 1전 | 초(볶음) | 건비·조습으로 운화를 돕고 보기약을 보완 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--poria",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "poria",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [복령](../herbs/poria.md) · 茯苓 | 1전 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |"
+    },
+    {
+      "id": "yigan-baoying--containsHerb--uncaria",
+      "subject": "yigan-baoying",
+      "predicate": "containsHerb",
+      "object": "uncaria",
+      "source": "formulas/yigan-san.md#source-dose-original",
+      "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
+      "quote": "| [조구등](../herbs/uncaria.md) · 鉤藤鉤 | 1전 | 별도 포제 표기 없음 | 간풍·긴장을 평식하는 축 |"
     }
   ]
 }
