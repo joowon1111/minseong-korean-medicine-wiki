@@ -282,8 +282,8 @@ class OntologyViews(unittest.TestCase):
         rows = [line for line in poria.splitlines() if line.startswith('| <a')]
         self.assertGreaterEqual(len(rows), 5)
         self.assertGreaterEqual(sum('>복령</a> |' in line for line in rows), 4)
-        self.assertEqual(sum('>적복령</a> |' in line for line in rows), 3)
-        red = next(line for line in rows if '>적복령</a> |' in line)
+        self.assertEqual(sum('>적복령</a> |' in line for line in rows), 4)
+        red = next(line for line in rows if '>적복령</a> |' in line and '동의보감 몽문 수록형' in line)
         self.assertIn('동의보감 몽문 수록형', red)
         self.assertIn('#donguibogam-version', red)
         bark = views.herb_formula_table(self.payload, 'herbs/cinnamon-bark.md')
@@ -329,8 +329,8 @@ class OntologyViews(unittest.TestCase):
                 views.on_page_markdown(views.HERB_MARKER, page=page, config=config, files=[])
 
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 23, 'jujube-fruit': 18, 'cinnamon-twig': 10,
-                    'pinellia': 17, 'moschus': 1, 'cervi-parvum-cornu': 1,
+        expected = {'fresh-ginger': 24, 'jujube-fruit': 18, 'cinnamon-twig': 10,
+                    'pinellia': 18, 'moschus': 1, 'cervi-parvum-cornu': 1,
                     'cornus-fructus': 5, 'dried-ginger': 4}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
@@ -391,7 +391,7 @@ class OntologyViews(unittest.TestCase):
         text = views.herb_formula_table(payload, 'herbs/fresh-ginger.md')
         self.assertIn(statement['skos:scopeNote']['@value'], text)
         self.assertIn('추가 조건 기록', text)
-        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 23)
+        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 24)
         extra['rdf:predicate']['@id'] = 'km:links_to_herb'
         self.assertEqual(views.herb_formula_table(payload, 'herbs/fresh-ginger.md'), original)
 

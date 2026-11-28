@@ -37,6 +37,8 @@ test('core formula names and spacing variants reach their detailed source pages'
       ['xiangsha-liujunzi-tang', ['향사육군자탕', '향사 육군자탕', '향사육군자탕 구성']],
       ['xiangsha-pingwei-san', ['향사평위산', '향사 평위산', '향사평위산 구성']],
       ['renshen-yangwei-tang', ['인삼양위탕', '인삼 양위탕', '인삼양위탕 구성']],
+      ['daotan-tang', ['도담탕', '도담 탕', '도담탕 구성']],
+      ['yigan-san', ['억간산', '억간 산', '억간산 구성']],
       ['baohe-wan', ['보화환', '보화 환', '보화환 구성']],
       ['jeongjeon-gami-ijin-tang', ['정전가미이진탕', '정전 가미 이진탕', '정전가미이진탕 구성']],
     ]) for (const query of queries) {
