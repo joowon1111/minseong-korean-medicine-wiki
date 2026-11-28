@@ -2,7 +2,7 @@
   "base_url": "https://wiki.minseong.co.kr",
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
-  "content_sha256": "7057fc42a9458911aca6f692c7c8eb1247e75d5c421432ce10cf79117d90e6a9",
+  "content_sha256": "a7bb9a1cafc9aac41967c01399114161f4042c52825c38cd0b6ac1daef2da6d8",
   "entity_count": 2288,
   "entity_types": {
     "acupoint": 410,
