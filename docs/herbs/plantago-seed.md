@@ -34,6 +34,10 @@ description: 차전자(車前子) — 본초의 성미·귀경·효능·병증·
 
 → [복령·의이인·택사·차전자 비교](../herbal-integrated/herb-comparisons.md#drain-damp-herbs)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 연구와 안전성을 읽는 법
 
 차전자(*Plantago asiatica* 또는 규격에 따른 기원)의 종자와 서양에서 팽창성 하제로 쓰는 psyllium/*Plantago ovata* 종자피는 기원·가공·사용 목적이 다릅니다. 차전자 추출물의 이뇨·염증 관련 전임상 결과를 사람의 배뇨질환 치료효과로 옮기지 않습니다. 사람 대상에서는 요량·배뇨 증상·전해질·신장기능과 병용 이뇨제 등을 함께 확인합니다.

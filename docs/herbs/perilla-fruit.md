@@ -41,6 +41,10 @@ last_reviewed: '2026-10-07'
 
 같은 기침이라도 담열·한담·폐허의 배합은 다릅니다. 갑자기 심해진 호흡곤란은 약재 선택보다 원인 평가가 우선이며, 실제 복용은 [호흡기 처방](../formulas/suzi-jiangqi-tang.md)의 전체 구성을 확인합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00226) — 기원·약용 부위·전통 효능 참고

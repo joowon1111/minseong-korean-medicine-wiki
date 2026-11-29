@@ -28,3 +28,7 @@ tags: [본초학, 사간, 처방구성, 원문해석]
 이름이 비슷한 식물과 기원을 구별하고 포제·실제 함량을 확인합니다. 고전의 ‘해독’을 현대의 해독제 또는 감염 치료의 보장으로 해석하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

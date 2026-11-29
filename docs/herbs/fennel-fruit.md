@@ -28,3 +28,7 @@ tags: [본초학, 소회향, 처방구성, 원문해석]
 현대 본초서의 성미 분류와 이 원문 표기를 구별합니다. 《의림개착》의 소회향 7립은 알갱이 수이며 7g이라는 뜻이 아닙니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

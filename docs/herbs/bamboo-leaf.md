@@ -57,3 +57,7 @@ last_reviewed: 2026-09-21
 - [맥문동](ophiopogon.md) · [석고](gypsum.md) · [죽여](bamboo-shavings.md)
 - [청열약 임상 지도](../herbal-integrated/heat-clearing-herbs.md)
 - [한약 기원 확인](https://kiom.re.kr/menu.es?mid=a40301000000)
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -30,3 +30,7 @@ tags: [본초학, 교이, 처방구성, 원문해석]
 현대 제제의 교이·당질 함량과 원생약량을 따로 봅니다. 당뇨·식이 계획과 소화 부담을 확인하며 원전의 부피량을 당류 g로 일괄 환산하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

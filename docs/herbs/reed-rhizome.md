@@ -43,3 +43,7 @@ status: 검토완료
 
 - [HKBU 약용식물 자료에서 노근 검색](https://sys01.lib.hkbu.edu.hk/cmed/mmid/index.php?sort=name_pinyin&lang=cht&qry=蘆根)
 - [생진 본초군](../herbal-integrated/herbs.md) · [죽엽](bamboo-leaf.md) · [본초 안전](../herbal-integrated/safety.md)
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -28,3 +28,7 @@ tags: [본초학, 구맥, 처방구성, 원문해석]
 기원과 약용 부위를 확인합니다. 임신 중에는 통림·통경 약재의 적용을 개별 평가하며, 배뇨통을 처방명만으로 치료하지 않고 감염·폐색을 감별합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

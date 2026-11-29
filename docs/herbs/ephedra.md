@@ -68,6 +68,10 @@ description: 마황의 발한해표·선폐평천·이수소종, 마황탕·소�
 - [NCCIH Ephedra: Usefulness and Safety](https://www.nccih.nih.gov/health/ephedra)
 - 한국전통지식포탈 마황 약재·처방 데이터; 대한민국약전·한약(생약)규격집 계통 자료
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 관련 변증·처방·치료로 이어가기 {#immune-metabolic-network}
 
 체중관리 처방에 포함되는 경우 총 복용량·제형·병용약과 두근거림·혈압·잠을 함께 확인합니다. 개별 성분의 실험이나 제제 연구를 모든 마황 함유 처방의 결과로 넓히지 않습니다.

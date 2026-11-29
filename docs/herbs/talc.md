@@ -32,3 +32,7 @@ tags: [본초학, 활석, 처방구성, 원문해석]
 의약품 규격과 광물의 동정·오염물 관리가 필요합니다. 공업용·화장품용 분말과 복용 약재를 같게 취급하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

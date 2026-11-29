@@ -28,3 +28,7 @@ tags: [본초학, 서각, 처방구성, 원문해석]
 현대 복용 원료를 권하는 항목이 아닙니다. 서각 제외형·수우각 대체형은 실제 성분과 용량을 별도로 기록하며 두 약재를 같은 중량으로 치환하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

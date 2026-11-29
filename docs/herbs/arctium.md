@@ -50,6 +50,10 @@ last_reviewed: 2026-09-21
 | [길경](platycodon.md) | 폐기를 열고 거담·이인하며 처방을 상부로 이끔 |
 | [연교](forsythia.md) | 청열해독·소종산결과 상초 열의 배출을 중심으로 봄 |
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 현대 연구와 안전한 활용
 
 우방자의 arctiin·arctigenin과 리그난류는 염증·면역·대사 경로를 중심으로 전임상 연구가 축적돼 있습니다. 완성 탕제에서는 추출법과 배합이 달라지므로 연구한 원료·용량·제형을 확인해 해석합니다.

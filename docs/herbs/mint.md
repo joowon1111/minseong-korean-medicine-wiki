@@ -49,6 +49,10 @@ last_reviewed: 2026-09-21
 | [상엽](mulberry-leaf.md) | 청폐윤조와 마른기침·눈의 열을 함께 다룸 |
 | 형개 | 풍한·풍열 양쪽에 폭넓게 배합하며 성질이 비교적 평온 |
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 현대 연구와 안전한 활용
 
 박하 정유와 menthol은 감각수용체·평활근·소화관 불편 등 다양한 영역에서 연구됩니다. 외용 정유, 장용성 peppermint oil 제제, 탕제 속 박하는 제형과 농도가 다르므로 각각의 연구조건을 구분합니다.

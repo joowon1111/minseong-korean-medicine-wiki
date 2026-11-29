@@ -55,6 +55,10 @@ description: 홍화의 활혈통경·산어지통, 혈부축어탕·당귀수산
 
 - [*Carthamus tinctorius* 성분·약리 종설, PMID 27080938](https://pubmed.ncbi.nlm.nih.gov/27080938/)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전성과 연구를 읽는 법
 
 임신·임신 가능성, 과다출혈·빈혈, 수술 전후, 항응고제·항혈소판제 복용을 확인합니다. 홍화 원약재, 색소·분리 성분, 홍화주사 제제, 홍화가 든 탕제는 투여경로와 안전성이 서로 다른 연구 대상입니다. 혈류·혈소판·통증 지표의 변화만으로 활혈거어 전체를 입증했다고 표현하지 않습니다.

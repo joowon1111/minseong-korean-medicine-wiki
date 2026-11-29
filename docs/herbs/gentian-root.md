@@ -42,6 +42,10 @@ last_reviewed: '2026-09-05'
 
 용담과 이름이 비슷한 [진교](gentiana-macrophylla.md)는 별도의 본초입니다. 용담은 간담의 실화·습열, 진교는 거풍습·서근과 퇴허열의 배합을 중심으로 비교하며, 각각의 기원종과 규격을 확인합니다. [국가중의약연구소 용담 원료 자료](https://www.nricm.edu.tw/htcm/catalog/tcm_herbal_details4533.html?id=1578)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 용담 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00081) — 기원·생약명·전통 효능
