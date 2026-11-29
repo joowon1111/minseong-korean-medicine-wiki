@@ -19,10 +19,10 @@ class FenxinQuestions(unittest.TestCase):
             # The existing predicate stores the role in the qualified source/scope.
             basic = [r for r in records if ' 기본 18미의 약미.' in r['scope']]
             adjuncts = [r for r in records if ' 기본 18미 외 전탕 추가재료.' in r['scope']]
-            self.assertEqual(len(basic), 18)
+            self.assertEqual(len(basic), 17 if fid == 'fenxin-bangyak-db' else 18)
             self.assertEqual({r['object'] for r in adjuncts},
                              {'fresh-ginger', 'jujube-fruit', 'juncus-pith-source-name'})
-            self.assertEqual(len(records), 21)
+            self.assertEqual(len(records), 20 if fid == 'fenxin-bangyak-db' else 21)
             for r in adjuncts:
                 self.assertIn('decoction-adjuncts', r['source'])
             self.assertIn('三片', next(r for r in self.records(self.variants[0])
@@ -30,24 +30,22 @@ class FenxinQuestions(unittest.TestCase):
             self.assertIn('10경', next(r for r in self.records(self.variants[1])
                                      if r['object'] == 'juncus-pith-source-name')['quote'])
 
-    def test_cinnamon_parts_and_ambiguous_jinpi_are_source_specific(self):
+    def test_cinnamon_parts_and_rejected_db_jinpi_remain_source_specific(self):
         early = {r['object']: r for r in self.records(self.variants[0])}
         db = {r['object']: r for r in self.records(self.variants[1])}
         self.assertEqual(early.keys() - db.keys(), {'cinnamon-twig', 'citrus-peel'})
         self.assertEqual(db.keys() - early.keys(),
-                         {'cinnamon-bark', 'jinpi-bangyak-db-source-name'})
+                         {'cinnamon-bark'})
         self.assertIn('桂枝', early['cinnamon-twig']['quote'])
         self.assertIn('桂皮', db['cinnamon-bark']['quote'])
         self.assertIn('陳皮', early['citrus-peel']['quote'])
-        self.assertIn('秦皮(DB 표기)', db['jinpi-bangyak-db-source-name']['quote'])
-        ambiguous = self.concepts['jinpi-bangyak-db-source-name']
-        self.assertIn('기원종을 확정하지 않', ambiguous['definition'])
-        self.assertNotIn('citrus-peel', ambiguous['id'])
+        self.assertNotIn('jinpi-bangyak-db-source-name', self.concepts)
+        self.assertNotIn('citrus-peel', db)
         comparison = unescape(variant_comparisons(self.payload))
         panel = next(p for p in comparison.split('<details class="ontology-variant-comparison">')
                      if '분심기음 — 동의보감 직지 인용형' in p.split('</summary>')[0])
         self.assertIn('분심기음 — 방약합편 DB 수록형', panel)
-        self.assertIn('실제 차이를 확정하지 않는다', panel)
+        self.assertIn('DB의 秦皮 연결 오류', panel)
         self.assertIn('공통으로 등록된 본초 (19)', panel)
 
     def test_doses_and_processing_do_not_migrate_between_sources(self):
