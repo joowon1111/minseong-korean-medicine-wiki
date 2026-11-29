@@ -44,11 +44,11 @@
     "ko-KR"
   ],
   "ontology": {
-    "concept_count": 597,
+    "concept_count": 611,
     "predicate_count": 7,
-    "sha256": "65834f66f57210fd5ad8f5668729847378c25eba9d885e96b45201128e93dcbd",
+    "sha256": "0008001b71a7b0afcdeea0f0f1c2d7ba42c411a8b1cbc23c7e18c933f2735cab",
     "source_version": "1.0",
-    "statement_count": 939
+    "statement_count": 970
   },
   "red_flag_section_entities": 279,
   "relation_count": 30950,
