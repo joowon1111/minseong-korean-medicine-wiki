@@ -5135,6 +5135,31 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "skos:altLabel": [
+        "분심기음",
+        "分心氣飮"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "분심기음 — 방약합편 초간본 계통"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-db",
       "@type": [
         "skos:Concept",
@@ -5149,7 +5174,7 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
@@ -8599,30 +8624,6 @@
       }
     },
     {
-      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jinpi-bangyak-db-source-name",
-      "@type": [
-        "skos:Concept",
-        "km:Herb"
-      ],
-      "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#_3"
-      },
-      "skos:altLabel": [
-        "진피(秦皮) — P0004106"
-      ],
-      "skos:definition": {
-        "@language": "ko",
-        "@value": "P0004106 구성항목의 진피(秦皮)라는 출처 약명. 이 항목만으로 기원종을 확정하지 않으며 동의보감의 陳皮와 구분해 판본 대조가 필요한 표기를 보존한다."
-      },
-      "skos:inScheme": {
-        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
-      },
-      "skos:prefLabel": {
-        "@language": "ko",
-        "@value": "진피 — 방약합편 DB 秦皮 표기"
-      }
-    },
-    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jujube-fruit",
       "@type": [
         "skos:Concept",
@@ -10114,6 +10115,31 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "지황환(육미지황환) — 소아약증직결 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "skos:altLabel": [
+        "육울탕",
+        "六鬱湯"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "육울탕 — 방약합편 초간본 계통"
       }
     },
     {
@@ -28424,6 +28450,512 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--agastache",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [곽향](../herbs/agastache.md) · 藿香 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#agastache"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--akebia-stem",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [목통](../herbs/akebia-stem.md) · 木通 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#akebia-stem"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--areca-pericarp",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [대복피](../herbs/areca-pericarp.md) · 大腹皮 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#areca-pericarp"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--areca-seed-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 빈랑 · 檳榔 | 五分 | 대복피와 별도 약미 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#areca-seed-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--aucklandia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [목향](../herbs/aucklandia.md) · 木香 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aucklandia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--cinnamon-bark",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [계피](../herbs/cinnamon-bark.md) · 桂皮 | 五分 | 이 수록문은 계피 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cinnamon-bark"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--citrus-aurantium-immature",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [지각](../herbs/citrus-aurantium-immature.md) · 枳殼 | 六分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-aurantium-immature"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [진피](../herbs/citrus-peel.md) · 陳皮 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md) · 香附子 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--fresh-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [생강](../herbs/fresh-ginger.md) · 薑 | 三片 | 기본 18미 외 전탕 추가재료 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-decoction-adjuncts"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미 외 전탕 추가재료."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--green-citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [청피](../herbs/green-citrus-peel.md) · 青皮 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#green-citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--jujube-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [대조](../herbs/jujube-fruit.md) · 棗 | 二枚 | 기본 18미 외 전탕 추가재료 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-decoction-adjuncts"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jujube-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미 외 전탕 추가재료."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--juncus-pith-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 등심 · 燈心 | 十莖 | 기본 18미 외 전탕 추가재료 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-decoction-adjuncts"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#juncus-pith-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미 외 전탕 추가재료."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [감초](../herbs/licorice.md) · 甘草 | 七分 | 炙 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--mulberry-root-bark",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [상백피](../herbs/mulberry-root-bark.md) · 桑白皮 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#mulberry-root-bark"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--ophiopogon",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [맥문동](../herbs/ophiopogon.md) · 麥門冬 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ophiopogon"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--perilla-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [소엽](../herbs/perilla-leaf.md) · 蘇葉 | 一錢二分 | 이 대목에 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#perilla-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--pinellia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [반하](../herbs/pinellia.md) · 半夏 | 六分 | 이 대목에 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#pinellia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--platycodon",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [길경](../herbs/platycodon.md) · 桔梗 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#platycodon"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--red-poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [적복령](../herbs/poria.md#red-poria-in-formulas) · 赤伏令 | 五分 | 원문 약명 적복령 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#red-poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--containsHerb--zedoary-rhizome",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [봉출](../herbs/zedoary-rhizome.md) · 蓬朮 | 五分 | 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#zedoary-rhizome"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 기본 18미의 약미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-1884--hasTraditionalPatternContext--seven-emotion-qi-stagnation-phlegm-water",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《방약합편》 초간본 계통의 분심기음도 七情痞滯 주치에 따라 **칠정기울·담수습을 동반한 흉복 비체**의 전통 변증 맥락에서 설명합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#traditional-pattern-care"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#seven-emotion-qi-stagnation-phlegm-water"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalPatternContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 중통83(PDF 408쪽). 기본 18미와 전탕 3종을 구분한다. 陳皮 五分·桂皮 五分, 감초 炙 七分, 소엽 一錢二分이며 소엽·반하 별도 포제 미기재. 원문 단위와 DB 환산량을 분리하고 DB 秦皮 연결 오류를 원전 구성으로 채택하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 원문 주치와 후대 변증·배합 해설을 구분한다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-db--containsHerb--agastache",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -28443,7 +28975,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28466,7 +28998,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28489,7 +29021,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28512,7 +29044,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28535,7 +29067,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28558,7 +29090,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28581,7 +29113,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28604,7 +29136,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28627,7 +29159,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료."
       }
     },
     {
@@ -28650,30 +29182,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
-      }
-    },
-    {
-      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-bangyak-db--containsHerb--jinpi-bangyak-db-source-name",
-      "@type": "rdf:Statement",
-      "dcterms:description": {
-        "@value": "| 진피 · 秦皮(DB 표기) | 1.875 g | 별도 포제 미기재 |"
-      },
-      "dcterms:source": {
-        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#_3"
-      },
-      "rdf:object": {
-        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jinpi-bangyak-db-source-name"
-      },
-      "rdf:predicate": {
-        "@id": "km:containsHerb"
-      },
-      "rdf:subject": {
-        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-db"
-      },
-      "skos:scopeNote": {
-        "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28696,7 +29205,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료."
       }
     },
     {
@@ -28719,7 +29228,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료."
       }
     },
     {
@@ -28742,7 +29251,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28765,7 +29274,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28788,7 +29297,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28811,7 +29320,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28834,7 +29343,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28857,7 +29366,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28880,7 +29389,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28903,7 +29412,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미."
       }
     },
     {
@@ -28926,7 +29435,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 원문 주치와 후대 배합 해설의 전통 변증 맥락."
+        "@value": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피의 秦皮·M0003563 연결은 방약합편 초간본 계통 교감본문의 陳皮와 불일치한다. 오류 연결은 출처 이력에 보존하고 이 DB 기록의 본초 구성 관계에서 제외한다. 원전 陳皮 구성은 fenxin-bangyak-1884에서 별도로 기록한다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 원문 주치와 후대 배합 해설의 전통 변증 맥락."
       }
     },
     {
@@ -29436,10 +29945,33 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-donguibogam-zhizhi--sharesNameWith--fenxin-bangyak-1884",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "동의보감 직지 인용형과 방약합편 초간본 계통은 기본 18미와 전탕 추가재료 3종을 각각 기록합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#_3"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-bangyak-1884"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fenxin-donguibogam-zhizhi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "계지·계피와 반하 포제 표기를 출처별로 비교한다. 秦皮 DB 오류는 원전 구성 차이가 아니다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-fenxin-donguibogam-zhizhi--sharesNameWith--fenxin-bangyak-db",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "두 수록형은 분심기음이라는 이름을 공유하며, 기본 18미와 전탕 추가재료 3종을 각각 기록합니다. 계지·계피, 감초·소엽·반하의 포제 표기, 陳皮·DB 秦皮 약명 및 원문 단위·DB 환산량을 수록형별로 비교합니다."
+        "@value": "동의보감 직지 인용형과 방약합편 초간본 계통은 기본 18미와 전탕 추가재료 3종을 각각 기록합니다. 계지·계피와 반하의 製 표기는 출처별로 비교합니다. 방약합편 DB의 秦皮 연결은 원전 구성의 차이로 세지 않고 오류 기록으로 구분하며, 원문 단위와 DB 환산량도 별도로 보존합니다."
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/fenxin-qiyin/#_3"
@@ -29455,7 +29987,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "동명 수록형의 비교이며 동등 처방·약재로 합치지 않는다. DB 秦皮는 미확정 출처 약명으로 기본 구성의 실제 차이를 확정하지 않는다."
+        "@value": "동명 수록형과 DB 기록을 비교한다. DB의 秦皮 연결 오류를 실제 약미 차이로 세지 않으며 원전의 陳皮 구성은 fenxin-bangyak-1884에 별도 기록한다."
       }
     },
     {
@@ -38199,6 +38731,328 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--atractylodes-lancea",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [창출](../herbs/atractylodes-lancea.md) · 蒼朮 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#atractylodes-lancea"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--beimu-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [패모](../herbs/fritillaria.md#source-name-beimu) · 貝母 | 一錢·기원종은 이 대목에 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#beimu-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--chuanxiong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [천궁](../herbs/chuanxiong.md) · 川芎 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chuanxiong"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--citrus-aurantium-immature",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [지각](../herbs/citrus-aurantium-immature.md) · 枳殼 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-aurantium-immature"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [진피](../herbs/citrus-peel.md) · 陳皮 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md) · 香附子 | 一錢·이 대목에 별도 포제 미기재 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--forsythia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [연교](../herbs/forsythia.md) · 連翹 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#forsythia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--fresh-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [생강](../herbs/fresh-ginger.md) · 薑 | 二片·전탕 추가재료; 교감 주석의 三片과 구분 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--gardenia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [치자](../herbs/gardenia.md) · 梔子 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gardenia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [감초](../herbs/licorice.md) · 甘草 | 五分 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--massa-medicata-fermentata",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [신곡](../herbs/massa-medicata-fermentata.md) · 神麯 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#massa-medicata-fermentata"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--perilla-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [자소엽](../herbs/perilla-leaf.md) · 蘇葉 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#perilla-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--containsHerb--red-poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [적복령](../herbs/poria.md) · 赤伏令 | 一錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#bangyak-1884-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#red-poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-bangyak-1884--hasTraditionalPatternContext--six-stagnations",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《방약합편》 초간본 계통의 육울탕도 **육울**의 전통 변증·배합 맥락에서 설명하며, 구성과 생강 수량은 해당 수록형을 따릅니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#traditional-pattern-care"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#six-stagnations"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalPatternContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "방약합편 1884년 야동 초간본 계통, 한국한의학연구원 교감본문 하통38(PDF 557–558쪽). 기본 12미: 향부자 등 11미 각 一錢·감초 五分; 전탕 薑二片. 교감 주석의 三片(신정본·의종손익·제중신편)과 구분한다. 陳皮를 기록하며 DB 秦皮 연결 오류·g 환산량을 섞지 않는다. 貝母의 기원종을 확정하지 않는다. 영인 이미지 직접 판독이 아닌 교감본문 확인. 원문 주치와 후대 변증·배합 해설을 구분한다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-donguibogam-uigam--containsHerb--atractylodes-lancea",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -38771,6 +39625,29 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "의학입문 郁類의 기본 9미. 진피·반하·천궁·창출 각 一錢, 적복령·산치자인 각 七分, 향부 二錢, 사인·감초 각 五分. 생강 三片은 별도 전탕 추가재료. 水煎服·隨證加減을 보존하고 개별 포제 미기재를 다른 수록형에서 채워 넣지 않는다. 동의보감 의감 인용 12미형 및 DB 환산량과 구분한다. 후대 육울 변증·배합 맥락이며 실제 동반 증상·원인 평가·제형·경과를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liuyu-yixuerumen--sharesNameWith--liuyu-bangyak-1884",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "이 9미는 아래 방약합편·한국전통지식포탈의 연교·패모·지각·소엽·신곡을 포함한 12미 수록형과 다르다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yukwul-tang/#source-dose-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-bangyak-1884"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liuyu-yixuerumen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "의학입문 9미와 방약합편 12미의 동명 수록형을 구분한다. 반하·사인 및 신곡·연교·패모·지각·소엽, 상대량·생강 수량을 출처별로 확인한다."
       }
     },
     {
