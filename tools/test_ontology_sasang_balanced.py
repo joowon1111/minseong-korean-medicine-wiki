@@ -130,14 +130,14 @@ class BalancedSasangTests(unittest.TestCase):
 
     def test_name_only_formulas_and_historical_refs_never_gain_assumed_ingredients(self):
         name_only={c['id'] for c in self.data['concepts'] if c.get('formulation_status')=='name-only'}
-        self.assertIn('sasang-soeumin-soeum-doksampalmulgunja-cpg',name_only)
+        self.assertIn('sasang-soeumin-padu-dan-cpg',name_only)
         self.assertFalse(any(r['subject'] in name_only and r['predicate']=='containsHerb' for r in self.data['statements']))
         for r in self.data['statements']:
             if r['predicate']=='hasHistoricalFormulaContext':self.assertIn(r['subject'],name_only)
 
     def test_formulation_status_is_exported_with_the_source_layer(self):
         for n in self.payload['@graph']:
-            if n['@id'].endswith('#sasang-soeumin-soeum-doksampalmulgunja-cpg'):
+            if n['@id'].endswith('#sasang-soeumin-padu-dan-cpg'):
                 self.assertEqual(n['km:formulationStatus']['@value'],'name-only')
                 self.assertEqual(n['km:sourceLayer']['@value'],'clinical-guideline')
 

@@ -10123,14 +10123,14 @@
     {
       "id": "sasang-soeumin-soeum-gunggwihyangso-cpg",
       "type": "Formula",
-      "label": "궁귀향소산 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soeumin-cpg",
-      "definition": "현대 지침 소음인 병증 항목의 궁귀향소산 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "궁귀향소산 — 지침형",
+      "page": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 78쪽의 궁귀향소산 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "궁귀향소산"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-soeumin-soeum-palmulgunja-cpg",
@@ -10159,26 +10159,26 @@
     {
       "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
       "type": "Formula",
-      "label": "독삼팔물군자탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soeumin-cpg",
-      "definition": "현대 지침 소음인 병증 항목의 독삼팔물군자탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "독삼팔물군자탕 — 지침형",
+      "page": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 79쪽의 독삼팔물군자탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "독삼팔물군자탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-soeumin-soeum-insamosuyu-cpg",
       "type": "Formula",
-      "label": "인삼오수유탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soeumin-cpg",
-      "definition": "현대 지침 소음인 병증 항목의 인삼오수유탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "인삼오수유탕 — 지침형",
+      "page": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 79쪽의 인삼오수유탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "인삼오수유탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-soeumin-soeum-hwanggigyeji-cpg",
@@ -10231,14 +10231,14 @@
     {
       "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
       "type": "Formula",
-      "label": "승양익기부자탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soeumin-cpg",
-      "definition": "현대 지침 소음인 병증 항목의 승양익기부자탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "승양익기부자탕 — 지침형",
+      "page": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 79쪽의 승양익기부자탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "승양익기부자탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-soeumin-insamgyejibujatang-cpg",
@@ -10255,14 +10255,14 @@
     {
       "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
       "type": "Formula",
-      "label": "인삼관계부자탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soeumin-cpg",
-      "definition": "현대 지침 소음인 병증 항목의 인삼관계부자탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "인삼관계부자탕 — 지침형",
+      "page": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 79쪽의 인삼관계부자탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "인삼관계부자탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-soeumin-baekhao-ijung-tang-cpg",
@@ -10627,14 +10627,14 @@
     {
       "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
       "type": "Formula",
-      "label": "숙지황고삼탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soyangin-cpg",
-      "definition": "현대 지침 소양인 병증 항목의 숙지황고삼탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "숙지황고삼탕 — 지침형",
+      "page": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 82쪽의 숙지황고삼탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "숙지황고삼탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-soyangin-dokhwaljihwang-tang-cpg",
@@ -10651,14 +10651,14 @@
     {
       "id": "sasang-soyangin-soyang-sibimijihwang-cpg",
       "type": "Formula",
-      "label": "십이미지황탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#soyangin-cpg",
-      "definition": "현대 지침 소양인 병증 항목의 십이미지황탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "십이미지황탕 — 지침형",
+      "page": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 82쪽의 십이미지황탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "십이미지황탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-taeeumin-mahwangbalpyo-cpg-dose-cpg",
@@ -10711,14 +10711,14 @@
     {
       "id": "sasang-taeeumin-taeeum-bopyewon-cpg",
       "type": "Formula",
-      "label": "보폐원탕 — 지침 처방 언급",
-      "page": "sasang-formula-library/guideline-pattern-index.md#taeeumin-cpg",
-      "definition": "현대 지침 태음인 병증 항목의 보폐원탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다.",
+      "label": "보폐원탕 — 지침형",
+      "page": "sasang-formula-library/taeeumin-extended-formulas.md#taeeum-bopyewon-guideline-composition",
+      "definition": "한의표준임상진료지침 핵심 요약집 83쪽의 보폐원탕 수록형. 원문 단위·포제·보조재료와 병증 적용 문맥을 구분한다.",
       "aliases": [
         "보폐원탕"
       ],
       "source_layer": "clinical-guideline",
-      "formulation_status": "name-only"
+      "formulation_status": "documented-composition"
     },
     {
       "id": "sasang-taeeumin-taeeum-nokyongdaebo-cpg",
@@ -34322,6 +34322,686 @@
       "source": "sasang-clinical-detail/taeyangin-naechok-sojang.md#sojang-mild",
       "scope": "2015년 학회 지침 경증의 처방 언급. 2022년 국가 지침 핵심 요약집 R3에서는 역증 항목에 처방을 제시하므로 출전별 적용 범위를 유지한다. 2015년 언급만으로 2022년 지침형의 구성·용량을 소급하지 않는다.",
       "quote": "2015년 학회 지침은 이 경증의 치료에도 미후등식장탕을 언급합니다. 국가 지침 핵심 요약집 R3의 태양인 한약치료 항목에서는 열격병에 연결됩니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--cyperus",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "cyperus",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 향부자 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--perilla-leaf",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "perilla-leaf",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 자소엽 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--chuanxiong",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 천궁 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--angelica",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 당귀 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--atractylodes-lancea",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "atractylodes-lancea",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 창출 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--citrus-peel",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 진피 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--licorice",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--scallion-white",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "scallion-white",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 총백 다섯 줄기. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--fresh-ginger",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 생강 3쪽. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-gunggwihyangso-cpg--containsHerb--jujube-fruit",
+      "subject": "sasang-soeumin-soeum-gunggwihyangso-cpg",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-gunggwihyangso-guideline-composition",
+      "scope": "지침 R3의 궁귀향소산 수록형. 대추 2개. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "궁귀향소산의 지침 수록량은 향부자 2돈, 자소엽 1돈, 천궁 1돈, 당귀 1돈, 창출 1돈, 진피 1돈, 자감초 1돈, 총백 다섯 줄기, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--ginseng",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 인삼 1냥. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--astragalus",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "astragalus",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 황기 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--atractylodes",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 백출 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--white-peony",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 백작약 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--angelica",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 당귀 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--chuanxiong",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 천궁 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--citrus-peel",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 진피 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--licorice",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--fresh-ginger",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 생강 3쪽. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-doksampalmulgunja-cpg--containsHerb--jujube-fruit",
+      "subject": "sasang-soeumin-soeum-doksampalmulgunja-cpg",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-doksampalmulgunja-guideline-composition",
+      "scope": "지침 R3의 독삼팔물군자탕 수록형. 대추 2개. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "독삼팔물군자탕의 지침 수록량은 인삼 1냥, 황기 1돈, 백출 1돈, 백작약 1돈, 당귀 1돈, 천궁 1돈, 진피 1돈, 자감초 1돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insamosuyu-cpg--containsHerb--ginseng",
+      "subject": "sasang-soeumin-soeum-insamosuyu-cpg",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "scope": "지침 R3의 인삼오수유탕 수록형. 인삼 1냥. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼오수유탕의 지침 수록량은 인삼 1냥, 오수유 3돈, 생강 3돈, 백작약 1돈, 당귀 1돈, 관계 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insamosuyu-cpg--containsHerb--evodia-fruit",
+      "subject": "sasang-soeumin-soeum-insamosuyu-cpg",
+      "predicate": "containsHerb",
+      "object": "evodia-fruit",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "scope": "지침 R3의 인삼오수유탕 수록형. 오수유 3돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼오수유탕의 지침 수록량은 인삼 1냥, 오수유 3돈, 생강 3돈, 백작약 1돈, 당귀 1돈, 관계 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insamosuyu-cpg--containsHerb--fresh-ginger",
+      "subject": "sasang-soeumin-soeum-insamosuyu-cpg",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "scope": "지침 R3의 인삼오수유탕 수록형. 생강 3돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼오수유탕의 지침 수록량은 인삼 1냥, 오수유 3돈, 생강 3돈, 백작약 1돈, 당귀 1돈, 관계 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insamosuyu-cpg--containsHerb--white-peony",
+      "subject": "sasang-soeumin-soeum-insamosuyu-cpg",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "scope": "지침 R3의 인삼오수유탕 수록형. 백작약 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼오수유탕의 지침 수록량은 인삼 1냥, 오수유 3돈, 생강 3돈, 백작약 1돈, 당귀 1돈, 관계 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insamosuyu-cpg--containsHerb--angelica",
+      "subject": "sasang-soeumin-soeum-insamosuyu-cpg",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "scope": "지침 R3의 인삼오수유탕 수록형. 당귀 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼오수유탕의 지침 수록량은 인삼 1냥, 오수유 3돈, 생강 3돈, 백작약 1돈, 당귀 1돈, 관계 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insamosuyu-cpg--containsHerb--cinnamon-guangui-source-name",
+      "subject": "sasang-soeumin-soeum-insamosuyu-cpg",
+      "predicate": "containsHerb",
+      "object": "cinnamon-guangui-source-name",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insamosuyu-guideline-composition",
+      "scope": "지침 R3의 인삼오수유탕 수록형. 관계 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼오수유탕의 지침 수록량은 인삼 1냥, 오수유 3돈, 생강 3돈, 백작약 1돈, 당귀 1돈, 관계 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--ginseng",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 인삼 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--cinnamon-twig",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "cinnamon-twig",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 계지 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--white-peony",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 백작약 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--astragalus",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "astragalus",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 황기 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--white-hasuo",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "white-hasuo",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 백하수오 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--cinnamon-guangui-source-name",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "cinnamon-guangui-source-name",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 관계 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--angelica",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 당귀 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--licorice",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--aconite",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "aconite",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 포부자 1돈 혹 2돈. 부자炮의 포제 기록과 선택 용량을 그대로 보존. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--fresh-ginger",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 생강 3쪽. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-seungyangikgi-buja-cpg--containsHerb--jujube-fruit",
+      "subject": "sasang-soeumin-soeum-seungyangikgi-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-seungyangikgi-buja-guideline-composition",
+      "scope": "지침 R3의 승양익기부자탕 수록형. 대추 2개. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "승양익기부자탕의 지침 수록량은 인삼 2돈, 계지 2돈, 백작약 2돈, 황기 2돈, 백하수오 1돈, 관계 1돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--ginseng",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 인삼 5돈 혹은 1냥. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--cinnamon-guangui-source-name",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "cinnamon-guangui-source-name",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 관계 3돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--astragalus",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "astragalus",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 황기 3돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--white-peony",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 백작약 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--angelica",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 당귀 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--licorice",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--aconite",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "aconite",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 포부자 2돈 혹 2돈 5푼. 부자炮의 포제 기록과 선택 용량을 그대로 보존. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--fresh-ginger",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 생강 3쪽. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soeumin-soeum-insam-gwangye-buja-cpg--containsHerb--jujube-fruit",
+      "subject": "sasang-soeumin-soeum-insam-gwangye-buja-cpg",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "sasang-formula-library/soeumin-extended-formulas.md#soeum-insam-gwangye-buja-guideline-composition",
+      "scope": "지침 R3의 인삼관계부자탕 수록형. 대추 2개. 전탕 추가재료의 개수·조각 기록이며 g 합계에 임의 환산하지 않음. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "인삼관계부자탕의 지침 수록량은 인삼 5돈 혹은 1냥, 관계 3돈, 황기 3돈, 백작약 2돈, 당귀 1돈, 자감초 1돈, 포부자 2돈 혹 2돈 5푼, 생강 3쪽, 대추 2개입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--prepared-rehmannia",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "prepared-rehmannia",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 숙지황 4돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--cornus-fruit",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "cornus-fruit",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 산수유 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--white-poria",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "white-poria",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 백복령 1돈 5푼. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--alisma",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "alisma",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 택사 1돈 5푼. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--anemarrhena",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "anemarrhena",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 지모 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--phellodendron",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "phellodendron",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 황백 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sukjihwanggosam-cpg--containsHerb--sophora-root",
+      "subject": "sasang-soyangin-soyang-sukjihwanggosam-cpg",
+      "predicate": "containsHerb",
+      "object": "sophora-root",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sukjihwanggosam-guideline-composition",
+      "scope": "지침 R3의 숙지황고삼탕 수록형. 고삼 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "숙지황고삼탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 지모 1돈, 황백 1돈, 고삼 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--prepared-rehmannia",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "prepared-rehmannia",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 숙지황 4돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--cornus-fruit",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "cornus-fruit",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 산수유 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--white-poria",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "white-poria",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 백복령 1돈 5푼. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--alisma",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "alisma",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 택사 1돈 5푼. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--moutan",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "moutan",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 목단피 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--digupi",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "digupi",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 지골피 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--scrophularia",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "scrophularia",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 현삼 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--wolfberry-fruit",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "wolfberry-fruit",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 구기자 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--rubus-fruit",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "rubus-fruit",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 복분자 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--plantago-seed",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "plantago-seed",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 차전자 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--schizonepeta",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "schizonepeta",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 형개 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-soyangin-soyang-sibimijihwang-cpg--containsHerb--saposhnikovia",
+      "subject": "sasang-soyangin-soyang-sibimijihwang-cpg",
+      "predicate": "containsHerb",
+      "object": "saposhnikovia",
+      "source": "sasang-formula-library/soyangin-extended-formulas.md#soyang-sibimijihwang-guideline-composition",
+      "scope": "지침 R3의 십이미지황탕 수록형. 방풍 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "십이미지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 백복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 지골피 1돈, 현삼 1돈, 구기자 1돈, 복분자 1돈, 차전자 1돈, 형개 1돈, 방풍 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-taeeumin-taeeum-bopyewon-cpg--containsHerb--ophiopogon",
+      "subject": "sasang-taeeumin-taeeum-bopyewon-cpg",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "sasang-formula-library/taeeumin-extended-formulas.md#taeeum-bopyewon-guideline-composition",
+      "scope": "지침 R3의 보폐원탕 수록형. 맥문동 3돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "보폐원탕의 지침 수록량은 맥문동 3돈, 길경 2돈, 오미자 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-taeeumin-taeeum-bopyewon-cpg--containsHerb--platycodon",
+      "subject": "sasang-taeeumin-taeeum-bopyewon-cpg",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "sasang-formula-library/taeeumin-extended-formulas.md#taeeum-bopyewon-guideline-composition",
+      "scope": "지침 R3의 보폐원탕 수록형. 길경 2돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "보폐원탕의 지침 수록량은 맥문동 3돈, 길경 2돈, 오미자 1돈입니다.",
+      "evidence_layer": "clinical-guideline"
+    },
+    {
+      "id": "sasang-taeeumin-taeeum-bopyewon-cpg--containsHerb--schisandra",
+      "subject": "sasang-taeeumin-taeeum-bopyewon-cpg",
+      "predicate": "containsHerb",
+      "object": "schisandra",
+      "source": "sasang-formula-library/taeeumin-extended-formulas.md#taeeum-bopyewon-guideline-composition",
+      "scope": "지침 R3의 보폐원탕 수록형. 오미자 1돈. 조제 전 약재량의 원 단위 기록. 동명 후대 수록형과 구분하며 현대 복용량으로 자동 변환하지 않음.",
+      "quote": "보폐원탕의 지침 수록량은 맥문동 3돈, 길경 2돈, 오미자 1돈입니다.",
       "evidence_layer": "clinical-guideline"
     }
   ]

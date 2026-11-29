@@ -335,9 +335,9 @@ class OntologyViews(unittest.TestCase):
                 views.on_page_markdown(views.HERB_MARKER, page=page, config=config, files=[])
 
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 57, 'jujube-fruit': 49, 'cinnamon-twig': 25,
+        expected = {'fresh-ginger': 62, 'jujube-fruit': 53, 'cinnamon-twig': 26,
                     'pinellia': 36, 'moschus': 2, 'cervi-parvum-cornu': 3,
-                    'cornus-fructus': 8, 'dried-ginger': 21}
+                    'cornus-fructus': 10, 'dried-ginger': 21}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
                 source = 'herbs/' + slug + '.md'
@@ -397,7 +397,7 @@ class OntologyViews(unittest.TestCase):
         text = views.herb_formula_table(payload, 'herbs/fresh-ginger.md')
         self.assertIn(statement['skos:scopeNote']['@value'], text)
         self.assertIn('추가 조건 기록', text)
-        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 57)
+        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 62)
         extra['rdf:predicate']['@id'] = 'km:links_to_herb'
         self.assertEqual(views.herb_formula_table(payload, 'herbs/fresh-ginger.md'), original)
 
