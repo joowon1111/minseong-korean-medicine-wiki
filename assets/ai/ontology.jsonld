@@ -16372,6 +16372,32 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#psoralea-fruit-source-name",
+      "@type": [
+        "skos:Concept",
+        "km:Herb"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "skos:altLabel": [
+        "破故紙",
+        "보골지",
+        "補骨脂"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "오수유부자이중탕 지침의 파고지(破故紙) 약명. 기존 해설의 보골지(補骨脂)와 대조하며 원료 기원·규격·가공은 조제 자료에서 확인한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "파고지"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#pueraria",
       "@type": [
         "skos:Concept",
@@ -18057,10 +18083,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soeumin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -18070,14 +18096,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소음인 병증 항목의 백하오부자이중탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 백하오부자이중탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "백하오부자이중탕 — 지침 처방 언급"
+        "@value": "백하오부자이중탕 — 지침형"
       }
     },
     {
@@ -18147,10 +18173,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soeumin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -18160,14 +18186,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소음인 병증 항목의 관계부자이중탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 관계부자이중탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "관계부자이중탕 — 지침 처방 언급"
+        "@value": "관계부자이중탕 — 지침형"
       }
     },
     {
@@ -18297,10 +18323,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soeumin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -18310,14 +18336,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소음인 병증 항목의 인삼계지부자탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 인삼계지부자탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "인삼계지부자탕 — 지침 처방 언급"
+        "@value": "인삼계지부자탕 — 지침형"
       }
     },
     {
@@ -18507,10 +18533,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soeumin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -18520,14 +18546,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소음인 병증 항목의 오수유부자이중탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 오수유부자이중탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "오수유부자이중탕 — 지침 처방 언급"
+        "@value": "오수유부자이중탕 — 지침형"
       }
     },
     {
@@ -19738,10 +19764,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soyangin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -19751,14 +19777,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소양인 병증 항목의 도적강기탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 도적강기탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "도적강기탕 — 지침 처방 언급"
+        "@value": "도적강기탕 — 지침형"
       }
     },
     {
@@ -19768,10 +19794,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soyangin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -19781,14 +19807,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소양인 병증 항목의 독활지황탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 독활지황탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "독활지황탕 — 지침 처방 언급"
+        "@value": "독활지황탕 — 지침형"
       }
     },
     {
@@ -20547,10 +20573,10 @@
         "km:Formula"
       ],
       "foaf:page": {
-        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/guideline-pattern-index/#soyangin-cpg"
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
       },
       "km:formulationStatus": {
-        "@value": "name-only"
+        "@value": "documented-composition"
       },
       "km:sourceLayer": {
         "@value": "clinical-guideline"
@@ -20560,14 +20586,14 @@
       ],
       "skos:definition": {
         "@language": "ko",
-        "@value": "현대 지침 소양인 병증 항목의 양독백호탕 명칭·적용 문맥. 구성 관계가 별도 등록된 경우에만 해당 수록형의 약미를 확인한다."
+        "@value": "사상체질병증 지침의 양독백호탕 수록형. 원문 단위·포제·선택 용량과 보조재료를 출전별로 보존한다."
       },
       "skos:inScheme": {
         "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
       },
       "skos:prefLabel": {
         "@language": "ko",
-        "@value": "양독백호탕 — 지침 처방 언급"
+        "@value": "양독백호탕 — 지침형"
       }
     },
     {
@@ -54015,6 +54041,214 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--aconite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aconite"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 포부자 1돈. 부자炮의 포제와 해당 처방의 수록 용량을 보존. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--atractylodes",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#atractylodes"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 백출(炒) 2돈. 백출炒: 볶음. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--cinnamon-twig",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cinnamon-twig"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 계지 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 진피 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--dried-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dried-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 포건강 2돈. 건강炮의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--white-hasuo",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-hasuo"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 백하수오 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "백하오부자이중탕의 지침 수록량은 백하수오 2돈, 백출(炒) 2돈, 백작약(微炒) 2돈, 계지 2돈, 포건강 2돈, 진피 1돈, 자감초 1돈, 포부자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/baekhao-ijung-tang/#baekhao-buja-cpg-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-baekhao-buja-cpg-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 백하오부자이중탕 기본 배합. 백작약(微炒) 2돈. 백작약微炒: 살짝 볶음. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-baekhao-buja-cpg-cpg--formulaOfConstitution--sasang-soeumin",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -54714,6 +54948,214 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "핵심 요약집 R3의 해당 병증 항목. 감별 단서와 병용·추가 고려 조건은 인용 행을 함께 확인한다. 전문가 합의의 문헌 맥락이며 임상효과 크기와 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--aconite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aconite"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 포부자 1돈 혹 2돈. 부자炮의 포제와 해당 처방의 수록 용량을 보존. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--atractylodes",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#atractylodes"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 백출 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--cinnamon-guangui-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cinnamon-guangui-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 관계 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 진피 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--dried-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dried-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 포건강 2돈. 건강炮의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--ginseng",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ginseng"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 인삼 3돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-gwangye-buja-ijung-tang-cpg--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "관계부자이중탕의 지침 수록량은 인삼 3돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/gwangye-buja-ijung-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-gwangye-buja-ijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 관계부자이중탕 기본 배합. 백작약 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
       }
     },
     {
@@ -55887,6 +56329,240 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--aconite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aconite"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 포부자 1돈 혹 2돈. 부자炮의 포제와 해당 처방의 수록 용량을 보존. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 당귀 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--astragalus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#astragalus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 황기 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--cinnamon-twig",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cinnamon-twig"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 계지 3돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--fresh-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 생강 3쪽. 전탕 추가재료의 개수·조각 단위로 기록하며 g으로 임의 합산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--ginseng",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ginseng"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 인삼 4돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--jujube-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jujube-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 대추 2개. 전탕 추가재료의 개수·조각 단위로 기록하며 g으로 임의 합산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "인삼계지부자탕의 지침 수록량은 인삼 4돈, 계지 3돈, 백작약 2돈, 황기 2돈, 당귀 1돈, 자감초 1돈, 포부자 1돈 혹 2돈, 생강 3쪽, 대추 2개입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/insamgyejibujatang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-insamgyejibujatang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 인삼계지부자탕 기본 배합. 백작약 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-insamgyejibujatang-cpg--formulaOfConstitution--sasang-soeumin",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -56820,6 +57496,292 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "소음인의 현대 진료지침 병증 분류. 다른 체질의 동명 병증과 구별한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--aconite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aconite"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 포부자 1돈 혹 2돈. 부자炮의 포제와 해당 처방의 수록 용량을 보존. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--atractylodes",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#atractylodes"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 백출 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--cinnamon-guangui-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cinnamon-guangui-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 관계 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 진피 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--dried-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dried-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 포건강 2돈. 건강炮의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--evodia-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#evodia-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 오수유 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--fennel-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fennel-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 소회향 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--ginseng",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ginseng"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 인삼 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 자감초 1돈. 감초炙의 포제 기록. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--psoralea-fruit-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#psoralea-fruit-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 파고지 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soeumin-osuyubujairijung-tang-cpg--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "오수유부자이중탕의 지침 수록량은 인삼 2돈, 백출 2돈, 포건강 2돈, 관계 2돈, 백작약 1돈, 진피 1돈, 자감초 1돈, 오수유 1돈, 소회향 1돈, 파고지 1돈, 포부자 1돈 혹 2돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/osuyubujairijung-tang/#guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soeumin-osuyubujairijung-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 오수유부자이중탕 기본 배합. 백작약 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
       }
     },
     {
@@ -64701,6 +65663,292 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--akebia-stem",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#akebia-stem"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 목통 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--alisma",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#alisma"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 택사 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--angelica-pubescens",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica-pubescens"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 독활 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--fresh-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 생지황 3돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--notopterygium",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#notopterygium"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 강활 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--peucedanum-root",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#peucedanum-root"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 전호 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 복령 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--saposhnikovia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#saposhnikovia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 방풍 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--schizonepeta",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#schizonepeta"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 형개 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--scrophularia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scrophularia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 현삼 1돈 5푼. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--containsHerb--trichosanthes-seed",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "도적강기탕의 지침 수록량은 생지황 3돈, 목통 2돈, 현삼 1돈 5푼, 과루인 1돈 5푼, 전호 1돈, 강활 1돈, 독활 1돈, 형개 1돈, 방풍 1돈, 복령 1돈, 택사 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/hyeongbangdojeok-san/#dojeokganggi-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#trichosanthes-seed"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dojeokganggi-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 도적강기탕 기본 배합. 과루인 1돈 5푼. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dojeokganggi-tang-cpg--formulaOfConstitution--sasang-soyangin",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -64750,6 +65998,188 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "핵심 요약집 R3의 해당 병증 항목. 감별 단서와 병용·추가 고려 조건은 인용 행을 함께 확인한다. 전문가 합의의 문헌 맥락이며 임상효과 크기와 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--alisma",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#alisma"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 택사 1돈 5푼. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--angelica-pubescens",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica-pubescens"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 독활 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--cornus-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cornus-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 산수유 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--moutan",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#moutan"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 목단피 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 복령 1돈 5푼. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--prepared-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#prepared-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 숙지황 4돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-dokhwaljihwang-tang-cpg--containsHerb--saposhnikovia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "독활지황탕의 지침 수록량은 숙지황 4돈, 산수유 2돈, 복령 1돈 5푼, 택사 1돈 5푼, 목단피 1돈, 방풍 1돈, 독활 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-cards/dokhwaljihwang-tang/#source-formulation-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#saposhnikovia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-dokhwaljihwang-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 독활지황탕 기본 배합. 방풍 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
       }
     },
     {
@@ -69170,6 +70600,162 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "신축본 병론 대분류의 체질 소속. 편명은 특정 처방의 현대 적용 병증을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-yangdokbaekho-tang-cpg--containsHerb--anemarrhena",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#anemarrhena"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-yangdokbaekho-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 양독백호탕 기본 배합. 지모 2돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-yangdokbaekho-tang-cpg--containsHerb--arctium",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#arctium"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-yangdokbaekho-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 양독백호탕 기본 배합. 우방자 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-yangdokbaekho-tang-cpg--containsHerb--fresh-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-yangdokbaekho-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 양독백호탕 기본 배합. 생지황 4돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-yangdokbaekho-tang-cpg--containsHerb--gypsum",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gypsum"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-yangdokbaekho-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 양독백호탕 기본 배합. 석고 5돈 혹 1냥. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-yangdokbaekho-tang-cpg--containsHerb--saposhnikovia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#saposhnikovia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-yangdokbaekho-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 양독백호탕 기본 배합. 방풍 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sasang-soyangin-yangdokbaekho-tang-cpg--containsHerb--schizonepeta",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/sasang-formula-library/classical-formula-index/#yangdok-baekho-tang-guideline-composition"
+      },
+      "km:evidenceLayer": {
+        "@value": "clinical-guideline"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#schizonepeta"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sasang-soyangin-yangdokbaekho-tang-cpg"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "지침 R3의 양독백호탕 기본 배합. 형개 1돈. 조제 전 약재량의 원 단위이며 현대 복용량으로 자동 환산하지 않음. 조건부 가감·후대 동명방은 별도 출처로 확인."
       }
     },
     {
