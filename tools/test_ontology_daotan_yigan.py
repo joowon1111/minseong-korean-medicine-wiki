@@ -4,7 +4,7 @@ import test_ontology_food as food
 from pathlib import Path
 from html import unescape
 from ontology import BASE,RESOURCE,source_excerpt
-from ontology_views import herb_formula_table
+from ontology_views import herb_formula_table, pattern_treatment_routes
 
 class DaotanYiganQuestions(unittest.TestCase):
     setUpClass=classmethod(food.FoodFormulaQuestions.setUpClass.__func__)
@@ -52,5 +52,32 @@ class DaotanYiganQuestions(unittest.TestCase):
             self.assertNotIn('MINSEONG_ONTOLOGY_CORE_FORMULA_COVERAGE',text)
             self.assertNotIn('core-composition-coverage',text)
         self.assertFalse(Path('tools/formula_coverage.py').exists())
+
+    def test_pattern_question_returns_source_specific_treatment_and_ingredients(self):
+        routes = unescape(pattern_treatment_routes(self.payload))
+        expected = {
+            'daotan-jisheng': ('phlegm-stagnation-with-qi-obstruction',
+                'dry-damp-transform-phlegm-regulate-qi', ['귤홍', '적복령', '법제']),
+            'yigan-baoying': ('liver-deficiency-heat-wind-with-spleen-symptoms',
+                'calm-liver-wind-nourish-blood-support-spleen', ['소아', 'TJ-54', '진피반하']),
+        }
+        for fid, (pid, tid, terms) in expected.items():
+            context = self.records(fid, 'hasTraditionalPatternContext')
+            self.assertEqual([r['object'] for r in context], [pid])
+            treatment = self.records(pid, 'hasTraditionalTreatmentPrinciple')
+            self.assertEqual([r['object'] for r in treatment], [tid])
+            row = next(line for line in routes.splitlines()
+                       if self.concepts[fid]['label'] in line and self.concepts[pid]['label'] in line)
+            for record in context + treatment:
+                self.assertEqual(source_excerpt(record['source'], record['quote'], Path('docs')), record['quote'])
+                self.assertIn(record['quote'], row)
+                self.assertIn(record['scope'], row)
+                for term in terms:
+                    self.assertIn(term, record['scope'])
+                path = self.concepts[record['subject']]['page'].split('#')[0]
+                graph = self.pages[BASE+'/'+path[:-3]+'/']['payload']['@graph']
+                node = next(n for n in graph if n['@id'] == RESOURCE+'#statement-'+record['id'])
+                self.assertEqual(node['dcterms:description']['@value'], record['quote'])
+                self.assertEqual(node['skos:scopeNote']['@value'], record['scope'])
 
 if __name__=='__main__':unittest.main()

@@ -6404,6 +6404,42 @@
         "抑肝散",
         "Yokukansan"
       ]
+    },
+    {
+      "id": "phlegm-stagnation-with-qi-obstruction",
+      "type": "Pattern",
+      "label": "담습·기체와 풍담",
+      "page": "formulas/daotan-tang.md#traditional-pattern-care",
+      "definition": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다.",
+      "aliases": []
+    },
+    {
+      "id": "dry-damp-transform-phlegm-regulate-qi",
+      "type": "TreatmentPrinciple",
+      "label": "조습화담·이기",
+      "page": "formulas/daotan-tang.md#traditional-pattern-care",
+      "definition": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다.",
+      "aliases": [
+        "燥濕化痰·理氣"
+      ]
+    },
+    {
+      "id": "liver-deficiency-heat-wind-with-spleen-symptoms",
+      "type": "Pattern",
+      "label": "간경허열·풍동과 비위 증상",
+      "page": "formulas/yigan-san.md#traditional-pattern-care",
+      "definition": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다.",
+      "aliases": []
+    },
+    {
+      "id": "calm-liver-wind-nourish-blood-support-spleen",
+      "type": "TreatmentPrinciple",
+      "label": "평간식풍·양혈건비",
+      "page": "formulas/yigan-san.md#traditional-pattern-care",
+      "definition": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다.",
+      "aliases": [
+        "平肝息風·養血健脾"
+      ]
     }
   ],
   "predicates": {
@@ -14865,6 +14901,42 @@
       "source": "formulas/yigan-san.md#source-dose-original",
       "scope": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다.",
       "quote": "| [조구등](../herbs/uncaria.md) · 鉤藤鉤 | 1전 | 별도 포제 표기 없음 | 간풍·긴장을 평식하는 축 |"
+    },
+    {
+      "id": "daotan-jisheng--hasTraditionalPatternContext--phlegm-stagnation-with-qi-obstruction",
+      "subject": "daotan-jisheng",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "phlegm-stagnation-with-qi-obstruction",
+      "source": "formulas/daotan-tang.md#traditional-pattern-care",
+      "scope": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다.",
+      "quote": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다."
+    },
+    {
+      "id": "phlegm-stagnation-with-qi-obstruction--hasTraditionalTreatmentPrinciple--dry-damp-transform-phlegm-regulate-qi",
+      "subject": "phlegm-stagnation-with-qi-obstruction",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "dry-damp-transform-phlegm-regulate-qi",
+      "source": "formulas/daotan-tang.md#traditional-pattern-care",
+      "scope": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다.",
+      "quote": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다."
+    },
+    {
+      "id": "yigan-baoying--hasTraditionalPatternContext--liver-deficiency-heat-wind-with-spleen-symptoms",
+      "subject": "yigan-baoying",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "liver-deficiency-heat-wind-with-spleen-symptoms",
+      "source": "formulas/yigan-san.md#traditional-pattern-care",
+      "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
+      "quote": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다."
+    },
+    {
+      "id": "liver-deficiency-heat-wind-with-spleen-symptoms--hasTraditionalTreatmentPrinciple--calm-liver-wind-nourish-blood-support-spleen",
+      "subject": "liver-deficiency-heat-wind-with-spleen-symptoms",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "calm-liver-wind-nourish-blood-support-spleen",
+      "source": "formulas/yigan-san.md#traditional-pattern-care",
+      "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
+      "quote": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다."
     }
   ]
 }
