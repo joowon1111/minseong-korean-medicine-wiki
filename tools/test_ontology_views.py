@@ -26,9 +26,15 @@ class OntologyViews(unittest.TestCase):
         self.assertIn('외과이례', rendered)
         self.assertIn('五分', rendered)
         self.assertIn('냉감', rendered)
+        # Source-qualified contexts can exist before a treatment principle is
+        # stated. Only exact joins belong in this treatment-route projection.
+        principles = {node['rdf:subject']['@id'] for node in self.payload['@graph']
+                      if node.get('rdf:predicate', {}).get('@id') == 'km:hasTraditionalTreatmentPrinciple'}
         for node in self.payload['@graph']:
-            if node.get('rdf:predicate', {}).get('@id') in (
-                    'km:hasTraditionalTreatmentPrinciple', 'km:hasTraditionalPatternContext'):
+            predicate = node.get('rdf:predicate', {}).get('@id')
+            if (predicate == 'km:hasTraditionalTreatmentPrinciple'
+                    or (predicate == 'km:hasTraditionalPatternContext'
+                        and node['rdf:object']['@id'] in principles)):
                 self.assertIn(node['dcterms:source']['@id'], rendered)
         self.assertIn('반하후박탕 — 금궤요략 수록형', rendered)
         self.assertEqual(rendered, views.pattern_treatment_routes(self.payload))
@@ -94,7 +100,7 @@ class OntologyViews(unittest.TestCase):
     def test_explicit_variants_compare_shared_and_distinct_ingredient_ids(self):
         text = views.variant_comparisons(self.payload)
         panels = text.split('<details class="ontology-variant-comparison">')[1:]
-        self.assertEqual(len(panels), 16)
+        self.assertEqual(len(panels), 18)
         suanzaoren = next(p for p in panels if '산조인탕' in p.split('</summary>')[0])
         common = suanzaoren.split('</p>', 1)[0]
         self.assertIn('공통으로 등록된 본초 (3)', common)
@@ -114,7 +120,7 @@ class OntologyViews(unittest.TestCase):
         self.assertIn('감초 3량·대조 12매', text)
         self.assertIn('백복령 48량', text)
         self.assertIn('백복령 24량', text)
-        self.assertEqual(text.count('class="ontology-variant-records"'), 16)
+        self.assertEqual(text.count('class="ontology-variant-records"'), 18)
         for record in self.payload['@graph']:
             if record['@type'] == 'rdf:Statement' and record['rdf:predicate']['@id'] == 'km:sharesNameWith':
                 self.assertIn(record['dcterms:source']['@id'], text)
@@ -154,7 +160,7 @@ class OntologyViews(unittest.TestCase):
                       and n['rdf:predicate']['@id'] == 'km:recordsFormula')
         record['skos:scopeNote']['@value'] = 'left | right\nnew <tag>'
         text = views.classical_formula_table(payload)
-        self.assertEqual(text.count('class="ontology-clause-context"'), 16)
+        self.assertEqual(text.count('class="ontology-clause-context"'), 19)
         self.assertIn('left &#124; right<br> new &lt;tag&gt;', text)
         self.assertIn('先與小建中湯', text)
         self.assertIn('不差者，與小柴胡湯', text)
@@ -282,7 +288,7 @@ class OntologyViews(unittest.TestCase):
         rows = [line for line in poria.splitlines() if line.startswith('| <a')]
         self.assertGreaterEqual(len(rows), 5)
         self.assertGreaterEqual(sum('>복령</a> |' in line for line in rows), 4)
-        self.assertEqual(sum('>적복령</a> |' in line for line in rows), 9)
+        self.assertEqual(sum('>적복령</a> |' in line for line in rows), 10)
         red = next(line for line in rows if '>적복령</a> |' in line and '동의보감 몽문 수록형' in line)
         self.assertIn('동의보감 몽문 수록형', red)
         self.assertIn('#donguibogam-version', red)
@@ -329,9 +335,9 @@ class OntologyViews(unittest.TestCase):
                 views.on_page_markdown(views.HERB_MARKER, page=page, config=config, files=[])
 
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 42, 'jujube-fruit': 30, 'cinnamon-twig': 17,
-                    'pinellia': 31, 'moschus': 1, 'cervi-parvum-cornu': 1,
-                    'cornus-fructus': 5, 'dried-ginger': 10}
+        expected = {'fresh-ginger': 57, 'jujube-fruit': 49, 'cinnamon-twig': 25,
+                    'pinellia': 36, 'moschus': 2, 'cervi-parvum-cornu': 3,
+                    'cornus-fructus': 8, 'dried-ginger': 21}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
                 source = 'herbs/' + slug + '.md'
@@ -391,7 +397,7 @@ class OntologyViews(unittest.TestCase):
         text = views.herb_formula_table(payload, 'herbs/fresh-ginger.md')
         self.assertIn(statement['skos:scopeNote']['@value'], text)
         self.assertIn('추가 조건 기록', text)
-        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 42)
+        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 57)
         extra['rdf:predicate']['@id'] = 'km:links_to_herb'
         self.assertEqual(views.herb_formula_table(payload, 'herbs/fresh-ginger.md'), original)
 
@@ -418,3 +424,4 @@ class OntologyViews(unittest.TestCase):
             views.on_pre_build({})
             self.assertIn('새 수록형 명칭', views.render_for_docs('docs'))
             self.assertEqual(builder.call_count, 2)
+

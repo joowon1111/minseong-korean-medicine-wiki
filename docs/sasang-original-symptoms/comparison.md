@@ -5,7 +5,9 @@ status: 검토완료
 last_reviewed: 2026-08-20
 description: 네 체질 소증 9항목 비교 — 민성 한의학 아카이브의 관련 전문 지식과 연결되는 문서입니다.
 ---
-# 네 체질 소증 9항목 비교
+<span id="9"></span>
+
+# 네 체질 소증 9항목 비교 {#four-constitution-assessment}
 
 비교표의 건강 관찰점은 [『동의수세보원』 해설](../classics/donguisusebowon.md)과 원문 읽기의 [태양인 배뇨](../classics/donguisusebowon/original.md#wellbeing-urination)·[태음인 발한](../classics/donguisusebowon/original.md#wellbeing-sweating)·[소양인 배변](../classics/donguisusebowon/original.md#wellbeing-stool)·[소음인 소화](../classics/donguisusebowon/original.md#wellbeing-digestion)에서 문맥과 함께 확인할 수 있습니다.
 | 항목 | 소음인 | 소양인 | 태음인 | 태양인 |
@@ -22,10 +24,11 @@ description: 네 체질 소증 9항목 비교 — 민성 한의학 아카이브�
 
 이 표는 **문진 방향을 보여주는 지도**입니다. 음식선화·대변선통·한액통창·소변왕다는 원전이 각 체질의 건강을 관찰하는 핵심 표현이며, 소화·대변·땀·소변 하나가 좋으면 다른 질환도 없다는 확정 기준은 아닙니다. 특히 태양인의 소변왕다와 태음인 리열병의 소변 증가·갈증은 문맥이 다르므로 ‘소변이 많음’ 한 줄로 합치지 않습니다.
 
-## 관련 핵심 문서
+## 관련 핵심 문서 {#_1}
 
 - [소증에서 현재 병증으로](index.md#baseline-current) · [체질별 병증·출전](../sasang-clinical-detail/pattern-source-map.md)
 - [아카이브 안내](../guide/index.md)
 - [증상·질환](../conditions/index.md)
 - [AI 검색 구조](../ai-index.md)
+
 
