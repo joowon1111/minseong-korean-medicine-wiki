@@ -46,9 +46,9 @@
   "ontology": {
     "concept_count": 1097,
     "predicate_count": 16,
-    "sha256": "6de16257bda587e4dd10de384d5a77195b119aede3b889b11a23a2420ddc0095",
+    "sha256": "38803834030856494a1d079815600e51ab5ec40533ed8ca97b31ea3eda793c89",
     "source_version": "1.0",
-    "statement_count": 2476
+    "statement_count": 2544
   },
   "red_flag_section_entities": 279,
   "relation_count": 30952,
