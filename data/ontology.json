@@ -6406,6 +6406,166 @@
       ]
     },
     {
+      "id": "mahuang-shanghan",
+      "type": "Formula",
+      "label": "마황탕 — 상한론 송본 수록형",
+      "page": "formulas/mahuang-tang.md#source-dose-original",
+      "definition": "상한론 송본 태양병 중편 마황탕 기본 4미. 麻黃 三兩 去節, 桂枝 二兩 去皮, 甘草 一兩 炙, 杏仁 七十個 去皮尖. 마황 선전·거품 제거 후 나머지 약재를 넣는 제법과 미한출 조건을 함께 확인한다. 행인 개수와 량의 중량을 구분하며 현대 1일량으로 환산하지 않는다. 마행감석탕의 석고·소청룡탕의 반하 등을 기본 구성으로 혼입하지 않는다.",
+      "aliases": [
+        "마황탕"
+      ]
+    },
+    {
+      "id": "baihu-shanghan",
+      "type": "Formula",
+      "label": "백호탕 — 상한론 송본 수록형",
+      "page": "formulas/baihu-tang.md#source-dose-original",
+      "definition": "상한론 송본 태양병 하편 백호탕 기본 4미. 知母 六兩, 石膏 一斤 碎, 甘草 二兩 炙, 粳米 六合. 갱미를 포함한 원방이며 斤·兩의 중량과 合의 부피를 구분한다. 현대 1일량으로 일괄 환산하지 않는다. 백호가인삼탕의 인삼·해당 수록형의 綿裹 표기를 이 기본방에 추정해 추가하지 않는다.",
+      "aliases": [
+        "백호탕"
+      ]
+    },
+    {
+      "id": "linggui-shanghan",
+      "type": "Formula",
+      "label": "영계출감탕 — 상한론 송본 수록형",
+      "page": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "definition": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다.",
+      "aliases": [
+        "영계출감탕"
+      ]
+    },
+    {
+      "id": "linggui-jinkui",
+      "type": "Formula",
+      "label": "영계출감탕 — 금궤요략방론 수록형",
+      "page": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "definition": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다.",
+      "aliases": [
+        "영계출감탕"
+      ]
+    },
+    {
+      "id": "zhenwu-shanghan",
+      "type": "Formula",
+      "label": "진무탕 — 상한론 송본 기본방 수록형",
+      "page": "formulas/zhenwu-tang.md#source-dose-original",
+      "definition": "상한론 송본 진무탕 기본 5미. 茯苓·芍藥·生薑 切 各三兩, 白朮 二兩, 附子 一枚 炮·去皮·破八片. 원문 芍藥은 작약 ID를 유지하며 백작약 규격과 구분한다. 부자의 枚와 다른 약재의 兩을 같은 중량으로 합산하거나 현대 1일량으로 환산하지 않는다. 316조 若小便利者 去茯苓, 하리 시 거작약·가건강, 구토 시 거부자·증생강 등은 조건부 가감으로 기본 5미와 구별한다.",
+      "aliases": [
+        "진무탕"
+      ]
+    },
+    {
+      "id": "wind-cold-exterior-excess",
+      "type": "Pattern",
+      "label": "풍한표실",
+      "page": "formulas/mahuang-tang.md#original-pattern-course",
+      "definition": "풍한표실 및 발한해표·선폐평천은 35조 오풍·무한·천·신통의 묶음에 대한 전통 방제학 해석이다. 단일 무한·발열만의 자동 선택 규칙이나 현대 호흡기 질환의 효능 진술로 확장하지 않는다.",
+      "aliases": []
+    },
+    {
+      "id": "promote-sweating-diffuse-lung",
+      "type": "TreatmentPrinciple",
+      "label": "발한해표·선폐평천",
+      "page": "formulas/mahuang-tang.md#original-pattern-course",
+      "definition": "풍한표실 및 발한해표·선폐평천은 35조 오풍·무한·천·신통의 묶음에 대한 전통 방제학 해석이다. 단일 무한·발열만의 자동 선택 규칙이나 현대 호흡기 질환의 효능 진술로 확장하지 않는다.",
+      "aliases": []
+    },
+    {
+      "id": "yangming-qi-level-heat",
+      "type": "Pattern",
+      "label": "양명기분열",
+      "page": "formulas/baihu-tang.md#_2",
+      "definition": "송본 백호탕 기본 4미를 후대 방제학의 양명기분열·청기분열·생진 맥락에서 비교한다. 사대증은 후대 요약으로 모든 송본 조문의 동일 필수조건을 뜻하지 않는다. 백호가인삼탕·죽엽석고탕 및 미해표증과 구별하고 현대 감염·발열 질환에 일괄 대응하지 않는다.",
+      "aliases": []
+    },
+    {
+      "id": "clear-qi-heat-generate-fluids",
+      "type": "TreatmentPrinciple",
+      "label": "청기분열·생진",
+      "page": "formulas/baihu-tang.md#_2",
+      "definition": "송본 백호탕 기본 4미를 후대 방제학의 양명기분열·청기분열·생진 맥락에서 비교한다. 사대증은 후대 요약으로 모든 송본 조문의 동일 필수조건을 뜻하지 않는다. 백호가인삼탕·죽엽석고탕 및 미해표증과 구별하고 현대 감염·발열 질환에 일괄 대응하지 않는다.",
+      "aliases": []
+    },
+    {
+      "id": "middle-yang-deficiency-fluid-upsurge",
+      "type": "Pattern",
+      "label": "중양부족·담음상역",
+      "page": "formulas/linggui-zhugan-tang.md#formula-structure-reading",
+      "definition": "중양부족·담음상역은 후대 방제학 해석이다. 상한론형은 토하 뒤 심하역만·기상충·기립 현훈·침긴맥, 금궤요략형은 심하담음·흉협지만·목현의 조건을 각각 유지한다. 금궤형에 토하 이력·기립 유발을 필수조건으로 덧붙이지 않는다. 비허담습의 익기건비·화담 및 진무탕의 양허수범·온양이수와 구분한다.",
+      "aliases": []
+    },
+    {
+      "id": "warm-yang-transform-fluid-support-spleen",
+      "type": "TreatmentPrinciple",
+      "label": "온양화음·건비이수",
+      "page": "formulas/linggui-zhugan-tang.md#_2",
+      "definition": "중양부족·담음상역은 후대 방제학 해석이다. 상한론형은 토하 뒤 심하역만·기상충·기립 현훈·침긴맥, 금궤요략형은 심하담음·흉협지만·목현의 조건을 각각 유지한다. 금궤형에 토하 이력·기립 유발을 필수조건으로 덧붙이지 않는다. 비허담습의 익기건비·화담 및 진무탕의 양허수범·온양이수와 구분한다.",
+      "aliases": []
+    },
+    {
+      "id": "yang-deficiency-water-overflow",
+      "type": "Pattern",
+      "label": "양허수범",
+      "page": "formulas/zhenwu-tang.md#shanghan-source-patterns",
+      "definition": "양허수범·온양이수는 82·316조 맥증을 체계화한 후대 해석이다. 82조 발한 후 심하계·현훈·신순동, 316조 복통·소변불리·사지침중통·자하리 및 조건부 가감을 구별한다. 두 원문에 부종이 직접 적혀 있다는 진술로 바꾸지 않고 현대 신장질환·심부전 진단이나 효능 관계로 확장하지 않는다.",
+      "aliases": []
+    },
+    {
+      "id": "warm-yang-promote-water",
+      "type": "TreatmentPrinciple",
+      "label": "온양이수",
+      "page": "formulas/zhenwu-tang.md#poria-in-zhenwu",
+      "definition": "양허수범·온양이수는 82·316조 맥증을 체계화한 후대 해석이다. 82조 발한 후 심하계·현훈·신순동, 316조 복통·소변불리·사지침중통·자하리 및 조건부 가감을 구별한다. 두 원문에 부종이 직접 적혀 있다는 진술로 바꾸지 않고 현대 신장질환·심부전 진단이나 효능 관계로 확장하지 않는다.",
+      "aliases": []
+    },
+    {
+      "id": "apricot-kernel",
+      "type": "Herb",
+      "label": "행인",
+      "page": "herbs/apricot-kernel.md",
+      "definition": "상한론 마황탕의 杏仁 약미. 원문 七十個·去皮尖과 현대 약용 기원·규격·포제를 구분하여 확인한다.",
+      "aliases": [
+        "杏仁"
+      ]
+    },
+    {
+      "id": "phlegm-stagnation-with-qi-obstruction",
+      "type": "Pattern",
+      "label": "담습·기체와 풍담",
+      "page": "formulas/daotan-tang.md#traditional-pattern-care",
+      "definition": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다.",
+      "aliases": []
+    },
+    {
+      "id": "dry-damp-transform-phlegm-regulate-qi",
+      "type": "TreatmentPrinciple",
+      "label": "조습화담·이기",
+      "page": "formulas/daotan-tang.md#traditional-pattern-care",
+      "definition": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다.",
+      "aliases": [
+        "燥濕化痰·理氣"
+      ]
+    },
+    {
+      "id": "liver-deficiency-heat-wind-with-spleen-symptoms",
+      "type": "Pattern",
+      "label": "간경허열·풍동과 비위 증상",
+      "page": "formulas/yigan-san.md#traditional-pattern-care",
+      "definition": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다.",
+      "aliases": []
+    },
+    {
+      "id": "calm-liver-wind-nourish-blood-support-spleen",
+      "type": "TreatmentPrinciple",
+      "label": "평간식풍·양혈건비",
+      "page": "formulas/yigan-san.md#traditional-pattern-care",
+      "definition": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다.",
+      "aliases": [
+        "平肝息風·養血健脾"
+      ]
+    },
+    {
       "id": "fenxin-donguibogam-zhizhi",
       "type": "Formula",
       "label": "분심기음 — 동의보감 직지 인용형",
@@ -6514,42 +6674,6 @@
       "definition": "분심기음의 七情痞滯 주치에서 清而疏快·通利大小便으로 설명한 전통 치법. 기체와 담·수습의 동반 양상에 따라 전체 배합을 확인한다.",
       "aliases": [
         "清而疏快·通利大小便"
-      ]
-    },
-    {
-      "id": "phlegm-stagnation-with-qi-obstruction",
-      "type": "Pattern",
-      "label": "담습·기체와 풍담",
-      "page": "formulas/daotan-tang.md#traditional-pattern-care",
-      "definition": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다.",
-      "aliases": []
-    },
-    {
-      "id": "dry-damp-transform-phlegm-regulate-qi",
-      "type": "TreatmentPrinciple",
-      "label": "조습화담·이기",
-      "page": "formulas/daotan-tang.md#traditional-pattern-care",
-      "definition": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다.",
-      "aliases": [
-        "燥濕化痰·理氣"
-      ]
-    },
-    {
-      "id": "liver-deficiency-heat-wind-with-spleen-symptoms",
-      "type": "Pattern",
-      "label": "간경허열·풍동과 비위 증상",
-      "page": "formulas/yigan-san.md#traditional-pattern-care",
-      "definition": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다.",
-      "aliases": []
-    },
-    {
-      "id": "calm-liver-wind-nourish-blood-support-spleen",
-      "type": "TreatmentPrinciple",
-      "label": "평간식풍·양혈건비",
-      "page": "formulas/yigan-san.md#traditional-pattern-care",
-      "definition": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다.",
-      "aliases": [
-        "平肝息風·養血健脾"
       ]
     }
   ],
@@ -15014,6 +15138,321 @@
       "quote": "| [조구등](../herbs/uncaria.md) · 鉤藤鉤 | 1전 | 별도 포제 표기 없음 | 간풍·긴장을 평식하는 축 |"
     },
     {
+      "id": "mahuang-shanghan--containsHerb--ephedra",
+      "subject": "mahuang-shanghan",
+      "predicate": "containsHerb",
+      "object": "ephedra",
+      "source": "formulas/mahuang-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 중편 마황탕 기본 4미. 麻黃 三兩 去節, 桂枝 二兩 去皮, 甘草 一兩 炙, 杏仁 七十個 去皮尖. 마황 선전·거품 제거 후 나머지 약재를 넣는 제법과 미한출 조건을 함께 확인한다. 행인 개수와 량의 중량을 구분하며 현대 1일량으로 환산하지 않는다. 마행감석탕의 석고·소청룡탕의 반하 등을 기본 구성으로 혼입하지 않는다.",
+      "quote": "| [마황](../herbs/ephedra.md) · 麻黃 | 3량 | 마디 제거 | 표를 열고 폐기를 펼치는 선폐축 |"
+    },
+    {
+      "id": "mahuang-shanghan--containsHerb--cinnamon-twig",
+      "subject": "mahuang-shanghan",
+      "predicate": "containsHerb",
+      "object": "cinnamon-twig",
+      "source": "formulas/mahuang-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 중편 마황탕 기본 4미. 麻黃 三兩 去節, 桂枝 二兩 去皮, 甘草 一兩 炙, 杏仁 七十個 去皮尖. 마황 선전·거품 제거 후 나머지 약재를 넣는 제법과 미한출 조건을 함께 확인한다. 행인 개수와 량의 중량을 구분하며 현대 1일량으로 환산하지 않는다. 마행감석탕의 석고·소청룡탕의 반하 등을 기본 구성으로 혼입하지 않는다.",
+      "quote": "| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 2량 | 껍질 제거 | 영위·양기의 소통과 온경을 맡음 |"
+    },
+    {
+      "id": "mahuang-shanghan--containsHerb--licorice",
+      "subject": "mahuang-shanghan",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/mahuang-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 중편 마황탕 기본 4미. 麻黃 三兩 去節, 桂枝 二兩 去皮, 甘草 一兩 炙, 杏仁 七十個 去皮尖. 마황 선전·거품 제거 후 나머지 약재를 넣는 제법과 미한출 조건을 함께 확인한다. 행인 개수와 량의 중량을 구분하며 현대 1일량으로 환산하지 않는다. 마행감석탕의 석고·소청룡탕의 반하 등을 기본 구성으로 혼입하지 않는다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 1량 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |"
+    },
+    {
+      "id": "mahuang-shanghan--containsHerb--apricot-kernel",
+      "subject": "mahuang-shanghan",
+      "predicate": "containsHerb",
+      "object": "apricot-kernel",
+      "source": "formulas/mahuang-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 중편 마황탕 기본 4미. 麻黃 三兩 去節, 桂枝 二兩 去皮, 甘草 一兩 炙, 杏仁 七十個 去皮尖. 마황 선전·거품 제거 후 나머지 약재를 넣는 제법과 미한출 조건을 함께 확인한다. 행인 개수와 량의 중량을 구분하며 현대 1일량으로 환산하지 않는다. 마행감석탕의 석고·소청룡탕의 반하 등을 기본 구성으로 혼입하지 않는다.",
+      "quote": "| [행인](../herbs/apricot-kernel.md) · 杏仁 | 70개 | 껍질과 끝 제거 | 폐기의 상역과 기침을 내리는 축 |"
+    },
+    {
+      "id": "baihu-shanghan--containsHerb--anemarrhena",
+      "subject": "baihu-shanghan",
+      "predicate": "containsHerb",
+      "object": "anemarrhena",
+      "source": "formulas/baihu-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 하편 백호탕 기본 4미. 知母 六兩, 石膏 一斤 碎, 甘草 二兩 炙, 粳米 六合. 갱미를 포함한 원방이며 斤·兩의 중량과 合의 부피를 구분한다. 현대 1일량으로 일괄 환산하지 않는다. 백호가인삼탕의 인삼·해당 수록형의 綿裹 표기를 이 기본방에 추정해 추가하지 않는다.",
+      "quote": "| [지모](../herbs/anemarrhena.md) · 知母 | 6량 | 별도 포제 표기 없음 | 열을 조절하면서 음액 소모를 함께 살핌 |"
+    },
+    {
+      "id": "baihu-shanghan--containsHerb--gypsum",
+      "subject": "baihu-shanghan",
+      "predicate": "containsHerb",
+      "object": "gypsum",
+      "source": "formulas/baihu-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 하편 백호탕 기본 4미. 知母 六兩, 石膏 一斤 碎, 甘草 二兩 炙, 粳米 六合. 갱미를 포함한 원방이며 斤·兩의 중량과 合의 부피를 구분한다. 현대 1일량으로 일괄 환산하지 않는다. 백호가인삼탕의 인삼·해당 수록형의 綿裹 표기를 이 기본방에 추정해 추가하지 않는다.",
+      "quote": "| [석고](../herbs/gypsum.md) · 石膏 | 1근 | 부숨 | 기분의 열과 번갈을 청해 |"
+    },
+    {
+      "id": "baihu-shanghan--containsHerb--licorice",
+      "subject": "baihu-shanghan",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/baihu-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 하편 백호탕 기본 4미. 知母 六兩, 石膏 一斤 碎, 甘草 二兩 炙, 粳米 六合. 갱미를 포함한 원방이며 斤·兩의 중량과 合의 부피를 구분한다. 현대 1일량으로 일괄 환산하지 않는다. 백호가인삼탕의 인삼·해당 수록형의 綿裹 표기를 이 기본방에 추정해 추가하지 않는다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 2량 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |"
+    },
+    {
+      "id": "baihu-shanghan--containsHerb--oryza-rice",
+      "subject": "baihu-shanghan",
+      "predicate": "containsHerb",
+      "object": "oryza-rice",
+      "source": "formulas/baihu-tang.md#source-dose-original",
+      "scope": "상한론 송본 태양병 하편 백호탕 기본 4미. 知母 六兩, 石膏 一斤 碎, 甘草 二兩 炙, 粳米 六合. 갱미를 포함한 원방이며 斤·兩의 중량과 合의 부피를 구분한다. 현대 1일량으로 일괄 환산하지 않는다. 백호가인삼탕의 인삼·해당 수록형의 綿裹 표기를 이 기본방에 추정해 추가하지 않는다.",
+      "quote": "| [갱미](../herbs/oryza-rice.md) · 粳米 | 6합 | 별도 포제 표기 없음 | 위기와 진액을 받치는 조화축 |"
+    },
+    {
+      "id": "linggui-shanghan--containsHerb--poria",
+      "subject": "linggui-shanghan",
+      "predicate": "containsHerb",
+      "object": "poria",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다.",
+      "quote": "| [복령](../herbs/poria.md) · 茯苓 | 4량 / 4량 | 복신·복령피와 구별 | 건비·삼습으로 수음을 조절 |"
+    },
+    {
+      "id": "linggui-shanghan--containsHerb--cinnamon-twig",
+      "subject": "linggui-shanghan",
+      "predicate": "containsHerb",
+      "object": "cinnamon-twig",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다.",
+      "quote": "| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | 온통하여 상충·수음을 다루는 축 |"
+    },
+    {
+      "id": "linggui-shanghan--containsHerb--atractylodes",
+      "subject": "linggui-shanghan",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다.",
+      "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습하여 운화를 도움 |"
+    },
+    {
+      "id": "linggui-shanghan--containsHerb--licorice",
+      "subject": "linggui-shanghan",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 2량 / 2량 | 상한론은 炙 표기, 금궤 해당 목록에는 별도 포제 표기 없음 | 중초를 조화하고 배합을 완충 |"
+    },
+    {
+      "id": "linggui-jinkui--containsHerb--poria",
+      "subject": "linggui-jinkui",
+      "predicate": "containsHerb",
+      "object": "poria",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다.",
+      "quote": "| [복령](../herbs/poria.md) · 茯苓 | 4량 / 4량 | 복신·복령피와 구별 | 건비·삼습으로 수음을 조절 |"
+    },
+    {
+      "id": "linggui-jinkui--containsHerb--cinnamon-twig",
+      "subject": "linggui-jinkui",
+      "predicate": "containsHerb",
+      "object": "cinnamon-twig",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다.",
+      "quote": "| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | 온통하여 상충·수음을 다루는 축 |"
+    },
+    {
+      "id": "linggui-jinkui--containsHerb--atractylodes",
+      "subject": "linggui-jinkui",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다.",
+      "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습하여 운화를 도움 |"
+    },
+    {
+      "id": "linggui-jinkui--containsHerb--licorice",
+      "subject": "linggui-jinkui",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 2량 / 2량 | 상한론은 炙 표기, 금궤 해당 목록에는 별도 포제 표기 없음 | 중초를 조화하고 배합을 완충 |"
+    },
+    {
+      "id": "zhenwu-shanghan--containsHerb--poria",
+      "subject": "zhenwu-shanghan",
+      "predicate": "containsHerb",
+      "object": "poria",
+      "source": "formulas/zhenwu-tang.md#source-dose-original",
+      "scope": "상한론 송본 진무탕 기본 5미. 茯苓·芍藥·生薑 切 各三兩, 白朮 二兩, 附子 一枚 炮·去皮·破八片. 원문 芍藥은 작약 ID를 유지하며 백작약 규격과 구분한다. 부자의 枚와 다른 약재의 兩을 같은 중량으로 합산하거나 현대 1일량으로 환산하지 않는다. 316조 若小便利者 去茯苓, 하리 시 거작약·가건강, 구토 시 거부자·증생강 등은 조건부 가감으로 기본 5미와 구별한다.",
+      "quote": "| [복령](../herbs/poria.md) · 茯苓 | 3량 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |"
+    },
+    {
+      "id": "zhenwu-shanghan--containsHerb--shaoyao-source-name",
+      "subject": "zhenwu-shanghan",
+      "predicate": "containsHerb",
+      "object": "shaoyao-source-name",
+      "source": "formulas/zhenwu-tang.md#source-dose-original",
+      "scope": "상한론 송본 진무탕 기본 5미. 茯苓·芍藥·生薑 切 各三兩, 白朮 二兩, 附子 一枚 炮·去皮·破八片. 원문 芍藥은 작약 ID를 유지하며 백작약 규격과 구분한다. 부자의 枚와 다른 약재의 兩을 같은 중량으로 합산하거나 현대 1일량으로 환산하지 않는다. 316조 若小便利者 去茯苓, 하리 시 거작약·가건강, 구토 시 거부자·증생강 등은 조건부 가감으로 기본 5미와 구별한다.",
+      "quote": "| [작약](../herbs/white-peony.md) · 芍藥 | 3량 | 별도 포제 표기 없음 | 영혈을 조화하고 긴장·리급을 완화하는 축 |"
+    },
+    {
+      "id": "zhenwu-shanghan--containsHerb--fresh-ginger",
+      "subject": "zhenwu-shanghan",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/zhenwu-tang.md#source-dose-original",
+      "scope": "상한론 송본 진무탕 기본 5미. 茯苓·芍藥·生薑 切 各三兩, 白朮 二兩, 附子 一枚 炮·去皮·破八片. 원문 芍藥은 작약 ID를 유지하며 백작약 규격과 구분한다. 부자의 枚와 다른 약재의 兩을 같은 중량으로 합산하거나 현대 1일량으로 환산하지 않는다. 316조 若小便利者 去茯苓, 하리 시 거작약·가건강, 구토 시 거부자·증생강 등은 조건부 가감으로 기본 5미와 구별한다.",
+      "quote": "| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 | 절편 | 위기를 조화하고 오심·상역을 조절 |"
+    },
+    {
+      "id": "zhenwu-shanghan--containsHerb--atractylodes",
+      "subject": "zhenwu-shanghan",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/zhenwu-tang.md#source-dose-original",
+      "scope": "상한론 송본 진무탕 기본 5미. 茯苓·芍藥·生薑 切 各三兩, 白朮 二兩, 附子 一枚 炮·去皮·破八片. 원문 芍藥은 작약 ID를 유지하며 백작약 규격과 구분한다. 부자의 枚와 다른 약재의 兩을 같은 중량으로 합산하거나 현대 1일량으로 환산하지 않는다. 316조 若小便利者 去茯苓, 하리 시 거작약·가건강, 구토 시 거부자·증생강 등은 조건부 가감으로 기본 5미와 구별한다.",
+      "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | 2량 | 별도 포제 표기 없음 | 건비·조습으로 운화를 돕고 보기약을 보완 |"
+    },
+    {
+      "id": "zhenwu-shanghan--containsHerb--aconite",
+      "subject": "zhenwu-shanghan",
+      "predicate": "containsHerb",
+      "object": "aconite",
+      "source": "formulas/zhenwu-tang.md#source-dose-original",
+      "scope": "상한론 송본 진무탕 기본 5미. 茯苓·芍藥·生薑 切 各三兩, 白朮 二兩, 附子 一枚 炮·去皮·破八片. 원문 芍藥은 작약 ID를 유지하며 백작약 규격과 구분한다. 부자의 枚와 다른 약재의 兩을 같은 중량으로 합산하거나 현대 1일량으로 환산하지 않는다. 316조 若小便利者 去茯苓, 하리 시 거작약·가건강, 구토 시 거부자·증생강 등은 조건부 가감으로 기본 5미와 구별한다.",
+      "quote": "| [부자](../herbs/aconite.md) · 附子 | 1매 | 포(가열 포제)·껍질 제거·8조각으로 나눔 | 법제를 전제로 온양·산한을 맡음 |"
+    },
+    {
+      "id": "linggui-shanghan--sharesNameWith--linggui-jinkui",
+      "subject": "linggui-shanghan",
+      "predicate": "sharesNameWith",
+      "object": "linggui-jinkui",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "scope": "이름이 같은 별도 수록형. 상한론 백출 二兩·甘草 炙와 금궤요략방론 백출 三兩·감초 별도 포제 미기재를 각각 유지한다. 같은 네 약을 사용해도 원방 비율·포제 표기는 합치지 않는다.",
+      "quote": "> 茯苓（四兩）　桂枝　白朮（各三兩）　甘草（二兩）"
+    },
+    {
+      "id": "mahuang-shanghan--hasTraditionalPatternContext--wind-cold-exterior-excess",
+      "subject": "mahuang-shanghan",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "wind-cold-exterior-excess",
+      "source": "formulas/mahuang-tang.md#original-pattern-course",
+      "scope": "풍한표실 및 발한해표·선폐평천은 35조 오풍·무한·천·신통의 묶음에 대한 전통 방제학 해석이다. 단일 무한·발열만의 자동 선택 규칙이나 현대 호흡기 질환의 효능 진술로 확장하지 않는다.",
+      "quote": "송본 「태양병 중편」 35조의 중심은 두통·발열·몸과 허리·관절의 통증에 **오풍·무한·천**이 함께 있는 표증입니다. 원방의 발한해표와 선폐평천은 이 증후 묶음에서 읽습니다."
+    },
+    {
+      "id": "wind-cold-exterior-excess--hasTraditionalTreatmentPrinciple--promote-sweating-diffuse-lung",
+      "subject": "wind-cold-exterior-excess",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "promote-sweating-diffuse-lung",
+      "source": "formulas/mahuang-tang.md#original-pattern-course",
+      "scope": "풍한표실 및 발한해표·선폐평천은 35조 오풍·무한·천·신통의 묶음에 대한 전통 방제학 해석이다. 단일 무한·발열만의 자동 선택 규칙이나 현대 호흡기 질환의 효능 진술로 확장하지 않는다.",
+      "quote": "송본 「태양병 중편」 35조의 중심은 두통·발열·몸과 허리·관절의 통증에 **오풍·무한·천**이 함께 있는 표증입니다. 원방의 발한해표와 선폐평천은 이 증후 묶음에서 읽습니다."
+    },
+    {
+      "id": "baihu-shanghan--hasTraditionalPatternContext--yangming-qi-level-heat",
+      "subject": "baihu-shanghan",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "yangming-qi-level-heat",
+      "source": "formulas/baihu-tang.md#_2",
+      "scope": "송본 백호탕 기본 4미를 후대 방제학의 양명기분열·청기분열·생진 맥락에서 비교한다. 사대증은 후대 요약으로 모든 송본 조문의 동일 필수조건을 뜻하지 않는다. 백호가인삼탕·죽엽석고탕 및 미해표증과 구별하고 현대 감염·발열 질환에 일괄 대응하지 않는다.",
+      "quote": "| 핵심 병증 | 양명기분대열·대갈·대한·맥홍대 |"
+    },
+    {
+      "id": "yangming-qi-level-heat--hasTraditionalTreatmentPrinciple--clear-qi-heat-generate-fluids",
+      "subject": "yangming-qi-level-heat",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "clear-qi-heat-generate-fluids",
+      "source": "formulas/baihu-tang.md#_2",
+      "scope": "송본 백호탕 기본 4미를 후대 방제학의 양명기분열·청기분열·생진 맥락에서 비교한다. 사대증은 후대 요약으로 모든 송본 조문의 동일 필수조건을 뜻하지 않는다. 백호가인삼탕·죽엽석고탕 및 미해표증과 구별하고 현대 감염·발열 질환에 일괄 대응하지 않는다.",
+      "quote": "| 치법 | **청기분열·생진** |"
+    },
+    {
+      "id": "linggui-shanghan--hasTraditionalPatternContext--middle-yang-deficiency-fluid-upsurge",
+      "subject": "linggui-shanghan",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "middle-yang-deficiency-fluid-upsurge",
+      "source": "formulas/linggui-zhugan-tang.md#formula-structure-reading",
+      "scope": "상한론 송본 수록형의 백출 二兩·甘草 炙와 토하 뒤 맥증을 기준으로 한다. 중양부족·담음상역은 후대 방제학 해석이다. 상한론형은 토하 뒤 심하역만·기상충·기립 현훈·침긴맥, 금궤요략형은 심하담음·흉협지만·목현의 조건을 각각 유지한다. 금궤형에 토하 이력·기립 유발을 필수조건으로 덧붙이지 않는다. 비허담습의 익기건비·화담 및 진무탕의 양허수범·온양이수와 구분한다.",
+      "quote": "복령·백출의 수습·비위 조절에 계지의 온통과 감초의 조화를 결합합니다. 반하가 없는 담음방으로, 어지럼과 함께 흉복부의 그득함·상충·심계를 살핍니다. ‘중양부족·담음상역’은 이 맥증과 배합을 설명하는 후대 방제학의 표현입니다."
+    },
+    {
+      "id": "linggui-jinkui--hasTraditionalPatternContext--middle-yang-deficiency-fluid-upsurge",
+      "subject": "linggui-jinkui",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "middle-yang-deficiency-fluid-upsurge",
+      "source": "formulas/linggui-zhugan-tang.md#formula-structure-reading",
+      "scope": "금궤요략방론 수록형의 백출 三兩·포제 미기재와 심하담음 맥증을 기준으로 한다. 중양부족·담음상역은 후대 방제학 해석이다. 상한론형은 토하 뒤 심하역만·기상충·기립 현훈·침긴맥, 금궤요략형은 심하담음·흉협지만·목현의 조건을 각각 유지한다. 금궤형에 토하 이력·기립 유발을 필수조건으로 덧붙이지 않는다. 비허담습의 익기건비·화담 및 진무탕의 양허수범·온양이수와 구분한다.",
+      "quote": "복령·백출의 수습·비위 조절에 계지의 온통과 감초의 조화를 결합합니다. 반하가 없는 담음방으로, 어지럼과 함께 흉복부의 그득함·상충·심계를 살핍니다. ‘중양부족·담음상역’은 이 맥증과 배합을 설명하는 후대 방제학의 표현입니다."
+    },
+    {
+      "id": "middle-yang-deficiency-fluid-upsurge--hasTraditionalTreatmentPrinciple--warm-yang-transform-fluid-support-spleen",
+      "subject": "middle-yang-deficiency-fluid-upsurge",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "warm-yang-transform-fluid-support-spleen",
+      "source": "formulas/linggui-zhugan-tang.md#_2",
+      "scope": "중양부족·담음상역은 후대 방제학 해석이다. 상한론형은 토하 뒤 심하역만·기상충·기립 현훈·침긴맥, 금궤요략형은 심하담음·흉협지만·목현의 조건을 각각 유지한다. 금궤형에 토하 이력·기립 유발을 필수조건으로 덧붙이지 않는다. 비허담습의 익기건비·화담 및 진무탕의 양허수범·온양이수와 구분한다.",
+      "quote": "| 치법 | **온양화음·건비이수** |"
+    },
+    {
+      "id": "zhenwu-shanghan--hasTraditionalPatternContext--yang-deficiency-water-overflow",
+      "subject": "zhenwu-shanghan",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "yang-deficiency-water-overflow",
+      "source": "formulas/zhenwu-tang.md#shanghan-source-patterns",
+      "scope": "양허수범·온양이수는 82·316조 맥증을 체계화한 후대 해석이다. 82조 발한 후 심하계·현훈·신순동, 316조 복통·소변불리·사지침중통·자하리 및 조건부 가감을 구별한다. 두 원문에 부종이 직접 적혀 있다는 진술로 바꾸지 않고 현대 신장질환·심부전 진단이나 효능 관계로 확장하지 않는다.",
+      "quote": "‘양허수범·비신양허’는 원문을 체계화한 후대 해석입니다."
+    },
+    {
+      "id": "yang-deficiency-water-overflow--hasTraditionalTreatmentPrinciple--warm-yang-promote-water",
+      "subject": "yang-deficiency-water-overflow",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "warm-yang-promote-water",
+      "source": "formulas/zhenwu-tang.md#poria-in-zhenwu",
+      "scope": "양허수범·온양이수는 82·316조 맥증을 체계화한 후대 해석이다. 82조 발한 후 심하계·현훈·신순동, 316조 복통·소변불리·사지침중통·자하리 및 조건부 가감을 구별한다. 두 원문에 부종이 직접 적혀 있다는 진술로 바꾸지 않고 현대 신장질환·심부전 진단이나 효능 관계로 확장하지 않는다.",
+      "quote": "복령·백출의 수습 조절은 부자·생강의 온양과 결합합니다. 따라서 진무탕을 선택할 때에는 **배뇨 상태에 냉감·기력·복통·사지의 무거움·대변을 함께 놓고** 원방의 온양이수 목적을 확인합니다."
+    },
+    {
+      "id": "daotan-jisheng--hasTraditionalPatternContext--phlegm-stagnation-with-qi-obstruction",
+      "subject": "daotan-jisheng",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "phlegm-stagnation-with-qi-obstruction",
+      "source": "formulas/daotan-tang.md#traditional-pattern-care",
+      "scope": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다.",
+      "quote": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다."
+    },
+    {
+      "id": "phlegm-stagnation-with-qi-obstruction--hasTraditionalTreatmentPrinciple--dry-damp-transform-phlegm-regulate-qi",
+      "subject": "phlegm-stagnation-with-qi-obstruction",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "dry-damp-transform-phlegm-regulate-qi",
+      "source": "formulas/daotan-tang.md#traditional-pattern-care",
+      "scope": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다.",
+      "quote": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다."
+    },
+    {
+      "id": "yigan-baoying--hasTraditionalPatternContext--liver-deficiency-heat-wind-with-spleen-symptoms",
+      "subject": "yigan-baoying",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "liver-deficiency-heat-wind-with-spleen-symptoms",
+      "source": "formulas/yigan-san.md#traditional-pattern-care",
+      "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
+      "quote": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다."
+    },
+    {
+      "id": "liver-deficiency-heat-wind-with-spleen-symptoms--hasTraditionalTreatmentPrinciple--calm-liver-wind-nourish-blood-support-spleen",
+      "subject": "liver-deficiency-heat-wind-with-spleen-symptoms",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "calm-liver-wind-nourish-blood-support-spleen",
+      "source": "formulas/yigan-san.md#traditional-pattern-care",
+      "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
+      "quote": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다."
+    },
+    {
       "id": "fenxin-donguibogam-zhizhi--containsHerb--perilla-leaf",
       "subject": "fenxin-donguibogam-zhizhi",
       "predicate": "containsHerb",
@@ -15426,42 +15865,6 @@
       "source": "formulas/fenxin-qiyin.md#traditional-pattern-care",
       "scope": "분심기음의 七情痞滯 원문 주치와 배합 해설의 연결. 소간이기·행기행수·화담화중·소적행체는 후대 배합 설명으로 구분하며 실제 동반 증후와 경과를 확인한다.",
       "quote": "이 변증 맥락의 전통 치법은 **청이소쾌·통리대소변(清而疏快·通利大小便)**입니다."
-    },
-    {
-      "id": "daotan-jisheng--hasTraditionalPatternContext--phlegm-stagnation-with-qi-obstruction",
-      "subject": "daotan-jisheng",
-      "predicate": "hasTraditionalPatternContext",
-      "object": "phlegm-stagnation-with-qi-obstruction",
-      "source": "formulas/daotan-tang.md#traditional-pattern-care",
-      "scope": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다.",
-      "quote": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다."
-    },
-    {
-      "id": "phlegm-stagnation-with-qi-obstruction--hasTraditionalTreatmentPrinciple--dry-damp-transform-phlegm-regulate-qi",
-      "subject": "phlegm-stagnation-with-qi-obstruction",
-      "predicate": "hasTraditionalTreatmentPrinciple",
-      "object": "dry-damp-transform-phlegm-regulate-qi",
-      "source": "formulas/daotan-tang.md#traditional-pattern-care",
-      "scope": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다.",
-      "quote": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다."
-    },
-    {
-      "id": "yigan-baoying--hasTraditionalPatternContext--liver-deficiency-heat-wind-with-spleen-symptoms",
-      "subject": "yigan-baoying",
-      "predicate": "hasTraditionalPatternContext",
-      "object": "liver-deficiency-heat-wind-with-spleen-symptoms",
-      "source": "formulas/yigan-san.md#traditional-pattern-care",
-      "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
-      "quote": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다."
-    },
-    {
-      "id": "liver-deficiency-heat-wind-with-spleen-symptoms--hasTraditionalTreatmentPrinciple--calm-liver-wind-nourish-blood-support-spleen",
-      "subject": "liver-deficiency-heat-wind-with-spleen-symptoms",
-      "predicate": "hasTraditionalTreatmentPrinciple",
-      "object": "calm-liver-wind-nourish-blood-support-spleen",
-      "source": "formulas/yigan-san.md#traditional-pattern-care",
-      "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
-      "quote": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다."
     }
   ]
 }
