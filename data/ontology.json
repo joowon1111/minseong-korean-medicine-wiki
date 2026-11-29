@@ -8899,6 +8899,54 @@
       "page": "formulas/dachengqi-tang.md#_2",
       "definition": "해당 복합 변증에 대해 기존 문서가 풀이한 전통 치법. | 치법 | 준하열결 |",
       "aliases": []
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi",
+      "type": "Formula",
+      "label": "자감초탕 — 금궤요략 허로편 부방 천금익 인용형",
+      "page": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "definition": "금궤요략 허로편 부방의 천금익 인용 아홉 약미. 맥문동 반승을 송본 반근과 구분하며 허로부족·한출이민·맥결계의 주치와 아교 후입을 보존한다.",
+      "aliases": [
+        "자감초탕",
+        "복맥탕"
+      ]
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose",
+      "type": "Formula",
+      "label": "형개연교탕 — 만병회춘 비병편 14미 수록형",
+      "page": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "definition": "비병편 비연 문맥의 기본 14미. 지각 없이 생지황·박하를 포함하고 芍藥은 백작약으로 특정하지 않는다. 감초 외 13미 등분·감초 감반.",
+      "aliases": [
+        "형개연교탕"
+      ]
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db",
+      "type": "Formula",
+      "label": "자음강화탕 — 방약합편 DB 10미 수록형",
+      "page": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "definition": "한국전통지식포탈 P0004065의 10미 및 생강 3편·대조 2매 전탕 추가재료. DB 환산 g·포제를 만병회춘 11미 및 현대 제제와 구분한다.",
+      "aliases": [
+        "자음강화탕",
+        "자음강화탕B"
+      ]
+    },
+    {
+      "id": "pattern-zhigancao-jinkui-xulao",
+      "type": "Pattern",
+      "label": "허로부족·한출이민·맥결계",
+      "page": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "definition": "금궤요략 허로편 부방 천금익 인용 주치. 땀·답답함·허손·맥의 불규칙을 함께 살피며 송본 상한 조문 및 현대 부정맥 진단과 구분한다.",
+      "aliases": []
+    },
+    {
+      "id": "pattern-jingjie-nose-biyuan",
+      "type": "Pattern",
+      "label": "비연의 풍열·울열과 혈분 조화",
+      "page": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "definition": "만병회춘 비병편 14미형에 대한 전통 배합 해설. 원문 芍藥·비연과 현대 진단 및 연구 제제를 구분한다.",
+      "aliases": []
     }
   ],
   "predicates": {
@@ -22877,6 +22925,393 @@
       "source": "formulas/renshen-suyin.md#_2",
       "scope": "삼소음 — 태평혜민화제국방 수록형의 기본 약미 외 기존 본문의 생강·대조 조화 재료 중 해당 약미. 약량·상세 제법은 이 요약표 미기재이며 기본 약량표의 11미와 구분한다.",
       "quote": "| 기본 구성 | 인삼·자소엽·갈근·전호·반하·복령·진피·길경·지각·감초·목향·생강·대조 |"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--licorice",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 甘草 四兩，炙. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--cinnamon-twig",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "cinnamon-twig",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 桂枝 三兩. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--fresh-ginger",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 生薑 三兩. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--ophiopogon",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 麥門冬 半升. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--cannabis-seed",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "cannabis-seed",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 麻仁 半升. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--ginseng",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 人參 二兩. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--donkey-hide-gelatin",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "donkey-hide-gelatin",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 阿膠 二兩. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--jujube-fruit",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 大棗 三十枚. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--containsHerb--fresh-rehmannia",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "containsHerb",
+      "object": "fresh-rehmannia",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "金匱要略 허로편 부방 千金翼 인용형의 기본 구성. 生地黃 一斤. 맥문동 半升과 송본 半斤을 구분한다. 감초 炙 외 송본의 거심·절편·거피·대조 쪼갬을 전이하지 않는다. 술 7승·물 8승은 전탕 매체, 아교는 거재 후 용화.",
+      "quote": "甘草（四兩，炙）　桂枝　生薑（各三兩）　麥門冬（半升）　麻仁（半升）　人參　阿膠（各二兩）　大棗（三十枚）　生地黃（一斤）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--schizonepeta",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "schizonepeta",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 荊芥 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--bupleurum",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "bupleurum",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 柴胡 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--chuanxiong",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 川芎 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--angelica",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 當歸 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--fresh-rehmannia",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "fresh-rehmannia",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 生地黃 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--shaoyao-source-name",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "shaoyao-source-name",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 芍藥 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--angelica-dahurica",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "angelica-dahurica",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 白芷 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--saposhnikovia",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "saposhnikovia",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 防風 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--mint",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "mint",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 薄荷 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--gardenia",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "gardenia",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 山梔 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--scutellaria",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "scutellaria",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 黃芩 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--platycodon",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 桔梗 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--forsythia",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "forsythia",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 連翹 各等分. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--containsHerb--licorice",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "만병회춘 비병편 14미형의 기본 구성. 甘草 減半. 芍藥은 원문 약명으로 보존한다. 지각·황련·황백·금은화·우방자 및 생강·대조는 이 수록형에 기재되지 않는다. 上銼散，水煎，食遠服.",
+      "quote": "荊芥　柴胡　川芎　當歸　生地黃　芍藥　白芷　防風　薄荷　山梔　黃芩　桔梗　連翹（各等分）　甘草（減半）"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--licorice",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 1.875 g | 굽는다 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--angelica",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [당귀](../herbs/angelica.md) · 當歸 | 4.5 g | 별도 표기 없음 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--ophiopogon",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [맥문동](../herbs/ophiopogon.md) · 麥門冬 | 3.75 g | 별도 표기 없음 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--white-peony",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [백작약](../herbs/white-peony.md) · 白芍藥 | 4.875 g | 별도 표기 없음 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--atractylodes",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | 3.75 g | 별도 표기 없음 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--fresh-rehmannia",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "fresh-rehmannia",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [생지황](../herbs/fresh-rehmannia.md) · 生地黃 | 3 g | 술로 볶는다 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--prepared-rehmannia",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "prepared-rehmannia",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [숙지황](../herbs/prepared-rehmannia.md) · 熟地黃 | 3.75 g | 별도 표기 없음 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--anemarrhena",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "anemarrhena",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [지모](../herbs/anemarrhena.md) · 知母 | 1.875 g | 소금물로 볶는다 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--citrus-peel",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [진피](../herbs/citrus-peel.md) · 陳皮 | 2.625 g | 별도 표기 없음 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--phellodendron",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "phellodendron",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 구성. DB 환산 g·포제는 해당 행을 따른다. 만병회춘의 천문동·백작약량·당귀 주세·숙지황 강즙초·황백 밀수초를 전이하지 않는다. 생강·대조는 전탕 추가재료로 분리한다.",
+      "quote": "| [황백](../herbs/phellodendron.md) · 黃柏 | 1.875 g | 소금물로 볶는다 |"
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--fresh-ginger",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 약미 외 전탕 추가재료. 생강 3편. 기본 10미 및 만병회춘의 대조 1매와 구분한다.",
+      "quote": "전탕 추가재료는 **생강 3편·대조 2매**입니다."
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--containsHerb--jujube-fruit",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB P0004065의 기본 약미 외 전탕 추가재료. 대조 2매. 기본 10미 및 만병회춘의 대조 1매와 구분한다.",
+      "quote": "전탕 추가재료는 **생강 3편·대조 2매**입니다."
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--sharesNameWith--zhigancao-tang-shanghan",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "sharesNameWith",
+      "object": "zhigancao-tang-shanghan",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "아홉 약미를 공유하나 맥문동 半升/半斤·주치·포제 표기를 보존한다.",
+      "quote": "이 수록형은 송본형과 아홉 약미를 공유하지만 **맥문동 반승**을 따로 기록합니다."
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--sharesNameWith--jingjie-lianqiao-tang-wanbing-ear",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "sharesNameWith",
+      "object": "jingjie-lianqiao-tang-wanbing-ear",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "비병편 14미/이병편 13미. 지각/생지황·박하 및 芍藥/白芍을 구분한다.",
+      "quote": "《만병회춘》은 「이병」에서 **양쪽 귀가 붓고 아픈 풍열**의 문맥에 형개연교탕을 배치하고, 「비병」에서는 비연에 동명의 다른 구성을 둡니다."
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--sharesNameWith--ziyin-jianghuo-tang-wanbing",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "sharesNameWith",
+      "object": "ziyin-jianghuo-tang-wanbing",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "방약합편 DB 10미/만병회춘 11미. 천문동·약량·포제·전탕 추가재료 수량을 보존한다.",
+      "quote": "천문동이 포함된 만병회춘 11미형과 구분하며, 황기·산조인 등의 조건부 가감도 이 기본 10미에 합치지 않습니다."
+    },
+    {
+      "id": "zhigancao-tang-jinkui-qianjinyi--hasTraditionalPatternContext--pattern-zhigancao-jinkui-xulao",
+      "subject": "zhigancao-tang-jinkui-qianjinyi",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "pattern-zhigancao-jinkui-xulao",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "금궤요략 부방 천금익 인용 주치. 송본 177조 및 현대 질환·효능과 구분한다.",
+      "quote": "허로편 부방의 자감초탕은 **허로부족·한출이민·맥결계**를 주치로 기록합니다."
+    },
+    {
+      "id": "pattern-zhigancao-jinkui-xulao--hasTraditionalTreatmentPrinciple--principle-zhigancao-tang",
+      "subject": "pattern-zhigancao-jinkui-xulao",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "principle-zhigancao-tang",
+      "source": "formulas/zhigancao-tang.md#jinkui-qianjinyi-version",
+      "scope": "이 허로 주치·아홉 약미에 대한 후대 치법 해설. 원전 치법명 직접 인용·현대 효능과 구분한다.",
+      "quote": "인삼·자감초의 보기, 생지황·맥문동·아교·마자인의 음혈 보강, 계지·생강의 통양을 함께 살피는 익기자음·양혈복맥·통양의 해설을 이 허로 문맥에 연결합니다."
+    },
+    {
+      "id": "jingjie-lianqiao-tang-wanbing-nose--hasTraditionalPatternContext--pattern-jingjie-nose-biyuan",
+      "subject": "jingjie-lianqiao-tang-wanbing-nose",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "pattern-jingjie-nose-biyuan",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "비병편 14미형의 비연 문맥 및 후대 배합 해설. 이병편·후대 17미·현대 임상효과와 구분한다.",
+      "quote": "비병편은 **비연의 풍열·울열과 혈분 조화**를 살피는 맥락으로 연결합니다."
+    },
+    {
+      "id": "pattern-jingjie-nose-biyuan--hasTraditionalTreatmentPrinciple--principle-jingjie-lianqiao-tang",
+      "subject": "pattern-jingjie-nose-biyuan",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "principle-jingjie-lianqiao-tang",
+      "source": "formulas/jingjie-lianqiao-tang.md#ear-nose-version-comparison",
+      "scope": "비병편 배합의 전통 치법 해설. 원문 비연을 현대 진단코드로 매핑하지 않는다.",
+      "quote": "여기서 소풍청열·해독·화혈은 배합 해설이며, 고전 비연과 현대 비부비동염의 진단·연구 결과는 각각의 조건을 확인합니다."
+    },
+    {
+      "id": "ziyin-jianghuo-tang-bangyak-db--hasTraditionalPatternContext--pattern-ziyin-jianghuo-tang",
+      "subject": "ziyin-jianghuo-tang-bangyak-db",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "pattern-ziyin-jianghuo-tang",
+      "source": "formulas/ziyin-jianghuo-tang.md#bangyak-db-version",
+      "scope": "DB 10미형의 음허화동·도한·해수와 기존 변증·치법 해설 연결. 만병회춘 포제 및 동물연구 12미형의 효과를 전이하지 않는다.",
+      "quote": "DB의 음허화동·도한·해수 주치와 음혈부족·허열을 함께 살피는 자음양혈·강허화의 해설을 연결합니다."
     }
   ]
 }
