@@ -1,5 +1,6 @@
 ---
 title: 분심기음(分心氣飮)
+search_primary_queries: ["분심기음", "分心氣飮", "분심 기음", "분심기음 구성"]
 tags: [방제학, 일반방제, 기체, 칠정, 방약합편]
 status: 검토완료
 last_reviewed: 2026-10-08
