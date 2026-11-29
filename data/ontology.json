@@ -6564,6 +6564,117 @@
       "aliases": [
         "平肝息風·養血健脾"
       ]
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi",
+      "type": "Formula",
+      "label": "분심기음 — 동의보감 직지 인용형",
+      "page": "formulas/fenxin-qiyin.md#source-dose-original",
+      "definition": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다.",
+      "aliases": [
+        "분심기음",
+        "分心氣飮"
+      ]
+    },
+    {
+      "id": "fenxin-bangyak-db",
+      "type": "Formula",
+      "label": "분심기음 — 방약합편 DB 수록형",
+      "page": "formulas/fenxin-qiyin.md#_3",
+      "definition": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다.",
+      "aliases": [
+        "분심기음",
+        "分心氣飮"
+      ]
+    },
+    {
+      "id": "green-citrus-peel",
+      "type": "Herb",
+      "label": "청피",
+      "page": "herbs/green-citrus-peel.md",
+      "definition": "미성숙 감귤류 열매 또는 과피를 쓰는 본초. 진피와 채취 시기·약용 부위를 구분한다.",
+      "aliases": [
+        "青皮",
+        "靑皮"
+      ]
+    },
+    {
+      "id": "akebia-stem",
+      "type": "Herb",
+      "label": "목통",
+      "page": "herbs/akebia-stem.md",
+      "definition": "목통 원문 약명과 공정서 적합 Akebia 줄기 본초 자료를 연결한다. 관목통·다른 동명 원료와 구분한다.",
+      "aliases": [
+        "木通"
+      ]
+    },
+    {
+      "id": "mulberry-root-bark",
+      "type": "Herb",
+      "label": "상백피",
+      "page": "herbs/mulberry-root-bark.md",
+      "definition": "뽕나무 뿌리껍질을 사용하는 본초. 원문별 포제와 상엽의 약용 부위를 구분한다.",
+      "aliases": [
+        "桑白皮"
+      ]
+    },
+    {
+      "id": "zedoary-rhizome",
+      "type": "Herb",
+      "label": "봉출",
+      "page": "herbs/zedoary-rhizome.md",
+      "definition": "봉출 원문 약명과 강황속 뿌리줄기 본초 자료를 연결한다. 울금·강황과 원료·약용 부위를 구분한다.",
+      "aliases": [
+        "蓬朮"
+      ]
+    },
+    {
+      "id": "areca-seed-source-name",
+      "type": "Herb",
+      "label": "빈랑",
+      "page": "formulas/fenxin-qiyin.md#source-dose-original",
+      "definition": "분심기음 구성에 檳榔으로 기록된 약명. 같은 처방의 大腹皮와 별도 약미이며 기원·가공은 실제 규격 원료로 확인한다.",
+      "aliases": [
+        "檳榔"
+      ]
+    },
+    {
+      "id": "juncus-pith-source-name",
+      "type": "Herb",
+      "label": "등심",
+      "page": "formulas/fenxin-qiyin.md#donguibogam-decoction-adjuncts",
+      "definition": "분심기음 전탕에 燈心 十莖으로 기록된 추가재료의 약명. 기본 18미와 구분하며 원문 수량을 보존한다.",
+      "aliases": [
+        "燈心"
+      ]
+    },
+    {
+      "id": "jinpi-bangyak-db-source-name",
+      "type": "Herb",
+      "label": "진피 — 방약합편 DB 秦皮 표기",
+      "page": "formulas/fenxin-qiyin.md#_3",
+      "definition": "P0004106 구성항목의 진피(秦皮)라는 출처 약명. 이 항목만으로 기원종을 확정하지 않으며 동의보감의 陳皮와 구분해 판본 대조가 필요한 표기를 보존한다.",
+      "aliases": [
+        "진피(秦皮) — P0004106"
+      ]
+    },
+    {
+      "id": "seven-emotion-qi-stagnation-phlegm-water",
+      "type": "Pattern",
+      "label": "칠정기울·담수습을 동반한 흉복 비체",
+      "page": "formulas/fenxin-qiyin.md#traditional-pattern-care",
+      "definition": "七情痞滯 원문과 분심기음 배합 해설에 근거하여 긴장에 따른 흉복 비체와 담·수습 동반 양상을 살피는 전통 변증 맥락. 현대 진단코드와 구분한다.",
+      "aliases": []
+    },
+    {
+      "id": "clear-soothe-free-urination-defecation",
+      "type": "TreatmentPrinciple",
+      "label": "청이소쾌·통리대소변",
+      "page": "formulas/fenxin-qiyin.md#traditional-pattern-care",
+      "definition": "분심기음의 七情痞滯 주치에서 清而疏快·通利大小便으로 설명한 전통 치법. 기체와 담·수습의 동반 양상에 따라 전체 배합을 확인한다.",
+      "aliases": [
+        "清而疏快·通利大小便"
+      ]
     }
   ],
   "predicates": {
@@ -15340,6 +15451,420 @@
       "source": "formulas/yigan-san.md#traditional-pattern-care",
       "scope": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다.",
       "quote": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다."
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--perilla-leaf",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "perilla-leaf",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [소엽](../herbs/perilla-leaf.md) · 紫蘇葉 | 一錢二分 | 이 대목에 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--licorice",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 七分 | 炙 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--pinellia",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "pinellia",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [반하](../herbs/pinellia.md) · 半夏 | 六分 | 製 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--citrus-aurantium-immature",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "citrus-aurantium-immature",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [지각](../herbs/citrus-aurantium-immature.md) · 枳殼 | 六分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--green-citrus-peel",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "green-citrus-peel",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [청피](../herbs/green-citrus-peel.md) · 青皮 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--citrus-peel",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [진피](../herbs/citrus-peel.md) · 陳皮 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--akebia-stem",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "akebia-stem",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [목통](../herbs/akebia-stem.md) · 木通 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--areca-pericarp",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "areca-pericarp",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [대복피](../herbs/areca-pericarp.md) · 大腹皮 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--mulberry-root-bark",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "mulberry-root-bark",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [상백피](../herbs/mulberry-root-bark.md) · 桑白皮 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--aucklandia",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "aucklandia",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [목향](../herbs/aucklandia.md) · 木香 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--red-poria",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "red-poria",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [적복령](../herbs/poria.md#red-poria-in-formulas) · 赤茯苓 | 五分 | 원문 약명 적복령 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--areca-seed-source-name",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "areca-seed-source-name",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| 빈랑 · 檳榔 | 五分 | 대복피와 별도 약미 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--zedoary-rhizome",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "zedoary-rhizome",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [봉출](../herbs/zedoary-rhizome.md) · 蓬朮 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--ophiopogon",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [맥문동](../herbs/ophiopogon.md) · 麥門冬 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--platycodon",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [길경](../herbs/platycodon.md) · 桔梗 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--cinnamon-twig",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "cinnamon-twig",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 五分 | 이 수록문은 계지 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--cyperus",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "cyperus",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [향부자](../herbs/cyperus.md) · 香附子 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--agastache",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "agastache",
+      "source": "formulas/fenxin-qiyin.md#source-dose-original",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미의 약미.",
+      "quote": "| [곽향](../herbs/agastache.md) · 藿香 | 五分 | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--fresh-ginger",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/fenxin-qiyin.md#donguibogam-decoction-adjuncts",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미 외 전탕 추가재료.",
+      "quote": "| [생강](../herbs/fresh-ginger.md) · 薑 | 三片 | 기본 18미 외 전탕 추가재료 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--jujube-fruit",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/fenxin-qiyin.md#donguibogam-decoction-adjuncts",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미 외 전탕 추가재료.",
+      "quote": "| [대조](../herbs/jujube-fruit.md) · 棗 | 二枚 | 기본 18미 외 전탕 추가재료 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--containsHerb--juncus-pith-source-name",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "containsHerb",
+      "object": "juncus-pith-source-name",
+      "source": "formulas/fenxin-qiyin.md#donguibogam-decoction-adjuncts",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 기본 18미 외 전탕 추가재료.",
+      "quote": "| 등심 · 燈心 | 十莖 | 기본 18미 외 전탕 추가재료 |"
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--hasTraditionalPatternContext--seven-emotion-qi-stagnation-phlegm-water",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "seven-emotion-qi-stagnation-phlegm-water",
+      "source": "formulas/fenxin-qiyin.md#traditional-pattern-care",
+      "scope": "동의보감 내경편 氣의 直指 인용형. 기본 18미와 생강 三片·대조 二枚·등심 十莖 전탕 추가재료를 구분한다. 紫蘇葉 一錢二分·甘草 炙七分·半夏 製 및 枳殼 각 六分·나머지 각 五分. 계지 桂枝와 진피 陳皮를 보존한다. 分의 역사적 단위·환산 기준은 판본과 문맥으로 확인하며 DB g 값을 이 원문의 양으로 대입하지 않는다. 소엽 포제 미기재를 DB의 굽는다 표기로 채우지 않는다. 원문 주치와 후대 배합 해설의 전통 변증 맥락.",
+      "quote": "두 수록형의 **칠정기울·담수습을 동반한 흉복 비체**는 원문의 七情痞滯와 기존 배합 해설을 함께 설명한 전통 변증 맥락입니다."
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--perilla-leaf",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "perilla-leaf",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [소엽](../herbs/perilla-leaf.md) · 紫蘇葉 | 4.5 g | 굽는다(DB 표기) |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--licorice",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 2.625 g | 굽는다(DB 표기) |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--pinellia",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "pinellia",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [반하](../herbs/pinellia.md) · 半夏 | 2.25 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--citrus-aurantium-immature",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "citrus-aurantium-immature",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [지각](../herbs/citrus-aurantium-immature.md) · 枳殼 | 2.25 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--green-citrus-peel",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "green-citrus-peel",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [청피](../herbs/green-citrus-peel.md) · 青皮 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--jinpi-bangyak-db-source-name",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "jinpi-bangyak-db-source-name",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| 진피 · 秦皮(DB 표기) | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--akebia-stem",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "akebia-stem",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [목통](../herbs/akebia-stem.md) · 木通 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--areca-pericarp",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "areca-pericarp",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [대복피](../herbs/areca-pericarp.md) · 大腹皮 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--mulberry-root-bark",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "mulberry-root-bark",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [상백피](../herbs/mulberry-root-bark.md) · 桑白皮 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--aucklandia",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "aucklandia",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [목향](../herbs/aucklandia.md) · 木香 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--red-poria",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "red-poria",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [적복령](../herbs/poria.md#red-poria-in-formulas) · 赤茯苓 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--areca-seed-source-name",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "areca-seed-source-name",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| 빈랑 · 檳榔 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--zedoary-rhizome",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "zedoary-rhizome",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [봉출](../herbs/zedoary-rhizome.md) · 蓬朮 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--ophiopogon",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [맥문동](../herbs/ophiopogon.md) · 麥門冬 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--platycodon",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [길경](../herbs/platycodon.md) · 桔梗 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--cinnamon-bark",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "cinnamon-bark",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [계피](../herbs/cinnamon-bark.md) · 桂皮 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--cyperus",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "cyperus",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [향부자](../herbs/cyperus.md) · 香附子 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--agastache",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "agastache",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+      "quote": "| [곽향](../herbs/agastache.md) · 藿香 | 1.875 g | 별도 포제 미기재 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--fresh-ginger",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/fenxin-qiyin.md#bangyak-decoction-adjuncts",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료.",
+      "quote": "| [생강](../herbs/fresh-ginger.md) · 生薑 | 3편 | 기본 18미 외 전탕 추가재료 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--jujube-fruit",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/fenxin-qiyin.md#bangyak-decoction-adjuncts",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료.",
+      "quote": "| [대조](../herbs/jujube-fruit.md) · 大棗 | 2매 | 기본 18미 외 전탕 추가재료 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--containsHerb--juncus-pith-source-name",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "containsHerb",
+      "object": "juncus-pith-source-name",
+      "source": "formulas/fenxin-qiyin.md#bangyak-decoction-adjuncts",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미 외 전탕 추가재료.",
+      "quote": "| 등심 · 燈心 | 10경 | 기본 18미 외 전탕 추가재료 |"
+    },
+    {
+      "id": "fenxin-bangyak-db--hasTraditionalPatternContext--seven-emotion-qi-stagnation-phlegm-water",
+      "subject": "fenxin-bangyak-db",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "seven-emotion-qi-stagnation-phlegm-water",
+      "source": "formulas/fenxin-qiyin.md#traditional-pattern-care",
+      "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 원문 주치와 후대 배합 해설의 전통 변증 맥락.",
+      "quote": "두 수록형의 **칠정기울·담수습을 동반한 흉복 비체**는 원문의 七情痞滯와 기존 배합 해설을 함께 설명한 전통 변증 맥락입니다."
+    },
+    {
+      "id": "fenxin-donguibogam-zhizhi--sharesNameWith--fenxin-bangyak-db",
+      "subject": "fenxin-donguibogam-zhizhi",
+      "predicate": "sharesNameWith",
+      "object": "fenxin-bangyak-db",
+      "source": "formulas/fenxin-qiyin.md#_3",
+      "scope": "동명 수록형의 비교이며 동등 처방·약재로 합치지 않는다. DB 秦皮는 미확정 출처 약명으로 기본 구성의 실제 차이를 확정하지 않는다.",
+      "quote": "두 수록형은 분심기음이라는 이름을 공유하며, 기본 18미와 전탕 추가재료 3종을 각각 기록합니다. 계지·계피, 감초·소엽·반하의 포제 표기, 陳皮·DB 秦皮 약명 및 원문 단위·DB 환산량을 수록형별로 비교합니다."
+    },
+    {
+      "id": "seven-emotion-qi-stagnation-phlegm-water--hasTraditionalTreatmentPrinciple--clear-soothe-free-urination-defecation",
+      "subject": "seven-emotion-qi-stagnation-phlegm-water",
+      "predicate": "hasTraditionalTreatmentPrinciple",
+      "object": "clear-soothe-free-urination-defecation",
+      "source": "formulas/fenxin-qiyin.md#traditional-pattern-care",
+      "scope": "분심기음의 七情痞滯 원문 주치와 배합 해설의 연결. 소간이기·행기행수·화담화중·소적행체는 후대 배합 설명으로 구분하며 실제 동반 증후와 경과를 확인한다.",
+      "quote": "이 변증 맥락의 전통 치법은 **청이소쾌·통리대소변(清而疏快·通利大小便)**입니다."
     }
   ]
 }

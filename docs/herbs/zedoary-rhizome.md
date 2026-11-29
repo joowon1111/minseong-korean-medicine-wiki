@@ -54,3 +54,7 @@ last_reviewed: 2026-09-21
 - 식품의약품안전처 한약(생약) 공정서 — 기원·약용 부위·규격 확인
 - [분심기음](../formulas/fenxin-qiyin.md) · [향부자](cyperus.md) · [현호색](corydalis.md)
 - [월경통](../conditions/dysmenorrhea.md) · [복통](../conditions/abdominal-pain.md)
+
+## 수록형별 처방 구성에서 찾아보기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -33,6 +33,7 @@ test('core formula names and spacing variants reach their detailed source pages'
       ['jiawei-wendan-tang', ['가미온담탕', '가미 온담탕', '가미온담탕 구성']],
       ['yukwul-tang', ['육울탕', '육울 탕', '육울탕 구성']],
       ['yueju-wan', ['월국환', '월국 환', '월국환 구성']],
+      ['fenxin-qiyin', ['분심기음', '분심 기음', '분심기음 구성']],
       ['samchul-geonbi-tang', ['삼출건비탕', '삼출 건비탕', '삼출건비탕 구성']],
       ['xiangsha-liujunzi-tang', ['향사육군자탕', '향사 육군자탕', '향사육군자탕 구성']],
       ['xiangsha-pingwei-san', ['향사평위산', '향사 평위산', '향사평위산 구성']],
