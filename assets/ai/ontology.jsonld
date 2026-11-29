@@ -2609,6 +2609,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#calm-liver-wind-nourish-blood-support-spleen",
+      "@type": [
+        "skos:Concept",
+        "km:TreatmentPrinciple"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yigan-san/#traditional-pattern-care"
+      },
+      "skos:altLabel": [
+        "平肝息風·養血健脾"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "평간식풍·양혈건비"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chaihu-shugan-jingyue",
       "@type": [
         "skos:Concept",
@@ -3862,6 +3886,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "건지황"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dry-damp-transform-phlegm-regulate-qi",
+      "@type": [
+        "skos:Concept",
+        "km:TreatmentPrinciple"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/daotan-tang/#traditional-pattern-care"
+      },
+      "skos:altLabel": [
+        "燥濕化痰·理氣"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "조습화담·이기"
       }
     },
     {
@@ -8606,6 +8654,28 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liver-deficiency-heat-wind-with-spleen-symptoms",
+      "@type": [
+        "skos:Concept",
+        "km:Pattern"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yigan-san/#traditional-pattern-care"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "간경허열·풍동과 비위 증상"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liver-meridian",
       "@type": [
         "skos:Concept",
@@ -10062,6 +10132,28 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "담기울결"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-stagnation-with-qi-obstruction",
+      "@type": [
+        "skos:Concept",
+        "km:Pattern"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/daotan-tang/#traditional-pattern-care"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "담습·기체와 풍담"
       }
     },
     {
@@ -18798,6 +18890,29 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-daotan-jisheng--hasTraditionalPatternContext--phlegm-stagnation-with-qi-obstruction",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《엄씨제생방》 수록형의 변증 맥락은 **담습·기체와 풍담**으로 설명합니다. 위 원문의 담음 정체·흉격비색·구토·점조한 담연을 함께 살피며, 풍담은 후대의 처방 해설에서 사용하는 표현입니다. 어지럼의 회전성·자세 유발 여부와 흉민·오심·가래가 함께 변하는지를 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/daotan-tang/#traditional-pattern-care"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-stagnation-with-qi-obstruction"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalPatternContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#daotan-jisheng"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-duhuo-jisheng-qianjin--containsHerb--achyranthes",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -26779,6 +26894,29 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liver-deficiency-heat-wind-with-spleen-symptoms--hasTraditionalTreatmentPrinciple--calm-liver-wind-nourish-blood-support-spleen",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "이 배합을 설명하는 전통 치법은 **평간식풍·양혈건비(平肝息風·養血健脾)**입니다. 조구등·시호로 풍동과 기기를 살피고 당귀·천궁의 혈분 배합에 초백출·복령·감초의 비위 조절을 함께 둡니다. 원문의 간경허열을 강한 실열로 일괄 처리하기보다 수면·근육 긴장과 식사·소화·기력의 조합을 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yigan-san/#traditional-pattern-care"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#calm-liver-wind-nourish-blood-support-spleen"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalTreatmentPrinciple"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liver-deficiency-heat-wind-with-spleen-symptoms"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liver-qi-stagnation--hasTraditionalTreatmentPrinciple--soothe-liver-regulate-qi-move-blood-relieve-pain",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -27834,6 +27972,29 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "담기울결의 후대 변증·치법 해설. 목 이물감·흉민·한숨·오심과 긴장·식사 전후의 변동을 함께 살핀다. 반하후박탕 금궤 5미 수록형의 화담·행기·강역 배합을 비교하며, 비허담습의 익기건비·화담 및 담위불화의 이기화담·화위이담과 구분한다. 실제 연하곤란·연하통·체중감소·출혈은 원인 평가로 연결한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-phlegm-stagnation-with-qi-obstruction--hasTraditionalTreatmentPrinciple--dry-damp-transform-phlegm-regulate-qi",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "이 맥락의 전통 치법은 **조습화담·이기(燥濕化痰·理氣)**입니다. 법제 반하·천남성의 화담에 귤홍·지실의 기체 조절을 결합하고 적복령·자감초로 수습과 중초를 함께 살핍니다. 구체적인 약미·비율은 [《엄씨제생방》 구성](#source-dose-original)을 기준으로 합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/daotan-tang/#traditional-pattern-care"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dry-damp-transform-phlegm-regulate-qi"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalTreatmentPrinciple"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-stagnation-with-qi-obstruction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "엄씨제생방 수록형의 담음·흉격비색·구토·점조한 담연과 후대 풍담 해설. 지실·귤홍·적복령 및 법제 반하·천남성의 원료를 보존한다. 비허담습·담위불화와 비교하며, 담궐·풍담을 현대 뇌졸중·전정질환의 진단이나 효능으로 대응시키지 않는다."
       }
     },
     {
@@ -35769,6 +35930,29 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "보영촬요 肝臟 억간산 원문 7미: 軟柴胡·甘草 각 五分, 川芎 八分, 當歸·白朮 炒·茯苓·鉤藤鉤 각 一錢. 上水煎과 꿀로 환제하면 抑青丸이라는 제형 차이를 보존한다. 생강·대조·후하를 추정해 추가하지 않는다. 白朮과 일본 TJ-54의 창출, 기본 7미와 진피·반하 가미방을 구분하며 원문 子母同服을 현재 소아·보호자의 동일 용량 지시로 옮기지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yigan-baoying--hasTraditionalPatternContext--liver-deficiency-heat-wind-with-spleen-symptoms",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《보영촬요》 7미 수록형의 변증 맥락은 **간경허열·풍동과 비위 증상**입니다. 위 소아 원문의 발축·경계·불안정한 수면에 구토·담연·팽만·소식이 겹치는 양상을 함께 살핍니다. 이는 원문 주치를 배합과 연결한 해설이며, 성인의 짜증이나 불면만으로 같은 변증을 정하는 기준은 아닙니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yigan-san/#traditional-pattern-care"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liver-deficiency-heat-wind-with-spleen-symptoms"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalPatternContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yigan-baoying"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다."
       }
     },
     {
