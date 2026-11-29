@@ -67,7 +67,7 @@ class OntologyViews(unittest.TestCase):
         rendered = views.pattern_treatment_routes(payload)
         self.assertEqual(rendered.count('class="ontology-treatment-route"'), 113)
         self.assertIn(record['dcterms:source']['@id'], rendered)
-        self.assertIn('left &#124; right<br>&lt;script&gt;', rendered)
+        self.assertIn('left &#124; right<br> &lt;script&gt;', rendered)
         self.assertIn('&lt;img', rendered)
         self.assertIn('&#91;click&#93;', rendered)
         self.assertNotIn('[click]', rendered)
@@ -155,7 +155,7 @@ class OntologyViews(unittest.TestCase):
         record['skos:scopeNote']['@value'] = 'left | right\nnew <tag>'
         text = views.classical_formula_table(payload)
         self.assertEqual(text.count('class="ontology-clause-context"'), 16)
-        self.assertIn('left &#124; right<br>new &lt;tag&gt;', text)
+        self.assertIn('left &#124; right<br> new &lt;tag&gt;', text)
         self.assertIn('先與小建中湯', text)
         self.assertIn('不差者，與小柴胡湯', text)
         for row in text.splitlines():
@@ -372,7 +372,7 @@ class OntologyViews(unittest.TestCase):
         statement['skos:scopeNote']['@value'] = 'left | right\nnew <script>bad()</script>'
         text = views.herb_formula_table(payload, 'herbs/fresh-ginger.md')
         self.assertNotIn('<script>', text)
-        self.assertIn('left &#124; right<br>new &lt;script&gt;bad()&lt;/script&gt;', text)
+        self.assertIn('left &#124; right<br> new &lt;script&gt;bad()&lt;/script&gt;', text)
         for line in text.splitlines():
             if line.startswith('| <a'):
                 self.assertEqual(line.count('|'), 4)

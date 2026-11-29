@@ -88,7 +88,7 @@ def herb_formula_table(payload, source_path):
         return nodes[key]['skos:prefLabel']['@value']
     lines = ['| 원문 약명 | 처방 수록형 | 구성 출처·수록 조건 |', '|---|---|---|']
     for herb, formula, source in sorted(rows, key=lambda row: (label(row[0]), label(row[1]), row)):
-        notes = ''.join('<p>' + escape(scope).replace('|', '&#124;').replace('\n', '<br>') + '</p>'
+        notes = ''.join('<p>' + escape(scope).replace('|', '&#124;').replace('\n', '<br> ') + '</p>'
                         for scope in sorted(rows[(herb, formula, source)]))
         context = '<details class="ontology-herb-context"><summary>약량·포제·전탕 조건</summary>' + notes + '</details>'
         lines.append('| ' + link(label(herb), nodes[herb]['foaf:page']['@id'])
@@ -192,7 +192,7 @@ def classical_formula_table(payload):
     for clause, formula, source in sorted(rows):
         ingredients = ' · '.join(link(label(key), nodes[key]['foaf:page']['@id'])
                                  for key in sorted(herbs[formula], key=lambda key: (label(key), key)))
-        contexts = ''.join('<p>' + escape(scope).replace('|', '&#124;').replace('\n', '<br>') + '</p>'
+        contexts = ''.join('<p>' + escape(scope).replace('|', '&#124;').replace('\n', '<br> ') + '</p>'
                            for scope in sorted(rows[(clause, formula, source)]))
         note = '<details class="ontology-clause-context"><summary>조건·순서 보기</summary>' + contexts + '</details>'
         lines.append('| ' + link(label(clause), source)
@@ -230,7 +230,9 @@ def pattern_treatment_routes(payload):
         text = escape(text)
         for character in '|[]*_`\\':
             text = text.replace(character, '&#' + str(ord(character)) + ';')
-        return text.replace('\n', '<br>')
+        # A BR alone has no whitespace in textContent. Keep a literal space so
+        # multiline evidence remains searchable and browser-verifiable as text.
+        return text.replace('\n', '<br> ')
 
     def evidence(record, label):
         return ('<p><strong>' + label + '</strong> '

@@ -6,6 +6,7 @@ unlinked adjuncts and variant notes. They are not extracted from ontology.json.
 from collections import defaultdict
 from copy import deepcopy
 from html import unescape
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
@@ -171,6 +172,21 @@ class Core100OntologyTests(unittest.TestCase):
                 with self.subTest(path=path):
                     self.assertEqual((Path('docs') / path).read_text().count(
                         '<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->'), 1)
+
+    def test_multiline_evidence_preserves_word_separation_in_dom_text(self):
+        class Text(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.parts = []
+
+            def handle_data(self, text):
+                self.parts.append(text)
+
+        quote = self.records('pattern-bulsu-san', 'hasTraditionalTreatmentPrinciple')[0]['quote']
+        self.assertIn('\n', quote)
+        parser = Text()
+        parser.feed(pattern_treatment_routes(self.payload))
+        self.assertIn(' '.join(quote.split()), ' '.join(''.join(parser.parts).split()))
 
     def test_soeminin_and_source_specific_compositions_remain_distinct(self):
         fid = 'xiangsha-yangwei-tang-sinchuk-soeumin'
