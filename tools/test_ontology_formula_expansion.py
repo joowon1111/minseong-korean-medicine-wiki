@@ -167,7 +167,9 @@ class FormulaExpansionTests(unittest.TestCase):
         for s in self.members:
             self.assertEqual(self.concepts[s['subject']]['type'], 'Formula')
             self.assertEqual(self.concepts[s['object']]['type'], 'Herb')
-            self.assertTrue(s['source'].startswith('formulas/'))
+            self.assertTrue(s['source'].startswith((
+                'formulas/', 'sasang-formula-cards/',
+                'sasang-formula-library/', 'sasang-formula-dose-fingerprint/')))
             self.assertIn('#', s['source'])
             self.assertTrue(s['scope'])
 
@@ -252,3 +254,4 @@ class FormulaExpansionTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

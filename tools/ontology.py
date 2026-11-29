@@ -14,9 +14,88 @@ RESOURCE = BASE + '/assets/ai/ontology.jsonld'
 TYPES = {
     'Formula': '처방 수록형', 'Herb': '본초', 'Pattern': '한의학 변증',
     'TreatmentPrinciple': '치법',
+    'Constitution': '사상체질', 'SasangLearningGroup': '사상의학 학습 병증군',
+    'SasangPhysiology': '사상의학 전통 생리',
+    'SasangAssessmentDomain': '사상의학 소증 평가 영역',
+    'SasangPatternCategory': '사상의학 병증 분류 범주',
     'Acupoint': '경혈', 'Meridian': '경맥', 'ClassicalPassage': '고전 조문',
 }
 IDENTIFIER = re.compile(r'^[a-z][a-z0-9-]*$')
+
+
+EVIDENCE_LAYERS = frozenset({
+    'classical-text', 'later-formulary', 'clinical-guideline',
+    'editorial-classification',
+})
+SASANG_PREDICATES = {
+    'patternOfConstitution', 'formulaOfConstitution',
+    'learningGroupOfConstitution', 'isSubpatternOf',
+    'hasTraditionalPhysiology', 'considersOrdinarySymptom',
+    'hasSasangLocation', 'hasSasangCourse', 'hasHistoricalFormulaContext',
+}
+
+
+def validate_sasang_relations(data, concepts):
+    """Preserve evidence layers and reject incompatible classification routes.
+
+    This checks graph integrity, not clinical truth. Source excerpts remain
+    mandatory, and no inferred triples or automatic prescriptions are emitted.
+    """
+    for c in concepts.values():
+        if 'source_layer' in c and (not isinstance(c['source_layer'], str) or c['source_layer'] not in EVIDENCE_LAYERS):
+            raise ValueError('Unknown concept source layer: ' + c['id'])
+        if 'formulation_status' in c and (c['type'] != 'Formula'
+                or c['formulation_status'] not in ('name-only', 'documented-composition')):
+            raise ValueError('Invalid formulation status: ' + c['id'])
+    members, parents = {}, {}
+    for r in data['statements']:
+        sub, obj = concepts[r['subject']], concepts[r['object']]
+        layer = r.get('evidence_layer')
+        needs_layer = (r['predicate'] in SASANG_PREDICATES
+                       or 'source_layer' in sub or 'source_layer' in obj)
+        if (needs_layer and layer is None) or (layer is not None and (not isinstance(layer, str) or layer not in EVIDENCE_LAYERS)):
+            raise ValueError('Missing/unknown evidence layer: ' + r['id'])
+        if r['predicate'] == 'learningGroupOfConstitution' and layer != 'editorial-classification':
+            raise ValueError('Learning group must retain editorial layer: ' + r['id'])
+        if r['predicate'] in ('containsHerb', 'formulaOfConstitution', 'hasTraditionalPatternContext'):
+            if 'source_layer' in sub and layer != sub['source_layer']:
+                raise ValueError('Formula source layer mismatch: ' + r['id'])
+        if r['predicate'] == 'containsHerb' and sub.get('formulation_status') == 'name-only':
+            raise ValueError('Name-only formula cannot carry ingredients: ' + r['id'])
+        if r['predicate'] == 'hasSasangLocation' and r['object'] not in ('sasang-category-exterior', 'sasang-category-interior'):
+            raise ValueError('Wrong Sasang location category: ' + r['id'])
+        if r['predicate'] == 'hasSasangCourse' and r['object'] not in ('sasang-category-sun', 'sasang-category-yeok'):
+            raise ValueError('Wrong Sasang course category: ' + r['id'])
+        if r['predicate'] == 'recordsFormula' and 'source_layer' in obj:
+            if layer != 'classical-text' or obj['source_layer'] != 'classical-text':
+                raise ValueError('Classical mention cannot identify a later recipe: ' + r['id'])
+        if r['predicate'] in ('patternOfConstitution', 'formulaOfConstitution', 'learningGroupOfConstitution'):
+            members.setdefault(r['subject'], set()).add(r['object'])
+        if r['predicate'] == 'isSubpatternOf':
+            parents.setdefault(r['subject'], set()).add(r['object'])
+    for key, values in members.items():
+        if len(values) != 1:
+            raise ValueError('Conflicting Sasang constitution: ' + key)
+    for r in data['statements']:
+        if r['predicate'] in ('isSubpatternOf', 'hasTraditionalPatternContext'):
+            a, b = members.get(r['subject']), members.get(r['object'])
+            if r['predicate'] == 'isSubpatternOf' and (not a or not b):
+                raise ValueError('Pattern hierarchy needs explicit constitution membership: ' + r['id'])
+            if a and b and a != b:
+                raise ValueError('Cross-constitution pattern route: ' + r['id'])
+    active, done = set(), set()
+    def visit(key):
+        if key in active:
+            raise ValueError('Cyclic Sasang pattern hierarchy: ' + key)
+        if key in done:
+            return
+        active.add(key)
+        for parent in parents.get(key, ()):
+            visit(parent)
+        active.remove(key)
+        done.add(key)
+    for key in parents:
+        visit(key)
 
 
 def visible_source(file: Path) -> str:
@@ -144,6 +223,8 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
             raise ValueError(f'Missing ontology scope: {item["id"]}')
         source_excerpt(item['source'], item.get('quote'), docs)
 
+    validate_sasang_relations(data, concepts)
+
     namespace = RESOURCE + '#'
     scheme = namespace + 'scheme'
     graph = [{
@@ -163,6 +244,12 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                       'rdfs:comment': {'@value': item['definition'], '@language': 'ko'},
                       'rdfs:domain': {'@id': 'km:' + item['domain']},
                       'rdfs:range': {'@id': 'km:' + item['range']}})
+    for key, label in [('evidenceLayer', '관계 근거 층위'), ('sourceLayer', '개념 출전 층위'),
+                       ('formulationStatus', '명칭 언급·구성 확인 범위')]:
+        graph.append({'@id': 'km:' + key, '@type': 'rdf:Property',
+                      'rdfs:label': {'@value': label, '@language': 'ko'},
+                      'rdfs:domain': {'@id': 'rdf:Statement' if key == 'evidenceLayer' else 'skos:Concept'},
+                      'rdfs:range': {'@id': 'rdfs:Literal'}})
     for key, item in sorted(concepts.items()):
         node = {'@id': namespace + key, '@type': ['skos:Concept', 'km:' + item['type']],
                 'skos:inScheme': {'@id': scheme},
@@ -172,15 +259,22 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                 'foaf:page': {'@id': source_url(item['page'], docs)}}
         if item.get('notation'):
             node['skos:notation'] = item['notation']
+        if item.get('source_layer'):
+            node['km:sourceLayer'] = {'@value': item['source_layer']}
+        if item.get('formulation_status'):
+            node['km:formulationStatus'] = {'@value': item['formulation_status']}
         graph.append(node)
     for item in sorted(data['statements'], key=lambda row: row['id']):
-        graph.append({'@id': namespace + 'statement-' + item['id'], '@type': 'rdf:Statement',
+        node = {'@id': namespace + 'statement-' + item['id'], '@type': 'rdf:Statement',
                       'rdf:subject': {'@id': namespace + item['subject']},
                       'rdf:predicate': {'@id': 'km:' + item['predicate']},
                       'rdf:object': {'@id': namespace + item['object']},
                       'dcterms:source': {'@id': source_url(item['source'], docs)},
                       'dcterms:description': {'@value': item['quote']},
-                      'skos:scopeNote': {'@value': item['scope'], '@language': 'ko'}})
+                      'skos:scopeNote': {'@value': item['scope'], '@language': 'ko'}}
+        if item.get('evidence_layer'):
+            node['km:evidenceLayer'] = {'@value': item['evidence_layer']}
+        graph.append(node)
     return {'@context': {
         'km': namespace, 'skos': 'http://www.w3.org/2004/02/skos/core#',
         'rdf': 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
@@ -234,3 +328,4 @@ def page_projections(payload: dict) -> dict[str, dict]:
                         '@graph': [nodes[key] for key in sorted(selected)]},
         }
     return result
+

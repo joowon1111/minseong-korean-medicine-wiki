@@ -86,7 +86,11 @@ class Core100OntologyTests(unittest.TestCase):
         self.assertEqual(len(core), 100)
         for path in core:
             fids = [c['id'] for c in self.concepts.values()
-                    if c['type'] == 'Formula' and c['page'].split('#')[0] == path]
+                    if c['type'] == 'Formula' and c['page'].split('#')[0] == path
+                    # Sasang CPG variants have their own classification and
+                    # source tests; they do not inherit a general-formulary
+                    # treatment principle merely by sharing this document.
+                    and c.get('source_layer') != 'clinical-guideline']
             with self.subTest(path=path):
                 self.assertTrue(any(self.records(f) for f in fids))
                 contexts = [r for f in fids for r in self.records(f, 'hasTraditionalPatternContext')]
@@ -201,3 +205,4 @@ class Core100OntologyTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
