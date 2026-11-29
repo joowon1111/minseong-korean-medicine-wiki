@@ -27,6 +27,8 @@ status: 검토완료
 
 오매환은 고전 처방명입니다. 국가·제조사별 유사 제품의 성분과 허가사항이 원전의 구성·용량과 같다고 간주하지 않습니다.
 
+오매환의 오매는 마른 가루로만 넣지 않습니다. 『상한론』 338조 처방문은 오매 300매를 고주(苦酒)에 하룻밤 담근 뒤 씨를 빼고 쌀과 쪄서 진흙 같은 반죽으로 만들도록 했습니다. 여기에 따로 가루 낸 아홉 약재와 꿀을 섞어 환으로 빚습니다. 생매실·식품용 매실청과 구별되는 약재의 가공과 처방 제법은 [하룻밤 식초에 담근 매실 삼백 알 — 오매환의 긴 제법](../classical-stories/wumei-wan-vinegar-rice-honey.md)에서 자세히 읽을 수 있습니다.
+
 ## 구성 처방과 출전 확인
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
@@ -38,4 +40,4 @@ status: 검토완료
 가공·훈제 상태, 이물·곰팡이, 보존 및 저장 상태를 확인합니다. 혈변·고열·지속 구토·소변 감소가 있으면 진료를 받습니다.
 
 - [HKBU 약용식물 자료에서 오매 검색](https://sys01.lib.hkbu.edu.hk/cmed/mmid/index.php?sort=name_pinyin&lang=cht&qry=烏梅)
-- [상한론 지식망](../shanghan-network/index.md) · [오미자](schisandra.md) · [본초 안전](../herbal-integrated/safety.md)
+- [『상한론』 338조](../classics/shanghanlun/clauses/jueyin.md#clause-338) · [상한론 지식망](../shanghan-network/index.md) · [오미자](schisandra.md) · [본초 안전](../herbal-integrated/safety.md)

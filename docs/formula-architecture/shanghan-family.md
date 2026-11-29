@@ -121,13 +121,13 @@ tags: [방제구조, 상한론, 금궤요략, 고방]
 
 → [107조 원문·독해](../classics/shanghanlun/clauses/taiyang-middle.md#clause-107) · [처방 구성과 감별](../formulas/chaihu-jia-longgu-muli-tang.md)
 
-### 오매환 — 338조에서 나뉘는 장궐과 회궐
+### 오매환 — 338조에서 나뉘는 장궐과 회궐 {#wumei-wan}
 
 338조는 지속적인 번조·피부 냉감·맥미를 보이는 장궐과, 잠잠하다가 때때로 번조하고 음식을 먹은 뒤 구토가 생기며 회충을 토하는 회궐을 구별한 뒤 오매환을 회궐과 오래된 하리에 연결합니다. 따라서 오매환을 단순한 ‘구충 처방’으로만 읽기보다, 궐음편의 복합적인 한열·소화·배설 양상 속에서 읽는 편이 원문에 가깝습니다.
 
 원방은 오매·세신·건강·황련·부자·당귀·황백·계지·인삼·촉초 10미입니다. 산미로 수렴하는 오매와 한·열·온의 약재가 함께 배치된 배합은 궐음의 한열착잡을 다루려는 구성으로 후대 해석에서 설명됩니다. 이는 원문 조문과 약물 구성에 대한 해석이며, 오늘날의 구충·설사 자가치료 지침이 아닙니다.
 
-→ [338조 원문·독해와 제법](../classics/shanghanlun/clauses/jueyin.md#clause-338) · [오매환이 등장하는 궐음편 전체](../classics/shanghanlun/clauses/jueyin.md)
+→ [338조 원문·독해와 제법](../classics/shanghanlun/clauses/jueyin.md#clause-338) · [오매환이 등장하는 궐음편 전체](../classics/shanghanlun/clauses/jueyin.md) · [식초·쌀·꿀로 환을 빚는 이야기](../classical-stories/wumei-wan-vinegar-rice-honey.md)
 
 ## 후대 처방은 출전을 따로 확인하기
 
