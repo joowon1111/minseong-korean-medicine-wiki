@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "base_commit": "278a5b30ce061dbe0b9a3b5899d28bef82ef23ef",
+  "reason": "陳皮 and 秦皮 are distinct herbs; erroneous KTKP mapping is retained here as source history, not as a medicinal ingredient concept.",
+  "retired_ids": {
+    "jinpi-bangyak-db-source-name": "retired; no sameAs/alias merge to citrus-peel"
+  },
+  "raw_records": {
+    "concept": {
+      "id": "jinpi-bangyak-db-source-name",
+      "type": "Herb",
+      "label": "진피 — 방약합편 DB 秦皮 표기",
+      "page": "formulas/fenxin-qiyin.md#_3",
+      "definition": "P0004106 구성항목의 진피(秦皮)라는 출처 약명. 이 항목만으로 기원종을 확정하지 않으며 동의보감의 陳皮와 구분해 판본 대조가 필요한 표기를 보존한다.",
+      "aliases": [
+        "진피(秦皮) — P0004106"
+      ]
+    },
+    "statements": [
+      {
+        "id": "fenxin-bangyak-db--containsHerb--jinpi-bangyak-db-source-name",
+        "subject": "fenxin-bangyak-db",
+        "predicate": "containsHerb",
+        "object": "jinpi-bangyak-db-source-name",
+        "source": "formulas/fenxin-qiyin.md#_3",
+        "scope": "한국전통지식포탈 P0004106의 방약합편(1884) 중통 DB 수록형. 기본 18미의 DB 환산량과 생강 3편·대조 2매·등심 10경 전탕 추가재료를 구분한다. 소엽 4.5 g·감초 2.625 g은 굽는다 표기, 반하·지각 각 2.25 g·나머지 각 1.875 g. 계피 桂皮는 동의보감 桂枝와 구분한다. 반하 법제는 DB 구성표 미기재. DB 진피는 秦皮라는 출처 약명으로만 보존하며 동의보감 陳皮와 약재 정체를 합치지 않는다. g 값은 DB 환산량으로 원전 직접 기재량과 구분한다. 기본 18미의 약미.",
+        "quote": "| 진피 · 秦皮(DB 표기) | 1.875 g | 별도 포제 미기재 |"
+      }
+    ]
+  },
+  "sources": {
+    "kiom_pdf": "https://info.mediclassics.kr/bookshelf/books/eBook/20191213_bangyak_1/book.pdf",
+    "fenxin": {
+      "pdf_page": 408,
+      "section": "중통83",
+      "reading": "陳皮 五分",
+      "db": "P0004106",
+      "incorrect_medicine_id": "M0003563"
+    },
+    "liuyu": {
+      "pdf_pages": [
+        557,
+        558
+      ],
+      "section": "하통38",
+      "reading": "陳皮 一錢",
+      "db": "P0004242",
+      "incorrect_medicine_id": "M0003563",
+      "ginger_base": "薑二片",
+      "ginger_editorial": "三片; 신정본·의종손익·제중신편"
+    }
+  },
+  "limitations": [
+    "KIOM critical-edition text inspected; no direct original woodblock-image collation.",
+    "No claim of exhaustive KTKP audit or changes to the external DB."
+  ],
+  "sample_audit": [
+    {
+      "prescription": "정기천향탕",
+      "id": "P0004107",
+      "composition": "陳皮",
+      "linked_medicine_id": "M0003564",
+      "keyword_pollution": "秦皮 appears among keywords; not an ingredient mapping error in this sample."
+    },
+    {
+      "prescription": "평위산",
+      "id": "P0004754",
+      "composition": "陳皮",
+      "keyword_pollution": "秦皮 appears among keywords; ingredient target not separately inspected."
+    },
+    {
+      "prescription": "이진탕",
+      "id": "P0004122",
+      "composition": "橘皮",
+      "keyword_pollution": "秦皮 appears among keywords; ingredient target not separately inspected."
+    }
+  ]
+}
