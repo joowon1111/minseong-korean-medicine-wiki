@@ -48,3 +48,7 @@ last_reviewed: 2026-09-21
 - 식품의약품안전처 한약(생약) 공정서 — 기원·약용 부위·규격 확인
 - [분심기음](../formulas/fenxin-qiyin.md) · [복부팽만](../conditions/bloating.md)
 - [소화기 증상별 한약 탐색](../symptom-herbal-guide/digestive/index.md) · [본초 안전 안내](../herbal-integrated/safety.md)
+
+## 수록형별 처방 구성에서 찾아보기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

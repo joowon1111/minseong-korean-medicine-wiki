@@ -64,3 +64,7 @@ last_reviewed: 2026-09-21
 - 식품의약품안전처, 대한민국약전 및 대한민국약전외한약(생약)규격집 — 기원·확인시험·순도 기준
 - [팔정산](../formulas/bazheng-san.md) · [분심기음](../formulas/fenxin-qiyin.md)
 - [배뇨통·배뇨 증상](../symptom-herbal-guide/urogenital/r30-urinary.md) · [본초 안전 안내](../herbal-integrated/safety.md)
+
+## 수록형별 처방 구성에서 찾아보기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
