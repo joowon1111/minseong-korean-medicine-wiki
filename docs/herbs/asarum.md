@@ -40,3 +40,7 @@ tags: [본초학, 세신, 처방구성, 원문해석]
 국내 세신 규격은 허용된 족도리풀류의 **뿌리와 뿌리줄기**를 대상으로 하며 지상부 혼입에 대한 순도시험을 둡니다. 다른 종의 전초나 임의로 채취한 원료를 같은 약재로 취급하지 않고, 실제 입고품의 기원·부위·시험성적서를 확인합니다. [식품의약품안전평가원 세신 규격](https://www.nifds.go.kr/nhmi/download.do?flgrpNo=322&sn=1) · [부위별 아리스톨로크산 분석 연구, PMID 18507353](https://pubmed.ncbi.nlm.nih.gov/18507353/)
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

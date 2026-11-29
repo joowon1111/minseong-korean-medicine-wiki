@@ -30,3 +30,7 @@ tags: [본초학, 갱미, 처방구성, 원문해석]
 찹쌀을 뜻하는 나미와 구분합니다. 원전의 승·합은 부피 기록이며 쌀 무게나 완성된 추출제의 g로 즉시 환산하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -44,6 +44,10 @@ last_reviewed: '2026-09-05'
 
 전호류는 국내외 규격에 따른 기원 차이를 확인합니다. 처방마다 한열·보사 배합이 달라 전호 한 가지의 성질로 전체 처방을 판단하지 않으며, 오래 지속되는 기침·객혈·호흡곤란은 별도로 평가합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00093) — 기원·약용 부위·전통 활용 참고

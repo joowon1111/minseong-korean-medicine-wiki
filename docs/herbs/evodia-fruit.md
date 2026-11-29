@@ -43,6 +43,10 @@ last_reviewed: '2026-10-07'
 
 성질이 뜨겁고 자극성·독성에 유의하는 약재이므로 가공·용량·기간을 확인합니다. 속쓰림이나 상열감만 보고 온리약을 선택하지 않으며 임신 가능성·복용약을 함께 살피고 임신 확인 뒤에는 처방을 재평가합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00212) — 약용 부위·기원·전통 활용 참고

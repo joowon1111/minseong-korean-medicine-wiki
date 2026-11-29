@@ -28,3 +28,7 @@ tags: [본초학, 촉초, 처방구성, 원문해석]
 기원종·과피와 종자의 분리, 거한(去汗) 등 포제를 확인합니다. 원전의 촉초를 현대 산초·초피의 어떤 원료와 대응시키는지 제제별로 기록합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

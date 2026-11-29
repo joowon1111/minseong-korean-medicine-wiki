@@ -29,3 +29,7 @@ tags: [본초학, 망초, 처방구성, 원문해석]
 박초·망초·현명분의 제조와 규격을 구분합니다. 대승기탕 원문에서는 망초를 달인 약액의 찌꺼기를 제거한 뒤 넣습니다. 설사·탈수·전해질 변화와 신장기능을 함께 확인합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

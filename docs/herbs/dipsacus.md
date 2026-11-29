@@ -29,6 +29,10 @@ description: 속단의 보간신·강근골·속절상·지붕루 효능을 손�
 
 → [두충·속단·우슬·골쇄보 비교](../herbal-integrated/herb-comparisons.md#kidney-bone-herbs)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 현대 연구·품질·안전
 
 골대사·골세포·염증·손상 회복 관련 연구는 주로 기전과 전임상 단계의 질문을 다룹니다. 골밀도나 표지자 변화가 실제 골절 유합·재골절 감소·보행 기능 개선을 뜻하는지 구분하고, 속단 단독 추출물과 복합처방의 결과를 섞지 않습니다.

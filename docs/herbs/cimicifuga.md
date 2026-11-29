@@ -46,3 +46,7 @@ last_reviewed: '2026-10-07'
 
 - [해표·외감 본초군](../herbal-integrated/herbs.md#exterior-herbs) · [보익약 임상 지식망](categories/tonics.md)
 - [한의iN 한약재 정보](https://nikom.or.kr/portal/main/module/smallScale/search.do) · [한약자원연구센터](https://oasis.kiom.re.kr/herblib/)
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

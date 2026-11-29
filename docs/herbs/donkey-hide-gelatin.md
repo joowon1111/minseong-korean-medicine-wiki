@@ -52,3 +52,7 @@ tags: [본초학, 아교, 처방구성, 원문해석]
 당나귀 가죽 아교와 다른 동물 교질·식품 젤라틴을 구분합니다. 원전에 아교를 뒤에 녹여 넣는 교화법이 있으면 탕에 처음부터 넣는 재료와 구별해 기록합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

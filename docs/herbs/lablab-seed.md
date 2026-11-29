@@ -69,6 +69,10 @@ last_reviewed: '2026-10-07'
 
 생품·초품과 전탕 등 조제 상태를 확인하며 생콩을 자가섭취하는 안내로 읽지 않습니다. 만성적인 비위허약과 급성 감염성 설사를 구분하고 탈수·발열·혈변이 있으면 원인 평가를 우선합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00152) — 약용 부위·기원·전통 활용 참고

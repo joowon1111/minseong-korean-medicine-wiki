@@ -11,7 +11,7 @@ last_reviewed: 2026-09-06
 
 허로·허번과 다섯 약재의 배합을 이야기로 읽으려면 [지친 몸에 잠이 오지 않는 밤](../classical-stories/insomnia-fatigue.md)를 참고하세요. [금궤요략 5미형](#source-dose-original)과 [동의보감 몽문 수록형](#donguibogam-version)은 각각의 구성·제법으로 확인합니다. [온톨로지의 동명 이방 관계](../network/index.md#ontology-data)에서도 두 수록형을 별도로 연결합니다.
 
-## 한눈에 보기
+## 한눈에 보기 {#_2}
 
 | 항목 | 임상에서 읽는 핵심 |
 |---|---|

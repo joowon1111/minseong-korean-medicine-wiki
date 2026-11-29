@@ -46,6 +46,10 @@ last_reviewed: '2026-10-07'
 
 두통이나 얼굴 통증을 모두 비염으로 설명하지 않습니다. 새롭게 심한 두통, 시야 변화, 고열 등은 별도 평가가 필요하며 실제 배합은 코·목·전신 상태를 함께 확인합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00031) — 약용 부위·기원·전통 활용 참고

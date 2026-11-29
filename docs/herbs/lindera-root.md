@@ -32,6 +32,10 @@ last_reviewed: '2026-10-07'
 
 [오약순기산](../formulas/wuyao-shunqi-san.md)은 풍사·기체와 지체 불편 등 다른 구성·증후로 읽습니다. 이름에 같은 본초가 들어가도 방의와 적용 범위가 같지는 않습니다. [잔뇨감](../conditions/residual-urine.md)·[약한 소변줄기](../conditions/weak-urine-stream.md)가 있으면 배출 상태를 먼저 나누고, 통증이나 빈뇨 하나로 순기산한의 증후를 확정하지 않습니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전과 연계 {#_5}
 
 갑작스럽고 심한 복통, 임신 관련 통증, 혈뇨·배뇨 곤란은 평가가 필요합니다. 관련 처방은 환자의 복용약·질환·임신 가능성 등을 확인해 사용합니다.

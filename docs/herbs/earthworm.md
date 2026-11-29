@@ -28,3 +28,7 @@ tags: [본초학, 지룡, 처방구성, 원문해석]
 처방의 ‘去土’는 흙·내용물 제거에 관한 처리입니다. 원료 동정·세정·위생과 알레르기·병용약을 확인하며 야생 지렁이를 직접 복용하는 설명으로 사용하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

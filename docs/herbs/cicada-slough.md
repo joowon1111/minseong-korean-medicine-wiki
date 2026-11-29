@@ -28,3 +28,7 @@ tags: [본초학, 선퇴, 처방구성, 원문해석]
 매미의 몸체와 허물을 구분하고 세정·이물 제거를 확인합니다. 피부 발진의 고전적 풍열 해석과 현대 알레르기·감염의 진단은 각각 평가합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

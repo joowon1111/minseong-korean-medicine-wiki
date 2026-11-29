@@ -28,3 +28,7 @@ tags: [본초학, 담두시, 처방구성, 원문해석]
 식용 두시·염두시와 의약품용 담두시의 제조를 구별합니다. 발효 원료와 대두 알레르기, 실제 제품의 성분·함량을 확인합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -66,6 +66,10 @@ last_reviewed: '2026-10-07'
 
 묽은변이 오래간다는 이유만으로 수렴약을 선택하지 않고 배변 양상·식욕·복통과 원인을 함께 확인합니다. 사상처방은 체질·소증·병증 체계 안에서 읽습니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00245) — 약용 부위·기원·전통 활용 참고

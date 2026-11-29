@@ -30,3 +30,7 @@ tags: [본초학, 백과, 처방구성, 원문해석]
 [NCCIH의 은행 자료](https://www.nccih.nih.gov/health/ginkgo)는 은행 잎 추출물과 종자를 구분하며 종자의 독성 위험을 설명합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -33,6 +33,10 @@ description: 부자의 회양구역·온양산한과 진무탕 배합, 건강·�
 
 → [건강·부자·육계·오수유 비교](../herbal-integrated/herb-comparisons.md#warm-interior-herbs)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전성: 효능보다 먼저 확인할 항목
 
 부자는 **법제된 부자(Aconiti Lateralis Radix Praeparata)**를 전제로 하며, 기원·법제·전탕시간·용량이 안전성에 직접 관여합니다. aconitine계 알칼로이드 중독은 저림·구토·어지럼·저혈압·부정맥 등으로 나타날 수 있어 자가조제·생약 단독복용 대상이 아닙니다. 심혈관질환·간신장질환·임신·수유, 다른 약물 복용 여부를 함께 확인합니다.

@@ -12,7 +12,7 @@ last_reviewed: 2026-09-04
 
 [《상한론》 원문의 구성과 약량](#source-dose-original) · [대시호탕과 구성 비교](dachaihu-tang.md#chaihu-formula-comparison)
 
-## 한눈에 보기
+## 한눈에 보기 {#_2}
 
 | 항목 | 내용 |
 |---|---|

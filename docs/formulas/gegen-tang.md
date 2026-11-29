@@ -14,7 +14,7 @@ last_reviewed: 2026-09-04
 
 [《상한론》 원문의 구성과 약량](#source-dose-original) · [계지가갈근탕과의 차이](#original-pattern-course)
 
-## 한눈에 보기
+## 한눈에 보기 {#_2}
 
 | 항목 | 내용 |
 |---|---|

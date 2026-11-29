@@ -76,6 +76,11 @@ description: 형개의 기원·약용 부위, 발표산풍·투진·소창 효�
 한국전통지식포탈 형개 약재 항목(M0004232)을 기원·전통 효능 확인에 참고합니다.
 
 <!-- MINSEONG_ONE_SHOT_FIX_V2 -->
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 관련 핵심 문서
 
 - [본초 찾기](../herbal-integrated/herbs.md)

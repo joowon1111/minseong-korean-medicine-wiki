@@ -42,6 +42,10 @@ last_reviewed: '2026-09-05'
 
 일본의 환자 연구는 인진에 치자·대황을 더한 **인진호탕 제제**로 담도배액 후 담즙을 살폈습니다. 인진 단일 본초의 추출물 자료, 처방 제제의 담즙 연구, 일상에서 마시는 인진쑥차는 원료·제형과 평가 대상이 다릅니다. [인진호탕 연구의 환자군과 지표](../formulas/injin-ho-tang.md#clinical-context)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 인진 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00293) — 기원·채취 시기·전통 효능

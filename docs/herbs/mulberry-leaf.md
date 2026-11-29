@@ -40,6 +40,10 @@ last_reviewed: '2026-10-07'
 
 뽕잎의 성분과 생물활성을 정리한 고찰에는 잎의 flavonoid·다당류 등과 식품·추출물 연구가 포함됩니다. 잎을 그대로 먹는 식품, 특정 성분을 농축한 제제와 상국음은 사용 조건이 다르므로 실제 시험한 재료와 결과를 확인합니다. [뽕잎 성분·생물활성 고찰, PMID 34818743](https://pubmed.ncbi.nlm.nih.gov/34818743/)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00334) — 기원·약용 부위·전통 활용 참고

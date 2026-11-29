@@ -30,3 +30,7 @@ tags: [본초학, 관동화, 처방구성, 원문해석]
 [EMA의 피롤리지딘 알칼로이드 함유 생약제제 자료](https://www.ema.europa.eu/en/use-herbal-medicinal-products-containing-toxic-unsaturated-pyrrolizidine-alkaloids-pas-scientific-guideline)에서 성분·오염 관리의 구분을 확인할 수 있습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

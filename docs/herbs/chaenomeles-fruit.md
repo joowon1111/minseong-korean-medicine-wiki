@@ -35,6 +35,9 @@ last_reviewed: '2026-10-07'
 
 모과차·청은 식품으로 즐기는 형태이고, 생약 처방의 기원·포제·배합과는 별도로 확인합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
 ## 품질과 안전
 

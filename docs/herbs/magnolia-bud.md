@@ -47,6 +47,10 @@ last_reviewed: '2026-09-05'
 
 한쪽 코만 지속적으로 막히거나 코피·심한 통증이 동반되면 원인을 확인합니다. 한약재를 코 안에 직접 넣거나 자가 점비액으로 만드는 용도가 아니라 규격과 조제법을 갖춘 처방 안에서 살핍니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00314) — 약용 부위·기원·전통 활용 참고
