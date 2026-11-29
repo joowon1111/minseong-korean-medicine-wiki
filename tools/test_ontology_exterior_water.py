@@ -118,6 +118,11 @@ class ExteriorWaterOntologyTests(unittest.TestCase):
             for r in contexts + treatments:
                 self.assertIn(r['quote'], row)
                 self.assertIn(r['scope'], row)
+            # A shared interpretation passage must still select one source variant.
+            matches = [line for line in rendered.splitlines() if all(
+                text in line for text in (contexts[0]['quote'], contexts[0]['scope'],
+                                          treatments[0]['quote']))]
+            self.assertEqual(len(matches), 1)
 
 
 if __name__ == '__main__':
