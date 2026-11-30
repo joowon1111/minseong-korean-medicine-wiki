@@ -18,7 +18,7 @@ class SymptomExplorerTests(unittest.TestCase):
         symptoms = [n for n in self.payload['@graph'] if 'km:Symptom' in n.get('@type', [])]
         self.assertEqual(len(symptoms), 22)
         self.assertEqual(len(self.view['routes']), len(symptoms))
-        self.assertEqual(sum(map(len, self.view['routes'].values())), 46)
+        self.assertEqual(sum(map(len, self.view['routes'].values())), 52)
         for symptom in self.view['symptoms']:
             self.assertEqual(self.view['routes'][symptom['id']], symptom_context_routes(self.payload, symptom['id']))
             self.assertTrue(symptom['expressions'])

@@ -17,6 +17,27 @@ const rows = [
 
 const resultUrls = (b) => [...b.panel.innerHTML.matchAll(/class="ms-ksearch-item" href="([^"]+)"/g)].map(m => m[1]);
 
+test('mixed fatigue questions reach assessment comparison with spacing variants', async () => {
+  const root=path.join(__dirname,'..');
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'mixed-deficiency-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:root});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const query of ['기혈양허 기음양허 차이','피로 어지럼 입마름 비교','피곤하고 입이 마를 때']) {
+      for(const text of [query,query.replace(/\s/g,'')]) {
+        await b.enter(text);
+        assert.equal(resultUrls(b)[0],'/diagnostics/differentials/qi-vs-blood-vs-qi-blood/',text);
+      }
+    }
+    const row=archive.find(r=>r.url==='/diagnostics/differentials/qi-vs-blood-vs-qi-blood/');
+    assert.match(row.text,/출혈 이력/);
+    assert.match(row.text,/발한 뒤 소모/);
+  } finally {fs.rmSync(folder,{recursive:true,force:true});}
+});
+
 test('four deficiency assessment queries reach the comparison and validated instruments', async () => {
   const root=path.join(__dirname,'..');
   const folder=fs.mkdtempSync(path.join(os.tmpdir(),'deficiency-assessment-search-'));
