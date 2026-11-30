@@ -19,7 +19,7 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       assert((await page.locator('meta[http-equiv="Content-Security-Policy"]').getAttribute('content')).includes("object-src 'none'"));
       for (const path of ['/guide/', '/guide/contact/', '/guide/privacy/']) {
         assert.equal(await page.locator('.archive-publisher a').evaluateAll((links, path) =>
-          links.filter(link => new URL(link.href).pathname === path).length, path), 1);
+          links.filter(link => new URL(link.href).pathname === path).length, path), path === '/guide/' ? 1 : 0);
       }
       assert.equal(await page.locator('input:not([aria-label]):not([aria-labelledby])').count(), 0);
       const drawer = page.locator('header [data-archive-toggle="__drawer"]');
@@ -53,6 +53,8 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
           return (data['@graph'] || [data]).map(node => node['@type']);
         }));
         assert(types.includes(type), path + ' must describe its real page purpose');
+        assert.equal(await page.locator('.md-sidebar--primary a').evaluateAll(links => links.filter(link =>
+          ['/guide/contact/', '/guide/privacy/'].includes(new URL(link.href).pathname)).length), 0);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no horizontal page overflow');
       }
       await page.goto(base + '/guide/', {waitUntil: 'domcontentloaded'});
