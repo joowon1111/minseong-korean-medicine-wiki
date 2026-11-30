@@ -2,6 +2,8 @@
 title: AI·검색엔진용 사이트 구조
 description: 민성 한의학 아카이브의 AI 탐색 안내. 페이지 색인·본문 JSON·한의학 온톨로지의 역할과 실제 관계 탐색, 출처 앵커·문서 버전·임상근거를 확인하는 방법을 설명합니다.
 tags: [AI검색, AEO, GEO, SEO, 사이트구조, 내부링크, 지식망, 한의학 온톨로지, JSON-LD]
+keywords: [사상의학 온톨로지, 사상체질 관계 조회, patternOfConstitution, formulaOfConstitution, learningGroupOfConstitution, isSubpatternOf, hasTraditionalPhysiology, considersOrdinarySymptom, hasSasangLocation, hasSasangCourse, hasHistoricalFormulaContext]
+search_primary_queries: [사상의학 온톨로지, 사상체질 관계 조회]
 last_reviewed: '2026-08-23'
 ---
 
@@ -332,7 +334,7 @@ last_reviewed: '2026-08-23'
 
 ### 한의학 온톨로지에서 관계 확인하기 {#ontology-retrieval}
 
-[온톨로지 JSON-LD](../assets/ai/ontology.jsonld)는 기존 본문에서 선별한 **본초·처방 수록형·변증·치법·경혈·경맥·고전 조문**을 개념으로 구분합니다. 문서 링크를 모은 `knowledge-graph.json`과 함께 사용하되, 출전별 구성이나 소속 관계를 묻는 질문은 [관계 정의](../network/index.md#ontology-data)와 연결된 본문을 확인합니다.
+[온톨로지 JSON-LD](../assets/ai/ontology.jsonld)는 기존 본문에서 선별한 **본초·처방 수록형·변증·치법·경혈·경맥·고전 조문·사상체질·전통 생리·소증 평가 영역·병증 분류 범주**를 개념으로 구분합니다. 문서 링크를 모은 `knowledge-graph.json`과 함께 사용하되, 출전별 구성이나 소속 관계를 묻는 질문은 [관계 정의](../network/index.md#ontology-data)와 연결된 본문을 확인합니다.
 
 | 항목 | 확인 방법 |
 |---|---|
@@ -342,6 +344,8 @@ last_reviewed: '2026-08-23'
 | `rdf:Statement` | `rdf:subject`·`rdf:predicate`·`rdf:object`를 한 관계로 읽음 |
 | `dcterms:source` · `skos:scopeNote` | 관계를 확인한 본문과 수록본·법제·동반 증후 등의 조건 |
 | `dcterms:description` | 해당 출처 절에서 그대로 가져온 근거 문장·표 행. 발췌와 앞뒤 문맥을 함께 확인 |
+| `km:sourceLayer` · `km:formulationStatus` | 개념의 출전 층위와 명칭 언급(`name-only`)·구성 확인(`documented-composition`) 상태. 속성이 있는 개념에서 확인 |
+| `km:evidenceLayer` | 관계 진술 자체의 출전 층위. 원전·후대 처방집·현대 지침·편집상 학습 분류를 구별 |
 | 매니페스트의 `ontology` | 현재 제공하는 개념·관계·관계 유형 수와 파일 SHA-256 |
 
 #### 이름에서 개념 ID 고르기 {#ontology-name-resolution}
@@ -369,6 +373,8 @@ last_reviewed: '2026-08-23'
 
 #### 실제 관계 탐색 예시 {#ontology-query-examples}
 
+사상의학은 아래 [네 체질 전체의 실제 ID·관계 조회 예시](#sasang-ontology-queries)에서 소증·표리·순역·병증·처방·본초를 함께 확인합니다.
+
 아래 ID는 `https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#` 뒤에 붙는 개념 식별자입니다. JSON-LD의 `@context`에서 `km` 접두어가 이 주소를 가리킵니다. 파일을 읽는 도구는 `@graph` 안의 개념과 관계 진술을 선택해 아래처럼 탐색할 수 있습니다.
 
 | 질문 | 데이터에서 선택할 관계 | 본문에서 확인할 내용 |
@@ -393,6 +399,129 @@ last_reviewed: '2026-08-23'
 각 결과는 `dcterms:source`·`skos:scopeNote`·`dcterms:description`의 출처·조건·근거 발췌와 함께 읽고, 해당 개념의 `foaf:page`로 본문에 돌아갑니다. 산조인탕은 금궤요략 5미형과 동의보감 몽문의 7미·생강 추가 구성을 각각 연결했습니다. 동의보감형의 적복령·계심도 별도의 개념과 출처를 확인할 수 있습니다. **수록되지 않은 관계는 아직 구조화하지 않은 정보**로 처리하고 실제 포함 여부는 해당 원문에서 확인합니다.
 
 관계는 조건과 출처를 보존하는 RDF 재구체화 방식으로 제공하므로, 도구는 `rdf:Statement`의 주체·관계·대상·출처·조건과 근거 발췌를 함께 읽습니다. 근거 발췌가 인용한 절에서 사라지거나 숨김 주석·코드 예제에만 남으면 빌드를 중단하여 출처를 다시 확인하도록 합니다. 별칭의 일치, 공통 본초, 경맥 소속을 서로 같은 개념이나 동일한 치료효과라는 관계로 확장하지 않습니다. 약량·제형·연구 제제가 필요한 질문은 대표 본문과 실제 연구까지 확인합니다. [SKOS 표준](https://www.w3.org/TR/skos-reference/) · [RDF 관계 진술 표현](https://www.w3.org/TR/rdf11-mt/#reification)
+
+#### 사상의학: 체질·소증·병증·처방을 조회하기 {#sasang-ontology-queries}
+
+네 체질은 각각 `sasang-soeumin`(소음인), `sasang-soyangin`(소양인), `sasang-taeeumin`(태음인), `sasang-taeyangin`(태양인)입니다. 각 체질의 `hasTraditionalPhysiology` 대상은 같은 ID 뒤에 `-physiology`를 붙인 전통 생리 개념입니다. `considersOrdinarySymptom`의 대상은 다음 아홉 영역이며, 평소와 현재 상태는 연결된 본문에서 비교합니다.
+
+| 평가 영역 | 개념 ID |
+|---|---|
+| 소화·대변·소변 | `sasang-assessment-digestion` · `sasang-assessment-stool` · `sasang-assessment-urination` |
+| 발한·수면·한열 | `sasang-assessment-sweating` · `sasang-assessment-sleep` · `sasang-assessment-cold-heat` |
+| 갈증·피로·정서 | `sasang-assessment-thirst` · `sasang-assessment-fatigue` · `sasang-assessment-emotion` |
+
+체질을 대상으로 하는 `patternOfConstitution`에서 병증을 고르고, 세부 단계의 `isSubpatternOf`를 상위로 따라갑니다. 표리는 `hasSasangLocation`의 `sasang-category-exterior`·`sasang-category-interior`, 순역은 `hasSasangCourse`의 `sasang-category-sun`·`sasang-category-yeok`로 확인합니다. 분류 진술은 상위 병증에 있을 수 있으므로 각 단계의 직접 진술과 상위 분류를 구별해 기록합니다. 이 계층은 병증 분류이며, 시간상 악화·회복은 본문의 경과 설명에서 확인합니다.
+
+네 체질의 표리·순역 분류는 다음 병론과 병증에서 시작합니다. 표리 관계는 병론에, 순역 관계는 아래 병증에 기록되어 있습니다. 각 체질의 세부 단계 전체는 해당 병증을 상위로 하는 `isSubpatternOf`와 `patternOfConstitution`에서 찾습니다.
+
+| 체질 | 표병 병론: 순증 · 역증 | 리병 병론: 순증 · 역증 |
+|---|---|---|
+| 소음인 | `sasang-soeumin-sin-suyeol`: 울광병 `sasang-soeumin-ulgwang` · 망양병 `sasang-soeumin-mangyang` | `sasang-soeumin-wi-suhan`: 태음병 `sasang-soeumin-taeeumbyeong` · 소음병 `sasang-soeumin-soeumbyeong` |
+| 소양인 | `sasang-soyangin-bi-suhan`: 소양상풍병 `sasang-soyangin-soyang-sangpung` · 망음병 `sasang-soyangin-mangeum` | `sasang-soyangin-wi-suyeol`: 흉격열병 `sasang-soyangin-hyung-gyeok-yeol` · 음허오열병 `sasang-soyangin-eumheo-oyeol` |
+| 태음인 | `sasang-taeeumin-wiwan-suhan`: 위완한병 `sasang-taeeumin-wiwan-han` · 위완한폐조병 `sasang-taeeumin-wiwan-han-pyejo` | `sasang-taeeumin-gan-suyeol`: 간열병 `sasang-taeeumin-gan-yeol` · 간열폐조병 `sasang-taeeumin-gan-yeol-pyejo` |
+| 태양인 | `sasang-taeyangin-oegam-yocheok`: 요척병순증 `sasang-taeyangin-yocheok-sun` · 해역병 `sasang-taeyangin-haeyeok` | `sasang-taeyangin-naechok-sojang`: 소장병순증 `sasang-taeyangin-sojang-sun` · 열격병 `sasang-taeyangin-yeolgeok` |
+
+아래는 전체 체질 자료에서 하나의 경로를 골라 구성 본초까지 대조하는 예입니다. 전체 조회 코드는 이 예에 한정하지 않고 해당 체질의 모든 수록형과 병증을 함께 추출합니다.
+
+| 체질 | 실제 병증 계층: 세부 단계 → 상위 병증 → 병론 | 해당 단계의 지침 처방 수록형 → 구성 본초 조회 예 |
+|---|---|---|
+| 소음인 | `sasang-soeumin-mangyang-middle` → `sasang-soeumin-mangyang` → `sasang-soeumin-sin-suyeol` | `sasang-soeumin-soeum-bojungikgi-cpg` → `agastache`·`perilla-leaf`. [망양 중증(中證)](../sasang-clinical-detail/soeumin-sin-suyeol.md#mangyang-middle) |
+| 소양인 | `sasang-soyangin-soyang-sangpung-early` → `sasang-soyangin-soyang-sangpung` → `sasang-soyangin-bi-suhan` | `sasang-soyangin-hyeongbangpaedok-san-cpg` → `notopterygium`·`angelica-pubescens`. [소양상풍 초증](../sasang-clinical-detail/soyangin-bi-suhan.md#soyang-sangpung-early) |
+| 태음인 | `sasang-taeeumin-johan` → `sasang-taeeumin-wiwan-han-pyejo` → `sasang-taeeumin-wiwan-suhan` | `taeeumjowi-cpg-2022-eight` → `dried-chestnut`·`coix`. [조한병증](../sasang-clinical-detail/taeeumin-wiwan-suhan.md#johan) |
+| 태양인 | `sasang-taeyangin-haeyeok-reverse` → `sasang-taeyangin-haeyeok` → `sasang-taeyangin-oegam-yocheok` | `sasang-taeyangin-ogapi-jangcheok-tang-cpg` → `pine-node`·`chaenomeles-fruit`. [요척병 역증](../sasang-clinical-detail/taeyangin-oegam-yocheok.md#haeyeok-reverse) |
+
+표의 첫 열에서 마지막 열까지 하나의 관계로 연결되는 것은 아닙니다. 병증에서 처방을 찾을 때는 **그 병증을 대상으로 하는** `hasTraditionalPatternContext`의 주체를 선택하고, 그 처방의 `formulaOfConstitution` 대상과 `km:sourceLayer`를 확인한 다음 `containsHerb`를 읽습니다. `learningGroupOfConstitution`은 `SasangLearningGroup`의 학습 분류이며, 지침의 `Pattern`과 각각 조회합니다. `hasHistoricalFormulaContext`는 지침이 참조한 역사적 제제 기록을 찾는 별도 관계입니다. [전체 관계 정의](../network/index.md#ontology-data) · [지침 병증·처방 색인](../sasang-formula-library/guideline-pattern-index.md)
+
+원전 `classical-text`, 후대 처방집 `later-formulary`, 현대 지침 `clinical-guideline`, 편집상 분류 `editorial-classification`을 개념과 진술에서 각각 확인합니다. `recordsFormula`로 연결된 원전 명칭을 확인한 뒤에도 구성은 **같은 수록형 ID**의 `containsHerb`에서 찾습니다. 예를 들어 `sasang-sinchuk-13-29` → `taeeumjowi-sinchuk-mention`은 신축본의 명칭 언급이며 `name-only`입니다. `taeeumjowi-cpg-2022-eight`는 현대 지침 8미형, `taeeumjowi-sasangsinpyeon-nine`는 후대 DB 9미형으로 천문동(`asparagus-root`) 포함 여부와 약량을 각각 비교합니다. 지침의 적용 조건도 해당 지침 수록형에 보존합니다.
+
+다음 Python 코드는 전체 `ontology.jsonld`를 로컬 파일로 읽어 **네 체질에 속한 병증·처방 수록형·학습 병증군 전체**를 체질별로 추출합니다. 한 병증이나 대표 처방만 골라내지 않고, 처방 연결이 없는 병증 단계도 포함합니다. 소증·생리, 상위 병증의 표리·순역, 구성 본초와 원전 명칭 기록을 같은 체질 자료에서 확인할 수 있습니다. 축약 접두어로 기록된 관계명과 전체 URI로 기록된 개념 ID를 구별합니다.
+
+```python
+import json
+from pathlib import Path
+
+payload = json.loads(Path("ontology.jsonld").read_text(encoding="utf-8"))
+ns = payload["@context"]["km"]
+nodes = {node["@id"]: node for node in payload["@graph"]}
+statements = [n for n in nodes.values() if n.get("@type") == "rdf:Statement"]
+
+def select(predicate, subject=None, object_=None):
+    return [r for r in statements
+            if r["rdf:predicate"]["@id"] == "km:" + predicate
+            and (subject is None or r["rdf:subject"]["@id"] == ns + subject)
+            and (object_ is None or r["rdf:object"]["@id"] == ns + object_)]
+
+def members(predicate, constitution):
+    return sorted({r["rdf:subject"]["@id"].removeprefix(ns)
+                   for r in select(predicate, object_=constitution)})
+
+def classification(pattern):
+    # Each statement keeps the actual subject at which it was recorded.
+    pending, seen, result = [pattern], set(), {}
+    while pending:
+        current = pending.pop()
+        if current in seen:
+            continue
+        seen.add(current)
+        for predicate in ("isSubpatternOf", "hasSasangLocation", "hasSasangCourse"):
+            for row in select(predicate, current):
+                result[row["@id"]] = row
+                if predicate == "isSubpatternOf":
+                    pending.append(row["rdf:object"]["@id"].removeprefix(ns))
+    return list(result.values())
+
+def constitution_graph(constitution):
+    patterns = members("patternOfConstitution", constitution)
+    formulas = members("formulaOfConstitution", constitution)
+    selected = {}
+
+    def keep(rows):
+        selected.update((row["@id"], row) for row in rows)
+
+    for predicate in ("hasTraditionalPhysiology", "considersOrdinarySymptom"):
+        keep(select(predicate, constitution))
+    for predicate in ("patternOfConstitution", "formulaOfConstitution",
+                      "learningGroupOfConstitution"):
+        keep(select(predicate, object_=constitution))
+    for pattern in patterns:
+        keep(classification(pattern))
+        keep(select("hasTraditionalTreatmentPrinciple", pattern))
+    for formula in formulas:
+        for predicate in ("containsHerb", "hasTraditionalPatternContext",
+                          "hasHistoricalFormulaContext"):
+            keep(select(predicate, formula))
+        keep(select("recordsFormula", object_=formula))
+        for predicate in ("sharesNameWith", "sharesFormulaStructureWith"):
+            keep(select(predicate, formula))
+            keep(select(predicate, object_=formula))
+
+    concept_ids = {ns + constitution}
+    for row in selected.values():
+        concept_ids.update((row["rdf:subject"]["@id"], row["rdf:object"]["@id"]))
+    return {
+        "@context": payload["@context"],
+        "@graph": ([nodes[key] for key in sorted(concept_ids)]
+                   + [selected[key] for key in sorted(selected)])
+    }
+
+# Export all four constitutions, including stages with no formula statement.
+result = {"sasang-" + name: constitution_graph("sasang-" + name)
+          for name in ("soeumin", "soyangin", "taeeumin", "taeyangin")}
+print(json.dumps(result, ensure_ascii=False, indent=2))
+```
+
+`result["sasang-soeumin"]`·`result["sasang-soyangin"]`·`result["sasang-taeeumin"]`·`result["sasang-taeyangin"]`은 각각 독립된 JSON-LD 자료입니다. 출력은 원래의 개념 ID·관계 ID와 `km:sourceLayer`·`km:formulationStatus`, 진술의 `dcterms:source`·`skos:scopeNote`·`dcterms:description`·`km:evidenceLayer`를 그대로 유지합니다. `select`로 선택한 개별 진술도 출처 HTML 앵커와 함께 인용할 수 있습니다.
+
+`classification`은 상위 병증에 기록된 분류 진술을 원래 주체 그대로 모읍니다. 처방의 병증 맥락은 해당 수록형에 직접 등록된 진술을 사용합니다. 동명·구조 비교 관계는 상대 수록형의 개념을 함께 제공하며, 그 상대의 구성은 해당 ID로 별도 조회합니다. 학습 병증군은 `learningGroupOfConstitution`으로 구분해 보존합니다.
+
+| 혼동하기 쉬운 질문 | 선택할 ID·관계와 확인할 내용 |
+|---|---|
+| 소음인 보중익기탕과 일반 보중익기탕은 같은 구성인가? | `sasang-soeumin-soeum-bojungikgi-cpg`와 `buzhong-piwei`의 `containsHerb`를 각각 비교합니다. 소음인 지침형은 기본 8미에 곽향(`agastache`)·소엽(`perilla-leaf`)을 포함하고 생강·대추 추가를 따로 기록합니다. 비위론형의 승마(`cimicifuga`)·시호(`bupleurum`)와 구성·병증을 구별합니다. |
+| 태음인의 두근거림에 조위승청탕과 청심연자탕은 어떻게 연결되는가? | `jowiseungcheong-cpg-2022-twelve` → `sasang-taeeumin-johan-progressed`, `sasang-taeeumin-cheongsimyeonja-tang-cpg` → `sasang-taeeumin-joyeol-progressed`의 `hasTraditionalPatternContext`를 각각 조회합니다. 상위 표한·리열 분류와 소증·동반 증후를 비교합니다. |
+| 태양인 경증과 역증의 처방 기록은 어떻게 다른가? | `sasang-taeyangin-ogapi-jangcheok-tang-cpg-2015-mention` → `sasang-taeyangin-yocheok-mild`, `sasang-taeyangin-mihudeung-sikjang-tang-cpg-2015-mention` → `sasang-taeyangin-sojang-mild`는 2015년 명칭 언급입니다. 2022년 R3에서는 `sasang-taeyangin-ogapi-jangcheok-tang-cpg` → `sasang-taeyangin-haeyeok-reverse`, `sasang-taeyangin-mihudeung-sikjang-tang-cpg` → `sasang-taeyangin-yeolgeok-reverse`를 각각 조회합니다. 모두 `hasTraditionalPatternContext`이며, 구성은 `documented-composition`인 2022년 수록형의 진술에서 확인합니다. R3 순증 항목에는 별도 처방 항목이 없다는 본문 설명도 함께 확인합니다. |
+| 지침의 파두단 등 문헌 기록도 일반 처방 맥락인가? | `sasang-soeumin-padu-dan-cpg`의 `hasHistoricalFormulaContext`와 `name-only` 상태를 확인합니다. 명칭 기록의 구성은 같은 이름의 다른 제제에서 가져오지 않습니다. |
+
+소증 평가 영역이나 체질 소속만으로 처방을 정하지 않고, 병증·단계·출전과 실제 구성 진술을 함께 확인합니다. 치법은 해당 병증에 `hasTraditionalTreatmentPrinciple`이 명시된 경우에 조회하고, 관계가 없으면 본문에서 확인할 범위로 남깁니다. 같은 처방명·공통 약재·학습 분류에서 일반 변증의 치법을 자동으로 이어 붙이지 않습니다.
 
 ## 문서 주소와 출처 {#_2}
 

@@ -17,6 +17,31 @@ const rows = [
 
 const resultUrls = (b) => [...b.panel.innerHTML.matchAll(/class="ms-ksearch-item" href="([^"]+)"/g)].map(m => m[1]);
 
+test('Sasang ontology queries and all nine predicates reach the complete AI retrieval guide', async () => {
+  const root = path.join(__dirname, '..');
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'sasang-ontology-search-'));
+  try {
+    const output = path.join(folder, 'index.json');
+    execFileSync(process.env.PYTHON || 'python', ['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()', output], {cwd: root});
+    const archive = JSON.parse(fs.readFileSync(output, 'utf8'));
+    const b = browser(async () => ({ok: true, json: async () => archive}));
+    for (const query of ['사상의학 온톨로지', '사상 의학 온톨로지',
+      '사상체질 관계 조회', '사상 체질 관계 조회']) {
+      await b.enter(query);
+      assert.equal(resultUrls(b)[0], '/ai/site-structure/', query);
+    }
+    for (const predicate of ['patternOfConstitution', 'formulaOfConstitution',
+      'learningGroupOfConstitution', 'isSubpatternOf', 'hasTraditionalPhysiology',
+      'considersOrdinarySymptom', 'hasSasangLocation', 'hasSasangCourse',
+      'hasHistoricalFormulaContext']) {
+      await b.enter(predicate);
+      assert.ok(resultUrls(b).slice(0, 3).includes('/ai/site-structure/'), predicate);
+      assert.ok(resultUrls(b).slice(0, 3).includes('/network/'), predicate);
+    }
+  } finally {fs.rmSync(folder, {recursive: true, force: true});}
+});
+
 test('core formula names and spacing variants reach their detailed source pages', async () => {
   const root=path.join(__dirname,'..');
   const folder=fs.mkdtempSync(path.join(os.tmpdir(),'four-formula-search-'));

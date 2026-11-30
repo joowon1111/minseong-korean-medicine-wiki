@@ -42,7 +42,7 @@ description: 한의학 온톨로지의 개념·속성·관계를 실제 사례�
 
 ## 출처를 함께 담은 온톨로지 데이터 {#ontology-data}
 
-[온톨로지 JSON-LD](../assets/ai/ontology.jsonld)는 **개념의 이름·종류·대표 문서와 관계의 출처·적용 범위**를 함께 제공합니다. 사군자탕·사물탕·보중익기탕·십전대보탕·반하사심탕 등 주요 처방의 구성, 귀비탕·산조인탕·생맥산·경옥고의 수록형별 차이, 기허·비허담습·혈허·기혈양허의 치법과 처방 맥락, 표준 361경혈과 14경맥의 소속, 《상한론》·《금궤요략》의 조문·처방 관계를 연결했습니다. 전체 문서의 탐색 연결은 기존 [지식 그래프](../assets/ai/knowledge-graph.json)에서 확인할 수 있습니다.
+[온톨로지 JSON-LD](../assets/ai/ontology.jsonld)는 **개념의 이름·종류·대표 문서와 관계의 출처·적용 범위**를 함께 제공합니다. 사군자탕·사물탕·보중익기탕·십전대보탕·반하사심탕 등 주요 처방의 구성, 귀비탕·산조인탕·생맥산·경옥고의 수록형별 차이, 기허·비허담습·혈허·기혈양허의 치법과 처방 맥락, 표준 361경혈과 14경맥의 소속, 《상한론》·《금궤요략》의 조문·처방 관계를 연결했습니다. 사상의학에서는 체질·전통 생리·소증 평가 영역·표리·순역·병증 계층과 출전별 처방·구성을 구분해 연결합니다. 전체 문서의 탐색 연결은 기존 [지식 그래프](../assets/ai/knowledge-graph.json)에서 확인할 수 있습니다.
 
 | 관계 이름 | 뜻 | 출처와 함께 확인하는 조건 |
 |---|---|---|
@@ -52,7 +52,16 @@ description: 한의학 온톨로지의 개념·속성·관계를 실제 사례�
 | `hasTraditionalPatternContext` | 처방을 설명하는 전통 변증의 맥락 | 사군자탕의 기허, 반하후박탕의 담기울결과 동반 증후 |
 | `hasTraditionalTreatmentPrinciple` | 변증에 따른 전통 치법 | 기허의 보기, 비허담습의 익기건비·화담, 혈허의 보혈·기혈양허의 기혈쌍보와 동반 증후 |
 | `belongsToMeridian` | 경혈의 소속 경맥 | 십이경맥과 임맥·독맥에 속하는 표준 361경혈의 분류 관계 |
-| `recordsFormula` | 고전 조문에 명시된 처방 수록형 | 서명·편목·조문과 해당 구성 |
+| `recordsFormula` | 고전 조문에 명시된 처방 수록형 | 서명·편목·조문과 명칭 언급 여부. 구성은 해당 수록형에 등록된 `containsHerb`로 별도 확인 |
+| `patternOfConstitution` | 체질별 병증 분류 | 병증 → 체질. 체질별 병증 분류를 찾고 해당 출전을 확인합니다. |
+| `formulaOfConstitution` | 체질별 처방 문헌 맥락 | 처방 수록형 → 체질. 처방의 체질 문헌 맥락과 실제 병증 조건을 함께 확인합니다. |
+| `learningGroupOfConstitution` | 체질별 학습 병증군 | 학습 병증군 → 체질. 편집상 학습 분류와 지침의 정식 병증을 구별합니다. |
+| `isSubpatternOf` | 병증 하위 분류 | 하위 병증 → 상위 병증. 같은 체질의 분류 계층을 따라가며, 시간상 진행은 본문에서 확인합니다. |
+| `hasTraditionalPhysiology` | 전통 생리 설명 | 체질 → 전통 생리 설명. 장국 기능에 대한 설명과 현대 해부학을 구별합니다. |
+| `considersOrdinarySymptom` | 평소 소증 평가 영역 | 체질 → 소증 평가 영역. 평소 상태와 현재 변화를 영역별로 비교합니다. |
+| `hasSasangLocation` | 체질 병증의 표리 분류 | 병증 → 표리 범주. `sasang-category-exterior`(표병)·`sasang-category-interior`(리병)를 확인합니다. |
+| `hasSasangCourse` | 체질 병증의 순역 분류 | 병증 → 순역 범주. `sasang-category-sun`(순증)·`sasang-category-yeok`(역증)를 확인합니다. |
+| `hasHistoricalFormulaContext` | 지침 내 문헌 처방 맥락 | 처방 기록 → 병증. 지침이 참조한 역사적 제제 기록을 일반 처방 맥락과 구별합니다. |
 
 **이름이 같아도 수록형의 식별자는 각각 유지합니다.** 《금궤요략》 산조인탕과 《동의보감》 산조인탕은 같은 문서 안에서도 서로 다른 개념으로 연결됩니다. 인삼·감초 같은 본초 개념과 처방 안에서의 거로·자(炙) 등 가공 조건도 나누어 기록합니다. [두 수록형의 약재 비교표](../formulas/suanzaoren-tang.md#formula-variant-comparison)와 데이터에서 적복령·계심의 명칭, 7미와 생강 추가 기록을 함께 확인할 수 있습니다. 이렇게 하면 ‘어떤 산조인탕에 인삼이 들어가는가’, ‘육군자탕에서 생강·대조는 어떻게 기록되는가’처럼 출전과 구성을 함께 묻는 질문을 구체화할 수 있습니다.
 
@@ -173,6 +182,12 @@ description: 한의학 온톨로지의 개념·속성·관계를 실제 사례�
 | 현재 병증은 어디에 속하나요? | [체질·병증 탐색기](../sasang-explorer/index.md) · [체질별 병증 상세](../sasang-clinical-detail/index.md) | 체질별 표리·순역·단계, 유사 병증의 감별 |
 | 어떤 원문과 지침에 근거하나요? | [원전·CPG 병증 근거지도](../sasang-clinical-detail/pattern-source-map.md) | 《동의수세보원》의 편명·조문과 지침의 분류·권고 |
 | 처방의 구성과 차이는 무엇인가요? | [사상처방 비교](../sasang-formula-cards/comparison-map.md) · [건강→악화→회복 지도](../sasang-progression/index.md) | 병증에 따른 구성 차이와 치료 후 소증·생활기능의 변화 |
+
+데이터에서는 소음인 `sasang-soeumin`, 소양인 `sasang-soyangin`, 태음인 `sasang-taeeumin`, 태양인 `sasang-taeyangin`을 출발점으로 고릅니다. 체질에서 `considersOrdinarySymptom`으로 평소 평가 영역을 확인하고, 그 체질을 대상으로 하는 `patternOfConstitution` 진술에서 병증을 찾습니다. 세부 병증의 `isSubpatternOf`를 상위로 따라가며 표리·순역 분류를 확인한 뒤, 해당 병증을 대상으로 하는 `hasTraditionalPatternContext`의 처방 수록형과 `containsHerb`의 구성을 비교합니다. [네 체질 전체의 병증·처방 조회 코드](../ai/site-structure.md#sasang-ontology-queries)에서 출전·단계·구성을 함께 확인할 수 있습니다.
+
+원전의 처방명 언급은 `classical-text`, 후대 처방집은 `later-formulary`, 현대 지침은 `clinical-guideline`, 학습용 분류는 `editorial-classification`으로 구별합니다. 처방 개념의 `km:sourceLayer`와 관계 진술의 `km:evidenceLayer`를 각각 읽고, `km:formulationStatus`가 `name-only`인 기록은 명칭·문맥으로, `documented-composition`인 수록형은 실제 `containsHerb` 진술과 함께 확인합니다.
+
+같은 이름의 보중익기탕도 [소음인 지침형](../sasang-formula-library/soeumin-extended-formulas.md#soeum-bojungikgi-dose)의 곽향·소엽과 [비위론형](../formulas/buzhong-yiqi-tang.md#source-dose-original)의 승마·시호를 구별합니다. 태양인의 2015년 경증 처방 언급과 2022년 R3 역증 처방은 출전별 ID와 병증 단계를 각각 조회합니다. [태양인 외감요척병](../sasang-clinical-detail/taeyangin-oegam-yocheok.md#yocheok-mild)·[내촉소장병](../sasang-clinical-detail/taeyangin-naechok-sojang.md#sojang-mild)
 
 일반 변증의 기허·담음과 사상체질의 병증은 각각의 정의와 분류 안에서 확인합니다. 현대 질환명은 진단·검사·임상연구를 연결하는 축으로 함께 살피고, 체질병증은 해당 원전과 진료지침의 맥락을 유지합니다.
 
