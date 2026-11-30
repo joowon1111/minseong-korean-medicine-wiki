@@ -1,5 +1,13 @@
 {% extends "base.html" %}
 
+{% block site_meta %}
+  {{ super() }}
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  {# These directives work in meta delivery without restricting widget resources.
+     HSTS, nosniff and frame-ancestors require response headers at the edge. #}
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+{% endblock %}
+
 {% block footer %}
   {% include "partials/archive-publisher.html" %}
   {{ super() }}

@@ -7,7 +7,7 @@ use_directory_urls: true
 extra_javascript:
   - assets/solar-terms/calculator.js?v=20261101
   - assets/content-provenance.js?v=20261025
-  - assets/reading-layout.js?v=20261018
+  - assets/reading-layout.js?v=20261130
   - assets/article-sharing.js?v=20261014
   - assets/acupoint-3d/launch.js?v=20261019-links
   - assets/archive-tools/search-core.js?v=20261009-03
@@ -49,6 +49,7 @@ hooks:
 - tools/page_discovery.py
 - tools/content_provenance.py
 - tools/network_redirects.py
+- tools/agent_readiness.py
 plugins:
 - search:
     lang: ko
@@ -1329,6 +1330,8 @@ nav:
   - portal/maps.md
   - 안내:
     - guide/index.md
+    - 문의·오류 정정: guide/contact.md
+    - 개인정보 안내: guide/privacy.md
     - Korean Medicine Guide (English): korean-medicine-guide/index.md
     - 운영 원칙: guide/editorial-policy.md
     - 분류 체계: guide/taxonomy.md

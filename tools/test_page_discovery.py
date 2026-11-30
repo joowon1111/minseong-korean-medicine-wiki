@@ -98,6 +98,18 @@ class DiscoveryTests(unittest.TestCase):
         parser.feed('<script type="application/ld+json">{"@graph":[{"@type":["FAQPage","WebPage"]}]}</script>')
         self.assertEqual(parser.types, {'FAQPage', 'WebPage'})
 
+    def test_guide_and_contact_have_specific_page_types(self):
+        for source, page_type in [('guide/index.md', 'AboutPage'), ('guide/contact.md', 'ContactPage')]:
+            self.page.file.src_uri = source
+            _, output, _ = self.render('<p>운영 및 문의 안내</p>')
+            self.assertIn('"@type":"' + page_type + '"', output)
+
+    def test_existing_contact_schema_is_preserved(self):
+        markup = '<script type="application/ld+json">{"@type":"ContactPage","name":"문의"}</script>'
+        _, output, _ = self.render(markup)
+        self.assertEqual(output.count('"@type":"ContactPage"'), 1)
+        self.assertNotIn('"@type":"MedicalWebPage"', output)
+
     def test_script_and_attribute_escaping(self):
         self.page.title = '</script><script>alert(1)</script>"'
         _, output, payload = self.render('<p>본문</p>')
