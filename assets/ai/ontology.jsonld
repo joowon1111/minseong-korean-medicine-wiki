@@ -25182,6 +25182,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-cold-sensation",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yang-deficiency-assessment"
+      },
+      "skos:altLabel": [
+        "추위를 탐"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "몸의 일부가 차게 느껴지거나 추위를 타는 호소. 부위·시간·온열 반응과 원인을 함께 평가한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "냉감"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness",
       "@type": [
         "skos:Concept",
@@ -25217,7 +25241,9 @@
       "skos:altLabel": [
         "입마름",
         "구건",
-        "인건"
+        "인건",
+        "구강건조",
+        "입·목 건조"
       ],
       "skos:definition": {
         "@language": "ko",
@@ -25352,6 +25378,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-heat-sensation",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yin-deficiency-assessment"
+      },
+      "skos:altLabel": [
+        "몸의 열감"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "몸이 덥거나 열이 나는 듯한 주관적 느낌. 발생 시간·환경과 측정 체온을 따로 기록한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "열감"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia",
       "@type": [
         "skos:Concept",
@@ -25446,6 +25496,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "야간 열감"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-night-sweats",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yin-deficiency-assessment"
+      },
+      "skos:altLabel": [
+        "도한"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "잠든 사이 땀이 나는 양상. 실내 온도·침구·복용약과 동반 증상·경과를 함께 확인한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "야간 발한"
       }
     },
     {
@@ -27345,6 +27419,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency",
+      "@type": [
+        "skos:Concept",
+        "km:Pattern"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yang-deficiency-assessment"
+      },
+      "skos:altLabel": [
+        "陽虛"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "온양·활동·기화 기능의 부족을 냉감·활동 저하와 소화·배설의 변화로 살피는 전통 변증 범주. 장부별 신양허 등의 세부 평가와 범위를 구별한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "양허"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency-water-overflow",
       "@type": [
         "skos:Concept",
@@ -27412,6 +27510,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "억간산 — 보영촬요 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency",
+      "@type": [
+        "skos:Concept",
+        "km:Pattern"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yin-deficiency-assessment"
+      },
+      "skos:altLabel": [
+        "陰虛"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "몸을 자양하고 윤택하게 하는 음의 기능 부족을 건조·열감·도한 등의 조합으로 살피는 전통 변증 범주. 장부별 신음허 등의 세부 평가와 범위를 구별한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "음허"
       }
     },
     {
@@ -30791,6 +30913,183 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "WHO 표준 361경혈 중 족태양방광경 소속 BL9의 분류 관계. 혈명·한자·코드는 기존 표준 경혈 목록과 대조하고, 소속은 해당 경맥의 전체 소속 경혈표에서 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-blood-deficiency--hasSymptomContext--symptom-dizziness",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [혈허](blood-deficiency.md#observation-assessment) | 피로·어지럼·심계 | 안색·입술의 창백, 눈·피부 건조, 수면과 월경·출혈 이력 | 어지럼·심계 빈도, 수면, 출혈과 검사 변화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "혈허를 평가할 때는 **창백·어지럼·심계·건조와 수면 변화의 조합**을 확인하고 출혈·영양 상태를 함께 검토합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/blood-deficiency/#observation-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-blood-deficiency--hasSymptomContext--symptom-fatigue",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [혈허](blood-deficiency.md#observation-assessment) | 피로·어지럼·심계 | 안색·입술의 창백, 눈·피부 건조, 수면과 월경·출혈 이력 | 어지럼·심계 빈도, 수면, 출혈과 검사 변화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "혈허를 평가할 때는 **창백·어지럼·심계·건조와 수면 변화의 조합**을 확인하고 출혈·영양 상태를 함께 검토합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/blood-deficiency/#observation-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-blood-deficiency--hasSymptomContext--symptom-palpitation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [혈허](blood-deficiency.md#observation-assessment) | 피로·어지럼·심계 | 안색·입술의 창백, 눈·피부 건조, 수면과 월경·출혈 이력 | 어지럼·심계 빈도, 수면, 출혈과 검사 변화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "혈허를 평가할 때는 **창백·어지럼·심계·건조와 수면 변화의 조합**을 확인하고 출혈·영양 상태를 함께 검토합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/blood-deficiency/#observation-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
       }
     },
     {
@@ -53059,6 +53358,118 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "기허의 피로·식욕저하에 혈허의 창백·어지럼이 함께 나타나는 기혈양허의 전통 치법. 동반 냉감·소화 상태에 따라 보기와 보혈의 비중을 조절한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qi-deficiency--hasSymptomContext--symptom-fatigue",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [기허](qi-deficiency.md#observation-assessment) | 피로·식욕저하 | 같은 활동에서 지치는 시점, 휴식 뒤 회복, 말·호흡의 힘과 활동 중 발한 | 활동 지속시간, 휴식 횟수, 식사량 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "피로를 문진할 때는 **언제 지치는지, 어느 정도 쉬어야 하는지, 식사·호흡·발한이 어떻게 달라지는지**를 구체적으로 묻습니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-deficiency/#observation-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qi-deficiency--hasSymptomContext--symptom-poor-appetite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [기허](qi-deficiency.md#observation-assessment) | 피로·식욕저하 | 같은 활동에서 지치는 시점, 휴식 뒤 회복, 말·호흡의 힘과 활동 중 발한 | 활동 지속시간, 휴식 횟수, 식사량 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "피로를 문진할 때는 **언제 지치는지, 어느 정도 쉬어야 하는지, 식사·호흡·발한이 어떻게 달라지는지**를 구체적으로 묻습니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-deficiency/#observation-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
       }
     },
     {
@@ -90429,6 +90840,118 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yang-deficiency--hasSymptomContext--symptom-cold-sensation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [양허](#yang-deficiency-assessment) | 피로·냉감 | 추위를 타는 정도와 따뜻할 때의 변화, 식사·대변·배뇨·부종 | 냉감의 부위·시간, 활동량, 대변·배뇨 변화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "양허(陽虛)는 몸을 따뜻하게 하고 활동과 기화를 돕는 양의 기능이 부족하다는 전통적 설명입니다. 냉감의 부위와 시간대, 따뜻한 환경에서의 반응을 피로·활동력과 함께 확인합니다. 식후 불편·묽은 변·배뇨·부종이 동반되면 발생 시점과 평소 상태의 차이를 기록합니다. 새로운 냉감·부종에는 병력과 복용약을 검토하고 필요한 원인 검사를 정합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yang-deficiency-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-cold-sensation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yang-deficiency--hasSymptomContext--symptom-fatigue",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [양허](#yang-deficiency-assessment) | 피로·냉감 | 추위를 타는 정도와 따뜻할 때의 변화, 식사·대변·배뇨·부종 | 냉감의 부위·시간, 활동량, 대변·배뇨 변화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-cold-sensation"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "양허(陽虛)는 몸을 따뜻하게 하고 활동과 기화를 돕는 양의 기능이 부족하다는 전통적 설명입니다. 냉감의 부위와 시간대, 따뜻한 환경에서의 반응을 피로·활동력과 함께 확인합니다. 식후 불편·묽은 변·배뇨·부종이 동반되면 발생 시점과 평소 상태의 차이를 기록합니다. 새로운 냉감·부종에는 병력과 복용약을 검토하고 필요한 원인 검사를 정합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yang-deficiency-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yang-deficiency-water-overflow--hasTraditionalTreatmentPrinciple--warm-yang-promote-water",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -90656,6 +91179,183 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "보영촬요 肝臟 소아 원문을 바탕으로 한 후대 변증·배합 해설. 白朮 炒를 포함한 원문 7미 기준이며 TJ-54 창출 제제·진피반하 가미방·성인 치매 연구와 구분한다. 성인 짜증·불면만으로 같은 변증을 확정하지 않으며 子母同服은 현재 동일 용량 지시가 아니다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yin-deficiency--hasSymptomContext--symptom-dry-mouth",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [음허](#yin-deficiency-assessment) | 입마름·열감·야간 발한 | 입·목 건조, 오후·밤 열감, 잠든 사이 땀, 수면 중 각성 | 건조·열감의 시간대, 발한·각성 빈도 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-heat-sensation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-night-sweats"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "음허(陰虛)는 몸을 자양하고 윤택하게 하는 음의 기능이 부족하다는 전통적 설명입니다. 입·목의 건조, 오후·야간 열감과 잠든 사이 땀이 나는 도한을 함께 살핍니다. 열감이 있을 때는 느끼는 더위와 측정 체온을 따로 기록하고, 실내 온도·침구·복용약·폐경 전후 변화도 확인합니다. 건조는 물 섭취량·구강 상태·눈 건조를 함께 평가합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yin-deficiency-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dry-mouth"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yin-deficiency--hasSymptomContext--symptom-heat-sensation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [음허](#yin-deficiency-assessment) | 입마름·열감·야간 발한 | 입·목 건조, 오후·밤 열감, 잠든 사이 땀, 수면 중 각성 | 건조·열감의 시간대, 발한·각성 빈도 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dry-mouth"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-night-sweats"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "음허(陰虛)는 몸을 자양하고 윤택하게 하는 음의 기능이 부족하다는 전통적 설명입니다. 입·목의 건조, 오후·야간 열감과 잠든 사이 땀이 나는 도한을 함께 살핍니다. 열감이 있을 때는 느끼는 더위와 측정 체온을 따로 기록하고, 실내 온도·침구·복용약·폐경 전후 변화도 확인합니다. 건조는 물 섭취량·구강 상태·눈 건조를 함께 평가합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yin-deficiency-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-heat-sensation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yin-deficiency--hasSymptomContext--symptom-night-sweats",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [음허](#yin-deficiency-assessment) | 입마름·열감·야간 발한 | 입·목 건조, 오후·밤 열감, 잠든 사이 땀, 수면 중 각성 | 건조·열감의 시간대, 발한·각성 빈도 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#four-deficiency-assessment"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dry-mouth"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-heat-sensation"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#blood-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yang-deficiency"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "음허(陰虛)는 몸을 자양하고 윤택하게 하는 음의 기능이 부족하다는 전통적 설명입니다. 입·목의 건조, 오후·야간 열감과 잠든 사이 땀이 나는 도한을 함께 살핍니다. 열감이 있을 때는 느끼는 더위와 측정 체온을 따로 기록하고, 실내 온도·침구·복용약·폐경 전후 변화도 확인합니다. 건조는 물 섭취량·구강 상태·눈 건조를 함께 평가합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/diagnostics/qi-blood-fluid-patterns/#yin-deficiency-assessment"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-night-sweats"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yin-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다."
       }
     },
     {
