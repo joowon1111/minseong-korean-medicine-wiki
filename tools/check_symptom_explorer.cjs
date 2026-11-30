@@ -60,9 +60,17 @@ module.exports = async function checkSymptoms(page, base, name) {
   await submit('잠이 안 와요');
   await root.scrollIntoViewIfNeeded();
   await page.screenshot({path:`archive-browser-results/${name}-symptoms.png`,fullPage:false});
-  await root.getByRole('link',{name:'증상 평가와 상세 설명'}).first().click();
+  const explorerURL=page.url();
+  const detail=root.getByRole('link',{name:'증상 평가와 상세 설명'}).first();
+  const detailURL=new URL(await detail.getAttribute('href'),explorerURL).href;
+  console.log(`${name}: symptom selection and source checks passed; opening detail`);
+  // MkDocs instant navigation pushes history asynchronously after the click.
+  // Wait for that entry before going back so the test cannot return to about:blank.
+  await Promise.all([page.waitForURL(detailURL),detail.click()]);
   await page.goBack();
+  await page.waitForURL(explorerURL);
   await root.getByRole('checkbox').first().waitFor();
+  console.log(`${name}: symptom detail return passed`);
   assert.equal(await root.locator('form').count(),1,'return navigation mounts one explorer');
 
   await page.route('**/assets/archive-tools/symptom-contexts.json',route=>route.abort());
@@ -72,4 +80,5 @@ module.exports = async function checkSymptoms(page, base, name) {
   await page.unroute('**/assets/archive-tools/symptom-contexts.json');
   await root.getByRole('button',{name:'다시 불러오기'}).click();
   await root.getByRole('checkbox').first().waitFor();
+  console.log(`${name}: symptom loading failure and retry passed`);
 };
