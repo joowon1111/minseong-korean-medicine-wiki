@@ -5,6 +5,8 @@ module.exports = async function checkSymptoms(page, base, name) {
   const root=page.locator('[data-symptom-explorer]');
   await root.getByRole('checkbox').first().waitFor();
   assert.equal(await root.getByRole('checkbox').count(),15);
+  assert.equal(await root.locator('fieldset').evaluate(e=>getComputedStyle(e).display),'flex','symptom styles must be loaded');
+  assert.ok(await root.locator('label').evaluateAll(labels=>labels.every(e=>e.getBoundingClientRect().height>=44)),'symptom labels need touch-sized targets');
   const input=root.getByRole('searchbox');
   const submit=async q=>{await input.fill(q);await root.getByRole('button',{name:'증상 찾기',exact:true}).click();};
   await submit('잠이 안 오고 두근거려요');
