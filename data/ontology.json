@@ -11253,6 +11253,46 @@
         "잘 놀람"
       ],
       "definition": "작은 자극에도 쉽게 놀라는 양상. 상황·수면·심계·기력을 함께 확인한다."
+    },
+    {
+      "id": "symptom-dry-mouth",
+      "type": "Symptom",
+      "label": "입·목의 건조",
+      "page": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+      "definition": "입이나 목이 마르다고 느끼는 주관적 증상. 수분 섭취·복용약·발생 시각과 수면·심계·열감의 동반 양상을 함께 확인한다.",
+      "aliases": [
+        "입마름",
+        "구건",
+        "인건"
+      ]
+    },
+    {
+      "id": "symptom-night-heat",
+      "type": "Symptom",
+      "label": "야간 열감",
+      "page": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+      "definition": "밤에 열이 난다고 느끼는 증상. 실제 체온·발한·수면과 약물·월경 변화 등을 확인한다.",
+      "aliases": [
+        "밤의 열감"
+      ]
+    },
+    {
+      "id": "symptom-belching",
+      "type": "Symptom",
+      "label": "트림",
+      "page": "formulas/baohe-wan.md#traditional-pattern-care",
+      "definition": "위장관의 공기가 입으로 나오는 증상. 식사량·시점·냄새·팽만과 신물·오심의 동반 양상을 확인한다.",
+      "aliases": []
+    },
+    {
+      "id": "symptom-sour-regurgitation",
+      "type": "Symptom",
+      "label": "신물",
+      "page": "formulas/baohe-wan.md#traditional-pattern-care",
+      "definition": "신맛의 내용물이 올라온다고 느끼는 증상. 식후·누운 자세와의 관계, 속쓰림·삼킴 불편과 평소 소화 상태를 확인한다.",
+      "aliases": [
+        "신물이 올라옴"
+      ]
     }
   ],
   "predicates": {
@@ -36546,6 +36586,370 @@
           {
             "source": "formulas/jiawei-wendan-tang.md#traditional-pattern-care",
             "quote": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heart-kidney-yin-blood-deficiency--hasSymptomContext--symptom-insomnia",
+      "subject": "heart-kidney-yin-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-insomnia",
+      "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+      "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다.",
+      "scope": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-palpitation",
+          "symptom-dry-mouth",
+          "symptom-night-heat"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-gallbladder-timidity"
+        ],
+        "assessment_note": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "심신음혈부족에서 이 배합을 설명하는 전통 치법은 **자음양혈·보심안신(滋陰養血·補心安神)**입니다. 생지황·천문동·맥문동·현삼의 자음과 당귀·단삼의 혈분 배합에 산조인·백자인·원지를 함께 둡니다. [귀비탕](guibi-tang.md)의 식욕저하·피로·건망을 동반한 심비양허, [가미온담탕](jiawei-wendan-tang.md#traditional-pattern-care)의 담음·쉽게 놀람·병후 허약과 비교합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heart-kidney-yin-blood-deficiency--hasSymptomContext--symptom-palpitation",
+      "subject": "heart-kidney-yin-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-palpitation",
+      "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+      "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다.",
+      "scope": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-insomnia",
+          "symptom-dry-mouth",
+          "symptom-night-heat"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-gallbladder-timidity"
+        ],
+        "assessment_note": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "심신음혈부족에서 이 배합을 설명하는 전통 치법은 **자음양혈·보심안신(滋陰養血·補心安神)**입니다. 생지황·천문동·맥문동·현삼의 자음과 당귀·단삼의 혈분 배합에 산조인·백자인·원지를 함께 둡니다. [귀비탕](guibi-tang.md)의 식욕저하·피로·건망을 동반한 심비양허, [가미온담탕](jiawei-wendan-tang.md#traditional-pattern-care)의 담음·쉽게 놀람·병후 허약과 비교합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heart-kidney-yin-blood-deficiency--hasSymptomContext--symptom-dry-mouth",
+      "subject": "heart-kidney-yin-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-dry-mouth",
+      "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+      "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다.",
+      "scope": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-insomnia",
+          "symptom-palpitation",
+          "symptom-night-heat"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-gallbladder-timidity"
+        ],
+        "assessment_note": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "심신음혈부족에서 이 배합을 설명하는 전통 치법은 **자음양혈·보심안신(滋陰養血·補心安神)**입니다. 생지황·천문동·맥문동·현삼의 자음과 당귀·단삼의 혈분 배합에 산조인·백자인·원지를 함께 둡니다. [귀비탕](guibi-tang.md)의 식욕저하·피로·건망을 동반한 심비양허, [가미온담탕](jiawei-wendan-tang.md#traditional-pattern-care)의 담음·쉽게 놀람·병후 허약과 비교합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heart-kidney-yin-blood-deficiency--hasSymptomContext--symptom-night-heat",
+      "subject": "heart-kidney-yin-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-night-heat",
+      "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+      "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다.",
+      "scope": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-insomnia",
+          "symptom-palpitation",
+          "symptom-dry-mouth"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-gallbladder-timidity"
+        ],
+        "assessment_note": "얕은 잠·잦은 각성에 입·목의 건조, 야간 열감과 심계가 겹치는 맥락. 식욕·기력 저하 및 담음·쉽게 놀람과 비교하고 수분 섭취·약물·체온·수면·심장 평가를 함께 확인한다. 의방집해 수록형의 자음양혈·보심안신 배합으로 조회하며 현대 제제의 주사 제외 여부·성분·제형·용량을 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "심신음혈부족에서 이 배합을 설명하는 전통 치법은 **자음양혈·보심안신(滋陰養血·補心安神)**입니다. 생지황·천문동·맥문동·현삼의 자음과 당귀·단삼의 혈분 배합에 산조인·백자인·원지를 함께 둡니다. [귀비탕](guibi-tang.md)의 식욕저하·피로·건망을 동반한 심비양허, [가미온담탕](jiawei-wendan-tang.md#traditional-pattern-care)의 담음·쉽게 놀람·병후 허약과 비교합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern-suanzaoren-tang--hasSymptomContext--symptom-insomnia",
+      "subject": "pattern-suanzaoren-tang",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-insomnia",
+      "source": "formulas/suanzaoren-tang.md#_2",
+      "quote": "| 주요 단서 | 피로 후 불면, 입면곤란, 얕은 잠·다몽, 번조, 식은땀, 어지럼·두통 동반 가능 |",
+      "scope": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue",
+          "symptom-agitation",
+          "symptom-dizziness"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-kidney-yin-blood-deficiency"
+        ],
+        "assessment_note": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/suanzaoren-tang.md#poria-in-suanzaoren",
+            "quote": "이 원방의 약명은 **복령(茯苓)**입니다. 복신의 안신 활용이 알려져 있어도 원문을 복신으로 바꾸어 표기하지 않습니다. [귀비탕](guibi-tang.md)의 복신 수록형과 비교할 때에는 산조인탕의 허번·음혈부족, 귀비탕의 식욕저하·피로·건망·심계를 구별하고 실제 약재명도 확인합니다."
+          },
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern-suanzaoren-tang--hasSymptomContext--symptom-fatigue",
+      "subject": "pattern-suanzaoren-tang",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-fatigue",
+      "source": "formulas/suanzaoren-tang.md#_2",
+      "quote": "| 주요 단서 | 피로 후 불면, 입면곤란, 얕은 잠·다몽, 번조, 식은땀, 어지럼·두통 동반 가능 |",
+      "scope": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-insomnia",
+          "symptom-agitation",
+          "symptom-dizziness"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-kidney-yin-blood-deficiency"
+        ],
+        "assessment_note": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/suanzaoren-tang.md#poria-in-suanzaoren",
+            "quote": "이 원방의 약명은 **복령(茯苓)**입니다. 복신의 안신 활용이 알려져 있어도 원문을 복신으로 바꾸어 표기하지 않습니다. [귀비탕](guibi-tang.md)의 복신 수록형과 비교할 때에는 산조인탕의 허번·음혈부족, 귀비탕의 식욕저하·피로·건망·심계를 구별하고 실제 약재명도 확인합니다."
+          },
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern-suanzaoren-tang--hasSymptomContext--symptom-agitation",
+      "subject": "pattern-suanzaoren-tang",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-agitation",
+      "source": "formulas/suanzaoren-tang.md#_2",
+      "quote": "| 주요 단서 | 피로 후 불면, 입면곤란, 얕은 잠·다몽, 번조, 식은땀, 어지럼·두통 동반 가능 |",
+      "scope": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-insomnia",
+          "symptom-fatigue",
+          "symptom-dizziness"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-kidney-yin-blood-deficiency"
+        ],
+        "assessment_note": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/suanzaoren-tang.md#poria-in-suanzaoren",
+            "quote": "이 원방의 약명은 **복령(茯苓)**입니다. 복신의 안신 활용이 알려져 있어도 원문을 복신으로 바꾸어 표기하지 않습니다. [귀비탕](guibi-tang.md)의 복신 수록형과 비교할 때에는 산조인탕의 허번·음혈부족, 귀비탕의 식욕저하·피로·건망·심계를 구별하고 실제 약재명도 확인합니다."
+          },
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern-suanzaoren-tang--hasSymptomContext--symptom-dizziness",
+      "subject": "pattern-suanzaoren-tang",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-dizziness",
+      "source": "formulas/suanzaoren-tang.md#_2",
+      "quote": "| 주요 단서 | 피로 후 불면, 입면곤란, 얕은 잠·다몽, 번조, 식은땀, 어지럼·두통 동반 가능 |",
+      "scope": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-insomnia",
+          "symptom-fatigue",
+          "symptom-agitation"
+        ],
+        "compare_patterns": [
+          "heart-spleen-deficiency",
+          "heart-kidney-yin-blood-deficiency"
+        ],
+        "assessment_note": "피로 뒤 번조와 불면이 겹치는 허번불면의 후대 방제학적 해설. 어지럼은 동반 가능한 증상으로 확인하고 필수조건으로 삼지 않는다. 식욕·건망·심계의 심비양허와 건조·야간 열감의 심신음혈부족을 비교하며, 수면시간표·카페인·복용약·낮 기능을 확인한다. 연결되는 구성은 금궤요략 5미형이며 동의보감 동명방의 해설·제형은 별도로 확인한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/suanzaoren-tang.md#poria-in-suanzaoren",
+            "quote": "이 원방의 약명은 **복령(茯苓)**입니다. 복신의 안신 활용이 알려져 있어도 원문을 복신으로 바꾸어 표기하지 않습니다. [귀비탕](guibi-tang.md)의 복신 수록형과 비교할 때에는 산조인탕의 허번·음혈부족, 귀비탕의 식욕저하·피로·건망·심계를 구별하고 실제 약재명도 확인합니다."
+          },
+          {
+            "source": "formulas/tianwang-buxin-dan.md#traditional-pattern-care",
+            "quote": "이 《의방집해》 수록형은 **심신음혈부족**의 전통 변증 맥락에서 비교합니다. 잠이 얕고 자주 깨면서 입·목의 건조, 야간 열감과 심계가 어떤 조합으로 동반되는지 확인합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-stagnation--hasSymptomContext--symptom-epigastric-fullness",
+      "subject": "food-stagnation",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-epigastric-fullness",
+      "source": "formulas/baohe-wan.md#traditional-pattern-care",
+      "quote": "이 《단계심법》 기본 7미 수록형은 **식적**의 전통 변증·배합 맥락에서 비교합니다. 과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심이 어떻게 이어지는지, 평소 식사량과 기력이 어떤지를 함께 확인합니다.",
+      "scope": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-nausea",
+          "symptom-belching",
+          "symptom-sour-regurgitation"
+        ],
+        "compare_patterns": [
+          "spleen-qi-deficiency-with-phlegm",
+          "food-phlegm-stagnation"
+        ],
+        "assessment_note": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/baohe-wan.md#traditional-pattern-care",
+            "quote": "식적에서 이 배합을 설명하는 전통 치법은 **소식화적·화위(消食化積·和胃)**입니다. 산사·신곡·나복자의 소식에 반하·복령·진피의 담습·기역 조절과 연교의 울열 배합을 함께 봅니다. [정전가미이진탕](jeongjeon-gami-ijin-tang.md#traditional-pattern-care)의 식적담습 배합, [육군자탕](liujunzi-tang.md)의 비허담습과 비교합니다. 식사·배변·체중과 증상 경과의 차이는 [담음과 식적의 감별](../diagnostics/differentials/phlegm-vs-food-stagnation.md#formula-pairings)에서 확인할 수 있습니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-stagnation--hasSymptomContext--symptom-nausea",
+      "subject": "food-stagnation",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-nausea",
+      "source": "formulas/baohe-wan.md#traditional-pattern-care",
+      "quote": "이 《단계심법》 기본 7미 수록형은 **식적**의 전통 변증·배합 맥락에서 비교합니다. 과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심이 어떻게 이어지는지, 평소 식사량과 기력이 어떤지를 함께 확인합니다.",
+      "scope": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-epigastric-fullness",
+          "symptom-belching",
+          "symptom-sour-regurgitation"
+        ],
+        "compare_patterns": [
+          "spleen-qi-deficiency-with-phlegm",
+          "food-phlegm-stagnation"
+        ],
+        "assessment_note": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/baohe-wan.md#traditional-pattern-care",
+            "quote": "식적에서 이 배합을 설명하는 전통 치법은 **소식화적·화위(消食化積·和胃)**입니다. 산사·신곡·나복자의 소식에 반하·복령·진피의 담습·기역 조절과 연교의 울열 배합을 함께 봅니다. [정전가미이진탕](jeongjeon-gami-ijin-tang.md#traditional-pattern-care)의 식적담습 배합, [육군자탕](liujunzi-tang.md)의 비허담습과 비교합니다. 식사·배변·체중과 증상 경과의 차이는 [담음과 식적의 감별](../diagnostics/differentials/phlegm-vs-food-stagnation.md#formula-pairings)에서 확인할 수 있습니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-stagnation--hasSymptomContext--symptom-belching",
+      "subject": "food-stagnation",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-belching",
+      "source": "formulas/baohe-wan.md#traditional-pattern-care",
+      "quote": "이 《단계심법》 기본 7미 수록형은 **식적**의 전통 변증·배합 맥락에서 비교합니다. 과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심이 어떻게 이어지는지, 평소 식사량과 기력이 어떤지를 함께 확인합니다.",
+      "scope": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-epigastric-fullness",
+          "symptom-nausea",
+          "symptom-sour-regurgitation"
+        ],
+        "compare_patterns": [
+          "spleen-qi-deficiency-with-phlegm",
+          "food-phlegm-stagnation"
+        ],
+        "assessment_note": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/baohe-wan.md#traditional-pattern-care",
+            "quote": "식적에서 이 배합을 설명하는 전통 치법은 **소식화적·화위(消食化積·和胃)**입니다. 산사·신곡·나복자의 소식에 반하·복령·진피의 담습·기역 조절과 연교의 울열 배합을 함께 봅니다. [정전가미이진탕](jeongjeon-gami-ijin-tang.md#traditional-pattern-care)의 식적담습 배합, [육군자탕](liujunzi-tang.md)의 비허담습과 비교합니다. 식사·배변·체중과 증상 경과의 차이는 [담음과 식적의 감별](../diagnostics/differentials/phlegm-vs-food-stagnation.md#formula-pairings)에서 확인할 수 있습니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-stagnation--hasSymptomContext--symptom-sour-regurgitation",
+      "subject": "food-stagnation",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-sour-regurgitation",
+      "source": "formulas/baohe-wan.md#traditional-pattern-care",
+      "quote": "이 《단계심법》 기본 7미 수록형은 **식적**의 전통 변증·배합 맥락에서 비교합니다. 과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심이 어떻게 이어지는지, 평소 식사량과 기력이 어떤지를 함께 확인합니다.",
+      "scope": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-epigastric-fullness",
+          "symptom-nausea",
+          "symptom-belching"
+        ],
+        "compare_patterns": [
+          "spleen-qi-deficiency-with-phlegm",
+          "food-phlegm-stagnation"
+        ],
+        "assessment_note": "과식 뒤 식후팽만·음식 냄새가 나는 트림·신물·오심의 시간 관계를 살피는 맥락. 평소 식사량·기력·배변·체중과 비교해 비허담습·식적담습의 비중을 확인한다. 단계심법 기본 7미의 소식화적·화위 배합과 후대 가감·현대 제제를 구분하며, 체중감소·연하곤란·출혈·반복 구토가 있으면 원인 평가를 우선한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "formulas/baohe-wan.md#traditional-pattern-care",
+            "quote": "식적에서 이 배합을 설명하는 전통 치법은 **소식화적·화위(消食化積·和胃)**입니다. 산사·신곡·나복자의 소식에 반하·복령·진피의 담습·기역 조절과 연교의 울열 배합을 함께 봅니다. [정전가미이진탕](jeongjeon-gami-ijin-tang.md#traditional-pattern-care)의 식적담습 배합, [육군자탕](liujunzi-tang.md)의 비허담습과 비교합니다. 식사·배변·체중과 증상 경과의 차이는 [담음과 식적의 감별](../diagnostics/differentials/phlegm-vs-food-stagnation.md#formula-pairings)에서 확인할 수 있습니다."
           }
         ]
       }
