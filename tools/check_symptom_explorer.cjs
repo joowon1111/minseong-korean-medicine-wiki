@@ -4,7 +4,7 @@ module.exports = async function checkSymptoms(page, base, name) {
   await page.goto(base+'/symptom-herbal-guide/');
   const root=page.locator('[data-symptom-explorer]');
   await root.getByRole('checkbox').first().waitFor();
-  assert.equal(await root.getByRole('checkbox').count(),15);
+  assert.equal(await root.getByRole('checkbox').count(),19);
   assert.equal(await root.locator('fieldset').evaluate(e=>getComputedStyle(e).display),'flex','symptom styles must be loaded');
   assert.ok(await root.locator('label').evaluateAll(labels=>labels.every(e=>e.getBoundingClientRect().height>=44)),'symptom labels need touch-sized targets');
   const input=root.getByRole('searchbox');
@@ -12,7 +12,7 @@ module.exports = async function checkSymptoms(page, base, name) {
   await submit('잠이 안 오고 두근거려요');
   assert.equal(await root.locator('[data-symptom-id]').count(),2);
   const insomnia=root.locator('[data-symptom-id="symptom-insomnia"]');
-  assert.equal(await insomnia.locator('article').count(),3);
+  assert.equal(await insomnia.locator('article').count(),5);
   const heart=insomnia.locator('[data-pattern-id="heart-spleen-deficiency"]');
   const jisheng=heart.locator('[data-formula-id="guibi-jisheng"]');
   const dongui=heart.locator('[data-formula-id="guibi-donguibogam"]');
@@ -27,7 +27,14 @@ module.exports = async function checkSymptoms(page, base, name) {
   assert.ok(sources.every(u=>u.startsWith(locationBase())));
   function locationBase(){return new URL(base).origin;}
   await submit('메스꺼워요');
-  assert.equal(await root.locator('[data-symptom-id="symptom-nausea"] article').count(),3);
+  assert.equal(await root.locator('[data-symptom-id="symptom-nausea"] article').count(),4);
+  await submit('입이 말라요. 밤에 몸이 뜨거워요');
+  assert.equal(await root.locator('[data-symptom-id]').count(),2);
+  const dry=root.locator('[data-symptom-id="symptom-dry-mouth"]');
+  assert.equal(await dry.locator('[data-formula-id="tianwang-buxin-yifang"]').count(),1);
+  await submit('트림이 나고 신물이 올라와요');
+  assert.equal(await root.locator('[data-symptom-id]').count(),2);
+  assert.equal(await root.locator('[data-symptom-id="symptom-belching"] [data-formula-id="baohe-danxi"]').count(),1);
   await submit('불안은 없고 어지러워요');
   assert.equal(await root.locator('[data-symptom-id="symptom-anxiety"]').count(),0);
   assert.equal(await root.locator('[data-symptom-id="symptom-dizziness"]').count(),1);
@@ -35,11 +42,11 @@ module.exports = async function checkSymptoms(page, base, name) {
   assert.equal(await root.locator('[data-symptom-id]').count(),0);
   assert.match(await root.getByRole('status').innerText(),/명치 답답함/);
   for(const box of await root.getByRole('checkbox').all()) await box.check();
-  assert.equal(await root.locator('[data-symptom-id]').count(),15);
-  assert.equal(await root.locator('article').count(),24);
+  assert.equal(await root.locator('[data-symptom-id]').count(),19);
+  assert.equal(await root.locator('article').count(),36);
   await root.getByRole('checkbox',{name:'불안',exact:true}).focus();
   await page.keyboard.press('Space');
-  assert.equal(await root.locator('[data-symptom-id]').count(),14);
+  assert.equal(await root.locator('[data-symptom-id]').count(),18);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   await submit('잠이 안 와요');
   await root.scrollIntoViewIfNeeded();

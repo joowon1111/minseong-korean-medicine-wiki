@@ -25,11 +25,11 @@ class SymptomContextTests(unittest.TestCase):
             source.write_text(json.dumps(data))
             return build_ontology(Path('docs'), source)
 
-    def test_nausea_preserves_three_distinct_differentials(self):
+    def test_nausea_preserves_four_distinct_differentials(self):
         rows = symptom_context_routes(self.payload, 'symptom-nausea')
         self.assertEqual({r['pattern']['@id'].split('#')[-1] for r in rows}, {
             'gallbladder-stomach-disharmony', 'phlegm-qi-binding',
-            'spleen-qi-deficiency-with-phlegm'})
+            'spleen-qi-deficiency-with-phlegm', 'food-stagnation'})
         for row in rows:
             context = row['context']
             for field in ('dcterms:source', 'dcterms:description', 'skos:scopeNote',
@@ -41,7 +41,7 @@ class SymptomContextTests(unittest.TestCase):
     def test_insomnia_is_contextual_retrieval_not_a_unique_prescription(self):
         rows = symptom_context_routes(self.payload, 'symptom-insomnia')
         self.assertEqual({r['pattern']['skos:prefLabel']['@value'] for r in rows},
-                         {'심비양허', '담위불화', '심담허겁'})
+                         {'심비양허', '담위불화', '심담허겁', '심신음혈부족', '간혈·음혈부족을 바탕으로 생긴 허번불면'})
         heart = next(r for r in rows if r['pattern']['skos:prefLabel']['@value'] == '심비양허')
         formulas = {r['formula']['@id'].split('#')[-1]: r for r in heart['formula_contexts']}
         self.assertIn('guibi-jisheng', formulas)
@@ -98,7 +98,7 @@ class SymptomContextTests(unittest.TestCase):
             self.assertNotIn('km:hasSymptomContext', node)
             if node.get('rdf:subject', {}).get('@id', '').startswith(RESOURCE + '#symptom-'):
                 self.fail('Symptom must not become a diagnosis or prescription subject')
-        self.assertEqual(len(self.new), 24)
+        self.assertEqual(len(self.new), 36)
 
     def test_missing_wrong_or_rule_like_qualifications_fail_closed(self):
         mutations = [
