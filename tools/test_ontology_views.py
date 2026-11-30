@@ -13,7 +13,7 @@ class OntologyViews(unittest.TestCase):
     def test_treatment_routes_keep_exact_ids_and_both_qualified_sources(self):
         rendered = views.pattern_treatment_routes(self.payload)
         rows = [line for line in rendered.splitlines() if line.startswith('| <a')]
-        self.assertEqual(len(rows), 117)
+        self.assertEqual(len(rows), 118)
         blood = next(row for row in rows if '사물탕 — 국방 수록형' in row)
         self.assertIn('>혈허</a>', blood)
         self.assertIn('>보혈</a>', blood)
@@ -22,7 +22,12 @@ class OntologyViews(unittest.TestCase):
             row = next(row for row in rows if name in row)
             self.assertIn('>기혈양허</a>', row)
             self.assertIn('>기혈쌍보</a>', row)
-        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 117)
+        for name, source in [('생맥산 — 의학심오 수록형', '#_2'),
+                             ('생맥산 — 동의보감 수록형', '#donguibogam-version')]:
+            row = next(row for row in rows if name in row)
+            self.assertIn('>기음양허·진액소모</a>', row)
+            self.assertIn(source, row)
+        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 118)
         self.assertIn('외과이례', rendered)
         self.assertIn('五分', rendered)
         self.assertIn('냉감', rendered)
@@ -71,7 +76,7 @@ class OntologyViews(unittest.TestCase):
         record['dcterms:description']['@value'] = '<img src=x onerror=bad()> | [click](javascript:bad) **excerpt**'
         payload['@graph'].append(record)
         rendered = views.pattern_treatment_routes(payload)
-        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 118)
+        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 119)
         self.assertIn(record['dcterms:source']['@id'], rendered)
         self.assertIn('left &#124; right<br> &lt;script&gt;', rendered)
         self.assertIn('&lt;img', rendered)
