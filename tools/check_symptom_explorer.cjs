@@ -44,6 +44,13 @@ module.exports = async function checkSymptoms(page, base, name) {
   await submit('손발이 차가워요');
   assert.equal(await root.locator('[data-pattern-id="yang-deficiency"]').count(),1);
   assert.equal(await root.locator('[data-formula-id]').count(),0);
+  await submit('피곤하고 입이 말라요');
+  assert.equal(await root.locator('[data-symptom-id]').count(),2);
+  assert.equal(await root.locator('[data-pattern-id="qi-blood-deficiency"]').count(),1);
+  assert.equal(await root.locator('[data-pattern-id="pattern-shengmai-san"]').count(),2);
+  for (const formula of ['shengmai-yixuexinwu','shengmai-donguibogam'])
+    assert.equal(await root.locator(`[data-pattern-id="pattern-shengmai-san"] [data-formula-id="${formula}"]`).count(),2);
+  assert.equal(await root.locator('[data-pattern-id="yin-deficiency"] [data-formula-id]').count(),0);
   await submit('불안은 없고 어지러워요');
   assert.equal(await root.locator('[data-symptom-id="symptom-anxiety"]').count(),0);
   assert.equal(await root.locator('[data-symptom-id="symptom-dizziness"]').count(),1);
@@ -52,7 +59,7 @@ module.exports = async function checkSymptoms(page, base, name) {
   assert.match(await root.getByRole('status').innerText(),/명치 답답함/);
   for(const box of await root.getByRole('checkbox').all()) await box.check();
   assert.equal(await root.locator('[data-symptom-id]').count(),22);
-  assert.equal(await root.locator('article').count(),46);
+  assert.equal(await root.locator('article').count(),52);
   await root.getByRole('checkbox',{name:'불안',exact:true}).focus();
   await page.keyboard.press('Space');
   assert.equal(await root.locator('[data-symptom-id]').count(),21);

@@ -37281,6 +37281,191 @@
           }
         ]
       }
+    },
+    {
+      "id": "qi-blood-deficiency--hasSymptomContext--symptom-fatigue",
+      "subject": "qi-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-fatigue",
+      "source": "diagnostics/patterns/qi-blood-deficiency.md#mixed-assessment",
+      "quote": "기혈양허에서는 피로·식욕저하와 창백·어지럼을 함께 살피고, 심계·수면 변화를 확인합니다.",
+      "scope": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-poor-appetite",
+          "symptom-dizziness",
+          "symptom-palpitation"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "blood-deficiency",
+          "pattern-shengmai-san"
+        ],
+        "assessment_note": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison",
+            "quote": "기혈양허에서는 식욕·활동 저하와 창백·어지럼을, 기음부족에서는 활동 후 피로와 입마름·갈증·발한 뒤 소모를 함께 살핍니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qi-blood-deficiency--hasSymptomContext--symptom-poor-appetite",
+      "subject": "qi-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-poor-appetite",
+      "source": "diagnostics/patterns/qi-blood-deficiency.md#mixed-assessment",
+      "quote": "기혈양허에서는 피로·식욕저하와 창백·어지럼을 함께 살피고, 심계·수면 변화를 확인합니다.",
+      "scope": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue",
+          "symptom-dizziness",
+          "symptom-palpitation"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "blood-deficiency",
+          "pattern-shengmai-san"
+        ],
+        "assessment_note": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison",
+            "quote": "기혈양허에서는 식욕·활동 저하와 창백·어지럼을, 기음부족에서는 활동 후 피로와 입마름·갈증·발한 뒤 소모를 함께 살핍니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qi-blood-deficiency--hasSymptomContext--symptom-dizziness",
+      "subject": "qi-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-dizziness",
+      "source": "diagnostics/patterns/qi-blood-deficiency.md#mixed-assessment",
+      "quote": "기혈양허에서는 피로·식욕저하와 창백·어지럼을 함께 살피고, 심계·수면 변화를 확인합니다.",
+      "scope": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue",
+          "symptom-poor-appetite",
+          "symptom-palpitation"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "blood-deficiency",
+          "pattern-shengmai-san"
+        ],
+        "assessment_note": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison",
+            "quote": "기혈양허에서는 식욕·활동 저하와 창백·어지럼을, 기음부족에서는 활동 후 피로와 입마름·갈증·발한 뒤 소모를 함께 살핍니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qi-blood-deficiency--hasSymptomContext--symptom-palpitation",
+      "subject": "qi-blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-palpitation",
+      "source": "diagnostics/patterns/qi-blood-deficiency.md#mixed-assessment",
+      "quote": "기혈양허에서는 피로·식욕저하와 창백·어지럼을 함께 살피고, 심계·수면 변화를 확인합니다.",
+      "scope": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue",
+          "symptom-poor-appetite",
+          "symptom-dizziness"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "blood-deficiency",
+          "pattern-shengmai-san"
+        ],
+        "assessment_note": "활동·섭취 저하와 창백·어지럼, 심계·수면을 함께 기록하는 기혈양허의 감별 맥락. 출혈·영양·병력·진찰과 필요한 검사를 확인하고 흉통·실신·휴식 중 숨참은 신속하게 평가한다. 팔진탕·십전대보탕의 출전별 구성과 적용 범위를 각각 비교한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison",
+            "quote": "기혈양허에서는 식욕·활동 저하와 창백·어지럼을, 기음부족에서는 활동 후 피로와 입마름·갈증·발한 뒤 소모를 함께 살핍니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern-shengmai-san--hasSymptomContext--symptom-fatigue",
+      "subject": "pattern-shengmai-san",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-fatigue",
+      "source": "formulas/shengmai-san.md#qi-yin-assessment",
+      "quote": "생맥산의 기음부족·진액소모 맥락에서는 피로와 입마름을 함께 살피고, 갈증·발한 뒤 소모·숨이 짧은 느낌의 동반 양상과 발생 순서를 확인합니다.",
+      "scope": "피로와 입마름에 갈증·발한 뒤 소모·숨이 짧은 느낌이 어떻게 겹치는지 살피는 기음부족의 감별 맥락. 구강 상태·복용약·섭취·수분과 발생 순서를 확인한다. 갈증·다뇨·체중감소, 흉통·휴식 중 숨참, 심한 탈수는 원인 평가를 우선하며 경구 생맥산의 출전별 약량과 주사 제형을 구별한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-dry-mouth"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency",
+          "qi-blood-deficiency"
+        ],
+        "assessment_note": "피로와 입마름에 갈증·발한 뒤 소모·숨이 짧은 느낌이 어떻게 겹치는지 살피는 기음부족의 감별 맥락. 구강 상태·복용약·섭취·수분과 발생 순서를 확인한다. 갈증·다뇨·체중감소, 흉통·휴식 중 숨참, 심한 탈수는 원인 평가를 우선하며 경구 생맥산의 출전별 약량과 주사 제형을 구별한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison",
+            "quote": "기혈양허에서는 식욕·활동 저하와 창백·어지럼을, 기음부족에서는 활동 후 피로와 입마름·갈증·발한 뒤 소모를 함께 살핍니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern-shengmai-san--hasSymptomContext--symptom-dry-mouth",
+      "subject": "pattern-shengmai-san",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-dry-mouth",
+      "source": "formulas/shengmai-san.md#qi-yin-assessment",
+      "quote": "생맥산의 기음부족·진액소모 맥락에서는 피로와 입마름을 함께 살피고, 갈증·발한 뒤 소모·숨이 짧은 느낌의 동반 양상과 발생 순서를 확인합니다.",
+      "scope": "피로와 입마름에 갈증·발한 뒤 소모·숨이 짧은 느낌이 어떻게 겹치는지 살피는 기음부족의 감별 맥락. 구강 상태·복용약·섭취·수분과 발생 순서를 확인한다. 갈증·다뇨·체중감소, 흉통·휴식 중 숨참, 심한 탈수는 원인 평가를 우선하며 경구 생맥산의 출전별 약량과 주사 제형을 구별한다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency",
+          "qi-blood-deficiency"
+        ],
+        "assessment_note": "피로와 입마름에 갈증·발한 뒤 소모·숨이 짧은 느낌이 어떻게 겹치는지 살피는 기음부족의 감별 맥락. 구강 상태·복용약·섭취·수분과 발생 순서를 확인한다. 갈증·다뇨·체중감소, 흉통·휴식 중 숨참, 심한 탈수는 원인 평가를 우선하며 경구 생맥산의 출전별 약량과 주사 제형을 구별한다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison",
+            "quote": "기혈양허에서는 식욕·활동 저하와 창백·어지럼을, 기음부족에서는 활동 후 피로와 입마름·갈증·발한 뒤 소모를 함께 살핍니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shengmai-donguibogam--hasTraditionalPatternContext--pattern-shengmai-san",
+      "subject": "shengmai-donguibogam",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "pattern-shengmai-san",
+      "source": "formulas/shengmai-san.md#donguibogam-version",
+      "quote": "계절보다 피로·구건·갈증·발한 뒤 회복저하의 조합을 확인하고, 기허·음액부족의 비중을 판단합니다.",
+      "scope": "동의보감 잡병편 권3 서·하서의보기의 생맥산 2:1:1 수록형을 현재 문서의 기음부족·진액소모 해설과 연결한다. 맥문동 二錢·인삼과 오미자 各一錢을 유지하고 의학심오의 오미자 十五粒과 구별한다. 경구 수록방의 전통 변증 맥락이며 현대 질환 진단·주사 제형·임상효과로 확대하지 않는다."
     }
   ]
 }

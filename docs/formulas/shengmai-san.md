@@ -117,6 +117,12 @@ last_reviewed: 2026-10-08
 
 갈증·다뇨·체중감소가 있으면 혈당을, 숨참·흉통·부종이 있으면 심폐질환을 먼저 확인합니다. 열사병이나 심한 탈수는 생맥산 감별보다 즉각적인 수분·전해질 치료가 우선입니다.
 
+### 피로와 입마름을 함께 평가하기 {#qi-yin-assessment}
+
+생맥산의 기음부족·진액소모 맥락에서는 피로와 입마름을 함께 살피고, 갈증·발한 뒤 소모·숨이 짧은 느낌의 동반 양상과 발생 순서를 확인합니다. 활동·더위·질병 전후의 섭취와 수분 상태, 구강 상태·복용약을 함께 기록합니다.
+
+활동 후 피로와 건조감은 [기허](../diagnostics/qi-deficiency.md#observation-assessment)·[일반 음허](../diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment)·[기혈양허](../diagnostics/patterns/qi-blood-deficiency.md#mixed-assessment)와 비교합니다. [기혈양허와 기음부족 감별](../diagnostics/differentials/qi-vs-blood-vs-qi-blood.md#mixed-deficiency-comparison)에서 창백·어지럼·출혈 이력과 갈증·발한의 비중을 나누어 볼 수 있습니다. 경과는 활동 지속시간·갈증·발한·입마름과 수면 뒤 회복감을 함께 추적합니다.
+
 ## 비슷한 처방과 감별
 
 | 처방 | 중심 차이 |
@@ -127,6 +133,8 @@ last_reviewed: 2026-10-08
 | [경옥고](gyeongok-go.md) | 장기적인 기음·진액·허손 관리 |
 | [보폐탕](bufei-tang.md) | 폐기허와 기침의 비중이 큼 |
 | [옥병풍산](yupingfeng-san.md) | 표허·자한·반복적인 외감 경향 중심 |
+
+기음부족을 비교하는 배합은 출전별 구성과 함께 확인합니다. 《의학심오》의 맥문동 2전·인삼 1전·오미자 15립형은 [원문 구성표](#source-dose-original)에, 《동의보감》의 맥문동 2전·인삼과 오미자 각 1전형은 [별도 수록본](#donguibogam-version)에 정리했습니다. 두 수록형의 원 단위와 경구 투여 맥락을 보존해 비교합니다.
 
 ## 활용을 기록하는 법
 
