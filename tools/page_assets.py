@@ -24,6 +24,7 @@ def needed_assets(html, source):
     markers.feed(html)
     attributes, ids, classes = markers.attributes, markers.ids, markers.classes
     tools = bool(attributes & {"data-archive-compare", "data-archive-finder"})
+    symptoms = "data-symptom-explorer" in attributes
     atlas = bool(ids & {"acupoint-controls", "acupoint-discovery"}) or "acupoint-region" in classes
     daily = bool(attributes & {"data-daily-km", "data-daily-km-topics"})
     return {
@@ -34,7 +35,9 @@ def needed_assets(html, source):
         "assets/archive-tools/search-core.js": tools,
         "assets/archive-tools/ai-client.js": "data-archive-finder" in attributes,
         "assets/archive-tools/tools.js": tools,
-        "assets/archive-tools/tools.css": tools,
+        "assets/archive-tools/tools.css": tools or symptoms,
+        "assets/archive-tools/symptom-core.js": symptoms,
+        "assets/archive-tools/symptom-explorer.js": symptoms,
         "assets/donguisusebowon/reader.js": "dsb-reader" in ids,
         "assets/donguisusebowon/reader.css": "dsb-reader" in ids,
         "assets/donguibogam/bootstrap.js": "dgb-reader" in ids,
