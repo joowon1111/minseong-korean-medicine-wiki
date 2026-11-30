@@ -4,6 +4,7 @@ tags: [증상, 질환, 임상감별, 한의학]
 status: 검토완료
 last_reviewed: 2026-08-20
 description: 식욕·조기포만·식후 불편을 구분하고 기존 검사·약물, 비위·담습 변증과 섭취량·체중·경과 평가를 연결합니다.
+search_primary_queries: ["과식 뒤 트림과 신물이 올라와요", "과식 트림 신물 오심"]
 ---
 # 소화불량 임상 평가 {#_1}
 
@@ -34,7 +35,8 @@ description: 식욕·조기포만·식후 불편을 구분하고 기존 검사·
 |---|---|---|
 | 비위기허 | 식사량·기력·배변의 저하 | [사군자탕·육군자탕 비교](../compare/sijunzi-vs-liujunzi.md) |
 | 담습·기체 | 메스꺼움·그득함·트림과 식후 불편 | [소화 한약 처방 비교](../herbal-integrated/formula-for-digestion.md) |
-| 식적·한열 | 과식과의 관계, 냉온 반응, 통증·배변 | [담음과 식적의 차이](../diagnostics/differentials/phlegm-vs-food-stagnation.md) |
+| 식적 | 과식 뒤 트림·신물·오심·그득함이 시작됐는지, 평소 식사량·기력과 얼마나 다른지 | [보화환 단계심법형의 소식화적·화위](../formulas/baohe-wan.md#traditional-pattern-care) · [담음과 식적 비교](../diagnostics/differentials/phlegm-vs-food-stagnation.md) |
+| 한열·배변 | 냉온 반응, 명치 불편과 장명·설사의 동반 양상 | [기능성소화불량의 처방 구성](../conditions/functional-dyspepsia.md#formula-composition) |
 | 수면·정서 동반 | 긴장·불면과 소화 증상의 시간 관계 | [스트레스와 소화](../autonomic/stress-digestion.md) |
 
 [기능성소화불량의 처방 구성](../conditions/functional-dyspepsia.md#formula-composition)에서는 향사육군자탕·반하사심탕 등 배합 차이를, [원문에서 식사 기능을 읽는 방법](../conditions/functional-dyspepsia.md#classical-function)에서는 음식 섭취와 동반 양상의 맥락을 확인합니다. 식후 포만과 명치 통증이 함께 있어도 어느 쪽이 섭취를 더 제한하는지 정해야 치료 반응을 비교하기 쉽습니다.

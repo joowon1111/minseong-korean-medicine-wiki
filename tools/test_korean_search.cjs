@@ -549,3 +549,23 @@ test('source-specific herb names reach their explanatory pages without merging f
     fs.rmSync(folder, {recursive: true, force: true});
   }
 });
+
+
+test('sleep-heart and post-meal questions reach clinical comparisons in the actual generated index', async () => {
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'symptom-pathways-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:path.join(__dirname,'..')});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const [query,url] of [
+      ['잠이 안 오고 두근거리며 입이 말라요','/questions/choice/insomnia-palpitations/'],
+      ['피곤한데 잠이 안 오고 마음이 가라앉지 않아요','/symptom-clinical/insomnia/'],
+      ['과식 뒤 트림과 신물이 올라와요','/symptom-clinical/dyspepsia/'],
+    ]) for(const text of [query,query.replace(/\s/g,'')]) {
+      await b.enter(text);
+      assert.equal(resultUrls(b)[0],url,text);
+    }
+  } finally {fs.rmSync(folder,{recursive:true,force:true});}
+});

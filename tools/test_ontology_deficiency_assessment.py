@@ -37,9 +37,16 @@ class DeficiencyAssessmentTests(unittest.TestCase):
                                  ('symptom-cold-sensation', 'yang-deficiency')]:
             with self.subTest(symptom=symptom):
                 rows = view['routes'][symptom]
-                self.assertEqual({r['pattern']['@id'] for r in rows}, {RESOURCE + '#' + pattern})
+                self.assertIn(RESOURCE + '#' + pattern, {r['pattern']['@id'] for r in rows})
+                generic = [r for r in rows if r['pattern']['@id'] == RESOURCE + '#' + pattern]
+                self.assertTrue(generic)
+                if symptom == 'symptom-dry-mouth':
+                    retained = [r for r in rows if r['pattern']['@id'] == RESOURCE + '#heart-kidney-yin-blood-deficiency']
+                    self.assertEqual(len(retained), 1)
+                    self.assertEqual([f['formula']['@id'] for f in retained[0]['formula_contexts']],
+                                     [RESOURCE + '#tianwang-buxin-yifang'])
                 # Generic symptom assessment must not inherit kidney-formula routes.
-                self.assertTrue(all(not r['formula_contexts'] for r in rows))
+                self.assertTrue(all(not r['formula_contexts'] for r in generic))
                 self.assertNotEqual(self.nodes[RESOURCE + '#' + pattern]['foaf:page'],
                                     self.nodes[RESOURCE + '#kidney-' + pattern]['foaf:page'])
                 self.assertIn('장부별', self.nodes[RESOURCE + '#' + pattern]['skos:definition']['@value'])

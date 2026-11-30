@@ -28,6 +28,12 @@ keywords:
 <p>증상 탐색을 준비하고 있습니다. 아래의 증상 분류에서도 상세 자료를 찾을 수 있습니다.</p>
 </div>
 
+| 함께 불편한 증상 | 먼저 비교할 내용 | 상세 자료 |
+|---|---|---|
+| 잠이 얕고 두근거리며 입이 마름·밤의 열감 | 식욕·기력 저하와 건조·열감의 비중, 실제 심장 리듬과 약물 | [불면·두근거림의 동반 증상 비교](../questions/choice/insomnia-palpitations.md#sleep-palpitations-pattern) |
+| 피로한데 잠이 안 오고 마음이 가라앉지 않음 | 허번불면과 심비양허, 수면 기회·낮 기능 | [불면 임상 평가](../symptom-clinical/insomnia.md#_3) |
+| 과식 뒤 트림·신물·메스꺼움·명치 그득함 | 식적과 평소 비위허약·담습, 섭취량·체중 변화 | [소화불량의 변증·처방 비교](../symptom-clinical/dyspepsia.md#_4) |
+
 [위험신호·감별](../symptom-clinical/red-flags.md)과 [상담 전 준비](../conditions/herbal-consultation-prep.md)에서 증상의 경과·복용약·검사 결과 등 함께 확인할 항목을 살펴보세요.
 
 ## 왜 이 분류를 적용하나요? {#_2}
