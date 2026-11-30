@@ -3,6 +3,7 @@
 <html lang="ko" class="no-js">
   <head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
@@ -27,6 +28,10 @@
       <link rel="icon" href="../../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
     
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+
     
   
     <title>오적산 구성·몸이 차고 아플 때 보는 단서 - 민성 한의학 아카이브</title>
@@ -90,7 +95,7 @@
 <meta name="archive:document-id" content="MSA-28D016EAC76EA1A8">
 <meta name="archive:text-sha256" content="c8e8948e661cb503f159f47acf48ed6e9ace75b16149ff2fad09363b601cbab5">
 <meta name="archive:source-sha256" content="cee71fab711d88c4661a3bc26152744d1c974c879a7fb6a2d16d5fa0c1646290">
-<meta name="archive:commit" content="0edbeab965e799f397caf16c5178c83eef087a11">
+<meta name="archive:commit" content="45b50f141f126ee26f0635f54c368c8433c86d99">
 </head>
   
   
@@ -104,8 +109,8 @@
     <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green">
   
     
-    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
-    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off" aria-label="사이트 메뉴">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off" aria-label="사이트 검색">
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
@@ -132,7 +137,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19 2-5 4.5v11l5-4.5zM6.5 5C4.55 5 2.45 5.4 1 6.5v14.66c0 .25.25.5.5.5.1 0 .15-.07.25-.07 1.35-.65 3.3-1.09 4.75-1.09 1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.31 4.75 1.06.1.05.15.03.25.03.25 0 .5-.25.5-.5V6.5c-.6-.45-1.25-.75-2-1V19c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V6.5C10.55 5.4 8.45 5 6.5 5"/></svg>
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer">
+    <label class="md-header__button md-icon" for="__drawer" role="button" tabindex="0" aria-controls="__drawer_panel" aria-expanded="false" aria-label="사이트 메뉴" data-archive-toggle="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
@@ -186,13 +191,13 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search">
+        <label class="md-header__button md-icon" for="__search" role="button" tabindex="0" aria-controls="__search_panel" aria-expanded="false" aria-label="사이트 검색" data-archive-toggle="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
+  <div class="md-search__inner" role="search" id="__search_panel">
     <form class="md-search__form" name="search">
       <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
@@ -514,7 +519,7 @@
   
 
 
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0" id="__drawer_panel">
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="민성 한의학 아카이브" class="md-nav__button md-logo" aria-label="민성 한의학 아카이브" data-md-component="logo">
       
@@ -749,7 +754,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked aria-label="본초·방제">
         
           
           <div class="md-nav__link md-nav__container">
@@ -784,7 +789,7 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true" id="__nav_4_panel">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
@@ -957,7 +962,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" checked aria-label="일반 방제 임상 지도">
         
           
           <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="">
@@ -978,7 +983,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="true" id="__nav_4_5_panel">
           <label class="md-nav__title" for="__nav_4_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1086,10 +1091,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5_2" checked aria-label="비위·소화·한열 조화">
         
           
-          <label class="md-nav__link" for="__nav_4_5_2" id="__nav_4_5_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_5_2" id="__nav_4_5_2_label" role="button" tabindex="0" aria-controls="__nav_4_5_2_panel" aria-expanded="true" aria-label="비위·소화·한열 조화" data-archive-toggle="__nav_4_5_2">
             
   
   
@@ -1107,7 +1112,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_5_2_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_5_2_label" aria-expanded="true" id="__nav_4_5_2_panel">
           <label class="md-nav__title" for="__nav_4_5_2">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1702,13 +1707,13 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc" aria-label="이 문서의 목차">
       
       
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
+        <label class="md-nav__link md-nav__link--active" for="__toc" role="button" tabindex="0" aria-controls="__toc_panel" aria-expanded="false" aria-label="이 문서의 목차" data-archive-toggle="__toc">
           
   
   
@@ -1759,7 +1764,7 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="목차">
+<nav class="md-nav md-nav--secondary" aria-label="목차" id="__toc_panel">
   
   
   
@@ -3098,7 +3103,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11"  aria-label="상세 자료실">
         
           
           <div class="md-nav__link md-nav__container">
@@ -3133,7 +3138,7 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="false" id="__nav_4_11_panel">
           <label class="md-nav__title" for="__nav_4_11">
             <span class="md-nav__icon md-icon"></span>
             
@@ -4595,6 +4600,9 @@
       <p class="archive-publisher__title">한의학 지식을 잇는, 민성의 기록</p>
       <p>고전의 원문과 해석, 본초·방제·침구와 현대 연구를<br class="archive-publisher__break"> 함께 찾아 읽는 교육·학술 아카이브입니다.</p>
       <nav class="archive-publisher__links" aria-label="아카이브 자료 확인">
+        <a href="../../guide/" rel="about">아카이브 소개</a>
+        <a href="../../guide/contact/">문의·오류 정정</a>
+        <a href="../../guide/privacy/" rel="privacy-policy">개인정보 안내</a>
         <a href="../../guide/editorial-policy/">자료 선정·편집 원칙</a>
         <a href="../../guide/citation-policy/">출처·인용 안내</a>
         <a href="../../ai/site-structure/">AI 자료 이용 안내</a>
@@ -4653,7 +4661,7 @@
       
         <script src="../../assets/content-provenance.js?v=20261025"></script>
       
-        <script src="../../assets/reading-layout.js?v=20261018"></script>
+        <script src="../../assets/reading-layout.js?v=20261130"></script>
       
         <script src="../../assets/article-sharing.js?v=20261014"></script>
       

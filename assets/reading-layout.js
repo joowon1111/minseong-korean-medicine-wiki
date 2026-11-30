@@ -26,7 +26,43 @@
   }
 
   let observer;
+  function updateDisclosures() {
+    document.querySelectorAll("[data-archive-toggle]").forEach(button => {
+      const input = document.getElementById(button.dataset.archiveToggle);
+      const panel = document.getElementById(button.getAttribute("aria-controls"));
+      if (!input || !panel) return;
+      // A desktop sidebar/search can remain visible with its mobile toggle off.
+      const rect = panel.getBoundingClientRect();
+      const rendered = panel.checkVisibility
+        ? panel.checkVisibility({visibilityProperty: true, opacityProperty: true})
+        : rect.width > 0 && getComputedStyle(panel).visibility !== "hidden";
+      const visible = rendered && rect.right > 0 && rect.left < innerWidth
+        && rect.bottom > 0 && rect.top < innerHeight;
+      button.setAttribute("aria-expanded", String(input.checked || visible));
+    });
+  }
+
+  document.addEventListener("change", updateDisclosures);
+  document.addEventListener("transitionend", updateDisclosures);
+  window.addEventListener("resize", updateDisclosures);
+  // The theme also closes panels programmatically (Escape, result selection).
+  document.addEventListener("click", () => requestAnimationFrame(updateDisclosures));
+  document.addEventListener("keydown", event => {
+    const button = event.target.closest?.("[data-archive-toggle]");
+    if (!button || !["Enter", " "].includes(event.key)) {
+      if (event.key === "Escape") requestAnimationFrame(updateDisclosures);
+      return;
+    }
+    const input = document.getElementById(button.dataset.archiveToggle);
+    if (!input || event.repeat) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    input.click();
+    requestAnimationFrame(updateDisclosures);
+  }, true);
+
   function init() {
+    updateDisclosures();
     revealAnchor();
     observer?.disconnect();
     const tables = document.querySelectorAll(".md-typeset__scrollwrap");
