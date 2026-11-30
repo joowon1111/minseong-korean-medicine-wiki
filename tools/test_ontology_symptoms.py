@@ -98,7 +98,7 @@ class SymptomContextTests(unittest.TestCase):
             self.assertNotIn('km:hasSymptomContext', node)
             if node.get('rdf:subject', {}).get('@id', '').startswith(RESOURCE + '#symptom-'):
                 self.fail('Symptom must not become a diagnosis or prescription subject')
-        self.assertEqual(len(self.new), 24)
+        self.assertEqual(len(self.new), 34)
 
     def test_missing_wrong_or_rule_like_qualifications_fail_closed(self):
         mutations = [

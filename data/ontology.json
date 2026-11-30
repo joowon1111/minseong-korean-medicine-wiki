@@ -11253,6 +11253,67 @@
         "잘 놀람"
       ],
       "definition": "작은 자극에도 쉽게 놀라는 양상. 상황·수면·심계·기력을 함께 확인한다."
+    },
+    {
+      "id": "yin-deficiency",
+      "type": "Pattern",
+      "label": "음허",
+      "page": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+      "definition": "몸을 자양하고 윤택하게 하는 음의 기능 부족을 건조·열감·도한 등의 조합으로 살피는 전통 변증 범주. 장부별 신음허 등의 세부 평가와 범위를 구별한다.",
+      "aliases": [
+        "陰虛"
+      ]
+    },
+    {
+      "id": "yang-deficiency",
+      "type": "Pattern",
+      "label": "양허",
+      "page": "diagnostics/qi-blood-fluid-patterns.md#yang-deficiency-assessment",
+      "definition": "온양·활동·기화 기능의 부족을 냉감·활동 저하와 소화·배설의 변화로 살피는 전통 변증 범주. 장부별 신양허 등의 세부 평가와 범위를 구별한다.",
+      "aliases": [
+        "陽虛"
+      ]
+    },
+    {
+      "id": "symptom-dry-mouth",
+      "type": "Symptom",
+      "label": "입마름",
+      "page": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+      "definition": "입이나 목이 마르다는 호소. 섭취량·약물·구강 상태와 원인 질환을 함께 평가한다.",
+      "aliases": [
+        "구강건조",
+        "입·목 건조"
+      ]
+    },
+    {
+      "id": "symptom-heat-sensation",
+      "type": "Symptom",
+      "label": "열감",
+      "page": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+      "definition": "몸이 덥거나 열이 나는 듯한 주관적 느낌. 발생 시간·환경과 측정 체온을 따로 기록한다.",
+      "aliases": [
+        "몸의 열감"
+      ]
+    },
+    {
+      "id": "symptom-night-sweats",
+      "type": "Symptom",
+      "label": "야간 발한",
+      "page": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+      "definition": "잠든 사이 땀이 나는 양상. 실내 온도·침구·복용약과 동반 증상·경과를 함께 확인한다.",
+      "aliases": [
+        "도한"
+      ]
+    },
+    {
+      "id": "symptom-cold-sensation",
+      "type": "Symptom",
+      "label": "냉감",
+      "page": "diagnostics/qi-blood-fluid-patterns.md#yang-deficiency-assessment",
+      "definition": "몸의 일부가 차게 느껴지거나 추위를 타는 호소. 부위·시간·온열 반응과 원인을 함께 평가한다.",
+      "aliases": [
+        "추위를 탐"
+      ]
     }
   ],
   "predicates": {
@@ -36546,6 +36607,282 @@
           {
             "source": "formulas/jiawei-wendan-tang.md#traditional-pattern-care",
             "quote": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qi-deficiency--hasSymptomContext--symptom-fatigue",
+      "subject": "qi-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-fatigue",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [기허](qi-deficiency.md#observation-assessment) | 피로·식욕저하 | 같은 활동에서 지치는 시점, 휴식 뒤 회복, 말·호흡의 힘과 활동 중 발한 | 활동 지속시간, 휴식 횟수, 식사량 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-poor-appetite"
+        ],
+        "compare_patterns": [
+          "blood-deficiency",
+          "yang-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-deficiency.md#observation-assessment",
+            "quote": "피로를 문진할 때는 **언제 지치는지, 어느 정도 쉬어야 하는지, 식사·호흡·발한이 어떻게 달라지는지**를 구체적으로 묻습니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qi-deficiency--hasSymptomContext--symptom-poor-appetite",
+      "subject": "qi-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-poor-appetite",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [기허](qi-deficiency.md#observation-assessment) | 피로·식욕저하 | 같은 활동에서 지치는 시점, 휴식 뒤 회복, 말·호흡의 힘과 활동 중 발한 | 활동 지속시간, 휴식 횟수, 식사량 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue"
+        ],
+        "compare_patterns": [
+          "blood-deficiency",
+          "yang-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-deficiency.md#observation-assessment",
+            "quote": "피로를 문진할 때는 **언제 지치는지, 어느 정도 쉬어야 하는지, 식사·호흡·발한이 어떻게 달라지는지**를 구체적으로 묻습니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "blood-deficiency--hasSymptomContext--symptom-fatigue",
+      "subject": "blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-fatigue",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [혈허](blood-deficiency.md#observation-assessment) | 피로·어지럼·심계 | 안색·입술의 창백, 눈·피부 건조, 수면과 월경·출혈 이력 | 어지럼·심계 빈도, 수면, 출혈과 검사 변화 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-dizziness",
+          "symptom-palpitation"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/blood-deficiency.md#observation-assessment",
+            "quote": "혈허를 평가할 때는 **창백·어지럼·심계·건조와 수면 변화의 조합**을 확인하고 출혈·영양 상태를 함께 검토합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "blood-deficiency--hasSymptomContext--symptom-dizziness",
+      "subject": "blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-dizziness",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [혈허](blood-deficiency.md#observation-assessment) | 피로·어지럼·심계 | 안색·입술의 창백, 눈·피부 건조, 수면과 월경·출혈 이력 | 어지럼·심계 빈도, 수면, 출혈과 검사 변화 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue",
+          "symptom-palpitation"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/blood-deficiency.md#observation-assessment",
+            "quote": "혈허를 평가할 때는 **창백·어지럼·심계·건조와 수면 변화의 조합**을 확인하고 출혈·영양 상태를 함께 검토합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "blood-deficiency--hasSymptomContext--symptom-palpitation",
+      "subject": "blood-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-palpitation",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [혈허](blood-deficiency.md#observation-assessment) | 피로·어지럼·심계 | 안색·입술의 창백, 눈·피부 건조, 수면과 월경·출혈 이력 | 어지럼·심계 빈도, 수면, 출혈과 검사 변화 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue",
+          "symptom-dizziness"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/blood-deficiency.md#observation-assessment",
+            "quote": "혈허를 평가할 때는 **창백·어지럼·심계·건조와 수면 변화의 조합**을 확인하고 출혈·영양 상태를 함께 검토합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "yin-deficiency--hasSymptomContext--symptom-dry-mouth",
+      "subject": "yin-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-dry-mouth",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [음허](#yin-deficiency-assessment) | 입마름·열감·야간 발한 | 입·목 건조, 오후·밤 열감, 잠든 사이 땀, 수면 중 각성 | 건조·열감의 시간대, 발한·각성 빈도 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-heat-sensation",
+          "symptom-night-sweats"
+        ],
+        "compare_patterns": [
+          "blood-deficiency",
+          "yang-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+            "quote": "음허(陰虛)는 몸을 자양하고 윤택하게 하는 음의 기능이 부족하다는 전통적 설명입니다. 입·목의 건조, 오후·야간 열감과 잠든 사이 땀이 나는 도한을 함께 살핍니다. 열감이 있을 때는 느끼는 더위와 측정 체온을 따로 기록하고, 실내 온도·침구·복용약·폐경 전후 변화도 확인합니다. 건조는 물 섭취량·구강 상태·눈 건조를 함께 평가합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "yin-deficiency--hasSymptomContext--symptom-heat-sensation",
+      "subject": "yin-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-heat-sensation",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [음허](#yin-deficiency-assessment) | 입마름·열감·야간 발한 | 입·목 건조, 오후·밤 열감, 잠든 사이 땀, 수면 중 각성 | 건조·열감의 시간대, 발한·각성 빈도 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-dry-mouth",
+          "symptom-night-sweats"
+        ],
+        "compare_patterns": [
+          "blood-deficiency",
+          "yang-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+            "quote": "음허(陰虛)는 몸을 자양하고 윤택하게 하는 음의 기능이 부족하다는 전통적 설명입니다. 입·목의 건조, 오후·야간 열감과 잠든 사이 땀이 나는 도한을 함께 살핍니다. 열감이 있을 때는 느끼는 더위와 측정 체온을 따로 기록하고, 실내 온도·침구·복용약·폐경 전후 변화도 확인합니다. 건조는 물 섭취량·구강 상태·눈 건조를 함께 평가합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "yin-deficiency--hasSymptomContext--symptom-night-sweats",
+      "subject": "yin-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-night-sweats",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [음허](#yin-deficiency-assessment) | 입마름·열감·야간 발한 | 입·목 건조, 오후·밤 열감, 잠든 사이 땀, 수면 중 각성 | 건조·열감의 시간대, 발한·각성 빈도 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-dry-mouth",
+          "symptom-heat-sensation"
+        ],
+        "compare_patterns": [
+          "blood-deficiency",
+          "yang-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-blood-fluid-patterns.md#yin-deficiency-assessment",
+            "quote": "음허(陰虛)는 몸을 자양하고 윤택하게 하는 음의 기능이 부족하다는 전통적 설명입니다. 입·목의 건조, 오후·야간 열감과 잠든 사이 땀이 나는 도한을 함께 살핍니다. 열감이 있을 때는 느끼는 더위와 측정 체온을 따로 기록하고, 실내 온도·침구·복용약·폐경 전후 변화도 확인합니다. 건조는 물 섭취량·구강 상태·눈 건조를 함께 평가합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-deficiency--hasSymptomContext--symptom-fatigue",
+      "subject": "yang-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-fatigue",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [양허](#yang-deficiency-assessment) | 피로·냉감 | 추위를 타는 정도와 따뜻할 때의 변화, 식사·대변·배뇨·부종 | 냉감의 부위·시간, 활동량, 대변·배뇨 변화 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-cold-sensation"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-blood-fluid-patterns.md#yang-deficiency-assessment",
+            "quote": "양허(陽虛)는 몸을 따뜻하게 하고 활동과 기화를 돕는 양의 기능이 부족하다는 전통적 설명입니다. 냉감의 부위와 시간대, 따뜻한 환경에서의 반응을 피로·활동력과 함께 확인합니다. 식후 불편·묽은 변·배뇨·부종이 동반되면 발생 시점과 평소 상태의 차이를 기록합니다. 새로운 냉감·부종에는 병력과 복용약을 검토하고 필요한 원인 검사를 정합니다."
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-deficiency--hasSymptomContext--symptom-cold-sensation",
+      "subject": "yang-deficiency",
+      "predicate": "hasSymptomContext",
+      "object": "symptom-cold-sensation",
+      "source": "diagnostics/qi-blood-fluid-patterns.md#four-deficiency-assessment",
+      "quote": "| [양허](#yang-deficiency-assessment) | 피로·냉감 | 추위를 타는 정도와 따뜻할 때의 변화, 식사·대변·배뇨·부종 | 냉감의 부위·시간, 활동량, 대변·배뇨 변화 |",
+      "scope": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "symptom_context": {
+        "co_symptoms_to_assess": [
+          "symptom-fatigue"
+        ],
+        "compare_patterns": [
+          "qi-deficiency",
+          "yin-deficiency"
+        ],
+        "assessment_note": "기허·혈허·음허·양허를 비교하는 문진 맥락. 표의 관찰·경과 항목과 병력·진찰·필요한 검사를 함께 확인하며, 증상 개수나 설문 점수로 변증·처방을 자동 결정하지 않는다.",
+        "inference_policy": "context-only",
+        "supporting_passages": [
+          {
+            "source": "diagnostics/qi-blood-fluid-patterns.md#yang-deficiency-assessment",
+            "quote": "양허(陽虛)는 몸을 따뜻하게 하고 활동과 기화를 돕는 양의 기능이 부족하다는 전통적 설명입니다. 냉감의 부위와 시간대, 따뜻한 환경에서의 반응을 피로·활동력과 함께 확인합니다. 식후 불편·묽은 변·배뇨·부종이 동반되면 발생 시점과 평소 상태의 차이를 기록합니다. 새로운 냉감·부종에는 병력과 복용약을 검토하고 필요한 원인 검사를 정합니다."
           }
         ]
       }

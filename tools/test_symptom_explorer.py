@@ -16,9 +16,9 @@ class SymptomExplorerTests(unittest.TestCase):
 
     def test_every_symptom_and_qualified_route_is_preserved(self):
         symptoms = [n for n in self.payload['@graph'] if 'km:Symptom' in n.get('@type', [])]
-        self.assertEqual(len(symptoms), 15)
+        self.assertEqual(len(symptoms), 19)
         self.assertEqual(len(self.view['routes']), len(symptoms))
-        self.assertEqual(sum(map(len, self.view['routes'].values())), 24)
+        self.assertEqual(sum(map(len, self.view['routes'].values())), 34)
         for symptom in self.view['symptoms']:
             self.assertEqual(self.view['routes'][symptom['id']], symptom_context_routes(self.payload, symptom['id']))
             self.assertTrue(symptom['expressions'])

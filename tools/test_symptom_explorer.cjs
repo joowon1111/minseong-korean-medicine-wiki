@@ -4,8 +4,8 @@ const {execFileSync} = require('node:child_process');
 const api = require('../docs/assets/archive-tools/symptom-core.js');
 const data = JSON.parse(execFileSync('python', ['-c', `import sys,json;sys.path.insert(0,'tools');from pathlib import Path;from ontology import build_ontology;from symptom_explorer import build_symptom_explorer;p,_=build_ontology(Path('docs'),Path('data/ontology.json'));print(json.dumps(build_symptom_explorer(p)))`], {encoding:'utf8',maxBuffer:4*1024*1024}));
 const resolve = query => api.resolve(data.symptoms,query);
-test('all 15 symptom IDs can be found by name and spaced colloquial expressions', () => {
-  assert.equal(data.symptoms.length,15);
+test('all symptom IDs can be found by name and spaced colloquial expressions', () => {
+  assert.equal(data.symptoms.length,19);
   for(const s of data.symptoms) {
     assert.ok(resolve(s.label).ids.includes(s.id),s.label);
     for(const term of s.expressions) {
