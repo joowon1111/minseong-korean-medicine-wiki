@@ -17,6 +17,26 @@ const rows = [
 
 const resultUrls = (b) => [...b.panel.innerHTML.matchAll(/class="ms-ksearch-item" href="([^"]+)"/g)].map(m => m[1]);
 
+test('four deficiency assessment queries reach the comparison and validated instruments', async () => {
+  const root=path.join(__dirname,'..');
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'deficiency-assessment-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:root});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const query of ['기허 혈허 음허 양허 비교','기허혈허음허양허비교','기혈음양허 평가','기혈 음양허 평가','QBYY-Q']){
+      await b.enter(query);
+      assert.equal(resultUrls(b)[0],'/diagnostics/qi-blood-fluid-patterns/',query);
+    }
+    const row=archive.find(r=>r.url==='/diagnostics/qi-blood-fluid-patterns/');
+    assert.match(row.text,/32개 문항/);
+    assert.match(row.text,/판정이 불일치/);
+    assert.match(row.text,/생리학적 기전/);
+  } finally {fs.rmSync(folder,{recursive:true,force:true});}
+});
+
 test('Sasang ontology queries and all nine predicates reach the complete AI retrieval guide', async () => {
   const root = path.join(__dirname, '..');
   const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'sasang-ontology-search-'));

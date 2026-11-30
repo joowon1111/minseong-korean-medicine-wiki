@@ -10,6 +10,8 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
   try {
     for (const [name, viewport] of [['mobile',{width:390,height:844}],['desktop',{width:1440,height:1000}]]) {
       const context = await browser.newContext({viewport}); const page = await context.newPage(); const errors=[];
+      page.setDefaultTimeout(30000);
+      page.setDefaultNavigationTimeout(30000);
       page.on('pageerror', e => errors.push(e.message));
       await require('./check_symptom_explorer.cjs')(page, base, name);
       await page.goto(base+'/network/#ontology-composition-tables');

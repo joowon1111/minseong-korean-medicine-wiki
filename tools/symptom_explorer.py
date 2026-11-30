@@ -4,6 +4,9 @@ from ontology import symptom_context_routes
 # Colloquial search expressions are navigation aliases, not ontology assertions.
 EXPRESSIONS = {
     'symptom-dry-mouth': ['입이 말라', '입이 마르', '목이 말라', '목이 마르'],
+    'symptom-heat-sensation': ['몸에 열감', '몸이 달아올라'],
+    'symptom-night-sweats': ['자면서 땀이', '잘 때 땀이', '밤에 땀이'],
+    'symptom-cold-sensation': ['몸이 차가워', '손발이 차가워', '추위를 많이 타'],
     'symptom-night-heat': ['밤에 열감', '밤에 몸이 뜨거', '밤이면 열이 나'],
     'symptom-belching': ['트림이 나', '트림이 자꾸', '트림을 자주'],
     'symptom-sour-regurgitation': ['신물이 올라', '신물이 나'],

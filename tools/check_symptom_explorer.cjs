@@ -4,7 +4,7 @@ module.exports = async function checkSymptoms(page, base, name) {
   await page.goto(base+'/symptom-herbal-guide/');
   const root=page.locator('[data-symptom-explorer]');
   await root.getByRole('checkbox').first().waitFor();
-  assert.equal(await root.getByRole('checkbox').count(),19);
+  assert.equal(await root.getByRole('checkbox').count(),22);
   assert.equal(await root.locator('fieldset').evaluate(e=>getComputedStyle(e).display),'flex','symptom styles must be loaded');
   assert.ok(await root.locator('label').evaluateAll(labels=>labels.every(e=>e.getBoundingClientRect().height>=44)),'symptom labels need touch-sized targets');
   const input=root.getByRole('searchbox');
@@ -35,6 +35,15 @@ module.exports = async function checkSymptoms(page, base, name) {
   await submit('트림이 나고 신물이 올라와요');
   assert.equal(await root.locator('[data-symptom-id]').count(),2);
   assert.equal(await root.locator('[data-symptom-id="symptom-belching"] [data-formula-id="baohe-danxi"]').count(),1);
+  await submit('입이 마르고 밤에 땀이 나요');
+  assert.equal(await root.locator('[data-symptom-id="symptom-dry-mouth"]').count(),1);
+  assert.equal(await root.locator('[data-symptom-id="symptom-night-sweats"]').count(),1);
+  assert.equal(await root.locator('[data-pattern-id="yin-deficiency"]').count(),2);
+  assert.equal(await root.locator('[data-pattern-id="yin-deficiency"] [data-formula-id]').count(),0);
+  assert.equal(await root.locator('[data-pattern-id="kidney-yin-deficiency"]').count(),0);
+  await submit('손발이 차가워요');
+  assert.equal(await root.locator('[data-pattern-id="yang-deficiency"]').count(),1);
+  assert.equal(await root.locator('[data-formula-id]').count(),0);
   await submit('불안은 없고 어지러워요');
   assert.equal(await root.locator('[data-symptom-id="symptom-anxiety"]').count(),0);
   assert.equal(await root.locator('[data-symptom-id="symptom-dizziness"]').count(),1);
@@ -42,18 +51,26 @@ module.exports = async function checkSymptoms(page, base, name) {
   assert.equal(await root.locator('[data-symptom-id]').count(),0);
   assert.match(await root.getByRole('status').innerText(),/명치 답답함/);
   for(const box of await root.getByRole('checkbox').all()) await box.check();
-  assert.equal(await root.locator('[data-symptom-id]').count(),19);
-  assert.equal(await root.locator('article').count(),36);
+  assert.equal(await root.locator('[data-symptom-id]').count(),22);
+  assert.equal(await root.locator('article').count(),46);
   await root.getByRole('checkbox',{name:'불안',exact:true}).focus();
   await page.keyboard.press('Space');
-  assert.equal(await root.locator('[data-symptom-id]').count(),18);
+  assert.equal(await root.locator('[data-symptom-id]').count(),21);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   await submit('잠이 안 와요');
   await root.scrollIntoViewIfNeeded();
   await page.screenshot({path:`archive-browser-results/${name}-symptoms.png`,fullPage:false});
-  await root.getByRole('link',{name:'증상 평가와 상세 설명'}).first().click();
+  const explorerURL=page.url();
+  const detail=root.getByRole('link',{name:'증상 평가와 상세 설명'}).first();
+  const detailURL=new URL(await detail.getAttribute('href'),explorerURL).href;
+  console.log(`${name}: symptom selection and source checks passed; opening detail`);
+  // MkDocs instant navigation pushes history asynchronously after the click.
+  // Wait for that entry before going back so the test cannot return to about:blank.
+  await Promise.all([page.waitForURL(detailURL),detail.click()]);
   await page.goBack();
+  await page.waitForURL(explorerURL);
   await root.getByRole('checkbox').first().waitFor();
+  console.log(`${name}: symptom detail return passed`);
   assert.equal(await root.locator('form').count(),1,'return navigation mounts one explorer');
 
   await page.route('**/assets/archive-tools/symptom-contexts.json',route=>route.abort());
@@ -63,4 +80,5 @@ module.exports = async function checkSymptoms(page, base, name) {
   await page.unroute('**/assets/archive-tools/symptom-contexts.json');
   await root.getByRole('button',{name:'다시 불러오기'}).click();
   await root.getByRole('checkbox').first().waitFor();
+  console.log(`${name}: symptom loading failure and retry passed`);
 };
