@@ -16,8 +16,8 @@ module.exports = async function checkSymptoms(page, base, name) {
   const dongui=heart.locator('[data-formula-id="guibi-donguibogam"]');
   await jisheng.locator(':scope > summary').click();
   await dongui.locator(':scope > summary').click();
-  assert.ok(!(await jisheng.innerText()).includes('당귀'));
-  assert.ok((await dongui.innerText()).includes('당귀'));
+  assert.equal(await jisheng.locator('[data-herb-id="angelica"]').count(),0);
+  assert.equal(await dongui.locator('[data-herb-id="angelica"]').count(),1);
   await dongui.locator('.symptom-evidence').first().locator('summary').click();
   assert.ok(await dongui.locator('blockquote').first().isVisible());
   const sources=await root.locator('a').evaluateAll(as=>as.map(a=>a.href));
@@ -50,7 +50,7 @@ module.exports = async function checkSymptoms(page, base, name) {
   await page.route('**/assets/archive-tools/symptom-contexts.json',route=>route.abort());
   await page.reload();
   await root.getByRole('button',{name:'다시 불러오기'}).waitFor();
-  assert.equal(await page.locator('h2#5').count(),1,'static classification remains available');
+  assert.equal(await page.locator('[id="5"]').count(),1,'static classification remains available');
   await page.unroute('**/assets/archive-tools/symptom-contexts.json');
   await root.getByRole('button',{name:'다시 불러오기'}).click();
   await root.getByRole('checkbox').first().waitFor();

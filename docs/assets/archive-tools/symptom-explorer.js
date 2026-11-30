@@ -71,7 +71,7 @@
               detail.append(el('summary', val(formula.formula, 'skos:prefLabel')), concept(formula.formula),
                 el('p', val(formula.formula, 'skos:definition')), evidence(formula.context, '처방과 변증의 출처·적용 범위'), el('h6', '구성 본초·보조재료'));
               for (const record of formula.ingredients) {
-                const item = el('div'); item.append(concept(record['rdf:object']), evidence(record, '약량·포제·구성 출처')); detail.append(item);
+                const item = el('div', undefined, {'data-herb-id':record['rdf:object']['@id'].split('#').pop()}); item.append(concept(record['rdf:object']), evidence(record, '약량·포제·구성 출처')); detail.append(item);
               }
               article.append(detail);
             }
