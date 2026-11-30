@@ -61,7 +61,12 @@ class OntologyPages(unittest.TestCase):
         source = self.pages[BASE + '/compare/sijunzi-vs-liujunzi/']
         self.assertEqual(source['concept_ids'], [])
         self.assertTrue(any('sharesFormulaStructureWith' in key for key in source['statement_ids']))
-        self.assertNotIn(BASE + '/conditions/insomnia/', self.pages)
+        # This document now owns the curated symptom, while its linked modern
+        # differential diagnoses remain ordinary navigation destinations.
+        insomnia = self.pages[BASE + '/conditions/insomnia/']
+        self.assertEqual(insomnia['concept_ids'], [RESOURCE + '#symptom-insomnia'])
+        self.assertTrue(all('--hasSymptomContext--' in key for key in insomnia['statement_ids']))
+        self.assertNotIn(BASE + '/conditions/obstructive-sleep-apnea/', self.pages)
 
     def test_banxia_houpo_clausal_and_ingredient_paths_keep_qualifications(self):
         formula = self.pages[BASE + '/formulas/banxia-houpo-tang/']

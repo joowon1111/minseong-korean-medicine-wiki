@@ -14,6 +14,7 @@ RESOURCE = BASE + '/assets/ai/ontology.jsonld'
 TYPES = {
     'Formula': '처방 수록형', 'Herb': '본초', 'Pattern': '한의학 변증',
     'TreatmentPrinciple': '치법',
+    'Symptom': '증상 호소',
     'Constitution': '사상체질', 'SasangLearningGroup': '사상의학 학습 병증군',
     'SasangPhysiology': '사상의학 전통 생리',
     'SasangAssessmentDomain': '사상의학 소증 평가 영역',
@@ -21,6 +22,61 @@ TYPES = {
     'Acupoint': '경혈', 'Meridian': '경맥', 'ClassicalPassage': '고전 조문',
 }
 IDENTIFIER = re.compile(r'^[a-z][a-z0-9-]*$')
+
+SYMPTOM_FIELDS = {
+    'co_symptoms_to_assess': ('coSymptomToAssess', 'Symptom'),
+    'compare_patterns': ('comparePattern', 'Pattern'),
+}
+
+
+def validate_symptom_relations(data, concepts, docs):
+    """Validate assessment context, never diagnostic criteria or prescriptions."""
+    predicates = data['predicates']
+    sasang_patterns = {r['subject'] for r in data['statements']
+                       if r['predicate'] == 'patternOfConstitution'}
+    for key, predicate in predicates.items():
+        if 'Symptom' in (predicate['domain'], predicate['range']):
+            if (key != 'hasSymptomContext' or predicate['domain'] != 'Pattern'
+                    or predicate['range'] != 'Symptom'):
+                raise ValueError('Unsupported symptom inference predicate: ' + key)
+    pairs = {(r['subject'], r['object'], r['source'], r['quote']) for r in data['statements']
+             if r['predicate'] == 'hasSymptomContext'}
+    for r in data['statements']:
+        if r['predicate'] != 'hasSymptomContext':
+            if 'symptom_context' in r:
+                raise ValueError('Misplaced symptom context: ' + r['id'])
+            continue
+        context = r.get('symptom_context')
+        expected = set(SYMPTOM_FIELDS) | {'assessment_note', 'inference_policy', 'supporting_passages'}
+        if (not isinstance(context, dict) or set(context) != expected
+                or context.get('inference_policy') != 'context-only'
+                or not isinstance(context.get('assessment_note'), str)
+                or not context['assessment_note'].strip()
+                or r.get('evidence_layer') != 'editorial-classification'):
+            raise ValueError('Missing/invalid symptom assessment context: ' + r['id'])
+        passages = context['supporting_passages']
+        if not isinstance(passages, list) or not passages:
+            raise ValueError('Missing assessment evidence: ' + r['id'])
+        for passage in passages:
+            if not isinstance(passage, dict) or set(passage) != {'source', 'quote'}:
+                raise ValueError('Invalid assessment evidence: ' + r['id'])
+            source_excerpt(passage['source'], passage['quote'], docs)
+        for field, (_, kind) in SYMPTOM_FIELDS.items():
+            values = context[field]
+            if (not isinstance(values, list) or not values
+                    or any(not isinstance(key, str) for key in values)
+                    or len(values) != len(set(values))):
+                raise ValueError('Invalid symptom context references: ' + r['id'])
+            for key in values:
+                if (key not in concepts or concepts[key]['type'] != kind
+                        or key in (r['subject'], r['object']) or key in sasang_patterns):
+                    raise ValueError('Wrong symptom context reference: ' + r['id'])
+                if kind == 'Symptom' and (r['subject'], key, r['source'], r['quote']) not in pairs:
+                    raise ValueError('Uncurated co-symptom: ' + r['id'])
+        # Sasang contexts require a separate, source-qualified design retaining
+        # constitution, ordinary symptoms and current pattern assessment.
+        if r['subject'] in sasang_patterns:
+            raise ValueError('General symptom context cannot classify Sasang: ' + r['id'])
 
 
 EVIDENCE_LAYERS = frozenset({
@@ -224,6 +280,7 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
         source_excerpt(item['source'], item.get('quote'), docs)
 
     validate_sasang_relations(data, concepts)
+    validate_symptom_relations(data, concepts, docs)
 
     namespace = RESOURCE + '#'
     scheme = namespace + 'scheme'
@@ -264,6 +321,17 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
         if item.get('formulation_status'):
             node['km:formulationStatus'] = {'@value': item['formulation_status']}
         graph.append(node)
+    for field, label, kind in [
+        ('coSymptomToAssess', '함께 문진할 증상', 'km:Symptom'),
+        ('comparePattern', '비교할 변증', 'km:Pattern'),
+        ('assessmentNote', '증후 조합과 감별 문맥', 'rdfs:Literal'),
+        ('inferencePolicy', '조회·추론 적용 범위', 'rdfs:Literal'),
+        ('contextEvidence', '동반 증후·감별의 근거 발췌', 'rdfs:Resource'),
+    ]:
+        graph.append({'@id': 'km:' + field, '@type': 'rdf:Property',
+                      'rdfs:label': {'@value': label, '@language': 'ko'},
+                      'rdfs:domain': {'@id': 'rdf:Statement'},
+                      'rdfs:range': {'@id': kind}})
     for item in sorted(data['statements'], key=lambda row: row['id']):
         node = {'@id': namespace + 'statement-' + item['id'], '@type': 'rdf:Statement',
                       'rdf:subject': {'@id': namespace + item['subject']},
@@ -274,6 +342,16 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                       'skos:scopeNote': {'@value': item['scope'], '@language': 'ko'}}
         if item.get('evidence_layer'):
             node['km:evidenceLayer'] = {'@value': item['evidence_layer']}
+        if item.get('symptom_context'):
+            context = item['symptom_context']
+            for field, (prop, _) in SYMPTOM_FIELDS.items():
+                node['km:' + prop] = [{'@id': namespace + key} for key in context[field]]
+            node['km:assessmentNote'] = {'@value': context['assessment_note'], '@language': 'ko'}
+            node['km:inferencePolicy'] = {'@value': context['inference_policy']}
+            node['km:contextEvidence'] = [
+                {'dcterms:source': {'@id': source_url(p['source'], docs)},
+                 'dcterms:description': {'@value': p['quote']}}
+                for p in context['supporting_passages']]
         graph.append(node)
     return {'@context': {
         'km': namespace, 'skos': 'http://www.w3.org/2004/02/skos/core#',
@@ -321,11 +399,52 @@ def page_projections(payload: dict) -> dict[str, dict]:
         selected = set(own[url]) | statements[url] | vocabulary
         for key in statements[url]:
             selected.update((nodes[key]['rdf:subject']['@id'], nodes[key]['rdf:object']['@id']))
+            for prop, _ in SYMPTOM_FIELDS.values():
+                selected.update(ref['@id'] for ref in nodes[key].get('km:' + prop, []))
         result[url] = {
             'concept_ids': sorted(own[url]),
             'statement_ids': sorted(statements[url]),
             'payload': {'@context': payload['@context'],
                         '@graph': [nodes[key] for key in sorted(selected)]},
         }
+    return result
+
+
+def symptom_context_routes(payload: dict, concept_id: str) -> list[dict]:
+    """Look up qualified records in either direction, without patient matching.
+
+    Accept an exact global ID or local concept ID, never a symptom list or a
+    score. Formula records come from the inverse Formula -> Pattern relation;
+    treatment principles and herbs retain their own independent statements.
+    This is documentary retrieval, not a newly asserted therapeutic chain.
+    """
+    key = concept_id if concept_id.startswith(RESOURCE + '#') else RESOURCE + '#' + concept_id
+    nodes = {node['@id']: node for node in payload['@graph']}
+    if key not in nodes or not set(nodes[key].get('@type', [])).intersection(
+            {'km:Symptom', 'km:Pattern'}):
+        return []
+    records = [node for node in payload['@graph'] if node.get('@type') == 'rdf:Statement']
+
+    def select(predicate, subject=None, target=None):
+        return sorted((r for r in records if r['rdf:predicate']['@id'] == 'km:' + predicate
+                       and (subject is None or r['rdf:subject']['@id'] == subject)
+                       and (target is None or r['rdf:object']['@id'] == target)),
+                      key=lambda r: r['@id'])
+
+    result = []
+    for context in select('hasSymptomContext'):
+        pattern, symptom = context['rdf:subject']['@id'], context['rdf:object']['@id']
+        if key not in (pattern, symptom):
+            continue
+        if context.get('km:inferencePolicy', {}).get('@value') != 'context-only':
+            raise ValueError('Unqualified symptom context lookup')
+        formulas = []
+        for record in select('hasTraditionalPatternContext', target=pattern):
+            formula = record['rdf:subject']['@id']
+            formulas.append({'context': record, 'formula': nodes[formula],
+                             'ingredients': select('containsHerb', subject=formula)})
+        result.append({'context': context, 'pattern': nodes[pattern], 'symptom': nodes[symptom],
+                       'treatment_contexts': select('hasTraditionalTreatmentPrinciple', subject=pattern),
+                       'formula_contexts': formulas})
     return result
 
