@@ -146,6 +146,17 @@
       }
     },
     {
+      "@id": "km:Symptom",
+      "@type": "rdfs:Class",
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "증상 호소"
+      },
+      "rdfs:subClassOf": {
+        "@id": "skos:Concept"
+      }
+    },
+    {
       "@id": "km:TreatmentPrinciple",
       "@type": "rdfs:Class",
       "rdfs:label": {
@@ -280,6 +291,24 @@
       },
       "rdfs:range": {
         "@id": "km:SasangPatternCategory"
+      }
+    },
+    {
+      "@id": "km:hasSymptomContext",
+      "@type": "rdf:Property",
+      "rdfs:comment": {
+        "@language": "ko",
+        "@value": "출처가 설명하는 변증의 증상 맥락. co_symptoms_to_assess는 함께 문진할 단서이며 필수조건·점수·진단 규칙이 아니다. 비교 변증·평가 문맥과 함께 조회한다."
+      },
+      "rdfs:domain": {
+        "@id": "km:Pattern"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "동반 증후를 살필 증상 맥락"
+      },
+      "rdfs:range": {
+        "@id": "km:Symptom"
       }
     },
     {
@@ -25059,6 +25088,366 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "skos:altLabel": [
+        "煩躁"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "번거롭고 편안하지 못한 전통 증후 표현. 현대 불안장애와 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "번조"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-anxiety",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/anxiety/"
+      },
+      "skos:altLabel": [
+        "불안감"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "불안하거나 두렵다는 주관적 호소. 범불안장애·공황장애의 진단과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "불안"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-chest-oppression",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+      },
+      "skos:altLabel": [
+        "가슴 답답함"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "가슴이 답답하다는 호소. 흉통·심폐질환의 원인 평가와 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "흉민"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dizziness/"
+      },
+      "skos:altLabel": [
+        "어지러움"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "어지럽다는 호소. 회전감·기립 연동·균형 등 양상과 원인 질환을 별도로 평가한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "어지럼"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-easily-startled",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#clinical-assessment"
+      },
+      "skos:altLabel": [
+        "잘 놀람"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "작은 자극에도 쉽게 놀라는 양상. 상황·수면·심계·기력을 함께 확인한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "쉽게 놀람"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dyspepsia/"
+      },
+      "skos:altLabel": [
+        "명치 그득함"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "명치가 답답하거나 그득한 소화불편의 구체 양상. 기능성소화불량 진단이나 모든 소화불량과 동일시하지 않는다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "명치 답답함"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/chronic-fatigue/#stress-recovery"
+      },
+      "skos:altLabel": [
+        "피곤함"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "지치고 기력이 저하되는 호소. 지속 기간과 활동 후 변화를 별도로 평가하며 ME/CFS 진단과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "피로"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-forgetfulness",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/concepts/heart-spleen-deficiency/"
+      },
+      "skos:altLabel": [
+        "건망감"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "기억이 잘 나지 않는다는 호소. 인지질환 진단과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "건망"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-globus",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/globus/"
+      },
+      "skos:altLabel": [
+        "인후 이물감"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "목에 걸린 듯한 느낌. 실제 음식·물이 걸리는 연하곤란과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "목 이물감"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_2"
+      },
+      "skos:altLabel": [
+        "잠들기 어려움",
+        "수면 유지 어려움"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "잠들거나 잠을 유지하기 어렵다는 호소. 불면장애의 진단·기간·낮 기능 기준과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "불면"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-loose-stool",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care"
+      },
+      "skos:altLabel": [
+        "무른변"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "변이 무른 양상. 횟수·기간과 원인을 따로 평가한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "무른 변"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/nausea/"
+      },
+      "skos:altLabel": [
+        "메스꺼움"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "메스껍고 토할 듯한 느낌이라는 호소."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "오심"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/palpitation/#assessment"
+      },
+      "skos:altLabel": [
+        "두근거림",
+        "심계항진"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "심장박동을 불편하게 느끼는 호소. 부정맥 등 원인 질환의 진단과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "심계"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/poor-appetite-adult/"
+      },
+      "skos:altLabel": [
+        "입맛 저하"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "먹고 싶은 마음이나 식사량의 저하를 묻는 증상. 조기포만과 구분해 확인한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "식욕저하"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-sighing",
+      "@type": [
+        "skos:Concept",
+        "km:Symptom"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/diagnostics/patterns/phlegm-fluid/#phlegm-qi-binding"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "한숨이 자주 나는 양상. 긴장·식사와 다른 동반 증상을 함께 확인한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "한숨"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#taeeumjowi-cpg-2022-eight",
       "@type": [
         "skos:Concept",
@@ -27315,6 +27704,76 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "좌귀환 — 경악전서 수록형"
+      }
+    },
+    {
+      "@id": "km:coSymptomToAssess",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "rdf:Statement"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "함께 문진할 증상"
+      },
+      "rdfs:range": {
+        "@id": "km:Symptom"
+      }
+    },
+    {
+      "@id": "km:comparePattern",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "rdf:Statement"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "비교할 변증"
+      },
+      "rdfs:range": {
+        "@id": "km:Pattern"
+      }
+    },
+    {
+      "@id": "km:assessmentNote",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "rdf:Statement"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "증후 조합과 감별 문맥"
+      },
+      "rdfs:range": {
+        "@id": "rdfs:Literal"
+      }
+    },
+    {
+      "@id": "km:inferencePolicy",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "rdf:Statement"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "조회·추론 적용 범위"
+      },
+      "rdfs:range": {
+        "@id": "rdfs:Literal"
+      }
+    },
+    {
+      "@id": "km:contextEvidence",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "rdf:Statement"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "동반 증후·감별의 근거 발췌"
+      },
+      "rdfs:range": {
+        "@id": "rdfs:Resource"
       }
     },
     {
@@ -35989,6 +36448,462 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasSymptomContext--symptom-agitation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담위불화(膽胃不和)는 담과 기의 불화로 **명치 답답함·오심·어지럼과 심계·번조·수면 불편이 함께 나타나는 양상**을 살피는 전통 변증입니다. 식욕·기력의 저하가 중심인 심비양허, 비위허약에 담습이 겹친 비허담습과 동반 증상을 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasSymptomContext--symptom-dizziness",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담위불화(膽胃不和)는 담과 기의 불화로 **명치 답답함·오심·어지럼과 심계·번조·수면 불편이 함께 나타나는 양상**을 살피는 전통 변증입니다. 식욕·기력의 저하가 중심인 심비양허, 비위허약에 담습이 겹친 비허담습과 동반 증상을 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasSymptomContext--symptom-epigastric-fullness",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담위불화(膽胃不和)는 담과 기의 불화로 **명치 답답함·오심·어지럼과 심계·번조·수면 불편이 함께 나타나는 양상**을 살피는 전통 변증입니다. 식욕·기력의 저하가 중심인 심비양허, 비위허약에 담습이 겹친 비허담습과 동반 증상을 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasSymptomContext--symptom-insomnia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담위불화(膽胃不和)는 담과 기의 불화로 **명치 답답함·오심·어지럼과 심계·번조·수면 불편이 함께 나타나는 양상**을 살피는 전통 변증입니다. 식욕·기력의 저하가 중심인 심비양허, 비위허약에 담습이 겹친 비허담습과 동반 증상을 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasSymptomContext--symptom-nausea",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담위불화(膽胃不和)는 담과 기의 불화로 **명치 답답함·오심·어지럼과 심계·번조·수면 불편이 함께 나타나는 양상**을 살피는 전통 변증입니다. 식욕·기력의 저하가 중심인 심비양허, 비위허약에 담습이 겹친 비허담습과 동반 증상을 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasSymptomContext--symptom-palpitation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담위불화(膽胃不和)는 담과 기의 불화로 **명치 답답함·오심·어지럼과 심계·번조·수면 불편이 함께 나타나는 양상**을 살피는 전통 변증입니다. 식욕·기력의 저하가 중심인 심비양허, 비위허약에 담습이 겹친 비허담습과 동반 증상을 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-stomach-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-dizziness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-agitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "소화불편과 심계·번조·수면 불편의 동반 양상. 담위는 전통 기능 문맥이며 현대 담낭·위 질환의 진단명이 아니다. 기본방과 황련·안신·보익 가감방을 구분한다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gallbladder-stomach-disharmony--hasTraditionalTreatmentPrinciple--regulate-qi-transform-phlegm-harmonize-stomach",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -39508,6 +40423,286 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-gallbladder-timidity--hasSymptomContext--symptom-anxiety",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심담허겁 | 작은 소리에도 놀람, 불안·두려움, 두근거림 | 담력을 돕고 불안정한 각성 완화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-easily-startled"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-anxiety"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-gallbladder-timidity--hasSymptomContext--symptom-easily-startled",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심담허겁 | 작은 소리에도 놀람, 불안·두려움, 두근거림 | 담력을 돕고 불안정한 각성 완화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-anxiety"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-easily-startled"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-gallbladder-timidity--hasSymptomContext--symptom-insomnia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심담허겁 | 작은 소리에도 놀람, 불안·두려움, 두근거림 | 담력을 돕고 불안정한 각성 완화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-easily-startled"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-anxiety"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-gallbladder-timidity--hasSymptomContext--symptom-palpitation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심담허겁 | 작은 소리에도 놀람, 불안·두려움, 두근거림 | 담력을 돕고 불안정한 각성 완화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-easily-startled"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-anxiety"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 작은 자극에 놀람·불안·심계를 함께 살피며 수면일지·병력·약물·소화·정서를 평가한다. 불안은 주관적 호소이며 불안장애 진단·치료 권고로 자동 전환하지 않는다."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-gallbladder-timidity--hasTraditionalTreatmentPrinciple--regulate-qi-transform-phlegm-calm-spirit",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -39551,6 +40746,371 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "심신음혈부족의 후대 변증·배합 해설. 원전의 주치 표현과 현대 변증 명칭을 구분하며, 자음양혈·보심안신은 본문에 명시한 동반 증후와 해당 수록형의 배합으로 비교한다. 원전 기록과 현대 연구의 대상·제제·효과는 각각 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-spleen-deficiency--hasSymptomContext--symptom-fatigue",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심비양허·기혈부족 | 쉽게 지침, 식욕저하, 두근거림, 건망, 창백함 | 기혈을 보하고 심신을 안정 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-forgetfulness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-spleen-deficiency--hasSymptomContext--symptom-forgetfulness",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심비양허·기혈부족 | 쉽게 지침, 식욕저하, 두근거림, 건망, 창백함 | 기혈을 보하고 심신을 안정 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-forgetfulness"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-spleen-deficiency--hasSymptomContext--symptom-insomnia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심비양허·기혈부족 | 쉽게 지침, 식욕저하, 두근거림, 건망, 창백함 | 기혈을 보하고 심신을 안정 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-forgetfulness"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-spleen-deficiency--hasSymptomContext--symptom-palpitation",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심비양허·기혈부족 | 쉽게 지침, 식욕저하, 두근거림, 건망, 창백함 | 기혈을 보하고 심신을 안정 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-forgetfulness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-heart-spleen-deficiency--hasSymptomContext--symptom-poor-appetite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 심비양허·기혈부족 | 쉽게 지침, 식욕저하, 두근거림, 건망, 창백함 | 기혈을 보하고 심신을 안정 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/insomnia/#_5"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-palpitation"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-forgetfulness"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-insomnia"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-gallbladder-timidity"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "| 중심 | 심비양허·기혈부족 | 담위불화·담음과 기의 울체 |\n| 함께 살피는 양상 | 피로·식욕저하·건망·두근거림 | 명치 답답함·오심·어지럼·번조 |"
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/compare/guibi-vs-wendan/#comparison"
+          }
+        },
+        {
+          "dcterms:description": {
+            "@value": "심담허겁에 담음·허번이 겹친 이 배합의 전통 치법은 **이기화담·안신(理氣化痰·安神)**입니다. 반하·진피·죽여·지실·복령·감초에 산조인·원지·오미자, 인삼·숙지황을 배치한 수록형을 기준으로 설명합니다. [온담탕](wendan-tang.md#source-dose-original)의 담위불화 배합과 [귀비탕](guibi-tang.md)의 심비양허 배합을 각각 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/formulas/jiawei-wendan-tang/#traditional-pattern-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#heart-spleen-deficiency"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "불면의 동반 증후 비교 맥락. 식사·기력·심계·건망과 잠의 동시 변화를 살피고 수면일지·병력·약물·소화·통증·정서를 함께 확인한다."
       }
     },
     {
@@ -50195,6 +51755,254 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "WHO 표준 361경혈 중 수궐음심포경 소속 PC9의 분류 관계. 혈명·한자·코드는 기존 표준 경혈 목록과 대조하고, 소속은 해당 경맥의 전체 소속 경혈표에서 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-phlegm-qi-binding--hasSymptomContext--symptom-chest-oppression",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담기울결의 전통 치법은 **행기산결·강역화담(行氣散結·降逆化痰)**입니다. 목에 걸린 듯한 느낌에 흉민·한숨·오심이 어떻게 동반되는지, 긴장과 식사 전후에 증상이 어떻게 달라지는지를 살피며 기의 소통과 담·기역을 함께 다룹니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-globus"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-sighing"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-chest-oppression"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-phlegm-qi-binding--hasSymptomContext--symptom-globus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담기울결의 전통 치법은 **행기산결·강역화담(行氣散結·降逆化痰)**입니다. 목에 걸린 듯한 느낌에 흉민·한숨·오심이 어떻게 동반되는지, 긴장과 식사 전후에 증상이 어떻게 달라지는지를 살피며 기의 소통과 담·기역을 함께 다룹니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-chest-oppression"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-sighing"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-globus"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-phlegm-qi-binding--hasSymptomContext--symptom-nausea",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담기울결의 전통 치법은 **행기산결·강역화담(行氣散結·降逆化痰)**입니다. 목에 걸린 듯한 느낌에 흉민·한숨·오심이 어떻게 동반되는지, 긴장과 식사 전후에 증상이 어떻게 달라지는지를 살피며 기의 소통과 담·기역을 함께 다룹니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-globus"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-chest-oppression"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-sighing"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-phlegm-qi-binding--hasSymptomContext--symptom-sighing",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "담기울결의 전통 치법은 **행기산결·강역화담(行氣散結·降逆化痰)**입니다. 목에 걸린 듯한 느낌에 흉민·한숨·오심이 어떻게 동반되는지, 긴장과 식사 전후에 증상이 어떻게 달라지는지를 살피며 기의 소통과 담·기역을 함께 다룹니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-globus"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-chest-oppression"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-sighing"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "긴장·식사 전후 변동을 함께 문진한다. 실제 연하곤란·연하통·체중감소·출혈의 원인 평가를 우선하며 피로·식욕·배변 중심의 비허담습 및 번조·심계·수면 불편의 담위불화와 비교한다."
       }
     },
     {
@@ -80150,6 +81958,331 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "WHO 표준 361경혈 중 족태음비경 소속 SP9의 분류 관계. 혈명·한자·코드는 기존 표준 경혈 목록과 대조하고, 소속은 해당 경맥의 전체 소속 경혈표에서 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-spleen-qi-deficiency-with-phlegm--hasSymptomContext--symptom-epigastric-fullness",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "비허담습은 **피로·식욕저하·무른 변 같은 비위허약에 오심·그득함 등 담습의 양상이 겹치는 변증**입니다. 이때의 전통 치법은 익기건비·화담으로, 비위의 기운을 돕는 배합과 담습·구역을 조절하는 배합을 함께 살핍니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-loose-stool"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-spleen-qi-deficiency-with-phlegm--hasSymptomContext--symptom-fatigue",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "비허담습은 **피로·식욕저하·무른 변 같은 비위허약에 오심·그득함 등 담습의 양상이 겹치는 변증**입니다. 이때의 전통 치법은 익기건비·화담으로, 비위의 기운을 돕는 배합과 담습·구역을 조절하는 배합을 함께 살핍니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-loose-stool"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-spleen-qi-deficiency-with-phlegm--hasSymptomContext--symptom-loose-stool",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "비허담습은 **피로·식욕저하·무른 변 같은 비위허약에 오심·그득함 등 담습의 양상이 겹치는 변증**입니다. 이때의 전통 치법은 익기건비·화담으로, 비위의 기운을 돕는 배합과 담습·구역을 조절하는 배합을 함께 살핍니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-loose-stool"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-spleen-qi-deficiency-with-phlegm--hasSymptomContext--symptom-nausea",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "비허담습은 **피로·식욕저하·무른 변 같은 비위허약에 오심·그득함 등 담습의 양상이 겹치는 변증**입니다. 이때의 전통 치법은 익기건비·화담으로, 비위의 기운을 돕는 배합과 담습·구역을 조절하는 배합을 함께 살핍니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-loose-stool"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-spleen-qi-deficiency-with-phlegm--hasSymptomContext--symptom-poor-appetite",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "비허담습은 **피로·식욕저하·무른 변 같은 비위허약에 오심·그득함 등 담습의 양상이 겹치는 변증**입니다. 이때의 전통 치법은 익기건비·화담으로, 비위의 기운을 돕는 배합과 담습·구역을 조절하는 배합을 함께 살핍니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care"
+      },
+      "km:assessmentNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
+      },
+      "km:coSymptomToAssess": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-fatigue"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-loose-stool"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-nausea"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-epigastric-fullness"
+        }
+      ],
+      "km:comparePattern": [
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phlegm-qi-binding"
+        },
+        {
+          "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#gallbladder-stomach-disharmony"
+        }
+      ],
+      "km:contextEvidence": [
+        {
+          "dcterms:description": {
+            "@value": "비슷한 오심·흉민에서도 **목 이물감과 긴장에 따른 변동**이 중심이면 담기울결, **식욕저하·피로·무른 변**이 겹치면 [비허담습](#spleen-qi-phlegm-care), **명치 답답함과 번조·심계·수면 불편**이 함께 있으면 [담위불화](#phlegm-stomach-care)의 맥락을 비교합니다."
+          },
+          "dcterms:source": {
+            "@id": "https://wiki.minseong.co.kr/pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care"
+          }
+        }
+      ],
+      "km:evidenceLayer": {
+        "@value": "editorial-classification"
+      },
+      "km:inferencePolicy": {
+        "@value": "context-only"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#symptom-poor-appetite"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasSymptomContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#spleen-qi-deficiency-with-phlegm"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "비위허약과 담습의 동반 양상. 목 이물감·긴장 변동의 담기울결, 명치 답답함·번조·심계·수면 불편의 담위불화와 비교한다. 식사량·체중·배변·오심의 경과를 확인한다."
       }
     },
     {
