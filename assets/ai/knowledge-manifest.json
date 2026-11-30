@@ -2,7 +2,7 @@
   "base_url": "https://wiki.minseong.co.kr",
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
-  "content_sha256": "6631a1681287da079f30cc6ff05fca61cba78cc96e7c78a45a89bfb2feff1081",
+  "content_sha256": "e7e4d588f38d110219cff6e0c6cd75340c9ae85c604f3ed031759d4e3065443a",
   "entity_count": 2291,
   "entity_types": {
     "acupoint": 410,
@@ -46,20 +46,20 @@
   "ontology": {
     "concept_count": 1122,
     "predicate_count": 17,
-    "sha256": "6b8ed8910f3488f3fabab2f80bb2cdfc3c7ba645219f6d3d4577bded02b8d906",
+    "sha256": "4a6d9ad0717a41b49baf2b56e8ad45908cea322990318f1dfddd16221e781ea1",
     "source_version": "1.0",
-    "statement_count": 2650
+    "statement_count": 2657
   },
   "red_flag_section_entities": 279,
-  "relation_count": 30995,
+  "relation_count": 31004,
   "relation_types": {
-    "links_to": 11960,
+    "links_to": 11965,
     "links_to_acupoint": 2495,
     "links_to_condition": 6018,
     "links_to_evidence": 244,
-    "links_to_formula": 6408,
+    "links_to_formula": 6410,
     "links_to_herb": 3666,
-    "links_to_pattern": 129,
+    "links_to_pattern": 131,
     "links_to_treatment_principle": 75
   },
   "safety_section_entities": 967,
