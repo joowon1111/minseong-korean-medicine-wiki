@@ -42,6 +42,22 @@ test('Sasang ontology queries and all nine predicates reach the complete AI retr
   } finally {fs.rmSync(folder, {recursive: true, force: true});}
 });
 
+test('symptom explorer is reachable in the generated index with spacing variants', async () => {
+  const root = path.join(__dirname, '..');
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'symptom-explorer-search-'));
+  try {
+    const output = path.join(folder, 'index.json');
+    execFileSync(process.env.PYTHON || 'python', ['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()', output], {cwd: root});
+    const archive = JSON.parse(fs.readFileSync(output, 'utf8'));
+    const b = browser(async () => ({ok: true, json: async () => archive}));
+    for (const query of ['증상 기반 한약 탐색', '증상기반한약탐색']) {
+      await b.enter(query);
+      assert.equal(resultUrls(b)[0], '/symptom-herbal-guide/', query);
+    }
+  } finally {fs.rmSync(folder, {recursive: true, force: true});}
+});
+
 test('core formula names and spacing variants reach their detailed source pages', async () => {
   const root=path.join(__dirname,'..');
   const folder=fs.mkdtempSync(path.join(os.tmpdir(),'four-formula-search-'));

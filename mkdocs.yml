@@ -5,6 +5,8 @@ site_author: 민성 한의학 아카이브
 copyright: © 2026 민성 한의학 아카이브 · <a href="/guide/content-use/">콘텐츠 이용 안내</a> · <a href="https://minseong.co.kr/" target="_blank" rel="noopener">민성한의원 공식 홈페이지 ↗</a>
 use_directory_urls: true
 extra_javascript:
+  - assets/archive-tools/symptom-core.js?v=20261130
+  - assets/archive-tools/symptom-explorer.js?v=20261130
   - assets/solar-terms/calculator.js?v=20261101
   - assets/content-provenance.js?v=20261025
   - assets/reading-layout.js?v=20261018
@@ -28,7 +30,7 @@ extra_css:
 - assets/solar-terms/calculator.css?v=20261101
 - assets/content-provenance.css?v=20261025
 - assets/acupoint-3d/map.css?v=20261012-style
-- assets/archive-tools/tools.css?v=20261013-full-formulas
+- assets/archive-tools/tools.css?v=20261130-symptoms
 - assets/extra.css?v=20261128-pattern-routes
 - assets/acupoint-atlas/explorer.css?v=20261031-detail-link
 - assets/learning/learning.css?v=20261013-import-fit
