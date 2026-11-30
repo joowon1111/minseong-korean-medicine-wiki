@@ -22,6 +22,7 @@ import yaml
 from atomic_output import write_bytes
 from acupoint_record_types import supplementary_type
 from ontology import build_ontology
+from symptom_explorer import build_symptom_explorer
 
 
 DOCS = Path("docs")
@@ -485,6 +486,7 @@ def main() -> int:
     }
 
     expected = {
+        DOCS / "assets/archive-tools/symptom-contexts.json": json_bytes(build_symptom_explorer(ontology)),
         OUT_DIR / "knowledge-graph.json": payload_bytes,
         OUT_DIR / "ontology.jsonld": ontology_bytes,
         OUT_DIR / "knowledge-manifest.json": json_bytes(manifest, pretty=True),

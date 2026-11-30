@@ -1,0 +1,57 @@
+/* Acceptance checks called by the existing mobile/desktop archive suite. */
+const assert = require('node:assert/strict');
+module.exports = async function checkSymptoms(page, base, name) {
+  await page.goto(base+'/symptom-herbal-guide/');
+  const root=page.locator('[data-symptom-explorer]');
+  await root.getByRole('checkbox').first().waitFor();
+  assert.equal(await root.getByRole('checkbox').count(),15);
+  const input=root.getByRole('searchbox');
+  const submit=async q=>{await input.fill(q);await root.getByRole('button',{name:'증상 찾기',exact:true}).click();};
+  await submit('잠이 안 오고 두근거려요');
+  assert.equal(await root.locator('[data-symptom-id]').count(),2);
+  const insomnia=root.locator('[data-symptom-id="symptom-insomnia"]');
+  assert.equal(await insomnia.locator('article').count(),3);
+  const heart=insomnia.locator('[data-pattern-id="heart-spleen-deficiency"]');
+  const jisheng=heart.locator('[data-formula-id="guibi-jisheng"]');
+  const dongui=heart.locator('[data-formula-id="guibi-donguibogam"]');
+  await jisheng.locator(':scope > summary').click();
+  await dongui.locator(':scope > summary').click();
+  assert.equal(await jisheng.locator('[data-herb-id="angelica"]').count(),0);
+  assert.equal(await dongui.locator('[data-herb-id="angelica"]').count(),1);
+  await dongui.locator('.symptom-evidence').first().locator('summary').click();
+  assert.ok(await dongui.locator('blockquote').first().isVisible());
+  const sources=await root.locator('a').evaluateAll(as=>as.map(a=>a.href));
+  assert.ok(sources.some(u=>u.includes('#')));
+  assert.ok(sources.every(u=>u.startsWith(locationBase())));
+  function locationBase(){return new URL(base).origin;}
+  await submit('메스꺼워요');
+  assert.equal(await root.locator('[data-symptom-id="symptom-nausea"] article').count(),3);
+  await submit('불안은 없고 어지러워요');
+  assert.equal(await root.locator('[data-symptom-id="symptom-anxiety"]').count(),0);
+  assert.equal(await root.locator('[data-symptom-id="symptom-dizziness"]').count(),1);
+  await submit('소화가 안 돼요');
+  assert.equal(await root.locator('[data-symptom-id]').count(),0);
+  assert.match(await root.getByRole('status').innerText(),/명치 답답함/);
+  for(const box of await root.getByRole('checkbox').all()) await box.check();
+  assert.equal(await root.locator('[data-symptom-id]').count(),15);
+  assert.equal(await root.locator('article').count(),24);
+  await root.getByRole('checkbox',{name:'불안',exact:true}).focus();
+  await page.keyboard.press('Space');
+  assert.equal(await root.locator('[data-symptom-id]').count(),14);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
+  await submit('잠이 안 와요');
+  await root.scrollIntoViewIfNeeded();
+  await page.screenshot({path:`archive-browser-results/${name}-symptoms.png`,fullPage:false});
+  await root.getByRole('link',{name:'증상 평가와 상세 설명'}).first().click();
+  await page.goBack();
+  await root.getByRole('checkbox').first().waitFor();
+  assert.equal(await root.locator('form').count(),1,'return navigation mounts one explorer');
+
+  await page.route('**/assets/archive-tools/symptom-contexts.json',route=>route.abort());
+  await page.reload();
+  await root.getByRole('button',{name:'다시 불러오기'}).waitFor();
+  assert.equal(await page.locator('[id="5"]').count(),1,'static classification remains available');
+  await page.unroute('**/assets/archive-tools/symptom-contexts.json');
+  await root.getByRole('button',{name:'다시 불러오기'}).click();
+  await root.getByRole('checkbox').first().waitFor();
+};
