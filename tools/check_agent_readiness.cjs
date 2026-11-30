@@ -1,0 +1,77 @@
+/* Check real responsive disclosures, trust links and the effective meta policy. */
+const {chromium} = require('playwright');
+const assert = require('node:assert/strict');
+const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
+
+(async () => {
+  const browser = await chromium.launch({headless: true});
+  try {
+    for (const width of [390, 1440]) {
+      const page = await browser.newPage({viewport: {width, height: 900}});
+      const errors = [];
+      page.on('pageerror', error => errors.push(error.message));
+      await page.addInitScript(() => {
+        window.policyViolations = [];
+        document.addEventListener('securitypolicyviolation', event => window.policyViolations.push(event.effectiveDirective));
+      });
+      await page.goto(base + '/', {waitUntil: 'domcontentloaded'});
+      assert.equal(await page.locator('meta[name="referrer"]').getAttribute('content'), 'strict-origin-when-cross-origin');
+      assert((await page.locator('meta[http-equiv="Content-Security-Policy"]').getAttribute('content')).includes("object-src 'none'"));
+      for (const path of ['/guide/', '/guide/contact/', '/guide/privacy/']) {
+        assert.equal(await page.locator('.archive-publisher a').evaluateAll((links, path) =>
+          links.filter(link => new URL(link.href).pathname === path).length, path), 1);
+      }
+      assert.equal(await page.locator('input:not([aria-label]):not([aria-labelledby])').count(), 0);
+      const drawer = page.locator('header [data-archive-toggle="__drawer"]');
+      if (width === 390) {
+        await drawer.press('Enter');
+        await page.waitForTimeout(350);
+        assert(await page.locator('#__drawer').isChecked());
+        assert.equal(await drawer.getAttribute('aria-expanded'), 'true');
+        await drawer.press('Space');
+        await page.waitForTimeout(350);
+        assert.equal(await page.locator('#__drawer').isChecked(), false);
+        assert.equal(await drawer.getAttribute('aria-expanded'), 'false');
+      }
+      const search = page.locator('header [data-archive-toggle="__search"]');
+      if (await search.isVisible()) {
+        await search.press('Enter');
+        await page.waitForTimeout(350);
+        assert.equal(await search.getAttribute('aria-expanded'), 'true');
+        await page.locator('.md-search__input').fill('공진단');
+        await page.locator('.md-search-result__link').first().waitFor();
+        await page.locator('.md-search__input').press('Escape');
+        await page.waitForTimeout(350);
+        assert.equal(await search.getAttribute('aria-expanded'), 'false');
+      }
+      for (const [path, type] of [['/guide/', 'AboutPage'], ['/guide/contact/', 'ContactPage'], ['/guide/privacy/', 'WebPage']]) {
+        const response = await page.goto(base + path, {waitUntil: 'domcontentloaded'});
+        assert.equal(response.status(), 200);
+        assert((await page.locator('article').innerText()).length > 500);
+        const types = await page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.flatMap(script => {
+          const data = JSON.parse(script.textContent);
+          return (data['@graph'] || [data]).map(node => node['@type']);
+        }));
+        assert(types.includes(type), path + ' must describe its real page purpose');
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no horizontal page overflow');
+      }
+      await page.goto(base + '/guide/', {waitUntil: 'domcontentloaded'});
+      if (width === 390) await page.locator('header [data-archive-toggle="__drawer"]').click();
+      const nested = page.locator('.md-sidebar--primary [data-archive-toggle^="__nav_"]:visible').first();
+      if (await nested.count()) {
+        const id = await nested.getAttribute('data-archive-toggle');
+        const before = await page.locator('#' + id).isChecked();
+        await nested.press('Space');
+        await page.waitForTimeout(350);
+        assert.equal(await page.locator('#' + id).isChecked(), !before);
+        assert.equal(await nested.getAttribute('aria-expanded'), String(!before));
+      }
+      assert.deepEqual(errors, []);
+      assert.deepEqual(await page.evaluate(() => window.policyViolations), []);
+      await page.close();
+      console.log('Trust pages, search and disclosure accessibility passed at ' + width + 'px');
+    }
+  } finally {
+    await browser.close();
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

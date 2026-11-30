@@ -19,7 +19,8 @@ from ontology import build_ontology, page_projections
 
 _page_index = {}
 _ontology_pages = {}
-PAGE_TYPES = {"WebPage", "MedicalWebPage", "FAQPage", "CollectionPage", "AboutPage"}
+PAGE_TYPES = {"WebPage", "MedicalWebPage", "FAQPage", "CollectionPage", "AboutPage", "ContactPage"}
+GUIDE_TYPES = {"guide/index.md": "AboutPage", "guide/contact.md": "ContactPage"}
 BLOCKS = {"p", "div", "li", "tr", "blockquote", "pre", "h1", "h2", "h3", "h4", "h5", "h6"}
 
 
@@ -280,7 +281,9 @@ def on_post_page(output, page, config):
     description = description.strip() if isinstance(description, str) else ""
     graph = []
     if not (article.types & PAGE_TYPES):
-        node = {"@type": "MedicalWebPage" if page.file.src_uri.startswith(("conditions/", "symptoms/", "herbs/", "formulas/", "authority/")) else "WebPage",
+        page_type = GUIDE_TYPES.get(page.file.src_uri) or (
+            "MedicalWebPage" if page.file.src_uri.startswith(("conditions/", "symptoms/", "herbs/", "formulas/", "authority/")) else "WebPage")
+        node = {"@type": page_type,
                 "@id": url + "#webpage", "url": url, "name": title,
                 "inLanguage": language, "isPartOf": {"@id": root + "#website"},
                 "publisher": {"@id": root + "#publisher"}}
