@@ -11449,6 +11449,12 @@
       "domain": "Pattern",
       "range": "Symptom",
       "definition": "출처가 설명하는 변증의 증상 맥락. co_symptoms_to_assess는 함께 문진할 단서이며 필수조건·점수·진단 규칙이 아니다. 비교 변증·평가 문맥과 함께 조회한다."
+    },
+    "hasSasangAssessmentContext": {
+      "label": "사상의학 소증·현증 평가 문맥",
+      "domain": "Pattern",
+      "range": "SasangAssessmentDomain",
+      "definition": "체질이 명시된 병증을 평소 소증 평가 영역에 연결하는 출처 한정 문진·감별 문맥. 현증, 표리·순역의 독립 관계, 중증도와 재평가 근거를 함께 보존한다."
     }
   },
   "statements": [
@@ -37466,6 +37472,902 @@
       "source": "formulas/shengmai-san.md#donguibogam-version",
       "quote": "계절보다 피로·구건·갈증·발한 뒤 회복저하의 조합을 확인하고, 기허·음액부족의 비중을 판단합니다.",
       "scope": "동의보감 잡병편 권3 서·하서의보기의 생맥산 2:1:1 수록형을 현재 문서의 기음부족·진액소모 해설과 연결한다. 맥문동 二錢·인삼과 오미자 各一錢을 유지하고 의학심오의 오미자 十五粒과 구별한다. 경구 수록방의 전통 변증 맥락이며 현대 질환 진단·주사 제형·임상효과로 확대하지 않는다."
+    },
+    {
+      "id": "sasang-soeumin-ulgwang--assessment--sweating",
+      "subject": "sasang-soeumin-ulgwang",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-sweating",
+      "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#ulgwang",
+      "quote": "표열병의 순증입니다. 울광의 울(鬱)은 기운이 막혀 펴지지 않는다는 뜻으로, 진료지침에서는 무한(無汗)과 발열·번조의 경과를 함께 봅니다. 초증에는 오한이 동반되지만, 중증(中證)에서는 오한이 가라앉고도 열과 무한이 이어지면서 배가 그득하고 변이 굳거나 초조해질 수 있습니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soeumin",
+        "learning_groups": [
+          "sasang-group-soeumin-12-1",
+          "sasang-group-soeumin-12-2"
+        ],
+        "ordinary": {
+          "note": "발병 전 땀·소화·한열의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-sweating",
+            "sasang-assessment-digestion",
+            "sasang-assessment-cold-heat"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 무한·발열·번조의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#ulgwang",
+          "quote": "표열병의 순증입니다. 울광의 울(鬱)은 기운이 막혀 펴지지 않는다는 뜻으로, 진료지침에서는 무한(無汗)과 발열·번조의 경과를 함께 봅니다. 초증에는 오한이 동반되지만, 중증(中證)에서는 오한이 가라앉고도 열과 무한이 이어지면서 배가 그득하고 변이 굳거나 초조해질 수 있습니다.",
+          "features": [
+            "무한",
+            "발열",
+            "번조"
+          ]
+        },
+        "location_statement": "sasang-soeumin-sin-suyeol--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-soeumin-ulgwang--hasSasangCourse--sasang-category-sun",
+        "severity": {
+          "note": "울광의 초기·중간·진행과 태양병궐음 분기를 확인하고, 발열·무한·복부 증상의 경과를 봅니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_4",
+          "quote": "| [태양증·울광 초기](soeumin.md#12-1) | 腎受熱表熱病論 · 鬱狂 | [울광병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001865448) | 울광의 초기·중간·진행과 태양병궐음증 분기를 연결 |"
+        },
+        "differential": {
+          "note": "오한·발열의 시작과 무한·자한의 시점을 비교합니다.",
+          "source": "sasang-pattern-differential/soeumin-taeeum-vs-soeum.md#sasang-assessment-differential",
+          "quote": "두 병증 모두 복통·설사가 나타날 수 있으므로 **갈증·흉부불편·전신통·수족냉과 중증도**가 중요한 감별축입니다.",
+          "patterns": [
+            "sasang-soeumin-mangyang"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soeumin-mangyang--assessment--sweating",
+      "subject": "sasang-soeumin-mangyang",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-sweating",
+      "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#mangyang",
+      "quote": "표열병의 역증입니다. 평소 식사나 가벼운 활동에서 땀이 잘 나던 양상, 이번 병에서 저절로 흐르는 땀, 땀 뒤 기력 저하를 각각 묻습니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soeumin",
+        "learning_groups": [
+          "sasang-group-soeumin-12-3",
+          "sasang-group-soeumin-12-4"
+        ],
+        "ordinary": {
+          "note": "발병 전 땀·소변·피로의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#mangyang",
+          "quote": "표열병의 역증입니다. 평소 식사나 가벼운 활동에서 땀이 잘 나던 양상, 이번 병에서 저절로 흐르는 땀, 땀 뒤 기력 저하를 각각 묻습니다.",
+          "domains": [
+            "sasang-assessment-sweating",
+            "sasang-assessment-urination",
+            "sasang-assessment-fatigue"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 땀·기력 저하의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#mangyang",
+          "quote": "표열병의 역증입니다. 평소 식사나 가벼운 활동에서 땀이 잘 나던 양상, 이번 병에서 저절로 흐르는 땀, 땀 뒤 기력 저하를 각각 묻습니다.",
+          "features": [
+            "땀",
+            "기력 저하"
+          ]
+        },
+        "location_statement": "sasang-soeumin-sin-suyeol--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-soeumin-mangyang--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "망양의 중증·위중 구조에서 평소 발한과 현증의 자한·배뇨·기력 변화를 함께 평가합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_4",
+          "quote": "| [망양초증·승양](soeumin.md#12-3) | 腎受熱表熱病論 · 亡陽·汗出 | [망양병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001865457) | 망양의 중증·위중 구조와 발한 소증을 연결 |"
+        },
+        "differential": {
+          "note": "평소 식사·활동 때의 발한과 발병 후 자한·기력 저하를 나누고 소변량을 함께 확인합니다.",
+          "source": "sasang-pattern-differential/soeumin-taeeum-vs-soeum.md#sasang-assessment-differential",
+          "quote": "두 병증 모두 복통·설사가 나타날 수 있으므로 **갈증·흉부불편·전신통·수족냉과 중증도**가 중요한 감별축입니다.",
+          "patterns": [
+            "sasang-soeumin-ulgwang",
+            "sasang-soeumin-soeumbyeong"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soeumin-taeeumbyeong--assessment--digestion",
+      "subject": "sasang-soeumin-taeeumbyeong",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-digestion",
+      "source": "sasang-clinical-detail/soeumin-wi-suhan.md#soeum-bokman-jari",
+      "quote": "복부 전반의 팽만감과 설사가 앞서는 단계입니다. 먹고 난 뒤 복통과 대변이 어떻게 바뀌는지, 마실 수 있는지, 갈증이 뚜렷한지 묻습니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soeumin",
+        "learning_groups": [
+          "sasang-group-soeumin-12-5",
+          "sasang-group-soeumin-12-6",
+          "sasang-group-soeumin-12-8"
+        ],
+        "ordinary": {
+          "note": "발병 전 소화·대변·갈증의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-digestion",
+            "sasang-assessment-stool",
+            "sasang-assessment-thirst"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 팽만감·설사·복통·갈증의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soeumin-wi-suhan.md#soeum-bokman-jari",
+          "quote": "복부 전반의 팽만감과 설사가 앞서는 단계입니다. 먹고 난 뒤 복통과 대변이 어떻게 바뀌는지, 마실 수 있는지, 갈증이 뚜렷한지 묻습니다.",
+          "features": [
+            "팽만감",
+            "설사",
+            "복통",
+            "갈증"
+          ]
+        },
+        "location_statement": "sasang-soeumin-wi-suhan--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-soeumin-taeeumbyeong--hasSasangCourse--sasang-category-sun",
+        "severity": {
+          "note": "태음병의 표준증후와 자리·비만 등의 분기를 확인하고 섭취·배설의 유지 정도를 기록합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_4",
+          "quote": "| [태음병·한습/리한](soeumin.md#12-5) | 胃受寒裏寒病論 · 太陰病 | [태음병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001865469) | 태음병의 표준증후와 자리·비만 등 세부 분기 연결 |"
+        },
+        "differential": {
+          "note": "복통·설사에 갈증·구중 상태·전신통이 새로 더해지는지 비교합니다.",
+          "source": "sasang-pattern-differential/soeumin-taeeum-vs-soeum.md#sasang-assessment-differential",
+          "quote": "| 감별 | 태음병 | 소음병 |\n|---|---|---|\n| 큰 위치 | 위수한리한병의 태음병 | 더 중한 소음병 |\n| 공통 | 복통·설사 | 복통·설사 |\n| 갈증 | 뚜렷하지 않은 방향이 중요 | 갈증 가능 |\n| 추가 증후 | 비만·구토·황달·부종 등 단계별 | 구중불화·흉부불편·전신통·관절통·수족냉 |\n| 중증도 | 경증·중등증 | 중증·위중증 |",
+          "patterns": [
+            "sasang-soeumin-soeumbyeong"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soeumin-soeumbyeong--assessment--thirst",
+      "subject": "sasang-soeumin-soeumbyeong",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-thirst",
+      "source": "sasang-clinical-detail/soeumin-wi-suhan.md#soeumbyeong",
+      "quote": "소음인 리한병의 역증입니다. 복통·설사와 함께 입안의 불편, 갈증, 가슴의 답답함과 전신통이 두드러지는지 살핍니다. 섭취량·소변량·기립 기능으로 전신 상태를 함께 확인합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soeumin",
+        "learning_groups": [
+          "sasang-group-soeumin-12-7"
+        ],
+        "ordinary": {
+          "note": "발병 전 소화·대변·갈증의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-digestion",
+            "sasang-assessment-stool",
+            "sasang-assessment-thirst"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 복통·설사·입안의 불편·갈증·전신통의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soeumin-wi-suhan.md#soeumbyeong",
+          "quote": "소음인 리한병의 역증입니다. 복통·설사와 함께 입안의 불편, 갈증, 가슴의 답답함과 전신통이 두드러지는지 살핍니다. 섭취량·소변량·기립 기능으로 전신 상태를 함께 확인합니다.",
+          "features": [
+            "복통",
+            "설사",
+            "입안의 불편",
+            "갈증",
+            "전신통"
+          ]
+        },
+        "location_statement": "sasang-soeumin-wi-suhan--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-soeumin-soeumbyeong--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "중증·위중 구조에서 갈증·구중 상태와 수족냉·전신 기능을 함께 평가합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_4",
+          "quote": "| [소음병·깊은 리한/장궐](soeumin.md#12-7) | 胃受寒裏寒病論 · 少陰病 | [소음병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001865476) | 소음병의 중증·위중 구조와 연결 |"
+        },
+        "differential": {
+          "note": "소음인 리한병 안에서 태음병과 갈증·구중 상태·전신 기능 저하를 비교합니다.",
+          "source": "sasang-pattern-differential/soeumin-taeeum-vs-soeum.md#sasang-assessment-differential",
+          "quote": "| 감별 | 태음병 | 소음병 |\n|---|---|---|\n| 큰 위치 | 위수한리한병의 태음병 | 더 중한 소음병 |\n| 공통 | 복통·설사 | 복통·설사 |\n| 갈증 | 뚜렷하지 않은 방향이 중요 | 갈증 가능 |\n| 추가 증후 | 비만·구토·황달·부종 등 단계별 | 구중불화·흉부불편·전신통·관절통·수족냉 |\n| 중증도 | 경증·중등증 | 중증·위중증 |",
+          "patterns": [
+            "sasang-soeumin-taeeumbyeong",
+            "sasang-soeumin-mangyang"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soyangin-soyang-sangpung--assessment--cold-heat",
+      "subject": "sasang-soyangin-soyang-sangpung",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-cold-heat",
+      "source": "sasang-clinical-detail/soyangin-bi-suhan.md#soyang-sangpung",
+      "quote": "표한병의 순증입니다. 오한·신체통이 나타난 뒤 가슴과 옆구리의 답답함, 구역, 호흡이 어떻게 변하는지 확인합니다. 결흉은 소양상풍병 안의 세부 분기입니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soyangin",
+        "learning_groups": [
+          "sasang-group-soyangin-11-1",
+          "sasang-group-soyangin-11-2"
+        ],
+        "ordinary": {
+          "note": "발병 전 한열·대변·소화의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-cold-heat",
+            "sasang-assessment-stool",
+            "sasang-assessment-digestion"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 오한·신체통·답답함·구역·호흡의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soyangin-bi-suhan.md#soyang-sangpung",
+          "quote": "표한병의 순증입니다. 오한·신체통이 나타난 뒤 가슴과 옆구리의 답답함, 구역, 호흡이 어떻게 변하는지 확인합니다. 결흉은 소양상풍병 안의 세부 분기입니다.",
+          "features": [
+            "오한",
+            "신체통",
+            "답답함",
+            "구역",
+            "호흡"
+          ]
+        },
+        "location_statement": "sasang-soyangin-bi-suhan--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-soyangin-soyang-sangpung--hasSasangCourse--sasang-category-sun",
+        "severity": {
+          "note": "경증·중등증과 초기·진행, 결흉 분기를 구분해 문진합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_2",
+          "quote": "| [소양상풍·얕은 표병](soyangin.md#11-1) | 脾受寒表寒病論 · 少陽傷風 | [소양상풍병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917061) | 경증·중등증과 초기/진행, 결흉 분기를 구조화 |"
+        },
+        "differential": {
+          "note": "한열·흉협 불편이 앞섰는지, 설사·배뇨 변화와 소모가 앞섰는지 확인합니다.",
+          "source": "sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md#sasang-assessment-differential",
+          "quote": "먼저 평소 소증과 현재 나타난 두통·한열·복통·배설·갈증·수면을 나란히 살펴 표병과 리병의 위치를 비교합니다. 열감이나 설사 하나만으로 병증을 결정하지 않습니다.",
+          "patterns": [
+            "sasang-soyangin-mangeum"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soyangin-mangeum-heat--assessment--stool",
+      "subject": "sasang-soyangin-mangeum-heat",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-stool",
+      "source": "sasang-clinical-detail/soyangin-bi-suhan.md#mangeum-heat",
+      "quote": "발열·두통과 설사가 이어지는 분기입니다. 열이 나기 전부터 변이 묽었는지, 설사 뒤 소변이 줄고 짙어졌는지를 기록합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soyangin",
+        "learning_groups": [
+          "sasang-group-soyangin-11-3"
+        ],
+        "ordinary": {
+          "note": "발병 전 대변·한열·갈증의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-stool",
+            "sasang-assessment-cold-heat",
+            "sasang-assessment-thirst"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 발열·두통·설사·소변의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soyangin-bi-suhan.md#mangeum-heat",
+          "quote": "발열·두통과 설사가 이어지는 분기입니다. 열이 나기 전부터 변이 묽었는지, 설사 뒤 소변이 줄고 짙어졌는지를 기록합니다.",
+          "features": [
+            "발열",
+            "두통",
+            "설사",
+            "소변"
+          ]
+        },
+        "location_statement": "sasang-soyangin-bi-suhan--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-soyangin-mangeum--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "망음 중증 단계에서 신열·두통과 설사·배뇨 경과를 함께 확인합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_2",
+          "quote": "| [신열두통망음](soyangin.md#11-3) | 脾受寒表寒病論 · 身熱頭痛泄瀉 | [망음병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917062) | 망음 중증 단계의 신열두통망음으로 분류 |"
+        },
+        "differential": {
+          "note": "신열·두통·설사의 순서와 평소 배변을 확인하고 신한복통 및 흉격열과 대조합니다.",
+          "source": "sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md#sasang-assessment-differential",
+          "quote": "먼저 평소 소증과 현재 나타난 두통·한열·복통·배설·갈증·수면을 나란히 살펴 표병과 리병의 위치를 비교합니다. 열감이나 설사 하나만으로 병증을 결정하지 않습니다.",
+          "patterns": [
+            "sasang-soyangin-mangeum-cold",
+            "sasang-soyangin-hyung-gyeok-yeol"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soyangin-mangeum-cold--assessment--stool",
+      "subject": "sasang-soyangin-mangeum-cold",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-stool",
+      "source": "sasang-clinical-detail/soyangin-bi-suhan.md#mangeum-cold",
+      "quote": "몸이 차고 배가 아프며 설사가 동반되는 분기입니다. [신열두통망음증](#mangeum-heat)과 비교할 때 두통·발열보다 복통과 냉감이 앞서는지 확인합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soyangin",
+        "learning_groups": [
+          "sasang-group-soyangin-11-4"
+        ],
+        "ordinary": {
+          "note": "발병 전 대변·한열·소화의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-stool",
+            "sasang-assessment-cold-heat",
+            "sasang-assessment-digestion"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 몸이 차고·배가 아프며·설사·복통·냉감의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soyangin-bi-suhan.md#mangeum-cold",
+          "quote": "몸이 차고 배가 아프며 설사가 동반되는 분기입니다. [신열두통망음증](#mangeum-heat)과 비교할 때 두통·발열보다 복통과 냉감이 앞서는지 확인합니다.",
+          "features": [
+            "몸이 차고",
+            "배가 아프며",
+            "설사",
+            "복통",
+            "냉감"
+          ]
+        },
+        "location_statement": "sasang-soyangin-bi-suhan--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-soyangin-mangeum--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "위중 방향의 신한복통 분기에서 냉감·복통과 섭취·배뇨의 변화를 함께 확인합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_2",
+          "quote": "| [망음·설사/복통](soyangin.md#11-4) | 脾受寒表寒病論 · 身寒腹痛泄瀉 | [망음병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917062) | 신한복통망음은 위중 방향으로 구분 |"
+        },
+        "differential": {
+          "note": "냉감·복통과 설사의 순서를 신열두통 분기와 비교하고 섭취·배뇨·기력을 재평가합니다.",
+          "source": "sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md#sasang-assessment-differential",
+          "quote": "먼저 평소 소증과 현재 나타난 두통·한열·복통·배설·갈증·수면을 나란히 살펴 표병과 리병의 위치를 비교합니다. 열감이나 설사 하나만으로 병증을 결정하지 않습니다.",
+          "patterns": [
+            "sasang-soyangin-mangeum-heat"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soyangin-hyung-gyeok-yeol--assessment--thirst",
+      "subject": "sasang-soyangin-hyung-gyeok-yeol",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-thirst",
+      "source": "sasang-clinical-detail/soyangin-wi-suyeol.md#hyung-gyeok-yeol",
+      "quote": "리열병의 순증입니다. 갈증과 상부 열감이 있는 사람에서 변이 굳어지는 속도, 소변량·색, 안면과 인후의 변화를 봅니다. 지침은 초증·우증과 상소·중소를 여기에 둡니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soyangin",
+        "learning_groups": [
+          "sasang-group-soyangin-11-5",
+          "sasang-group-soyangin-11-7"
+        ],
+        "ordinary": {
+          "note": "발병 전 갈증·대변·소변의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-thirst",
+            "sasang-assessment-stool",
+            "sasang-assessment-urination"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 갈증·열감·변·소변량의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soyangin-wi-suyeol.md#hyung-gyeok-yeol",
+          "quote": "리열병의 순증입니다. 갈증과 상부 열감이 있는 사람에서 변이 굳어지는 속도, 소변량·색, 안면과 인후의 변화를 봅니다. 지침은 초증·우증과 상소·중소를 여기에 둡니다.",
+          "features": [
+            "갈증",
+            "열감",
+            "변",
+            "소변량"
+          ]
+        },
+        "location_statement": "sasang-soyangin-wi-suyeol--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-soyangin-hyung-gyeok-yeol--hasSasangCourse--sasang-category-sun",
+        "severity": {
+          "note": "흉격열의 표준증후와 단계를 확인하고 번열·갈증·배변의 경과를 기록합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_2",
+          "quote": "| [흉격열·리열](soyangin.md#11-5) | 胃受熱裏熱病論 · 胸膈熱 | [흉격열병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917064) | 위수열리열병의 흉격열 표준증후·단계를 연결 |"
+        },
+        "differential": {
+          "note": "설사 이력과 배변 정체의 경과, 갈증·소변·번열을 함께 비교합니다.",
+          "source": "sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md#sasang-assessment-differential",
+          "quote": "먼저 평소 소증과 현재 나타난 두통·한열·복통·배설·갈증·수면을 나란히 살펴 표병과 리병의 위치를 비교합니다. 열감이나 설사 하나만으로 병증을 결정하지 않습니다.",
+          "patterns": [
+            "sasang-soyangin-mangeum-heat",
+            "sasang-soyangin-eumheo-oyeol"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-soyangin-eumheo-oyeol--assessment--cold-heat",
+      "subject": "sasang-soyangin-eumheo-oyeol",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-cold-heat",
+      "source": "sasang-clinical-detail/soyangin-wi-suyeol.md#eumheo-oyeol",
+      "quote": "리열병의 역증입니다. 오열(午熱)은 오후에 두드러지는 열감을 뜻합니다. 하소에서는 소변과 하지의 소모, 음허오열증 계열에서는 열감의 시간대와 식후 불편이 중요합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-soyangin",
+        "learning_groups": [
+          "sasang-group-soyangin-11-8"
+        ],
+        "ordinary": {
+          "note": "발병 전 한열·소변·소화의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-cold-heat",
+            "sasang-assessment-urination",
+            "sasang-assessment-digestion"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 열감·소변·하지·식후 불편의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/soyangin-wi-suyeol.md#eumheo-oyeol",
+          "quote": "리열병의 역증입니다. 오열(午熱)은 오후에 두드러지는 열감을 뜻합니다. 하소에서는 소변과 하지의 소모, 음허오열증 계열에서는 열감의 시간대와 식후 불편이 중요합니다.",
+          "features": [
+            "열감",
+            "소변",
+            "하지",
+            "식후 불편"
+          ]
+        },
+        "location_statement": "sasang-soyangin-wi-suyeol--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-soyangin-eumheo-oyeol--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "하소·음허오열의 표준증후와 중증도를 확인하고 소모·회복의 경과를 봅니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_2",
+          "quote": "| [음허오열·하소/허로](soyangin.md#11-8) | 胃受熱裏熱病論 · 음허오열·하소 맥락 | [음허오열병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917067) | 하소·음허오열의 표준증후와 중증도 연결 |"
+        },
+        "differential": {
+          "note": "오후·밤 열감과 배뇨·하지 소모 및 식후 불편의 시간 경과를 비교합니다.",
+          "source": "sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md#sasang-assessment-differential",
+          "quote": "먼저 평소 소증과 현재 나타난 두통·한열·복통·배설·갈증·수면을 나란히 살펴 표병과 리병의 위치를 비교합니다. 열감이나 설사 하나만으로 병증을 결정하지 않습니다.",
+          "patterns": [
+            "sasang-soyangin-hyung-gyeok-yeol"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-taeeumin-wiwan-han--assessment--sweating",
+      "subject": "sasang-taeeumin-wiwan-han",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-sweating",
+      "source": "sasang-clinical-detail/taeeumin-wiwan-suhan.md#wiwan-han",
+      "quote": "표한병의 순증입니다. 오한이 발열·무한과 함께 오는지, 열 없이 지속하는지, 숨참이나 쌕쌕거림이 두드러지는지에 따라 세부 분기를 살핍니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-taeeumin",
+        "learning_groups": [
+          "sasang-group-taeeumin-13-1"
+        ],
+        "ordinary": {
+          "note": "발병 전 땀·한열·피로의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-sweating",
+            "sasang-assessment-cold-heat",
+            "sasang-assessment-fatigue"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 오한·발열·무한·숨참의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/taeeumin-wiwan-suhan.md#wiwan-han",
+          "quote": "표한병의 순증입니다. 오한이 발열·무한과 함께 오는지, 열 없이 지속하는지, 숨참이나 쌕쌕거림이 두드러지는지에 따라 세부 분기를 살핍니다.",
+          "features": [
+            "오한",
+            "발열",
+            "무한",
+            "숨참"
+          ]
+        },
+        "location_statement": "sasang-taeeumin-wiwan-suhan--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-taeeumin-wiwan-han--hasSasangCourse--sasang-category-sun",
+        "severity": {
+          "note": "위완한병의 경·중등증과 한궐 분기를 확인하고 오한·발열·발한·호흡을 비교합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_3",
+          "quote": "| [표한·한궐/통증](taeeumin.md#13-1) | 胃脘受寒表寒病論 · 表寒·寒厥 | [태음인 표병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001978957) | 위완한병의 경·중등증, 한궐 분기와 연결 |"
+        },
+        "differential": {
+          "note": "오한·발열·무한과 호흡 변화를 함께 보고 발한 뒤 회복을 기록합니다.",
+          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
+          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "patterns": [
+            "sasang-taeeumin-wiwan-han-pyejo",
+            "sasang-taeeumin-gan-yeol"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-taeeumin-wiwan-han-pyejo--assessment--digestion",
+      "subject": "sasang-taeeumin-wiwan-han-pyejo",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-digestion",
+      "source": "sasang-clinical-detail/taeeumin-wiwan-suhan.md#wiwan-han-pyejo",
+      "quote": "표한병의 역증입니다. 폐조는 사상의학에서 기액을 퍼뜨리는 기능과 관련된 병리 개념입니다. 여기서는 식후 복부 증상, 소변·부종과 함께 수면이나 하지 기능이 어떻게 변하는지 확인합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-taeeumin",
+        "learning_groups": [
+          "sasang-group-taeeumin-13-2",
+          "sasang-group-taeeumin-13-3",
+          "sasang-group-taeeumin-13-4",
+          "sasang-group-taeeumin-13-5"
+        ],
+        "ordinary": {
+          "note": "발병 전 소화·대변·소변·땀의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-digestion",
+            "sasang-assessment-stool",
+            "sasang-assessment-urination",
+            "sasang-assessment-sweating"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 식후 복부 증상·소변·부종·수면·하지 기능의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/taeeumin-wiwan-suhan.md#wiwan-han-pyejo",
+          "quote": "표한병의 역증입니다. 폐조는 사상의학에서 기액을 퍼뜨리는 기능과 관련된 병리 개념입니다. 여기서는 식후 복부 증상, 소변·부종과 함께 수면이나 하지 기능이 어떻게 변하는지 확인합니다.",
+          "features": [
+            "식후 복부 증상",
+            "소변",
+            "부종",
+            "수면",
+            "하지 기능"
+          ]
+        },
+        "location_statement": "sasang-taeeumin-wiwan-suhan--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-taeeumin-wiwan-han-pyejo--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "식후 불편·배설·수면·하지 기능의 변화와 조한의 세부 단계를 함께 확인합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_3",
+          "quote": "| [비위담습·조위](taeeumin.md#13-2) | 胃脘受寒表寒病論 12-10 / 肝受熱裏熱病論 13-30 · 表寒證泄瀉 | [태음인 표병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001978957) | 태음조위탕의 원전 언급과 후대 가감 처방을 구분. 수록 편명과 적용 병증은 같지 않을 수 있음 |"
+        },
+        "differential": {
+          "note": "식후 불편·설사·부종이 먼저인지, 갈증·다뇨·건조가 먼저인지 비교합니다.",
+          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
+          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "patterns": [
+            "sasang-taeeumin-wiwan-han",
+            "sasang-taeeumin-gan-yeol-pyejo"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-taeeumin-gan-yeol--assessment--sweating",
+      "subject": "sasang-taeeumin-gan-yeol",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-sweating",
+      "source": "sasang-clinical-detail/taeeumin-gan-suyeol.md#gan-yeol",
+      "quote": "리열병의 순증입니다. 몸에 열이 나고 땀이 나는 바탕에서 얼굴과 손발의 붉음, 눈·코 증상, 배변 정체나 열성 설사, 두면·인후의 붓기를 구분합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-taeeumin",
+        "learning_groups": [
+          "sasang-group-taeeumin-13-8"
+        ],
+        "ordinary": {
+          "note": "발병 전 땀·대변·갈증의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-sweating",
+            "sasang-assessment-stool",
+            "sasang-assessment-thirst"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 열·땀·붉음·배변 정체·설사의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/taeeumin-gan-suyeol.md#gan-yeol",
+          "quote": "리열병의 순증입니다. 몸에 열이 나고 땀이 나는 바탕에서 얼굴과 손발의 붉음, 눈·코 증상, 배변 정체나 열성 설사, 두면·인후의 붓기를 구분합니다.",
+          "features": [
+            "열",
+            "땀",
+            "붉음",
+            "배변 정체",
+            "설사"
+          ]
+        },
+        "location_statement": "sasang-taeeumin-gan-suyeol--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-taeeumin-gan-yeol--hasSasangCourse--sasang-category-sun",
+        "severity": {
+          "note": "리열의 구조와 배변 정체, 발한·전신 상태의 변화를 함께 확인합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_3",
+          "quote": "| [강한 리열·승기/정체](taeeumin.md#13-8) | 肝受熱裏熱病論 · 裏熱·大便不通 맥락 | [태음인 리병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001978958) | 승기계 처방은 원전 리열 구조와 처방 변천을 함께 확인 |"
+        },
+        "differential": {
+          "note": "발한·열·대변의 변화를 평소 상태 및 건조·다뇨의 지속과 비교합니다.",
+          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
+          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "patterns": [
+            "sasang-taeeumin-wiwan-han",
+            "sasang-taeeumin-gan-yeol-pyejo"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-taeeumin-gan-yeol-pyejo--assessment--thirst",
+      "subject": "sasang-taeeumin-gan-yeol-pyejo",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-thirst",
+      "source": "sasang-clinical-detail/taeeumin-gan-suyeol.md#gan-yeol-pyejo",
+      "quote": "리열병의 역증입니다. 마셔도 지속되는 갈증, 소변량 증가, 피부·모발·손발톱의 건조를 함께 봅니다. 수면과 심계가 악화되는지, 근육과 활동 기능이 줄어드는지에 따라 세부 분기를 가릅니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-taeeumin",
+        "learning_groups": [
+          "sasang-group-taeeumin-13-6",
+          "sasang-group-taeeumin-13-7"
+        ],
+        "ordinary": {
+          "note": "발병 전 갈증·소변·대변·땀의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-thirst",
+            "sasang-assessment-urination",
+            "sasang-assessment-stool",
+            "sasang-assessment-sweating"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 갈증·소변량 증가·건조·수면·심계의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/taeeumin-gan-suyeol.md#gan-yeol-pyejo",
+          "quote": "리열병의 역증입니다. 마셔도 지속되는 갈증, 소변량 증가, 피부·모발·손발톱의 건조를 함께 봅니다. 수면과 심계가 악화되는지, 근육과 활동 기능이 줄어드는지에 따라 세부 분기를 가릅니다.",
+          "features": [
+            "갈증",
+            "소변량 증가",
+            "건조",
+            "수면",
+            "심계"
+          ]
+        },
+        "location_statement": "sasang-taeeumin-gan-suyeol--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-taeeumin-gan-yeol-pyejo--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "간열과 간열폐조의 구조를 구분하고 갈증·건조·수면·활동의 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/pattern-source-map.md#_3",
+          "quote": "| [간열·폐조](taeeumin.md#13-6) | 肝受熱裏熱病論 · 肝熱·肺燥 | [태음인 리병 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001978958) | 간열병 → 간열폐조병으로 깊어지는 구조 |"
+        },
+        "differential": {
+          "note": "건조·갈증·다뇨와 심계·불면의 순서를 식후 복만·설사·부종의 경과와 비교합니다.",
+          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
+          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "patterns": [
+            "sasang-taeeumin-wiwan-han-pyejo",
+            "sasang-taeeumin-gan-yeol"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-taeyangin-haeyeok--assessment--urination",
+      "subject": "sasang-taeyangin-haeyeok",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-urination",
+      "source": "sasang-clinical-detail/taeyangin-oegam-yocheok.md#haeyeok",
+      "quote": "해역은 다리가 풀린 듯 몸을 받치고 걸어 나가기 어려운 상태입니다. 겉으로 보이는 근력과 실제 보행 기능이 다를 수 있어, 소변 변화와 함께 기립 시간·보행거리·낙상을 확인합니다. 갑자기 걷기 어렵거나 편측 위약·새 배뇨장애가 생긴다면 즉시 평가합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-taeyangin",
+        "learning_groups": [
+          "sasang-group-taeyangin-12-1"
+        ],
+        "ordinary": {
+          "note": "발병 전 소변·피로·소화의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-urination",
+            "sasang-assessment-fatigue",
+            "sasang-assessment-digestion"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 다리·보행·소변·기립 시간·낙상의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/taeyangin-oegam-yocheok.md#haeyeok",
+          "quote": "해역은 다리가 풀린 듯 몸을 받치고 걸어 나가기 어려운 상태입니다. 겉으로 보이는 근력과 실제 보행 기능이 다를 수 있어, 소변 변화와 함께 기립 시간·보행거리·낙상을 확인합니다. 갑자기 걷기 어렵거나 편측 위약·새 배뇨장애가 생긴다면 즉시 평가합니다.",
+          "features": [
+            "다리",
+            "보행",
+            "소변",
+            "기립 시간",
+            "낙상"
+          ]
+        },
+        "location_statement": "sasang-taeyangin-oegam-yocheok--hasSasangLocation--sasang-category-exterior",
+        "course_statement": "sasang-taeyangin-haeyeok--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "험증과 위증은 보행·섭취 기능 및 해역·열격의 동반 여부로 구분해 읽습니다.",
+          "source": "sasang-clinical-detail/taeyangin-oegam-yocheok.md#haeyeok-reverse",
+          "quote": "학회 지침의 해역병험증은 보행 저하가 중심이고, 해역병위증은 여기에 [열격](taeyangin-naechok-sojang.md#yeolgeok)이 겹칩니다. 두 양상이 함께 보이면 무엇이 먼저 시작됐는지, 현재 서기와 섭취가 각각 얼마나 어려운지 살핍니다."
+        },
+        "differential": {
+          "note": "평소 배뇨·기립·보행과 발병 후 변화를 기록하고 연하·섭취 문제가 겹치는지 확인합니다.",
+          "source": "sasang-pattern-differential/taeyangin-haeyeok-vs-yeolgeok.md#sasang-assessment-differential",
+          "quote": "해역은 하지 힘이 조금 좋아졌다는 느낌보다 보행거리와 기립 안정성이 실제로 늘었는지 확인합니다. 열격은 구토 감소뿐 아니라 음식·수분 섭취량, 체중과 식사 시간이 회복되는지를 봅니다. 태양인의 평소 소변 상태도 함께 기록해 전신 기능 회복을 확인합니다.",
+          "patterns": [
+            "sasang-taeyangin-yocheok-sun",
+            "sasang-taeyangin-yeolgeok"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
+    },
+    {
+      "id": "sasang-taeyangin-yeolgeok--assessment--digestion",
+      "subject": "sasang-taeyangin-yeolgeok",
+      "predicate": "hasSasangAssessmentContext",
+      "object": "sasang-assessment-digestion",
+      "source": "sasang-clinical-detail/taeyangin-naechok-sojang.md#yeolgeok",
+      "quote": "‘열(噎)’은 음식이 들어갈 때 걸리는 양상, ‘격(膈)’은 삼킨 음식이 잘 내려가지 않거나 다시 나오는 양상을 가리킵니다. 반위는 먹은 것이 시간이 지난 뒤 되돌아 나오는 기록에서 함께 읽습니다. 반복되는 연하곤란은 원인을 평가하고, 물이나 침도 삼키기 어렵다면 신속한 진료가 필요합니다.",
+      "scope": "기존 학습 병증군과 CPG 병증을 함께 비교하는 문진 문맥. 학습 병증군은 원전·CPG·후대 처방층을 구별하며, 증상으로 체질이나 처방을 자동 결정하는 규칙을 제공하지 않는다.",
+      "evidence_layer": "editorial-classification",
+      "sasang_context": {
+        "constitution": "sasang-taeyangin",
+        "learning_groups": [
+          "sasang-group-taeyangin-12-2"
+        ],
+        "ordinary": {
+          "note": "발병 전 소화·소변·피로의 상태와 오래된 불편을 기록해 이번 변화와 비교합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "| 항목 | 평소 상태 | 현재 달라진 점 |\n|---|---|---|\n| [식욕·소화 원문 풀이](digestion-appetite.md) | 평소 식사량, 식후 편안함, 더부룩함 | 식사량 감소, 새로 생긴 통증·구역, 체중 변화 |\n| [대변 원문 풀이](stool.md) | 횟수·굳기·배변 후 느낌 | 변비·설사의 시작과 지속, 혈변 여부 |\n| [소변 원문 풀이](urination.md) | 횟수·야간 배뇨·배뇨감 | 통증, 눈에 띄는 양의 변화, 혈뇨 |\n| [땀 원문 풀이](sweating.md) | 활동·더위에 따른 발한과 땀 후 느낌 | 야간 발한, 식은땀, 발한 뒤 심한 탈진 |\n| [수면 원문·연구 풀이](sleep.md) | 잠드는 시간, 중간 각성, 기상 후 상태 | 불면의 시작 시점, 낮 졸림과 일상 영향 |\n| [한열 원문 풀이](cold-heat.md) | 평소 추위·더위에 대한 반응 | 발열·오한, 특정 시기의 화끈거림 |\n| [갈증·음수 원문 풀이](thirst-drinking.md) | 평소 갈증과 마시는 습관 | 갑자기 심해진 갈증, 섭취·배뇨 변화 |\n| [피로·회복 원문 풀이](fatigue-recovery.md) | 활동량과 휴식 후 회복 정도 | 활동 능력 저하, 회복 시간 증가 |\n| [성정·정서 원문 풀이](emotion.md) | 평소 긴장·스트레스에 대한 반응 | 수면·식사·대인 활동에 미치는 변화 |\n\n발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다.",
+          "domains": [
+            "sasang-assessment-digestion",
+            "sasang-assessment-urination",
+            "sasang-assessment-fatigue"
+          ]
+        },
+        "current": {
+          "note": "현재 나타난 음식·삼킨·반위·연하곤란의 시작 시점과 동반 변화를 기록합니다.",
+          "source": "sasang-clinical-detail/taeyangin-naechok-sojang.md#yeolgeok",
+          "quote": "‘열(噎)’은 음식이 들어갈 때 걸리는 양상, ‘격(膈)’은 삼킨 음식이 잘 내려가지 않거나 다시 나오는 양상을 가리킵니다. 반위는 먹은 것이 시간이 지난 뒤 되돌아 나오는 기록에서 함께 읽습니다. 반복되는 연하곤란은 원인을 평가하고, 물이나 침도 삼키기 어렵다면 신속한 진료가 필요합니다.",
+          "features": [
+            "음식",
+            "삼킨",
+            "반위",
+            "연하곤란"
+          ]
+        },
+        "location_statement": "sasang-taeyangin-naechok-sojang--hasSasangLocation--sasang-category-interior",
+        "course_statement": "sasang-taeyangin-yeolgeok--hasSasangCourse--sasang-category-yeok",
+        "severity": {
+          "note": "험증과 위증은 보행·섭취 기능 및 해역·열격의 동반 여부로 구분해 읽습니다.",
+          "source": "sasang-clinical-detail/taeyangin-naechok-sojang.md#yeolgeok-reverse",
+          "quote": "학회 지침의 열격병험증은 열격이 중심이고, 열격병위증은 보행에 영향을 주는 [해역](taeyangin-oegam-yocheok.md#haeyeok)까지 겹칩니다. 연하곤란의 시작 위치와 음식 종류, 식사량·체중, 보행 변화의 순서를 따로 기록합니다."
+        },
+        "differential": {
+          "note": "삼킴과 섭취 유지, 체중·수분 변화와 보행 저하의 동반 여부를 나누어 기록합니다.",
+          "source": "sasang-pattern-differential/taeyangin-haeyeok-vs-yeolgeok.md#sasang-assessment-differential",
+          "quote": "해역은 하지 힘이 조금 좋아졌다는 느낌보다 보행거리와 기립 안정성이 실제로 늘었는지 확인합니다. 열격은 구토 감소뿐 아니라 음식·수분 섭취량, 체중과 식사 시간이 회복되는지를 봅니다. 태양인의 평소 소변 상태도 함께 기록해 전신 기능 회복을 확인합니다.",
+          "patterns": [
+            "sasang-taeyangin-sojang-sun",
+            "sasang-taeyangin-haeyeok"
+          ]
+        },
+        "reassessment": {
+          "note": "발병 전 기준선, 발병 뒤 변화, 치료 후 기능 회복을 각각 기록합니다.",
+          "source": "sasang-original-symptoms/index.md#baseline-current",
+          "quote": "발병 전의 평소 모습을 기준으로 쓰고, 증상이 시작된 뒤의 변화에는 시점·지속 기간·악화 조건을 덧붙입니다. 복용약·건강기능식품, 최근 수술·감염, 식사나 근무 형태의 변화도 함께 기록하면 체질적 특징과 다른 원인을 구별하는 데 도움이 됩니다."
+        },
+        "inference_policy": "context-only"
+      }
     }
   ]
 }

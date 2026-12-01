@@ -99,7 +99,10 @@
           + (result.clarify ? ' 소화 불편은 명치 답답함·오심·식욕저하 중 해당 양상을 확인하세요.' : '');
         render();
       });
-      root.replaceChildren(form, status, fieldset, results);
+      const sasang = el('aside', undefined, {class:'symptom-sasang-navigation'});
+      sasang.append(link('사상의학 소증·현증 비교', 'https://wiki.minseong.co.kr/sasang-explorer/'),
+        el('p', '학습할 체질을 선택한 뒤 평소 소증과 발병 후 변화, 표리·순역·중증도와 감별 근거를 함께 살펴봅니다.'));
+      root.replaceChildren(form, status, fieldset, sasang, results);
     } catch (_) {
       const retry = el('button', '다시 불러오기', {type:'button'}); retry.addEventListener('click', () => mount(root));
       root.replaceChildren(el('p', '탐색 자료를 불러오지 못했습니다. 아래 증상 분류와 상세 문서를 이용하거나 다시 시도하세요.', {role:'status'}), retry);

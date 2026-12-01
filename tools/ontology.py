@@ -8,6 +8,8 @@ from pathlib import Path
 import json
 import re
 from urllib.parse import urlsplit
+from sasang_symptom_contexts import (context_concepts, export_context,
+                                     validate_sasang_assessments)
 
 BASE = 'https://wiki.minseong.co.kr'
 RESOURCE = BASE + '/assets/ai/ontology.jsonld'
@@ -88,6 +90,7 @@ SASANG_PREDICATES = {
     'learningGroupOfConstitution', 'isSubpatternOf',
     'hasTraditionalPhysiology', 'considersOrdinarySymptom',
     'hasSasangLocation', 'hasSasangCourse', 'hasHistoricalFormulaContext',
+    'hasSasangAssessmentContext',
 }
 
 
@@ -281,6 +284,7 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
 
     validate_sasang_relations(data, concepts)
     validate_symptom_relations(data, concepts, docs)
+    validate_sasang_assessments(data, concepts, docs)
 
     namespace = RESOURCE + '#'
     scheme = namespace + 'scheme'
@@ -332,6 +336,10 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                       'rdfs:label': {'@value': label, '@language': 'ko'},
                       'rdfs:domain': {'@id': 'rdf:Statement'},
                       'rdfs:range': {'@id': kind}})
+    graph.append({'@id': 'km:sasangAssessment', '@type': 'rdf:Property',
+                  'rdfs:label': {'@value': '사상의학 소증·현증 평가 문맥', '@language': 'ko'},
+                  'rdfs:domain': {'@id': 'rdf:Statement'},
+                  'rdfs:range': {'@id': 'rdf:JSON'}})
     for item in sorted(data['statements'], key=lambda row: row['id']):
         node = {'@id': namespace + 'statement-' + item['id'], '@type': 'rdf:Statement',
                       'rdf:subject': {'@id': namespace + item['subject']},
@@ -352,6 +360,9 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                 {'dcterms:source': {'@id': source_url(p['source'], docs)},
                  'dcterms:description': {'@value': p['quote']}}
                 for p in context['supporting_passages']]
+        if item.get('sasang_context'):
+            node['km:sasangAssessment'] = {'@value': export_context(item['sasang_context'], docs),
+                                           '@type': '@json'}
         graph.append(node)
     return {'@context': {
         'km': namespace, 'skos': 'http://www.w3.org/2004/02/skos/core#',
@@ -401,6 +412,16 @@ def page_projections(payload: dict) -> dict[str, dict]:
             selected.update((nodes[key]['rdf:subject']['@id'], nodes[key]['rdf:object']['@id']))
             for prop, _ in SYMPTOM_FIELDS.values():
                 selected.update(ref['@id'] for ref in nodes[key].get('km:' + prop, []))
+            if 'km:sasangAssessment' in nodes[key]:
+                context = nodes[key]['km:sasangAssessment']['@value']
+                selected.update(RESOURCE + '#' + ref for ref in context_concepts(context))
+                selected.update(ref['@id'] for ref in nodes.values()
+                    if ref.get('rdf:predicate', {}).get('@id') == 'km:learningGroupOfConstitution'
+                    and ref['rdf:subject']['@id'] in {RESOURCE + '#' + g for g in context['learning_groups']})
+                for field in ('location_statement', 'course_statement'):
+                    ref = RESOURCE + '#statement-' + context[field]
+                    selected.add(ref)
+                    selected.update(nodes[ref][prop]['@id'] for prop in ('rdf:subject', 'rdf:object'))
         result[url] = {
             'concept_ids': sorted(own[url]),
             'statement_ids': sorted(statements[url]),
@@ -447,4 +468,3 @@ def symptom_context_routes(payload: dict, concept_id: str) -> list[dict]:
                        'treatment_contexts': select('hasTraditionalTreatmentPrinciple', subject=pattern),
                        'formula_contexts': formulas})
     return result
-

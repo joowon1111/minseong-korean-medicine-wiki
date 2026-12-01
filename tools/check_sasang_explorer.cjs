@@ -18,6 +18,8 @@ const base=process.env.ARCHIVE_TEST_BASE||'http://127.0.0.1:8766';
     const hash=new URLSearchParams({c,a,s:'2'}).toString();
     await page.goto(base+'/assets/sasang-explorer/#'+hash);
     await page.locator('#source-title').waitFor();
+    await page.waitForFunction(()=>sasangAssessmentData!==null);
+    assert.equal(await page.locator('.sasang-assessment').count(),a==='장관 열·이질'?0:1,c+' '+a+' qualified assessment');
     assert.match(await page.locator('#trail').innerText(),new RegExp(c));
     assert.equal(await page.locator('.pattern-source blockquote').first().isVisible(),true);
     assert.match(await page.locator('.passage-translation').first().innerText(),/우리말 풀이/);
