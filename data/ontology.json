@@ -37517,8 +37517,8 @@
         },
         "differential": {
           "note": "오한·발열의 시작과 무한·자한의 시점을 비교합니다.",
-          "source": "sasang-pattern-differential/soeumin-taeeum-vs-soeum.md#sasang-assessment-differential",
-          "quote": "두 병증 모두 복통·설사가 나타날 수 있으므로 **갈증·흉부불편·전신통·수족냉과 중증도**가 중요한 감별축입니다.",
+          "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#sasang-pattern-axis",
+          "quote": "**같은 발열·몸살에서 가르는 단서.** 먼저 오한·발열이 시작된 때와 땀이 나기 시작한 때를 나누어 묻습니다. 발병 뒤 땀이 거의 없으면 울광병의 무한을, 쉬는 중에도 저절로 땀이 나면 망양병의 자한을 확인합니다. 땀과 함께 기력이 떨어지는지, 평소 식사 중에도 땀이 많았는지가 망양 쪽의 감별에 도움이 됩니다. 복통·설사와 섭취 저하가 먼저였다면 [위수한리한병](soeumin-wi-suhan.md)도 대조합니다.",
           "patterns": [
             "sasang-soeumin-mangyang"
           ]
@@ -37574,8 +37574,8 @@
         },
         "differential": {
           "note": "평소 식사·활동 때의 발한과 발병 후 자한·기력 저하를 나누고 소변량을 함께 확인합니다.",
-          "source": "sasang-pattern-differential/soeumin-taeeum-vs-soeum.md#sasang-assessment-differential",
-          "quote": "두 병증 모두 복통·설사가 나타날 수 있으므로 **갈증·흉부불편·전신통·수족냉과 중증도**가 중요한 감별축입니다.",
+          "source": "sasang-clinical-detail/soeumin-sin-suyeol.md#sasang-pattern-axis",
+          "quote": "**같은 발열·몸살에서 가르는 단서.** 먼저 오한·발열이 시작된 때와 땀이 나기 시작한 때를 나누어 묻습니다. 발병 뒤 땀이 거의 없으면 울광병의 무한을, 쉬는 중에도 저절로 땀이 나면 망양병의 자한을 확인합니다. 땀과 함께 기력이 떨어지는지, 평소 식사 중에도 땀이 많았는지가 망양 쪽의 감별에 도움이 됩니다. 복통·설사와 섭취 저하가 먼저였다면 [위수한리한병](soeumin-wi-suhan.md)도 대조합니다.",
           "patterns": [
             "sasang-soeumin-ulgwang",
             "sasang-soeumin-soeumbyeong"
@@ -38049,8 +38049,8 @@
         },
         "differential": {
           "note": "오한·발열·무한과 호흡 변화를 함께 보고 발한 뒤 회복을 기록합니다.",
-          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
-          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "source": "sasang-clinical-detail/taeeumin-wiwan-suhan.md#sasang-pattern-axis",
+          "quote": "**오한이 같아도 발병 전후가 다릅니다.** 몸살·발열이 시작된 뒤 땀이 잘 나지 않고 숨이 차면 [배추표병초증](#baechu-early)과 [효천병증](#hyocheon)을 비교합니다. 식후 그득함·설사·부종이 먼저였고 피로와 건조가 쌓였다면 [조한병증](#johan) 쪽 문진을 이어갑니다. 건조감이 있으면 냉감·식후 반응과 함께 오래가는 갈증·다뇨가 있는지도 물어 [간열폐조병](taeeumin-gan-suyeol.md#gan-yeol-pyejo)과 구분합니다.",
           "patterns": [
             "sasang-taeeumin-wiwan-han-pyejo",
             "sasang-taeeumin-gan-yeol"
@@ -38113,8 +38113,8 @@
         },
         "differential": {
           "note": "식후 불편·설사·부종이 먼저인지, 갈증·다뇨·건조가 먼저인지 비교합니다.",
-          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
-          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "source": "sasang-clinical-detail/taeeumin-wiwan-suhan.md#sasang-pattern-axis",
+          "quote": "**오한이 같아도 발병 전후가 다릅니다.** 몸살·발열이 시작된 뒤 땀이 잘 나지 않고 숨이 차면 [배추표병초증](#baechu-early)과 [효천병증](#hyocheon)을 비교합니다. 식후 그득함·설사·부종이 먼저였고 피로와 건조가 쌓였다면 [조한병증](#johan) 쪽 문진을 이어갑니다. 건조감이 있으면 냉감·식후 반응과 함께 오래가는 갈증·다뇨가 있는지도 물어 [간열폐조병](taeeumin-gan-suyeol.md#gan-yeol-pyejo)과 구분합니다.",
           "patterns": [
             "sasang-taeeumin-wiwan-han",
             "sasang-taeeumin-gan-yeol-pyejo"
@@ -38173,8 +38173,8 @@
         },
         "differential": {
           "note": "발한·열·대변의 변화를 평소 상태 및 건조·다뇨의 지속과 비교합니다.",
-          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
-          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "source": "sasang-clinical-detail/taeeumin-gan-suyeol.md#sasang-pattern-axis",
+          "quote": "**열과 갈증에 무엇이 겹치는지 봅니다.** 열·땀이 갑자기 늘고 얼굴이 붉어지거나 대변·복만이 함께 달라졌다면 [간열병](#gan-yeol)의 단계별 단서를 확인합니다. 갈증·다뇨와 피부나 모발의 건조가 지속되고 다리 힘이나 일상 활동이 떨어졌다면 [간열폐조병](#gan-yeol-pyejo)을 대조합니다. 두근거림·불면이 공통으로 나타날 수 있어, 먼저 달라진 것이 건조·갈증인지 식후 복만·설사인지 물으면 [조한병우증](taeeumin-wiwan-suhan.md#johan-progressed)과 가르는 데 도움이 됩니다.",
           "patterns": [
             "sasang-taeeumin-wiwan-han",
             "sasang-taeeumin-gan-yeol-pyejo"
@@ -38235,8 +38235,8 @@
         },
         "differential": {
           "note": "건조·갈증·다뇨와 심계·불면의 순서를 식후 복만·설사·부종의 경과와 비교합니다.",
-          "source": "sasang-pattern-differential/taeeumin-exterior-vs-interior.md#sasang-assessment-differential",
-          "quote": "태음인의 한액통창은 건강상태를 읽는 중요한 단서지만, 땀이 많으면 무조건 좋고 적으면 무조건 나쁘다는 뜻이 아닙니다. 운동·더위·발열·수면 중 언제 땀이 나는지, 땀 뒤 몸이 가벼운지 탈진하는지, 갈증·호흡·부종이 어떻게 변하는지를 함께 봅니다.",
+          "source": "sasang-clinical-detail/taeeumin-gan-suyeol.md#sasang-pattern-axis",
+          "quote": "**열과 갈증에 무엇이 겹치는지 봅니다.** 열·땀이 갑자기 늘고 얼굴이 붉어지거나 대변·복만이 함께 달라졌다면 [간열병](#gan-yeol)의 단계별 단서를 확인합니다. 갈증·다뇨와 피부나 모발의 건조가 지속되고 다리 힘이나 일상 활동이 떨어졌다면 [간열폐조병](#gan-yeol-pyejo)을 대조합니다. 두근거림·불면이 공통으로 나타날 수 있어, 먼저 달라진 것이 건조·갈증인지 식후 복만·설사인지 물으면 [조한병우증](taeeumin-wiwan-suhan.md#johan-progressed)과 가르는 데 도움이 됩니다.",
           "patterns": [
             "sasang-taeeumin-wiwan-han-pyejo",
             "sasang-taeeumin-gan-yeol"

@@ -96,6 +96,17 @@ class SasangAssessmentTests(unittest.TestCase):
             with self.subTest(mutation=mutate), self.assertRaises(ValueError):
                 validate_sasang_assessments(data, self.concepts, Path('docs'))
 
+    def test_differential_excerpts_include_the_actual_comparison_conditions(self):
+        records = {r['subject']: r['sasang_context']['differential']
+                   for r in self.data['statements'] if 'sasang_context' in r}
+        for key in ('sasang-soeumin-ulgwang', 'sasang-soeumin-mangyang'):
+            self.assertIn('무한', records[key]['quote'])
+            self.assertIn('자한', records[key]['quote'])
+        for key in ('sasang-taeeumin-wiwan-han', 'sasang-taeeumin-wiwan-han-pyejo',
+                    'sasang-taeeumin-gan-yeol', 'sasang-taeeumin-gan-yeol-pyejo'):
+            self.assertIn('갈증', records[key]['quote'])
+            self.assertIn('설사', records[key]['quote'])
+
     def test_general_symptoms_and_patient_matching_are_separate(self):
         self.assertEqual(len([r for r in self.data['statements'] if r['predicate'] == 'hasSymptomContext']), 52)
         for query in ('잠이 안 와요', 'symptom-insomnia', ['설사', '갈증'], None, 'unknown'):
