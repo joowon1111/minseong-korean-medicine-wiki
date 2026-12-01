@@ -21,6 +21,7 @@ import sys
 import yaml
 from atomic_output import write_bytes
 from acupoint_record_types import supplementary_type
+from sasang_symptom_contexts import build_sasang_assessment_explorer
 from ontology import build_ontology
 from symptom_explorer import build_symptom_explorer
 
@@ -486,6 +487,7 @@ def main() -> int:
     }
 
     expected = {
+        DOCS / "assets/archive-tools/sasang-assessment-contexts.json": json_bytes(build_sasang_assessment_explorer(ontology)),
         DOCS / "assets/archive-tools/symptom-contexts.json": json_bytes(build_symptom_explorer(ontology)),
         OUT_DIR / "knowledge-graph.json": payload_bytes,
         OUT_DIR / "ontology.jsonld": ontology_bytes,

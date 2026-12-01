@@ -410,6 +410,18 @@ last_reviewed: '2026-08-23'
 | 발한·수면·한열 | `sasang-assessment-sweating` · `sasang-assessment-sleep` · `sasang-assessment-cold-heat` |
 | 갈증·피로·정서 | `sasang-assessment-thirst` · `sasang-assessment-fatigue` · `sasang-assessment-emotion` |
 
+소증과 현증을 비교하려면 `Pattern → hasSasangAssessmentContext → SasangAssessmentDomain` 진술을 조회합니다. 각 진술의 `km:sasangAssessment`는 출처와 조건을 함께 담은 JSON 값(`@type: @json`)입니다. 일반 변증의 `hasSymptomContext`와 각각 조회하며, 체질·병증 개념 ID를 먼저 확인합니다. [사상의학 평가 문맥 데이터](../assets/archive-tools/sasang-assessment-contexts.json)는 기존 탐색기와 같은 자료를 제공합니다.
+
+| 평가 문맥 필드 | 함께 확인할 내용 |
+|---|---|
+| `constitution` · `learning_groups` | 체질 ID와 편집상 학습 병증군 ID. 학습군의 `learningGroupOfConstitution` 출처를 별도로 확인 |
+| `ordinary` · `current` | 평소 평가 영역·기준선과 발병 후 현증의 표지어·시간 경과. 각각의 `source`·`quote`·`note`를 유지 |
+| `location_statement` · `course_statement` | 표리·순역의 기존 진술 ID. `statement-` 접두어를 붙여 원래 주체·출처·근거 층위를 조회 |
+| `severity` · `differential` | 출처의 단계·중증도 표현과 같은 체질 안에서 비교할 병증·감별 조건 |
+| `reassessment` · `inference_policy` | 기준선과 경과를 다시 확인할 근거, 문서 조회 범위인 `context-only` 정책 |
+
+예를 들어 소음인의 갈증·설사 질문은 `sasang-soeumin-taeeumbyeong`과 `sasang-soeumin-soeumbyeong`의 평가 문맥에서 구중 상태·전신 증후를 비교합니다. 소양인의 두 망음 분기, 태음인의 발한·배설·건조, 태양인의 보행과 연하·섭취도 각각 해당 병증 ID로 조회합니다. 결과에는 평소 소증·현증·감별 근거를 함께 제시하며 체질 판정이나 복용 처방을 자동 산출하지 않습니다.
+
 체질을 대상으로 하는 `patternOfConstitution`에서 병증을 고르고, 세부 단계의 `isSubpatternOf`를 상위로 따라갑니다. 표리는 `hasSasangLocation`의 `sasang-category-exterior`·`sasang-category-interior`, 순역은 `hasSasangCourse`의 `sasang-category-sun`·`sasang-category-yeok`로 확인합니다. 분류 진술은 상위 병증에 있을 수 있으므로 각 단계의 직접 진술과 상위 분류를 구별해 기록합니다. 이 계층은 병증 분류이며, 시간상 악화·회복은 본문의 경과 설명에서 확인합니다.
 
 네 체질의 표리·순역 분류는 다음 병론과 병증에서 시작합니다. 표리 관계는 병론에, 순역 관계는 아래 병증에 기록되어 있습니다. 각 체질의 세부 단계 전체는 해당 병증을 상위로 하는 `isSubpatternOf`와 `patternOfConstitution`에서 찾습니다.
@@ -486,6 +498,12 @@ def constitution_graph(constitution):
     for pattern in patterns:
         keep(classification(pattern))
         keep(select("hasTraditionalTreatmentPrinciple", pattern))
+        assessments = select("hasSasangAssessmentContext", pattern)
+        keep(assessments)
+        for assessment in assessments:
+            context = assessment["km:sasangAssessment"]["@value"]
+            keep([nodes[ns + "statement-" + context[field]]
+                  for field in ("location_statement", "course_statement")])
     for formula in formulas:
         for predicate in ("containsHerb", "hasTraditionalPatternContext",
                           "hasHistoricalFormulaContext"):
@@ -498,6 +516,11 @@ def constitution_graph(constitution):
     concept_ids = {ns + constitution}
     for row in selected.values():
         concept_ids.update((row["rdf:subject"]["@id"], row["rdf:object"]["@id"]))
+        if "km:sasangAssessment" in row:
+            context = row["km:sasangAssessment"]["@value"]
+            concept_ids.update(ns + key for key in [context["constitution"],
+                *context["learning_groups"], *context["ordinary"]["domains"],
+                *context["differential"]["patterns"]])
     return {
         "@context": payload["@context"],
         "@graph": ([nodes[key] for key in sorted(concept_ids)]

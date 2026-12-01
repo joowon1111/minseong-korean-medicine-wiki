@@ -78,6 +78,20 @@ class SasangAIRetrievalGuideTests(unittest.TestCase):
                     self.assertIn(node['rdf:subject']['@id'], exported)
                     self.assertIn(node['rdf:object']['@id'], exported)
 
+    def test_sasang_assessment_qualifiers_and_reference_nodes_survive_example(self):
+        total = 0
+        for cid, graph in self.graphs.items():
+            for row in self.rows(cid, 'hasSasangAssessmentContext'):
+                total += 1
+                context = row['km:sasangAssessment']['@value']
+                self.assertEqual(context['constitution'], cid)
+                for key in [*context['learning_groups'], *context['ordinary']['domains'],
+                            *context['differential']['patterns']]:
+                    self.assertIn(RESOURCE + '#' + key, graph)
+                for field in ('location_statement', 'course_statement'):
+                    self.assertIn(RESOURCE + '#statement-' + context[field], graph)
+        self.assertEqual(total, 15)
+
     def test_all_r3_stages_including_no_formula_stages_are_reachable(self):
         source = Path('docs/sasang-formula-library/guideline-pattern-index.md').read_text()
         stages = {c['page']: c['id'] for c in self.data['concepts'] if c['type'] == 'Pattern'}

@@ -5,7 +5,9 @@ status: 검토완료
 last_reviewed: 2026-10-02
 description: 태양인 해역증 vs 열격증 — 민성 한의학 아카이브의 관련 전문 지식과 연결되는 문서입니다.
 ---
-# 태양인 해역증 vs 열격증
+<span id="vs"></span>
+
+# 태양인 해역증 vs 열격증 {#sasang-assessment-differential}
 태양인은 드문 체질이므로 병증 감별을 특히 신중히 합니다.
 
 | 감별 | 해역증 | 열격증 |

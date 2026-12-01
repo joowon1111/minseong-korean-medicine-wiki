@@ -6,7 +6,7 @@ const path=require('node:path');
 const dir=path.join(__dirname,'../docs/assets/sasang-explorer');
 function load(){
  const ctx=vm.createContext({});
- for(const file of ['data.js','sources.js','source-ui.js','profiles.js']) vm.runInContext(fs.readFileSync(path.join(dir,file),'utf8'),ctx);
+ for(const file of ['data.js','sources.js','assessment-ui.js','source-ui.js','profiles.js']) vm.runInContext(fs.readFileSync(path.join(dir,file),'utf8'),ctx);
  return vm.runInContext('({D,PROFILES,AXIS_ORDER,PATTERN_SOURCES,SOURCE_PASSAGES,SOURCE_DOCUMENTS,SOURCE_CHAPTERS,sourceSearchText})',ctx);
 }
 test('every selectable pattern has verified-source metadata and valid same-constitution comparisons',()=>{
