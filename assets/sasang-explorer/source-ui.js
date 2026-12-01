@@ -18,7 +18,7 @@ function renderComparisons(row){
 }
 function sourceSearchText(row){
  const s=patternSource(row);
- return [row[1],row[2],row[3],...row[4],...row[5].flatMap(f=>[f[0],f[2]]),s.route,s.kind,...s.passages.flatMap(id=>{
+ return [row[1],row[2],row[3],...row[4],...row[5].flatMap(f=>[f[0],f[2]]),s.route,s.kind,SasangAssessment.searchText(assessmentRows(row)),...s.passages.flatMap(id=>{
   const p=SOURCE_PASSAGES[id];return [p.number,p.text,p.translation,SOURCE_CHAPTERS[p.chapter]];
  })].join(' ').normalize('NFKC').toLowerCase();
 }

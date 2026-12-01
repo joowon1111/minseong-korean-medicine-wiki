@@ -98,9 +98,9 @@
 <meta name="twitter:title" content="AI·검색엔진용 사이트 구조">
 <meta name="twitter:description" content="민성 한의학 아카이브의 AI 탐색 안내. 페이지 색인·본문 JSON·한의학 온톨로지의 역할과 실제 관계 탐색, 출처 앵커·문서 버전·임상근거를 확인하는 방법을 설명합니다.">
 <meta name="archive:document-id" content="MSA-9561CC9BC7568575">
-<meta name="archive:text-sha256" content="7f95b254f9602c40d50c0598cc2792a752e7553a82df9d79c4d9088ae799e237">
-<meta name="archive:source-sha256" content="6cbdc4b5ff09ef63512a441653cd5359837cb85ec8a924777f96b7bc2b53a6de">
-<meta name="archive:commit" content="63c0bb29f61ad0565f729a79a6e005cb9df32fa0">
+<meta name="archive:text-sha256" content="5ffc9fe567f3a6eebd684d4784784de19727d2fa834c2e76eeb527eba60e633c">
+<meta name="archive:source-sha256" content="1337e70b033821038c015ff489245bd9eb350e37176bb14530d44a4e7c1e0472">
+<meta name="archive:commit" content="d711d21a8c972e4251ef5f8b1e5d54118ea1b162">
 </head>
   
   
@@ -6673,6 +6673,38 @@
 </tr>
 </tbody>
 </table>
+<p>소증과 현증을 비교하려면 <code>Pattern → hasSasangAssessmentContext → SasangAssessmentDomain</code> 진술을 조회합니다. 각 진술의 <code>km:sasangAssessment</code>는 출처와 조건을 함께 담은 JSON 값(<code>@type: @json</code>)입니다. 일반 변증의 <code>hasSymptomContext</code>와 각각 조회하며, 체질·병증 개념 ID를 먼저 확인합니다. <a href="../../assets/archive-tools/sasang-assessment-contexts.json">사상의학 평가 문맥 데이터</a>는 기존 탐색기와 같은 자료를 제공합니다.</p>
+<table>
+<thead>
+<tr>
+<th>평가 문맥 필드</th>
+<th>함께 확인할 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>constitution</code> · <code>learning_groups</code></td>
+<td>체질 ID와 편집상 학습 병증군 ID. 학습군의 <code>learningGroupOfConstitution</code> 출처를 별도로 확인</td>
+</tr>
+<tr>
+<td><code>ordinary</code> · <code>current</code></td>
+<td>평소 평가 영역·기준선과 발병 후 현증의 표지어·시간 경과. 각각의 <code>source</code>·<code>quote</code>·<code>note</code>를 유지</td>
+</tr>
+<tr>
+<td><code>location_statement</code> · <code>course_statement</code></td>
+<td>표리·순역의 기존 진술 ID. <code>statement-</code> 접두어를 붙여 원래 주체·출처·근거 층위를 조회</td>
+</tr>
+<tr>
+<td><code>severity</code> · <code>differential</code></td>
+<td>출처의 단계·중증도 표현과 같은 체질 안에서 비교할 병증·감별 조건</td>
+</tr>
+<tr>
+<td><code>reassessment</code> · <code>inference_policy</code></td>
+<td>기준선과 경과를 다시 확인할 근거, 문서 조회 범위인 <code>context-only</code> 정책</td>
+</tr>
+</tbody>
+</table>
+<p>예를 들어 소음인의 갈증·설사 질문은 <code>sasang-soeumin-taeeumbyeong</code>과 <code>sasang-soeumin-soeumbyeong</code>의 평가 문맥에서 구중 상태·전신 증후를 비교합니다. 소양인의 두 망음 분기, 태음인의 발한·배설·건조, 태양인의 보행과 연하·섭취도 각각 해당 병증 ID로 조회합니다. 결과에는 평소 소증·현증·감별 근거를 함께 제시하며 체질 판정이나 복용 처방을 자동 산출하지 않습니다.</p>
 <p>체질을 대상으로 하는 <code>patternOfConstitution</code>에서 병증을 고르고, 세부 단계의 <code>isSubpatternOf</code>를 상위로 따라갑니다. 표리는 <code>hasSasangLocation</code>의 <code>sasang-category-exterior</code>·<code>sasang-category-interior</code>, 순역은 <code>hasSasangCourse</code>의 <code>sasang-category-sun</code>·<code>sasang-category-yeok</code>로 확인합니다. 분류 진술은 상위 병증에 있을 수 있으므로 각 단계의 직접 진술과 상위 분류를 구별해 기록합니다. 이 계층은 병증 분류이며, 시간상 악화·회복은 본문의 경과 설명에서 확인합니다.</p>
 <p>네 체질의 표리·순역 분류는 다음 병론과 병증에서 시작합니다. 표리 관계는 병론에, 순역 관계는 아래 병증에 기록되어 있습니다. 각 체질의 세부 단계 전체는 해당 병증을 상위로 하는 <code>isSubpatternOf</code>와 <code>patternOfConstitution</code>에서 찾습니다.</p>
 <table>
@@ -6790,6 +6822,12 @@
     <span class="k">for</span> <span class="n">pattern</span> <span class="ow">in</span> <span class="n">patterns</span><span class="p">:</span>
         <span class="n">keep</span><span class="p">(</span><span class="n">classification</span><span class="p">(</span><span class="n">pattern</span><span class="p">))</span>
         <span class="n">keep</span><span class="p">(</span><span class="n">select</span><span class="p">(</span><span class="s2">"hasTraditionalTreatmentPrinciple"</span><span class="p">,</span> <span class="n">pattern</span><span class="p">))</span>
+        <span class="n">assessments</span> <span class="o">=</span> <span class="n">select</span><span class="p">(</span><span class="s2">"hasSasangAssessmentContext"</span><span class="p">,</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="n">keep</span><span class="p">(</span><span class="n">assessments</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">assessment</span> <span class="ow">in</span> <span class="n">assessments</span><span class="p">:</span>
+            <span class="n">context</span> <span class="o">=</span> <span class="n">assessment</span><span class="p">[</span><span class="s2">"km:sasangAssessment"</span><span class="p">][</span><span class="s2">"@value"</span><span class="p">]</span>
+            <span class="n">keep</span><span class="p">([</span><span class="n">nodes</span><span class="p">[</span><span class="n">ns</span> <span class="o">+</span> <span class="s2">"statement-"</span> <span class="o">+</span> <span class="n">context</span><span class="p">[</span><span class="n">field</span><span class="p">]]</span>
+                  <span class="k">for</span> <span class="n">field</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"location_statement"</span><span class="p">,</span> <span class="s2">"course_statement"</span><span class="p">)])</span>
     <span class="k">for</span> <span class="n">formula</span> <span class="ow">in</span> <span class="n">formulas</span><span class="p">:</span>
         <span class="k">for</span> <span class="n">predicate</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"containsHerb"</span><span class="p">,</span> <span class="s2">"hasTraditionalPatternContext"</span><span class="p">,</span>
                           <span class="s2">"hasHistoricalFormulaContext"</span><span class="p">):</span>
@@ -6802,6 +6840,11 @@
     <span class="n">concept_ids</span> <span class="o">=</span> <span class="p">{</span><span class="n">ns</span> <span class="o">+</span> <span class="n">constitution</span><span class="p">}</span>
     <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">selected</span><span class="o">.</span><span class="n">values</span><span class="p">():</span>
         <span class="n">concept_ids</span><span class="o">.</span><span class="n">update</span><span class="p">((</span><span class="n">row</span><span class="p">[</span><span class="s2">"rdf:subject"</span><span class="p">][</span><span class="s2">"@id"</span><span class="p">],</span> <span class="n">row</span><span class="p">[</span><span class="s2">"rdf:object"</span><span class="p">][</span><span class="s2">"@id"</span><span class="p">]))</span>
+        <span class="k">if</span> <span class="s2">"km:sasangAssessment"</span> <span class="ow">in</span> <span class="n">row</span><span class="p">:</span>
+            <span class="n">context</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"km:sasangAssessment"</span><span class="p">][</span><span class="s2">"@value"</span><span class="p">]</span>
+            <span class="n">concept_ids</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">ns</span> <span class="o">+</span> <span class="n">key</span> <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">[</span><span class="n">context</span><span class="p">[</span><span class="s2">"constitution"</span><span class="p">],</span>
+                <span class="o">*</span><span class="n">context</span><span class="p">[</span><span class="s2">"learning_groups"</span><span class="p">],</span> <span class="o">*</span><span class="n">context</span><span class="p">[</span><span class="s2">"ordinary"</span><span class="p">][</span><span class="s2">"domains"</span><span class="p">],</span>
+                <span class="o">*</span><span class="n">context</span><span class="p">[</span><span class="s2">"differential"</span><span class="p">][</span><span class="s2">"patterns"</span><span class="p">]])</span>
     <span class="k">return</span> <span class="p">{</span>
         <span class="s2">"@context"</span><span class="p">:</span> <span class="n">payload</span><span class="p">[</span><span class="s2">"@context"</span><span class="p">],</span>
         <span class="s2">"@graph"</span><span class="p">:</span> <span class="p">([</span><span class="n">nodes</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">concept_ids</span><span class="p">)]</span>
@@ -6860,7 +6903,7 @@
 <h3 id="crawler-discovery">검색·수집 도구가 찾는 공개 경로<a class="headerlink" href="#crawler-discovery" title="Permanent link">&para;</a></h3>
 <p><a href="../../robots.txt">robots.txt</a>는 공개 경로의 수집 설정과 <a href="https://wiki.minseong.co.kr/sitemap.xml">sitemap.xml</a> 주소를 제공합니다. <a href="../../llms.txt">llms.txt</a>는 주제별 대표 자료와 기계 판독용 파일의 역할을 안내하며, 본문 HTML의 JSON 대체 링크와 온톨로지 설명 링크를 통해 실제 자료로 이어집니다. 출처 표기와 자료 활용 범위는 <a href="../../guide/content-use/">콘텐츠 이용 안내</a>에서 확인할 수 있습니다.</p>
 <h2 id="_3">최종 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="7f95b254f960" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
+<p><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="5ffc9fe567f3" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
 
 
 
