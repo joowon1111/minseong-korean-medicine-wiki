@@ -76,6 +76,10 @@
         {
           "label": "전통 효능",
           "value": "회양구역, 보화조양, 산한지통"
+        },
+        {
+          "label": "배합 예",
+          "value": "진무탕 — 복령·백출이 수습을 조절하고 생강이 중초를 덥히며 작약이 완급·조화를 담당. 부자는 온양의 중심 — 냉감·허약에 복통·사지 무거움·배뇨 변화·하리·어지럼 등이 겹치는 수기 병증 / 사역탕 — 건강의 온중산한, 자감초의 보기·조화와 부자의 회양을 결합 — 양기가 쇠하고 한증이 깊어 사지궐냉·맥미 등이 나타나는 고전 병증. 국가중의약연구소의 구성·배합 해설"
         }
       ],
       "source": "/herbs/aconite/",
@@ -5137,6 +5141,12 @@
       "context": "생약명: Aconiti Lateralis Radix Praeparata",
       "options": [
         {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
+        },
+        {
           "text": "오수유(吳茱萸)",
           "owner": "오수유(吳茱萸)",
           "ownerId": "herb-evodia-fruit",
@@ -5149,19 +5159,13 @@
           "source": "/herbs/cinnamon-bark/"
         },
         {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
-        },
-        {
           "text": "건강(乾薑)",
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
           "source": "/herbs/dried-ginger/"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "부자(附子) — 생약명: Aconiti Lateralis Radix Praeparata",
       "source": "/herbs/aconite/"
     },
@@ -9972,6 +9976,12 @@
       "context": "생약명: Cinnamomi Cortex",
       "options": [
         {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
+        },
+        {
           "text": "오수유(吳茱萸)",
           "owner": "오수유(吳茱萸)",
           "ownerId": "herb-evodia-fruit",
@@ -9988,15 +9998,9 @@
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
           "source": "/herbs/dried-ginger/"
-        },
-        {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "육계(肉桂) — 생약명: Cinnamomi Cortex",
       "source": "/herbs/cinnamon-bark/"
     },
@@ -10045,6 +10049,12 @@
       "context": "전통 효능: 보화조양(補火助陽) · 인화귀원(引火歸元) · 산한지통(散寒止痛) · 온경통맥(溫經通脈)",
       "options": [
         {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
+        },
+        {
           "text": "건강(乾薑)",
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
@@ -10057,19 +10067,13 @@
           "source": "/herbs/cinnamon-bark/"
         },
         {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
-        },
-        {
           "text": "오수유(吳茱萸)",
           "owner": "오수유(吳茱萸)",
           "ownerId": "herb-evodia-fruit",
           "source": "/herbs/evodia-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "육계(肉桂) — 전통 효능: 보화조양(補火助陽) · 인화귀원(引火歸元) · 산한지통(散寒止痛) · 온경통맥(溫經通脈)",
       "source": "/herbs/cinnamon-bark/"
     },
@@ -13823,16 +13827,16 @@
       "context": "전통 효능: 온중산한, 회양통맥, 온폐화음",
       "options": [
         {
-          "text": "오수유(吳茱萸)",
-          "owner": "오수유(吳茱萸)",
-          "ownerId": "herb-evodia-fruit",
-          "source": "/herbs/evodia-fruit/"
-        },
-        {
           "text": "부자(附子)",
           "owner": "부자(附子)",
           "ownerId": "herb-aconite",
           "source": "/herbs/aconite/"
+        },
+        {
+          "text": "오수유(吳茱萸)",
+          "owner": "오수유(吳茱萸)",
+          "ownerId": "herb-evodia-fruit",
+          "source": "/herbs/evodia-fruit/"
         },
         {
           "text": "건강(乾薑)",
@@ -14550,12 +14554,6 @@
       "context": "전통 효능: 산한지통·강역지구",
       "options": [
         {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
-        },
-        {
           "text": "육계(肉桂)",
           "owner": "육계(肉桂)",
           "ownerId": "herb-cinnamon-bark",
@@ -14572,9 +14570,15 @@
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
           "source": "/herbs/dried-ginger/"
+        },
+        {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "오수유(吳茱萸) — 전통 효능: 산한지통·강역지구",
       "source": "/herbs/evodia-fruit/"
     },
