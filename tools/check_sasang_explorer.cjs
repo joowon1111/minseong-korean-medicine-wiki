@@ -27,7 +27,13 @@ const base=process.env.ARCHIVE_TEST_BASE||'http://127.0.0.1:8766';
     await page.locator('.source-details summary').click();
     assert.equal(await page.locator('.source-details').getAttribute('open'),'');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),c+' '+a+' overflow');
-    if(a===paths.find(x=>x.c===c).a) await page.screenshot({path:`archive-browser-results/${name}-${c}-source.png`,fullPage:true});
+    if(a===paths.find(x=>x.c===c).a) {
+      const excerpt=page.locator('.sasang-assessment details').nth(2).locator('summary');
+      await excerpt.click();
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),c+' assessment excerpt overflow');
+      await page.screenshot({path:`archive-browser-results/${name}-${c}-source.png`,fullPage:true});
+      await excerpt.click();
+    }
     const compare=page.locator('.comparison-buttons button').first();
     const target=await compare.getAttribute('data-axis');
     await compare.click();

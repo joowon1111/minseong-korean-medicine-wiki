@@ -54,7 +54,7 @@ function renderAssessment(row) {
   const rows = assessmentRows(row);
   if (!rows.length) return '';
   const sourceLink = (source, text) => `<a href="${esc(SasangAssessment.sourceURL(source))}" target="_blank" rel="noopener">${esc(text)} ↗</a>`;
-  const passage = (title, p) => `<h4>${esc(title)}</h4><p>${esc(p.note)}</p><details><summary>출처와 발췌</summary><blockquote>${esc(p.quote)}</blockquote>${sourceLink(p.source, '해당 본문')}</details>`;
+  const passage = (title, p) => `<h4>${esc(title)}</h4><p>${esc(p.note)}</p><details class="passage"><summary>출처와 발췌</summary><blockquote>${esc(p.quote)}</blockquote>${sourceLink(p.source, '해당 본문')}</details>`;
   return `<section class="summary-box sasang-assessment" aria-label="소증·현증 감별 근거"><h3>평소와 발병 뒤를 나누어 보기</h3>${rows.map(row => {
     const c = row.assessment;
     const classification = field => {
