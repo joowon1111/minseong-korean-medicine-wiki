@@ -126,7 +126,7 @@ PCOS의 [인슐린저항성](polycystic-ovary-syndrome.md#insulin-ovulation)은 
 
 ### 현대 연구에서 말할 수 있는 범위
 
-한약·침 연구는 월경·배란·대사, 정액검사, 치료과정의 불편과 임신·출산 결과를 조사합니다. 긍정적 신호가 있는 연구와 대조군에 따라 차이가 불명확한 연구를 함께 검토합니다. **임상임신율과 생아출산율, 자연임신과 IVF, 시험 처방과 개인 가감방**을 섞지 않습니다. 연구 설계·수치·한계는 기존 [난임·ART 근거카드](../authority/conditions/female-infertility-art.md)에 통합합니다.
+한약·침 연구는 월경·배란·대사, 정액검사, 치료과정의 불편과 임신·출산 결과를 조사합니다. 긍정적 신호가 있는 연구와 대조군에 따라 차이가 불명확한 연구를 함께 검토합니다. **임상임신율과 생아출산율, 자연임신과 IVF, 시험 처방과 개인 가감방**을 섞지 않습니다. 35~42세 IVF/ICSI 여성 1,467명의 자신육태환 위약대조 RCT에서는 신선이식 주기 생아출산율이 23.3% 대 19.0%였습니다. [시험 조건·절대 차이·안전성](assisted-reproduction-support.md#zyp-live-birth-rct)을 확인하고, 다른 연구는 [난임·ART 근거카드](../authority/conditions/female-infertility-art.md)에서 비교합니다.
 
 한의치료 계획은 평가·시술을 미루지 않는 범위에서 증후와 안전성을 반영해 세웁니다. 배란 이후·난자채취·이식·임신반응 양성 때는 [단계별 안전성](../herbal-integrated/safety.md#fertility-pregnancy-safety)을 다시 검토합니다.
 
