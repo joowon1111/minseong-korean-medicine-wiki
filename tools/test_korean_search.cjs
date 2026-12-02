@@ -269,14 +269,19 @@ function browser(fetchImpl = async () => ({ ok: true, json: async () => rows }))
   const classes = new Set();
   const keyListeners = [];
   const subscriptions = [];
-  const input = { value: '', dataset: {}, addEventListener: (name, fn) => { listeners[name] = fn; } };
+  const attributes = {};
+  const input = { value: '', dataset: {}, getAttribute: name => attributes[name] || null,
+    setAttribute: (name, value) => { attributes[name] = value; },
+    addEventListener: (name, fn) => { listeners[name] = fn; } };
   let panel;
+  const nodes = new Map();
   const requests = [];
   const document = {
     baseURI: 'https://wiki.minseong.co.kr/conditions/insomnia/',
-    querySelector: (selector) => selector === '.md-search__input' ? input : { appendChild: (node) => { panel = node; } },
-    getElementById: () => panel,
-    createElement: () => ({ hidden: false, innerHTML: '', setAttribute() {} }),
+    querySelector: (selector) => selector === '.md-search__input' ? input : { appendChild: (node) => { nodes.set(node.id, node); if (node.id === 'ms-ksearch-panel') panel = node; } },
+    getElementById: id => nodes.get(id),
+    createElement: () => ({ hidden: false, innerHTML: '', attributes: {},
+      setAttribute(name, value) { this.attributes[name] = value; }, addEventListener() {} }),
     documentElement: { classList: { add: (name) => classes.add(name), remove: (name) => classes.delete(name) } },
     addEventListener(name, fn) { if (name === "keydown") keyListeners.push(fn); },
   };
@@ -286,7 +291,7 @@ function browser(fetchImpl = async () => ({ ok: true, json: async () => rows }))
     fetch: (...args) => { requests.push(args); return fetchImpl(...args); },
   });
   return {
-    input, requests, classes, keyListeners, subscriptions,
+    input, requests, classes, keyListeners, subscriptions, nodes, attributes,
     escape() { keyListeners.forEach((fn) => fn({ key: "Escape" })); },
     navigate() { input.dataset = {}; subscriptions.forEach((fn) => fn()); },
     get panel() { return panel; },
@@ -589,4 +594,23 @@ test('sleep-heart and post-meal questions reach clinical comparisons in the actu
       assert.equal(resultUrls(b)[0],url,text);
     }
   } finally {fs.rmSync(folder,{recursive:true,force:true});}
+});
+
+
+test('search exposes its results and announces loading, count and cleared state', async () => {
+  let finish;
+  const b = browser(() => new Promise(resolve => { finish = resolve; }));
+  const pending = b.enter('불면');
+  const status = b.nodes.get('ms-ksearch-status');
+  assert.equal(b.panel.attributes.role, 'region');
+  assert.match(b.attributes['aria-controls'], /ms-ksearch-panel/);
+  assert.equal(status.textContent, '검색 자료를 불러오는 중입니다.');
+  assert.equal(b.panel.attributes['aria-busy'], 'true');
+  finish({ok: true, json: async () => rows});
+  await pending;
+  assert.match(status.textContent, /불면 검색 결과 2개/);
+  assert.equal(b.panel.attributes['aria-busy'], 'false');
+  await b.enter('');
+  assert.equal(status.textContent, '');
+  assert.equal(b.panel.attributes['aria-busy'], 'false');
 });
