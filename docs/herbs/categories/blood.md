@@ -37,6 +37,20 @@ last_reviewed: '2026-10-07'
 
 → [도인·홍화·단삼·천궁의 처방 역할 비교](../../herbal-integrated/herb-comparisons.md#blood-moving-herbs)
 
+## 자양과 소통을 함께 두는 배합 {#nourish-and-move}
+
+보혈방의 배합은 **무엇을 보하고 어떤 불편을 함께 조절하는가**로 이해할 수 있습니다.
+
+| 배합 | 전통 방의 | 적용 양상을 살피는 문서 |
+|---|---|---|
+| 숙지황·당귀·백작약 + 천궁 | 자양·수렴과 기혈 소통을 함께 구성 | [사물탕](../../formulas/siwu-tang.md)의 보혈·조혈 |
+| 황기 + 당귀 | 기를 보해 혈을 기르는 보기생혈 | [당귀보혈탕](../../formulas/danggui-buxue-tang.md)의 5:1 배합 |
+| 산조인 + 천궁 | 양혈안신의 수렴과 기혈 소통을 함께 구성 | [산조인탕](../../formulas/suanzaoren-tang.md#chuanxiong-in-sleep-formula)의 허번불면 |
+| 작약 + 자감초 | 산감상합으로 음혈을 돕고 급박을 완화 | [작약감초탕](../../formulas/shaoyao-gancao-tang.md#sour-sweet-pair)의 각련급 |
+| 보기·양혈·안신약 + 목향 | 보익과 이기를 함께 구성 | [귀비탕](../../formulas/guibi-tang.md#sleep-and-digestion)의 식사·수면·기력 |
+
+아교는 별도로 녹여 섞는 **양화(烊化)** 등 조제법을 확인합니다. 숙지황은 포제와 배합을 기록하며 식후 팽만·식사량·대변 변화를 살핍니다. 약재별 효능과 처방 안의 역할은 [사물탕·기혈 처방 계열](../../formula-architecture/siwu-qi-blood-family.md)에서 나란히 비교할 수 있습니다.
+
 ## 대표 배합
 
 - 당귀 + 백작약 → 보혈·양혈의 조화
