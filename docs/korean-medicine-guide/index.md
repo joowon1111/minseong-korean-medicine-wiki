@@ -1,6 +1,7 @@
 ---
 title: Korean Medicine Guide — An Introduction to Korean Medicine
-description: "Explore Korean Medicine in plain English: clinical reasoning, acupuncture and herbal research, Gongjin-dan and Gyeongok-go, Sasang medicine, classics and archive tools."
+description: "Explore Korean Medicine in plain English: clinical reasoning, herbal and acupuncture research, Sasang medicine, classics, and how to use the Korean symptom explorer."
+keywords: [Korean Medicine Guide, Korean symptom explorer, symptom-based herbal exploration, pattern identification, formula sources, Sasang ordinary and current symptoms]
 lang: en
 aliases: [What is Korean Medicine, Traditional Korean Medicine, Korean herbal medicine, Korean acupuncture, Sasang medicine]
 ---
@@ -169,6 +170,19 @@ The same approach helps explain prescriptions for digestive symptoms: an article
 
 To study a particular prescription, use the [100-formula clinical reference (Korean)](../herbal-integrated/general-formulary.md), [formula comparison tool (Korean)](../herbal-integrated/formula-structure.md#interactive-comparison) or [medicinal-material comparison (Korean)](../herbal-integrated/herb-comparisons.md#interactive-comparison). Each leads back to the existing source and ingredient articles.
 
+### Use the Korean symptom explorer {#symptom-explorer-use}
+
+The [symptom-based herbal explorer (Korean)](../symptom-herbal-guide/index.md#symptom-context-search) connects everyday complaints with accompanying symptoms, traditional patterns, treatment principles and source-specific formula versions. Its search field and results are in Korean. Copy a phrase below into the field, then press **증상 찾기** (Find symptoms). Check the selected symptom boxes and adjust them to match the complaint you want to study.
+
+| Copy into the search field | Meaning and what to compare |
+|---|---|
+| `잠이 안 오고 두근거려요` | “I have trouble sleeping and feel palpitations.” Compare the accompanying appetite, fatigue, dryness and night-time heat described in the results. |
+| `명치가 답답하고 메스꺼워요` | “My upper abdomen feels full and I feel nauseated.” Compare the timing around meals and accompanying appetite or bowel changes. |
+
+Each selected symptom has its own results. Read **함께 문진할 증상** (accompanying symptoms to ask about) and **비교할 변증** (patterns to compare), then expand **동반 증후·감별의 근거 발췌** (source excerpts for accompanying symptoms and differentiation). The **근거 본문** and **감별 근거 본문** links open the supporting article sections.
+
+Continue through **전통 치법** (traditional treatment principles) and **관련 처방 수록형** (related formula versions), then open **구성 본초·보조재료** (medicinal ingredients and supporting materials). Each source panel explains the scope of the relationship; ingredient panels identify the source for amounts and preparation. Compare the named source and formulation when two entries share a formula name. For modern clinical findings, use the linked article's research section or the [clinical research overview](#clinical-research), checking the actual preparation and study population.
+
 ## 6. Sasang Constitutional Medicine {#sasang-medicine}
 
 What was a person usually like **before** becoming ill? In **Sasang Constitutional Medicine (四象醫學)**, that question has a central place.
@@ -192,7 +206,7 @@ For an illustrative example, “my appetite is poor” leaves an important quest
 
 Constitution assessment and the assessment of the current illness are related but different tasks. The archive follows that distinction through ordinary symptoms, present symptoms, pattern differentiation and treatment discussions. Its constitution and prescription pages are study resources, not menus for choosing a medicine by type.
 
-The [Sasang explorer (Korean)](../sasang-explorer/index.md) lets readers follow a constitution through baseline functioning, current patterns, original passages and representative prescriptions. The [follow-up guide (Korean)](../sasang-followup/index.md) shows why changes in appetite, sweating, bowel habits, sleep and daily activity are considered together. The explorer and its controls are in Korean.
+From the [symptom explorer](#symptom-explorer-use), **사상의학 소증·현증 비교** (Compare baseline and current symptoms in Sasang medicine) opens the [Sasang explorer (Korean)](../sasang-explorer/index.md). Choose a constitution to study, then compare **소증** (baseline functioning) with **현증** (the current presentation), followed by the pattern, its differentiation and severity, original passages and representative prescriptions. All four constitutions listed above have their own reading routes. The [follow-up guide (Korean)](../sasang-followup/index.md) explains how changes in appetite, sweating, bowel habits, sleep and daily activity are considered together. The controls remain in Korean; general pattern identification and Sasang assessment are presented within their respective clinical frameworks.
 
 **Explore further:** [Sasang medicine hub (Korean)](../sasang/index.md) · [Ordinary symptoms (Korean)](../sasang-original-symptoms/index.md) · [Constitution and pattern differentiation (Korean)](../sasang-pattern-differential/index.md) · [Sasang patterns (Korean)](../sasang-integrated/patterns.md) · [Formula reference (Korean)](../sasang-formula-cards/index.md)
 
@@ -271,7 +285,8 @@ The full [Minseong Uidam collection (Korean)](../classical-stories/index.md) inc
 
 | If you would like to… | Continue here |
 |---|---|
-| Start with a symptom or clinical topic | [Clinical topic hub (Korean)](../pillar/index.md) connects digestion, pain, sleep, breathing and recovery with detailed articles. |
+| Explore a symptom and compare traditional patterns | [Use the Korean symptom explorer](#symptom-explorer-use) explains the Korean input phrases, controls and source panels. |
+| Browse a clinical topic | [Clinical topic hub (Korean)](../pillar/index.md) connects digestion, pain, sleep, breathing and recovery with detailed articles. |
 | Read a little each day | [Daily Korean Medicine (Korean)](../daily-korean-medicine/index.md) offers point, herb, classical-text and Sasang cards, with seasonal-term explanations on the relevant dates. |
 | Review what you have learned | [Learning room (Korean)](../learning/index.md) organizes subject cards and explained questions. |
 | Find a passage or compare related materials | [Search guide (Korean)](../search-guide.md) explains document search, question-based excerpts and specialist tools. |
@@ -326,7 +341,7 @@ These pages and their controls are primarily in Korean. This English guide intro
 
 ??? question "Where should I go next in this archive?"
 
-    Choose [a symptom or topic (Korean)](../pillar/index.md), [clinical research](#clinical-research), or the [stories and learning routes](#archive-reading-routes). Links marked (Korean) open the existing archive; this guide remains your English starting point.
+    Choose [the symptom explorer instructions](#symptom-explorer-use), [a clinical topic (Korean)](../pillar/index.md), [clinical research](#clinical-research), or the [stories and learning routes](#archive-reading-routes). Links marked (Korean) open the existing archive; this guide remains your English starting point.
 
 ## Sources and Further Reading {#references}
 
