@@ -6,6 +6,7 @@
   let docs = null;
   let loading = null;
   let closeSearch = () => {};
+  let announce = () => {};
 
   const normalize = (s) =>
     String(s || "")
@@ -190,7 +191,8 @@
     panel.id = "ms-ksearch-panel";
     panel.className = "ms-ksearch-panel";
     panel.hidden = true;
-    panel.setAttribute("aria-live", "polite");
+    panel.setAttribute("role", "region");
+    panel.setAttribute("aria-label", "한국어 검색 결과");
     searchRoot.appendChild(panel);
     return panel;
   }
@@ -202,9 +204,11 @@
   }
 
   function render(panel, raw, results) {
+    panel.setAttribute("aria-busy", "false");
     if (!raw.trim()) {
       panel.hidden = true;
       panel.innerHTML = "";
+      announce("");
       document.documentElement.classList.remove("ms-ksearch-active");
       return;
     }
@@ -214,6 +218,7 @@
 
     const originalLink = `<a href="/classics/donguibogam/original/?q=${encodeURIComponent(raw.slice(0, 200))}#reader">동의보감 원문에서 별도로 찾기</a>`;
 
+    announce(`${raw.trim()} 검색 결과 ${results.length}개${results.length === RESULT_LIMIT ? " 우선 표시" : ""}`);
     if (!results.length) {
       panel.innerHTML = `
         <div class="ms-ksearch-head">민성 한국어 검색</div>
@@ -250,6 +255,20 @@
     input.dataset.msKsearch185 = "1";
 
     const panel = ensurePanel(searchRoot);
+    let status = document.getElementById("ms-ksearch-status");
+    if (!status) {
+      status = document.createElement("span");
+      status.id = "ms-ksearch-status";
+      status.className = "ms-ksearch-sr-only";
+      status.setAttribute("role", "status");
+      status.setAttribute("aria-live", "polite");
+      status.setAttribute("aria-atomic", "true");
+      searchRoot.appendChild(status);
+    }
+    announce = text => { status.textContent = text; };
+    const controls = new Set((input.getAttribute("aria-controls") || "").split(/\s+/).filter(Boolean));
+    controls.add(panel.id);
+    input.setAttribute("aria-controls", [...controls].join(" "));
     let seq = 0;
 
     const run = async () => {
@@ -259,17 +278,41 @@
         render(panel, "", []);
         return;
       }
+      announce("검색 자료를 불러오는 중입니다.");
+      panel.setAttribute("aria-busy", "true");
       const data = await loadIndex();
       if (current !== seq) return;
+      panel.setAttribute("aria-busy", "false");
       render(panel, raw, search(data, raw));
     };
 
     input.addEventListener("input", run);
     input.addEventListener("focus", run);
+    input.addEventListener("keydown", event => {
+      if (event.isComposing || panel.hidden || !["ArrowDown", "ArrowUp"].includes(event.key)) return;
+      const links = panel.querySelectorAll("a[href]");
+      if (!links.length) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      links[event.key === "ArrowDown" ? 0 : links.length - 1].focus();
+    });
+    panel.addEventListener("keydown", event => {
+      if (event.isComposing || !["ArrowDown", "ArrowUp"].includes(event.key)) return;
+      const links = [...panel.querySelectorAll("a[href]")];
+      const index = links.indexOf(document.activeElement);
+      if (index < 0) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      const next = index + (event.key === "ArrowDown" ? 1 : -1);
+      if (next < 0 || next >= links.length) input.focus();
+      else links[next].focus();
+    });
 
     closeSearch = () => {
       ++seq;
       panel.hidden = true;
+      panel.setAttribute("aria-busy", "false");
+      announce("");
       document.documentElement.classList.remove("ms-ksearch-active");
     };
 

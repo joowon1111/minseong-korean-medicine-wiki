@@ -9,13 +9,13 @@ extra_javascript:
   - assets/archive-tools/symptom-explorer.js?v=20261130
   - assets/solar-terms/calculator.js?v=20261101
   - assets/content-provenance.js?v=20261025
-  - assets/reading-layout.js?v=20261130
+  - assets/reading-layout.js?v=20261202-accessibility
   - assets/article-sharing.js?v=20261014
   - assets/acupoint-3d/launch.js?v=20261019-links
   - assets/archive-tools/search-core.js?v=20261009-03
   - assets/archive-tools/ai-client.js?v=20261009-03
   - assets/archive-tools/tools.js?v=20261013-full-formulas
-  - assets/korean-search-185.js?v=20261009
+  - assets/korean-search-185.js?v=20261202-accessibility
   - assets/donguisusebowon/reader.js
   - assets/donguibogam/bootstrap.js
   - assets/acupoint-atlas/explorer.js
@@ -36,7 +36,7 @@ extra_css:
 - assets/learning/learning.css?v=20261013-import-fit
 - stylesheets/portal.css?v=20261104-daily-entry
 - stylesheets/korean-medicine-guide.css
-- assets/korean-search-185.css?v=20261018-viewport
+- assets/korean-search-185.css?v=20261202-accessibility
 - assets/donguibogam/reader.css
 - assets/donguisusebowon/reader.css
 extra:

@@ -49,10 +49,23 @@
   document.addEventListener("click", () => requestAnimationFrame(updateDisclosures));
   document.addEventListener("keydown", event => {
     const button = event.target.closest?.("[data-archive-toggle]");
-    if (!button || !["Enter", " "].includes(event.key)) {
-      if (event.key === "Escape") requestAnimationFrame(updateDisclosures);
+    if (event.key === "Escape") {
+      const inSearch = event.target.closest?.(".md-search");
+      const drawer = document.getElementById("__drawer");
+      const inDrawer = event.target.closest?.(".md-sidebar--primary");
+      if (inDrawer && drawer?.checked) {
+        event.preventDefault();
+        drawer.click();
+      }
+      requestAnimationFrame(() => {
+        const control = inSearch ? "__search" : inDrawer ? "__drawer" : null;
+        const trigger = control && document.querySelector(`header [data-archive-toggle="${control}"]`);
+        if (trigger && !document.getElementById(control)?.checked && trigger.getClientRects().length) trigger.focus();
+        updateDisclosures();
+      });
       return;
     }
+    if (!button || !["Enter", " "].includes(event.key) || event.isComposing) return;
     const input = document.getElementById(button.dataset.archiveToggle);
     if (!input || event.repeat) return;
     event.preventDefault();
