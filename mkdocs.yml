@@ -6,7 +6,7 @@ copyright: © 2026 민성 한의학 아카이브 · <a href="/guide/content-use/
 use_directory_urls: true
 extra_javascript:
   - assets/archive-tools/symptom-core.js?v=20261130
-  - assets/archive-tools/symptom-explorer.js?v=20261130
+  - assets/archive-tools/symptom-explorer.js?v=20261203-restore
   - assets/solar-terms/calculator.js?v=20261101
   - assets/content-provenance.js?v=20261025
   - assets/reading-layout.js?v=20261202-accessibility

@@ -65,20 +65,53 @@ module.exports = async function checkSymptoms(page, base, name) {
   assert.equal(await root.locator('[data-symptom-id]').count(),21);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   await submit('잠이 안 와요');
+  await root.getByRole('checkbox',{name:'심계',exact:true}).check();
+  const formula=root.locator('[data-symptom-id="symptom-insomnia"] [data-pattern-id="heart-spleen-deficiency"] [data-formula-id="guibi-donguibogam"]');
+  await formula.locator(':scope > summary').press('Enter');
+  await formula.locator('.symptom-evidence summary').first().press('Space');
+  const source=formula.getByRole('link',{name:'근거 본문',exact:true});
+  await source.focus();
+  await source.scrollIntoViewIfNeeded();
+  const previous=await page.evaluate(()=>({y:scrollY,open:[...document.querySelectorAll('[data-symptom-explorer] details[open]')].map(d=>d.dataset.restoreKey)}));
+  const explorerURL=page.url();
+  const sourceURL=new URL(await source.getAttribute('href'),explorerURL).href;
+  await Promise.all([page.waitForURL(sourceURL),source.press('Enter')]);
+  await page.goBack();
+  await page.waitForURL(explorerURL);
+  await formula.locator('details[open]').first().waitFor();
+  await page.waitForFunction(y=>Math.abs(scrollY-y)<5,previous.y);
+  assert.equal(await root.getByRole('checkbox',{name:'불면',exact:true}).isChecked(),true);
+  assert.equal(await root.getByRole('checkbox',{name:'심계',exact:true}).isChecked(),true);
+  assert.deepEqual(await root.locator('details[open]').evaluateAll(ds=>ds.map(d=>d.dataset.restoreKey)),previous.open);
+  assert.equal(await source.evaluate(a=>document.activeElement===a),true,'return restores the source link focus');
+  await page.keyboard.press('Tab');
+  assert.ok(await root.evaluate(r=>r.contains(document.activeElement)),'keyboard navigation continues inside explorer');
+  const stored=await page.evaluate(()=>sessionStorage.getItem('minseong:symptom-explorer:v1'));
+  assert.ok(stored);
+  assert.ok(!stored.includes('잠이 안 와요'),'free-text input is never stored');
+  assert.equal(await page.evaluate(()=>localStorage.getItem('minseong:symptom-explorer:v1')),null);
+
+  // A full document load must also recover the tab-scoped selections and panels.
+  await page.reload();
+  await formula.locator('details[open]').first().waitFor();
+  assert.equal(await root.getByRole('checkbox',{name:'심계',exact:true}).isChecked(),true);
+  assert.equal(await input.inputValue(),'','free-text input is not restored');
   await root.scrollIntoViewIfNeeded();
   await page.screenshot({path:`archive-browser-results/${name}-symptoms.png`,fullPage:false});
-  const explorerURL=page.url();
+  const detailReturnURL=page.url();
   const detail=root.getByRole('link',{name:'증상 평가와 상세 설명'}).first();
-  const detailURL=new URL(await detail.getAttribute('href'),explorerURL).href;
+  const detailURL=new URL(await detail.getAttribute('href'),detailReturnURL).href;
   console.log(`${name}: symptom selection and source checks passed; opening detail`);
   // MkDocs instant navigation pushes history asynchronously after the click.
   // Wait for that entry before going back so the test cannot return to about:blank.
   await Promise.all([page.waitForURL(detailURL),detail.click()]);
   await page.goBack();
-  await page.waitForURL(explorerURL);
+  await page.waitForURL(detailReturnURL);
   await root.getByRole('checkbox').first().waitFor();
   console.log(`${name}: symptom detail return passed`);
   assert.equal(await root.locator('form').count(),1,'return navigation mounts one explorer');
+  assert.equal(await root.getByRole('checkbox',{name:'불면',exact:true}).isChecked(),true);
+  assert.equal(await root.getByRole('checkbox',{name:'심계',exact:true}).isChecked(),true);
 
   await page.route('**/assets/archive-tools/symptom-contexts.json',route=>route.abort());
   await page.reload();
@@ -87,5 +120,12 @@ module.exports = async function checkSymptoms(page, base, name) {
   await page.unroute('**/assets/archive-tools/symptom-contexts.json');
   await root.getByRole('button',{name:'다시 불러오기'}).click();
   await root.getByRole('checkbox').first().waitFor();
+  assert.equal(await root.getByRole('checkbox',{name:'불면',exact:true}).isChecked(),true,'retry preserves the saved selection');
+  await root.getByRole('button',{name:'선택 초기화',exact:true}).click();
+  assert.equal(await root.locator('[data-symptom-id]').count(),0);
+  assert.equal(await page.evaluate(()=>sessionStorage.getItem('minseong:symptom-explorer:v1')),null);
+  await page.reload();
+  await root.getByRole('checkbox').first().waitFor();
+  assert.equal(await root.locator('input:checked').count(),0);
   console.log(`${name}: symptom loading failure and retry passed`);
 };
