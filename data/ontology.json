@@ -11345,6 +11345,79 @@
       "aliases": [
         "추위를 탐"
       ]
+    },
+    {
+      "id": "zishen-yutai-standardized",
+      "type": "Formula",
+      "label": "자신육태환 — 15종 표준화 제제",
+      "page": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "definition": "중화중의약학회 2025년 자료의 15종·포제 표기를 보존한 현대 복합제. 수태환 원방 및 개인 가감방과 구분한다.",
+      "aliases": [
+        "자신육태환",
+        "滋腎育胎丸",
+        "Zishen Yutai Pill",
+        "ZYP"
+      ]
+    },
+    {
+      "id": "salt-cuscuta-seed",
+      "type": "Herb",
+      "label": "토사자 — 염수제",
+      "page": "herbs/cuscuta-seed.md",
+      "definition": "자신육태환 공식 구성의 菟絲子（鹽水製） 약미. 원료·포제 표기 염수제를 보존한다.",
+      "aliases": [
+        "菟絲子（鹽水製）"
+      ]
+    },
+    {
+      "id": "ejiao-pearls",
+      "type": "Herb",
+      "label": "아교주",
+      "page": "herbs/donkey-hide-gelatin.md#preparation-context",
+      "definition": "자신육태환 공식 구성의 阿膠珠 약미. 원료·포제 표기 아교주로 명시를 보존한다.",
+      "aliases": [
+        "阿膠珠"
+      ]
+    },
+    {
+      "id": "prepared-polygonum-multiflorum",
+      "type": "Herb",
+      "label": "제하수오 — 제하수오로 명시",
+      "page": "herbs/polygonum-multiflorum-root.md#origin-processing",
+      "definition": "자신육태환 공식 구성의 製何首烏 약미. 원료·포제 표기 제하수오로 명시를 보존한다.",
+      "aliases": [
+        "製何首烏"
+      ]
+    },
+    {
+      "id": "salt-morinda-root",
+      "type": "Herb",
+      "label": "파극천 — 염제",
+      "page": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "definition": "자신육태환 공식 구성의 鹽巴戟天 약미. 원료·포제 표기 염제를 보존한다.",
+      "aliases": [
+        "鹽巴戟天"
+      ]
+    },
+    {
+      "id": "codonopsis",
+      "type": "Herb",
+      "label": "당삼",
+      "page": "herbs/codonopsis.md",
+      "definition": "자신육태환 공식 구성의 黨參 약미. 원료·포제 표기 별도 포제 표기 없음를 보존한다.",
+      "aliases": [
+        "黨參"
+      ]
+    },
+    {
+      "id": "degelatinated-deer-antler",
+      "type": "Herb",
+      "label": "녹각상",
+      "page": "herbs/deer-antler-gelatin.md#tissue-peptides",
+      "definition": "자신육태환 공식 구성의 鹿角霜 약미. 원료·포제 표기 교질 추출 후 남은 뿔의 가공물를 보존한다.",
+      "aliases": [
+        "鹿角霜"
+      ]
     }
   ],
   "predicates": {
@@ -38368,6 +38441,150 @@
         },
         "inference_policy": "context-only"
       }
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--salt-cuscuta-seed",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "salt-cuscuta-seed",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 염수제. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [토사자](../herbs/cuscuta-seed.md) · 菟絲子（鹽水製） | 염수제 | 보신고충·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--amomum",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "amomum",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [사인](../herbs/amomum.md) · 砂仁 | 별도 포제 표기 없음 | 이기·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--prepared-rehmannia",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "prepared-rehmannia",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 숙지황으로 명시. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [숙지황](../herbs/rehmannia-preparata.md) · 熟地黃 | 숙지황으로 명시 | 자음양혈 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--ginseng",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [인삼](../herbs/ginseng.md) · 人參 | 별도 포제 표기 없음 | 건비익기 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--taxillus",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "taxillus",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [상기생](../herbs/taxillus.md) · 桑寄生 | 별도 포제 표기 없음 | 보신고충·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--ejiao-pearls",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "ejiao-pearls",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 아교주로 명시. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [아교주](../herbs/donkey-hide-gelatin.md#preparation-context) · 阿膠珠 | 아교주로 명시 | 자음양혈 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--prepared-polygonum-multiflorum",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "prepared-polygonum-multiflorum",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 제하수오로 명시. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [제하수오](../herbs/polygonum-multiflorum-root.md#origin-processing) · 製何首烏 | 제하수오로 명시 | 자음양혈 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--mugwort-leaf",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "mugwort-leaf",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [애엽](../herbs/mugwort-leaf.md) · 艾葉 | 별도 포제 표기 없음 | 온경지혈·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--salt-morinda-root",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "salt-morinda-root",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 염제. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| 파극천 · 鹽巴戟天 | 염제 | 보신고충·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--atractylodes",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | 별도 포제 표기 없음 | 건비익기 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--codonopsis",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "codonopsis",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [당삼](../herbs/codonopsis.md) · 黨參 | 별도 포제 표기 없음 | 건비익기 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--degelatinated-deer-antler",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "degelatinated-deer-antler",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 교질 추출 후 남은 뿔의 가공물. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [녹각상](../herbs/deer-antler-gelatin.md#tissue-peptides) · 鹿角霜 | 교질 추출 후 남은 뿔의 가공물 | 보신고충·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--wolfberry-fruit",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "wolfberry-fruit",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [구기자](../herbs/cornus-extra.md) · 枸杞子 | 별도 포제 표기 없음 | 자음양혈 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--dipsacus",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "dipsacus",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [속단](../herbs/dipsacus.md) · 續斷 | 별도 포제 표기 없음 | 보신고충·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--containsHerb--eucommia",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "containsHerb",
+      "object": "eucommia",
+      "source": "conditions/assisted-reproduction-support.md#zyp-composition",
+      "scope": "중화중의약학회 2025년 15종 구성; 별도 포제 표기 없음. 개별 배합량·비율 미확인. 전통 배합 역할과 복합제 RCT 결과를 구분한다.",
+      "quote": "| [두충](../herbs/eucommia.md) · 杜仲 | 별도 포제 표기 없음 | 보신고충·안태 |"
+    },
+    {
+      "id": "zishen-yutai-standardized--sharesFormulaStructureWith--shoutai-wan-zhongzhong",
+      "subject": "zishen-yutai-standardized",
+      "predicate": "sharesFormulaStructureWith",
+      "object": "shoutai-wan-zhongzhong",
+      "source": "conditions/assisted-reproduction-support.md#zyp-formula-reasoning",
+      "scope": "공유하는 네 약 계열의 골격 비교. 포제·추가 약미·제형·용량은 제제별로 구분하며 효능 동등성을 뜻하지 않는다.",
+      "quote": "수태환과 토사자·상기생·속단·아교 계열의 골격을 공유하면서 보익 약군 등을 더한 구성이며, 아교의 포제와 환제 제조도 별도로 확인합니다."
     }
   ]
 }

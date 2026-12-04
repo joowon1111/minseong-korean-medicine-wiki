@@ -84,3 +84,7 @@ last_reviewed: '2026-10-07'
 - [본초 찾기](../herbal-integrated/herbs.md) · [보익약 임상 지식망](categories/tonics.md)
 - 품목별 기원·사용 부위: [한의iN 한약재 정보](https://nikom.or.kr/portal/main/module/smallScale/search.do)
 - 식물 기원·감별 자료: [한국한의학연구원 한약자원연구센터](https://oasis.kiom.re.kr/herblib/)
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

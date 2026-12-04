@@ -167,9 +167,12 @@ class FormulaExpansionTests(unittest.TestCase):
         for s in self.members:
             self.assertEqual(self.concepts[s['subject']]['type'], 'Formula')
             self.assertEqual(self.concepts[s['object']]['type'], 'Herb')
+            # ZYP is integrated into the existing ART article to preserve one
+            # clinical evidence page rather than duplicate the trial content.
             self.assertTrue(s['source'].startswith((
                 'formulas/', 'sasang-formula-cards/',
-                'sasang-formula-library/', 'sasang-formula-dose-fingerprint/')))
+                'sasang-formula-library/', 'sasang-formula-dose-fingerprint/'))
+                or s['source'] == 'conditions/assisted-reproduction-support.md#zyp-composition')
             self.assertIn('#', s['source'])
             self.assertTrue(s['scope'])
 
