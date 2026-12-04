@@ -10,6 +10,8 @@ tags: [방제학, 대황목단피탕, 보험한약]
 
 ## 출전과 배합 {#formula-composition}
 
+국내 수록형의 [과루인](../herbs/trichosanthes-seed.md#formula-roles)과 금궤 원문의 瓜子는 출전별로 확인합니다.
+
 [《금궤요략》 18.4의 대황목단탕](../classics/jinkui-yaolue/chapters/sores-abscess.md#clause-18-004)은 瓜子를 적고, 건더기를 거른 뒤 망초를 넣어 다시 끓입니다. 보험 고시는 《동의보감》을 출전으로 삼고 과루인을 ‘괄루인’으로 표기합니다.
 
 [대황목단피탕 문헌 해설](https://encykorea.aks.ac.kr/Article/E0015267)

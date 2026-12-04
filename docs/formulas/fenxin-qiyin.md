@@ -19,6 +19,8 @@ description: 이기·화담·수습 조절의 배합, 유사 처방과의 차이
 
 ## 출전·원문·약량 대조 {#source-dose-original}
 
+[빈랑의 기원·포제·안전성](../herbs/areca-seed.md)에서 종자 약재를 확인합니다. 아래 대복피와 별개의 약미입니다.
+
 **대조 출전:** [東醫寶鑑·內景·氣](https://ko.wikisource.org/wiki/동의보감/내경편#氣)
 
 **원문 발췌**

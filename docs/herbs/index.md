@@ -104,6 +104,8 @@ last_reviewed: '2026-10-07'
 - [구기자](cornus-extra.md) — 자보간신·익정과 정혈 보익
 
 - [토사자](cuscuta-seed.md) · [육종용](cistanche.md) — 보신익정과 윤장 역할을 구분
+- [보골지·파고지](psoralea-fruit.md) — 온신조양·온비지사, 수태환 가감과 간손상 주의
+- [음양곽·삼지구엽초](epimedium-herb.md) — 보신양·강근골·거풍습, 포제품과 진리다 구성 구분
 
 ### 자음·생진·허열 조절
 
@@ -156,6 +158,8 @@ last_reviewed: '2026-10-07'
 
 ### 이기·소화
 
+- [빈랑](areca-seed.md) — 살충소적·하기행수, 대복피와 감별 및 발암성 평가
+
 [소회향](fennel-fruit.md) · [교이](maltose.md) — 처방 속 약량과 원전 해석
 
 - [창출](atractylodes-lancea.md) · [진피](citrus-peel.md) · [후박](magnolia-bark.md) — 조습·행기와 복부 팽만의 배합
@@ -171,6 +175,8 @@ last_reviewed: '2026-10-07'
 - [백두구](white-cardamom.md) · [익지인](alpinia-oxyphylla.md) — 화습·온중·온비의 역할 비교
 
 ### 화담·지해
+
+- [과루인·괄루인](trichosanthes-seed.md) — 윤폐화담·활장, 과루·과루피·천화분의 부위 비교
 
 [자완](aster-root.md) · [관동화](tussilago-flower.md) · [백과](ginkgo-seed.md) · [천남성](arisaema.md) — 처방 속 약량과 원전 해석
 

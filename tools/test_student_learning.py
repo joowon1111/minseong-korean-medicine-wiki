@@ -14,7 +14,7 @@ class StudentLearning(unittest.TestCase):
         cls.decks = study.build()
 
     def test_complete_decks_and_committed_build_agree(self):
-        expected = {'anatomy': 620, 'acupoints': 361, 'acupuncture': 169, 'herbs': 188, 'formulas': 110, 'shanghanlun': 70, 'sasang': 48}
+        expected = {'anatomy': 620, 'acupoints': 361, 'acupuncture': 169, 'herbs': 192, 'formulas': 110, 'shanghanlun': 70, 'sasang': 48}
         manifest = json.loads((study.OUT / 'manifest.json').read_text())
         for subject, deck in self.decks.items():
             self.assertEqual(len(deck['cards']), expected[subject])
@@ -297,7 +297,7 @@ class StudentLearning(unittest.TestCase):
         formulas = {c['id']: c for c in self.decks['formulas']['cards']}
         self.assertIn('소음인', str(formulas['formula-xiangsha-yangwei-tang']['facts']))
         self.assertIn('계지', str(formulas['formula-bawei-dihuang-wan']['facts']))
-        self.assertEqual(len([c for c in herbs.values() if c['category'] != '본초 비교·감별']), 124)
+        self.assertEqual(len([c for c in herbs.values() if c['category'] != '본초 비교·감별']), 128)
 
     def test_public_counts_and_static_fallback_are_complete(self):
         hub = (study.DOCS / 'learning/index.md').read_text()

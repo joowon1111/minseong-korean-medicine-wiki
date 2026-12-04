@@ -26,8 +26,8 @@
     {
       "id": "herbs",
       "title": "본초학",
-      "cards": 188,
-      "questions": 960,
+      "cards": 192,
+      "questions": 987,
       "file": "herbs.json"
     },
     {

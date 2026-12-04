@@ -614,3 +614,29 @@ test('search exposes its results and announces loading, count and cleared state'
   assert.equal(status.textContent, '');
   assert.equal(b.panel.attributes['aria-busy'], 'false');
 });
+
+
+test('four added herbs preserve names and spacing variants in generated search', async () => {
+  const root = path.join(__dirname, '..');
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'herbs-four-search-'));
+  try {
+    const output = path.join(folder, 'index.json');
+    execFileSync(process.env.PYTHON || 'python', ['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()', output], {cwd: root});
+    const archive = JSON.parse(fs.readFileSync(output, 'utf8'));
+    const b = browser(async () => ({ok: true, json: async () => archive}));
+    for (const [slug, queries] of [
+      ['areca-seed', ['빈랑', '빈랑자', '빈랑 대복피 차이', '빈랑 발암성']],
+      ['psoralea-fruit', ['보골지', '파고지', '보골지 간손상', '보골지 수태환']],
+      ['epimedium-herb', ['음양곽', '삼지구엽초', '선령비', '음양곽 진리다']],
+      ['trichosanthes-seed', ['과루인', '괄루인', '과루자', '과루인 천화분 차이']],
+    ]) {
+      for (const query of queries) {
+        for (const value of [query, query.replace(/\s/g, '')]) {
+          await b.enter(value);
+          assert.equal(resultUrls(b)[0], `/herbs/${slug}/`, value);
+        }
+      }
+    }
+  } finally {fs.rmSync(folder, {recursive: true, force: true});}
+});

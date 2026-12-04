@@ -458,6 +458,32 @@
       "sourceTitle": "대복피(大腹皮) 원문"
     },
     {
+      "id": "herb-areca-seed",
+      "title": "빈랑(檳榔)",
+      "category": "화담·이기·소식",
+      "prompt": "빈랑(檳榔)의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "기원·약용 부위",
+          "value": "빈랑나무 Areca catechu L., 야자과의 말린 성숙 종자"
+        },
+        {
+          "label": "생약명",
+          "value": "Arecae Semen"
+        },
+        {
+          "label": "성미·귀경",
+          "value": "신·고, 온; 위·대장경. 한국전통지식포탈에는 비경도 수록"
+        },
+        {
+          "label": "전통 효능",
+          "value": "살충소적·하기·행수; 절학은 전통 주치 기록"
+        }
+      ],
+      "source": "/herbs/areca-seed/",
+      "sourceTitle": "빈랑(檳榔) 원문"
+    },
+    {
       "id": "herb-artemisia-capillaris",
       "title": "인진·인진호(茵蔯蒿)",
       "category": "기원·문헌 본초",
@@ -1404,6 +1430,32 @@
       ],
       "source": "/herbs/ephedra/",
       "sourceTitle": "마황(麻黃) 원문"
+    },
+    {
+      "id": "herb-epimedium-herb",
+      "title": "음양곽(淫羊藿)·삼지구엽초",
+      "category": "보익·수삽",
+      "prompt": "음양곽(淫羊藿)·삼지구엽초의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "기원·약용 부위",
+          "value": "삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부"
+        },
+        {
+          "label": "생약명",
+          "value": "Epimedii Herba"
+        },
+        {
+          "label": "성미·귀경",
+          "value": "신·감, 온; 간·신경"
+        },
+        {
+          "label": "전통 효능",
+          "value": "보신양·강근골·거풍습"
+        }
+      ],
+      "source": "/herbs/epimedium-herb/",
+      "sourceTitle": "음양곽(淫羊藿)·삼지구엽초 원문"
     },
     {
       "id": "herb-eucommia",
@@ -2674,6 +2726,36 @@
       "sourceTitle": "숙지황(熟地黃) 원문"
     },
     {
+      "id": "herb-psoralea-fruit",
+      "title": "보골지(補骨脂)·파고지",
+      "category": "보익·수삽",
+      "prompt": "보골지(補骨脂)·파고지의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "기원·약용 부위",
+          "value": "개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실"
+        },
+        {
+          "label": "생약명",
+          "value": "Psoraleae Fructus"
+        },
+        {
+          "label": "성미·귀경",
+          "value": "신·고, 온; 비·신경"
+        },
+        {
+          "label": "전통 효능",
+          "value": "온신조양·납기평천·온비지사"
+        },
+        {
+          "label": "배합 예",
+          "value": "수태환, 《의학충중참서록》 — 냉한 양상에 더하는 가감약 — 원방 4미와 별도로 초보골지를 더함 / 사신환 — 비신양허·오경설의 배합 — 육두구·오수유의 온보·온삽과 오미자의 수렴을 함께 살핌"
+        }
+      ],
+      "source": "/herbs/psoralea-fruit/",
+      "sourceTitle": "보골지(補骨脂)·파고지 원문"
+    },
+    {
       "id": "herb-pueraria",
       "title": "갈근(葛根)",
       "category": "기원·문헌 본초",
@@ -3120,6 +3202,32 @@
       ],
       "source": "/herbs/trichosanthes-root/",
       "sourceTitle": "천화분(天花粉) 원문"
+    },
+    {
+      "id": "herb-trichosanthes-seed",
+      "title": "과루인(瓜蔞仁)·괄루인",
+      "category": "화담·이기·소식",
+      "prompt": "과루인(瓜蔞仁)·괄루인의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "기원·약용 부위",
+          "value": "하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자"
+        },
+        {
+          "label": "생약명",
+          "value": "Trichosanthis Semen"
+        },
+        {
+          "label": "성미·귀경",
+          "value": "감·고, 한; 폐·위·대장경"
+        },
+        {
+          "label": "전통 효능",
+          "value": "윤폐화담·활장통변"
+        }
+      ],
+      "source": "/herbs/trichosanthes-seed/",
+      "sourceTitle": "과루인(瓜蔞仁)·괄루인 원문"
     },
     {
       "id": "herb-tsaoko-fruit",
@@ -4875,16 +4983,16 @@
           "source": "/herbs/acanthopanax-bark/"
         },
         {
-          "text": "활혈통경·거어 · 보간신·강근골 · 이수통림 · 인혈하행",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "보간신(補肝腎) · 강근골(強筋骨) · 안태(安胎)",
           "owner": "두충(杜仲)",
           "ownerId": "herb-eucommia",
           "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "보신양·강근골·거풍습",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "보간신·강근골 · 속절상 · 지붕루·안태",
@@ -4912,10 +5020,10 @@
           "source": "/herbs/acanthopanax-bark/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "두충(杜仲)",
@@ -6220,16 +6328,16 @@
           "source": "/herbs/jujube-fruit/"
         },
         {
-          "text": "Astragali Radix",
-          "owner": "황기(黃芪)",
-          "ownerId": "herb-astragalus",
-          "source": "/herbs/astragalus/"
-        },
-        {
           "text": "Alpiniae Oxyphyllae Fructus",
           "owner": "익지인(益智仁)",
           "ownerId": "herb-alpinia-oxyphylla",
           "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "Lycii Fructus",
@@ -6238,7 +6346,7 @@
           "source": "/herbs/cornus-extra/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "익지인(益智仁) — 생약명: Alpiniae Oxyphyllae Fructus",
       "source": "/herbs/alpinia-oxyphylla/"
     },
@@ -6263,16 +6371,16 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
-          "text": "황기(黃芪)",
-          "owner": "황기(黃芪)",
-          "ownerId": "herb-astragalus",
-          "source": "/herbs/astragalus/"
-        },
-        {
           "text": "대추·대조(大棗)",
           "owner": "대추·대조(大棗)",
           "ownerId": "herb-jujube-fruit",
           "source": "/herbs/jujube-fruit/"
+        },
+        {
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         }
       ],
       "answer": 1,
@@ -6287,6 +6395,12 @@
       "prompt": "익지인(益智仁)의 전통 효능으로 정리된 것은?",
       "options": [
         {
+          "text": "온신조양·납기평천·온비지사",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "보비지사·익신삽정·양심안신",
           "owner": "연자육·연자(蓮子肉)",
           "ownerId": "herb-lotus-seed",
@@ -6299,19 +6413,13 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
-          "text": "렴폐지해, 생진렴한, 삽정지사, 영심안신",
-          "owner": "오미자(五味子)",
-          "ownerId": "herb-schisandra",
-          "source": "/herbs/schisandra/"
-        },
-        {
           "text": "조습거풍·살충지양·온신조양",
           "owner": "사상자(蛇床子)",
           "ownerId": "herb-cnidium-fruit",
           "source": "/herbs/cnidium-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "익지인(益智仁) — 전통 효능: 온비지사·온신고정·축뇨",
       "source": "/herbs/alpinia-oxyphylla/"
     },
@@ -6330,10 +6438,10 @@
           "source": "/herbs/cnidium-fruit/"
         },
         {
-          "text": "오미자(五味子)",
-          "owner": "오미자(五味子)",
-          "ownerId": "herb-schisandra",
-          "source": "/herbs/schisandra/"
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "익지인(益智仁)",
@@ -7672,12 +7780,6 @@
           "source": "/herbs/areca-pericarp/"
         },
         {
-          "text": "Aucklandiae Radix",
-          "owner": "목향(木香)",
-          "ownerId": "herb-aucklandia",
-          "source": "/herbs/aucklandia/"
-        },
-        {
           "text": "Citri Reticulatae Viride Pericarpium",
           "owner": "청피(靑皮)",
           "ownerId": "herb-green-citrus-peel",
@@ -7688,6 +7790,12 @@
           "owner": "진피(陳皮)",
           "ownerId": "herb-citrus-peel",
           "source": "/herbs/citrus-peel/"
+        },
+        {
+          "text": "Arecae Semen",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         }
       ],
       "answer": 0,
@@ -7703,10 +7811,10 @@
       "context": "생약명: Arecae Pericarpium",
       "options": [
         {
-          "text": "목향(木香)",
-          "owner": "목향(木香)",
-          "ownerId": "herb-aucklandia",
-          "source": "/herbs/aucklandia/"
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         },
         {
           "text": "청피(靑皮)",
@@ -7739,16 +7847,16 @@
       "prompt": "대복피(大腹皮)의 전통 효능으로 정리된 것은?",
       "options": [
         {
+          "text": "살충소적·하기·행수; 절학은 전통 주치 기록",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
           "text": "하기관중·행수소종",
           "owner": "대복피(大腹皮)",
           "ownerId": "herb-areca-pericarp",
           "source": "/herbs/areca-pericarp/"
-        },
-        {
-          "text": "행기지통, 건비소식",
-          "owner": "목향(木香)",
-          "ownerId": "herb-aucklandia",
-          "source": "/herbs/aucklandia/"
         },
         {
           "text": "소간해울·이기관중·조경지통",
@@ -7763,7 +7871,7 @@
           "source": "/herbs/magnolia-bark/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "대복피(大腹皮) — 전통 효능: 하기관중·행수소종",
       "source": "/herbs/areca-pericarp/"
     },
@@ -7788,10 +7896,10 @@
           "source": "/herbs/cyperus/"
         },
         {
-          "text": "목향(木香)",
-          "owner": "목향(木香)",
-          "ownerId": "herb-aucklandia",
-          "source": "/herbs/aucklandia/"
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         },
         {
           "text": "후박(厚朴)",
@@ -7877,6 +7985,224 @@
       "source": "/herbs/areca-pericarp/"
     },
     {
+      "id": "herb-areca-seed-fact-생약명",
+      "cardId": "herb-areca-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "빈랑(檳榔)의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Trichosanthis Semen",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "Arecae Pericarpium",
+          "owner": "대복피(大腹皮)",
+          "ownerId": "herb-areca-pericarp",
+          "source": "/herbs/areca-pericarp/"
+        },
+        {
+          "text": "Arecae Semen",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "Raphani Semen",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "빈랑(檳榔) — 생약명: Arecae Semen",
+      "source": "/herbs/areca-seed/"
+    },
+    {
+      "id": "herb-areca-seed-recall-생약명",
+      "cardId": "herb-areca-seed",
+      "category": "화담·이기·소식",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Arecae Semen",
+      "options": [
+        {
+          "text": "대복피(大腹皮)",
+          "owner": "대복피(大腹皮)",
+          "ownerId": "herb-areca-pericarp",
+          "source": "/herbs/areca-pericarp/"
+        },
+        {
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "나복자(萊菔子·蘿蔔子)",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        },
+        {
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "빈랑(檳榔) — 생약명: Arecae Semen",
+      "source": "/herbs/areca-seed/"
+    },
+    {
+      "id": "herb-areca-seed-fact-전통 효능",
+      "cardId": "herb-areca-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "빈랑(檳榔)의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "하기관중·행수소종",
+          "owner": "대복피(大腹皮)",
+          "ownerId": "herb-areca-pericarp",
+          "source": "/herbs/areca-pericarp/"
+        },
+        {
+          "text": "소간파기·소적화체",
+          "owner": "청피(靑皮)",
+          "ownerId": "herb-green-citrus-peel",
+          "source": "/herbs/green-citrus-peel/"
+        },
+        {
+          "text": "살충소적·하기·행수; 절학은 전통 주치 기록",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "파기소적, 화담산비",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "빈랑(檳榔) — 전통 효능: 살충소적·하기·행수; 절학은 전통 주치 기록",
+      "source": "/herbs/areca-seed/"
+    },
+    {
+      "id": "herb-areca-seed-recall-전통 효능",
+      "cardId": "herb-areca-seed",
+      "category": "화담·이기·소식",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 살충소적·하기·행수; 절학은 전통 주치 기록",
+      "options": [
+        {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
+          "text": "대복피(大腹皮)",
+          "owner": "대복피(大腹皮)",
+          "ownerId": "herb-areca-pericarp",
+          "source": "/herbs/areca-pericarp/"
+        },
+        {
+          "text": "청피(靑皮)",
+          "owner": "청피(靑皮)",
+          "ownerId": "herb-green-citrus-peel",
+          "source": "/herbs/green-citrus-peel/"
+        },
+        {
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "빈랑(檳榔) — 전통 효능: 살충소적·하기·행수; 절학은 전통 주치 기록",
+      "source": "/herbs/areca-seed/"
+    },
+    {
+      "id": "herb-areca-seed-fact-기원·약용 부위",
+      "cardId": "herb-areca-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "빈랑(檳榔)의 기원·약용 부위으로 정리된 것은?",
+      "options": [
+        {
+          "text": "향부자 Cyperus rotundus의 뿌리줄기",
+          "owner": "향부자(香附子)",
+          "ownerId": "herb-cyperus",
+          "source": "/herbs/cyperus/"
+        },
+        {
+          "text": "빈랑나무 Areca catechu L., 야자과의 말린 성숙 종자",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "빈랑(檳榔) — 기원·약용 부위: 빈랑나무 Areca catechu L., 야자과의 말린 성숙 종자",
+      "source": "/herbs/areca-seed/"
+    },
+    {
+      "id": "herb-areca-seed-fact-성미·귀경",
+      "cardId": "herb-areca-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "빈랑(檳榔)의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "고·신·산, 미한 / 비·위·대장",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
+          "text": "고·신, 온 / 비·위·폐·대장경",
+          "owner": "후박(厚朴)",
+          "ownerId": "herb-magnolia-bark",
+          "source": "/herbs/magnolia-bark/"
+        },
+        {
+          "text": "신·고, 온; 위·대장경. 한국전통지식포탈에는 비경도 수록",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "감·고, 한; 폐·위·대장경",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "빈랑(檳榔) — 성미·귀경: 신·고, 온; 위·대장경. 한국전통지식포탈에는 비경도 수록",
+      "source": "/herbs/areca-seed/"
+    },
+    {
       "id": "herb-artemisia-capillaris-fact-전통 효능",
       "cardId": "herb-artemisia-capillaris",
       "category": "기원·문헌 본초",
@@ -7957,12 +8283,6 @@
       "prompt": "인진·인진호(茵蔯蒿)의 기원·약용 부위으로 정리된 것은?",
       "options": [
         {
-          "text": "모란 Paeonia suffruticosa의 뿌리껍질",
-          "owner": "목단피(牡丹皮)",
-          "ownerId": "herb-moutan",
-          "source": "/herbs/moutan/"
-        },
-        {
           "text": "칡속 식물의 뿌리",
           "owner": "갈근(葛根)",
           "ownerId": "herb-pueraria",
@@ -7975,13 +8295,19 @@
           "source": "/herbs/artemisia-capillaris/"
         },
         {
+          "text": "삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
           "text": "지황 Rehmannia glutinosa의 뿌리",
           "owner": "생지황(生地黃)",
           "ownerId": "herb-rehmannia-root-fresh",
           "source": "/herbs/rehmannia-root-fresh/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "인진·인진호(茵蔯蒿) — 기원·약용 부위: 사철쑥(Artemisia capillaris)의 지상부",
       "source": "/herbs/artemisia-capillaris/"
     },
@@ -9194,16 +9520,16 @@
       "prompt": "백강잠(白殭蠶)의 생약명으로 정리된 것은?",
       "options": [
         {
-          "text": "Platycodi Radix",
-          "owner": "길경(桔梗)",
-          "ownerId": "herb-platycodon",
-          "source": "/herbs/platycodon/"
-        },
-        {
           "text": "Bombyx Batryticatus",
           "owner": "백강잠(白殭蠶)",
           "ownerId": "herb-bombyx-batryticatus",
           "source": "/herbs/bombyx-batryticatus/"
+        },
+        {
+          "text": "Arecae Semen",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         },
         {
           "text": "Amomi Fructus",
@@ -9218,7 +9544,7 @@
           "source": "/herbs/polygala/"
         }
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "백강잠(白殭蠶) — 생약명: Bombyx Batryticatus",
       "source": "/herbs/bombyx-batryticatus/"
     },
@@ -9237,10 +9563,10 @@
           "source": "/herbs/amomum/"
         },
         {
-          "text": "신곡·신국(神麴)",
-          "owner": "신곡·신국(神麴)",
-          "ownerId": "herb-massa-medicata-fermentata",
-          "source": "/herbs/massa-medicata-fermentata/"
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         },
         {
           "text": "원지(遠志)",
@@ -9600,10 +9926,10 @@
           "source": "/herbs/white-peony/"
         },
         {
-          "text": "Alpiniae Oxyphyllae Fructus",
-          "owner": "익지인(益智仁)",
-          "ownerId": "herb-alpinia-oxyphylla",
-          "source": "/herbs/alpinia-oxyphylla/"
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "Achyranthis Radix / Achyranthis Bidentatae Radix 등 규격에 따라 표기가 달라질 수 있음",
@@ -9643,10 +9969,10 @@
           "source": "/herbs/cervi-parvum-cornu/"
         },
         {
-          "text": "백작약(白芍)",
-          "owner": "백작약(白芍)",
-          "ownerId": "herb-white-peony",
-          "source": "/herbs/white-peony/"
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "건율(乾栗)",
@@ -9667,10 +9993,10 @@
       "prompt": "녹용(鹿茸)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "보간신(補肝腎) · 강근골(強筋骨) · 안태(安胎)",
-          "owner": "두충(杜仲)",
-          "ownerId": "herb-eucommia",
-          "source": "/herbs/eucommia/"
+          "text": "보신양·강근골·거풍습",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
@@ -9710,10 +10036,10 @@
           "source": "/herbs/cistanche/"
         },
         {
-          "text": "두충(杜仲)",
-          "owner": "두충(杜仲)",
-          "ownerId": "herb-eucommia",
-          "source": "/herbs/eucommia/"
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "녹용(鹿茸)",
@@ -10467,6 +10793,12 @@
       "prompt": "육종용(肉蓯蓉)의 생약명으로 정리된 것은?",
       "options": [
         {
+          "text": "Epimedii Herba",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
           "text": "Cistanches Herba",
           "owner": "육종용(肉蓯蓉)",
           "ownerId": "herb-cistanche",
@@ -10479,19 +10811,13 @@
           "source": "/herbs/acanthopanax-bark/"
         },
         {
-          "text": "Liriope Tuber; 문헌에 Ophiopogonis Radix 등으로도 표기",
-          "owner": "맥문동(麥門冬)",
-          "ownerId": "herb-ophiopogon",
-          "source": "/herbs/ophiopogon/"
-        },
-        {
           "text": "Achyranthis Radix / Achyranthis Bidentatae Radix 등 규격에 따라 표기가 달라질 수 있음",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "육종용(肉蓯蓉) — 생약명: Cistanches Herba",
       "source": "/herbs/cistanche/"
     },
@@ -10503,12 +10829,6 @@
       "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
       "context": "생약명: Cistanches Herba",
       "options": [
-        {
-          "text": "속단(續斷)",
-          "owner": "속단(續斷)",
-          "ownerId": "herb-dipsacus",
-          "source": "/herbs/dipsacus/"
-        },
         {
           "text": "당귀(當歸)",
           "owner": "당귀(當歸)",
@@ -10526,9 +10846,15 @@
           "owner": "육종용(肉蓯蓉)",
           "ownerId": "herb-cistanche",
           "source": "/herbs/cistanche/"
+        },
+        {
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "육종용(肉蓯蓉) — 생약명: Cistanches Herba",
       "source": "/herbs/cistanche/"
     },
@@ -10976,10 +11302,10 @@
       "prompt": "진피(陳皮)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "소식제창·강기화담",
-          "owner": "나복자(萊菔子·蘿蔔子)",
-          "ownerId": "herb-raphanus-seed",
-          "source": "/herbs/raphanus-seed/"
+          "text": "윤폐화담·활장통변",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
         },
         {
           "text": "행기지통, 건비소식",
@@ -11025,10 +11351,10 @@
           "source": "/herbs/pinellia/"
         },
         {
-          "text": "나복자(萊菔子·蘿蔔子)",
-          "owner": "나복자(萊菔子·蘿蔔子)",
-          "ownerId": "herb-raphanus-seed",
-          "source": "/herbs/raphanus-seed/"
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
         },
         {
           "text": "목향(木香)",
@@ -11121,31 +11447,31 @@
       "prompt": "사상자(蛇床子)의 전통 효능으로 정리된 것은?",
       "options": [
         {
+          "text": "온신조양·납기평천·온비지사",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "보신양·강근골·거풍습",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
           "text": "거풍습, 보간신, 강근골",
           "owner": "오가피(五加皮)",
           "ownerId": "herb-acanthopanax-bark",
           "source": "/herbs/acanthopanax-bark/"
         },
         {
-          "text": "활혈통경·거어 · 보간신·강근골 · 이수통림 · 인혈하행",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "조습거풍·살충지양·온신조양",
           "owner": "사상자(蛇床子)",
           "ownerId": "herb-cnidium-fruit",
           "source": "/herbs/cnidium-fruit/"
-        },
-        {
-          "text": "온비지사·온신고정·축뇨",
-          "owner": "익지인(益智仁)",
-          "ownerId": "herb-alpinia-oxyphylla",
-          "source": "/herbs/alpinia-oxyphylla/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "사상자(蛇床子) — 전통 효능: 조습거풍·살충지양·온신조양",
       "source": "/herbs/cnidium-fruit/"
     },
@@ -11157,6 +11483,12 @@
       "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
       "context": "전통 효능: 조습거풍·살충지양·온신조양",
       "options": [
+        {
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
         {
           "text": "오가피(五加皮)",
           "owner": "오가피(五加皮)",
@@ -11170,19 +11502,13 @@
           "source": "/herbs/cnidium-fruit/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
-          "text": "익지인(益智仁)",
-          "owner": "익지인(益智仁)",
-          "ownerId": "herb-alpinia-oxyphylla",
-          "source": "/herbs/alpinia-oxyphylla/"
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "사상자(蛇床子) — 전통 효능: 조습거풍·살충지양·온신조양",
       "source": "/herbs/cnidium-fruit/"
     },
@@ -11236,10 +11562,10 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "산·감, 온; 폐·심·신경을 중심으로 설명",
-          "owner": "오미자(五味子)",
-          "ownerId": "herb-schisandra",
-          "source": "/herbs/schisandra/"
+          "text": "신·고, 온; 비·신경",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "신·고, 온; 신경. 소독(小毒)으로 기록",
@@ -11248,10 +11574,10 @@
           "source": "/herbs/cnidium-fruit/"
         },
         {
-          "text": "고·산, 평 / 간·신경",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
+          "text": "신·감, 온; 간·신경",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         }
       ],
       "answer": 2,
@@ -11780,12 +12106,6 @@
           "source": "/herbs/jujube-fruit/"
         },
         {
-          "text": "Cervi Parvum Cornu",
-          "owner": "녹용(鹿茸)",
-          "ownerId": "herb-cervi-parvum-cornu",
-          "source": "/herbs/cervi-parvum-cornu/"
-        },
-        {
           "text": "Alpiniae Oxyphyllae Fructus",
           "owner": "익지인(益智仁)",
           "ownerId": "herb-alpinia-oxyphylla",
@@ -11796,9 +12116,15 @@
           "owner": "구기자(枸杞子)",
           "ownerId": "herb-cornus-extra",
           "source": "/herbs/cornus-extra/"
+        },
+        {
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "구기자(枸杞子) — 생약명: Lycii Fructus",
       "source": "/herbs/cornus-extra/"
     },
@@ -11817,16 +12143,16 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "구기자(枸杞子)",
           "owner": "구기자(枸杞子)",
           "ownerId": "herb-cornus-extra",
           "source": "/herbs/cornus-extra/"
-        },
-        {
-          "text": "속단(續斷)",
-          "owner": "속단(續斷)",
-          "ownerId": "herb-dipsacus",
-          "source": "/herbs/dipsacus/"
         },
         {
           "text": "대추·대조(大棗)",
@@ -11835,7 +12161,7 @@
           "source": "/herbs/jujube-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "구기자(枸杞子) — 생약명: Lycii Fructus",
       "source": "/herbs/cornus-extra/"
     },
@@ -12937,22 +13263,22 @@
       "prompt": "향부자(香附子)의 기원·약용 부위으로 정리된 것은?",
       "options": [
         {
-          "text": "지황 Rehmannia glutinosa의 뿌리",
-          "owner": "생지황(生地黃)",
-          "ownerId": "herb-rehmannia-root-fresh",
-          "source": "/herbs/rehmannia-root-fresh/"
-        },
-        {
           "text": "Salvia miltiorrhiza의 뿌리와 뿌리줄기",
           "owner": "단삼(丹蔘)",
           "ownerId": "herb-salvia",
           "source": "/herbs/salvia/"
         },
         {
-          "text": "지모 Anemarrhena asphodeloides의 뿌리줄기; 실제 공정서의 기원·규격 확인",
-          "owner": "지모(知母)",
-          "ownerId": "herb-anemarrhena",
-          "source": "/herbs/anemarrhena/"
+          "text": "하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "빈랑나무 Areca catechu L., 야자과의 말린 성숙 종자",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         },
         {
           "text": "향부자 Cyperus rotundus의 뿌리줄기",
@@ -13736,10 +14062,10 @@
       "prompt": "산약(山藥)의 성미·귀경으로 정리된 것은?",
       "options": [
         {
-          "text": "산·감, 온; 폐·심·신경을 중심으로 설명",
-          "owner": "오미자(五味子)",
-          "ownerId": "herb-schisandra",
-          "source": "/herbs/schisandra/"
+          "text": "신·감, 온; 간·신경",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "감, 온 / 간·신경",
@@ -13754,10 +14080,10 @@
           "source": "/herbs/dioscorea/"
         },
         {
-          "text": "고·산, 평 / 간·신경",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
+          "text": "신·고, 온; 비·신경",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         }
       ],
       "answer": 2,
@@ -13845,10 +14171,10 @@
       "prompt": "건율(乾栗)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "거풍습, 보간신, 강근골",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
+          "text": "보신양·강근골·거풍습",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "건비·익기, 보신·강근의 방향",
@@ -13888,10 +14214,10 @@
           "source": "/herbs/dried-chestnut/"
         },
         {
-          "text": "오가피(五加皮)",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "녹용(鹿茸)",
@@ -14184,10 +14510,10 @@
           "source": "/herbs/drynaria/"
         },
         {
-          "text": "보신익정·양간명목·고삽",
-          "owner": "토사자(菟絲子)",
-          "ownerId": "herb-cuscuta-seed",
-          "source": "/herbs/cuscuta-seed/"
+          "text": "보신양·강근골·거풍습",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "건비·익기, 보신·강근의 방향",
@@ -14227,10 +14553,10 @@
           "source": "/herbs/drynaria/"
         },
         {
-          "text": "토사자(菟絲子)",
-          "owner": "토사자(菟絲子)",
-          "ownerId": "herb-cuscuta-seed",
-          "source": "/herbs/cuscuta-seed/"
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         }
       ],
       "answer": 2,
@@ -14529,6 +14855,261 @@
       "source": "/herbs/ephedra/"
     },
     {
+      "id": "herb-epimedium-herb-fact-생약명",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "음양곽(淫羊藿)·삼지구엽초의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Cistanches Herba",
+          "owner": "육종용(肉蓯蓉)",
+          "ownerId": "herb-cistanche",
+          "source": "/herbs/cistanche/"
+        },
+        {
+          "text": "Epimedii Herba",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "Acanthopanacis Cortex로 표기되는 오가피 계열",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        },
+        {
+          "text": "Zizyphi Fructus (Jujubae Fructus)",
+          "owner": "대추·대조(大棗)",
+          "ownerId": "herb-jujube-fruit",
+          "source": "/herbs/jujube-fruit/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 생약명: Epimedii Herba",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
+      "id": "herb-epimedium-herb-recall-생약명",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Epimedii Herba",
+      "options": [
+        {
+          "text": "육종용(肉蓯蓉)",
+          "owner": "육종용(肉蓯蓉)",
+          "ownerId": "herb-cistanche",
+          "source": "/herbs/cistanche/"
+        },
+        {
+          "text": "숙지황(熟地黃)",
+          "owner": "숙지황(熟地黃)",
+          "ownerId": "herb-prepared-rehmannia",
+          "source": "/herbs/prepared-rehmannia/"
+        },
+        {
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "대추·대조(大棗)",
+          "owner": "대추·대조(大棗)",
+          "ownerId": "herb-jujube-fruit",
+          "source": "/herbs/jujube-fruit/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 생약명: Epimedii Herba",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
+      "id": "herb-epimedium-herb-fact-전통 효능",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "음양곽(淫羊藿)·삼지구엽초의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "보간신(補肝腎) · 강근골(強筋骨) · 안태(安胎)",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "보신양·강근골·거풍습",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "거풍습, 보간신, 강근골",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        },
+        {
+          "text": "보신양·익정혈·강근골·조충임·탁창독",
+          "owner": "녹용(鹿茸)",
+          "ownerId": "herb-cervi-parvum-cornu",
+          "source": "/herbs/cervi-parvum-cornu/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 전통 효능: 보신양·강근골·거풍습",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
+      "id": "herb-epimedium-herb-recall-전통 효능",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 보신양·강근골·거풍습",
+      "options": [
+        {
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "오가피(五加皮)",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        },
+        {
+          "text": "녹용(鹿茸)",
+          "owner": "녹용(鹿茸)",
+          "ownerId": "herb-cervi-parvum-cornu",
+          "source": "/herbs/cervi-parvum-cornu/"
+        },
+        {
+          "text": "두충(杜仲)",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 전통 효능: 보신양·강근골·거풍습",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
+      "id": "herb-epimedium-herb-fact-기원·약용 부위",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "음양곽(淫羊藿)·삼지구엽초의 기원·약용 부위으로 정리된 것은?",
+      "options": [
+        {
+          "text": "개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
+          "text": "칡속 식물의 뿌리",
+          "owner": "갈근(葛根)",
+          "ownerId": "herb-pueraria",
+          "source": "/herbs/pueraria/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 기원·약용 부위: 삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
+      "id": "herb-epimedium-herb-recall-기원·약용 부위",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "기원·약용 부위: 삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+      "options": [
+        {
+          "text": "구기자(枸杞子)",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
+        },
+        {
+          "text": "맥문동(麥門冬)",
+          "owner": "맥문동(麥門冬)",
+          "ownerId": "herb-ophiopogon",
+          "source": "/herbs/ophiopogon/"
+        },
+        {
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
+          "text": "음양곽(淫羊藿)·삼지구엽초",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 기원·약용 부위: 삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
+      "id": "herb-epimedium-herb-fact-성미·귀경",
+      "cardId": "herb-epimedium-herb",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "음양곽(淫羊藿)·삼지구엽초의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "신·감, 온; 간·신경",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "신·고, 온; 비·신경",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "감, 온 / 간·신경",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "신·고, 온; 신경. 소독(小毒)으로 기록",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "음양곽(淫羊藿)·삼지구엽초 — 성미·귀경: 신·감, 온; 간·신경",
+      "source": "/herbs/epimedium-herb/"
+    },
+    {
       "id": "herb-eucommia-fact-전통 효능",
       "cardId": "herb-eucommia",
       "category": "보익·수삽",
@@ -14645,16 +15226,16 @@
       "prompt": "두충(杜仲)의 성미·귀경으로 정리된 것은?",
       "options": [
         {
-          "text": "산·삽, 미온; 간·신경",
-          "owner": "산수유(山茱萸)",
-          "ownerId": "herb-cornus-fructus",
-          "source": "/herbs/cornus-fructus/"
-        },
-        {
           "text": "감, 온 / 간·신경",
           "owner": "두충(杜仲)",
           "ownerId": "herb-eucommia",
           "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "신·감, 온; 간·신경",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
           "text": "감, 평; 비·폐·신경",
@@ -14669,7 +15250,7 @@
           "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "두충(杜仲) — 성미·귀경: 감, 온 / 간·신경",
       "source": "/herbs/eucommia/"
     },
@@ -17636,10 +18217,10 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
-          "text": "Nelumbinis Semen",
-          "owner": "연자육·연자(蓮子肉)",
-          "ownerId": "herb-lotus-seed",
-          "source": "/herbs/lotus-seed/"
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "Zizyphi Fructus (Jujubae Fructus)",
@@ -17667,6 +18248,12 @@
           "source": "/herbs/jujube-fruit/"
         },
         {
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "구기자(枸杞子)",
           "owner": "구기자(枸杞子)",
           "ownerId": "herb-cornus-extra",
@@ -17677,12 +18264,6 @@
           "owner": "익지인(益智仁)",
           "ownerId": "herb-alpinia-oxyphylla",
           "source": "/herbs/alpinia-oxyphylla/"
-        },
-        {
-          "text": "연자육·연자(蓮子肉)",
-          "owner": "연자육·연자(蓮子肉)",
-          "ownerId": "herb-lotus-seed",
-          "source": "/herbs/lotus-seed/"
         }
       ],
       "answer": 0,
@@ -18357,10 +18938,10 @@
           "source": "/herbs/ophiopogon-extra/"
         },
         {
-          "text": "Paeoniae Radix Alba",
-          "owner": "백작약(白芍)",
-          "ownerId": "herb-white-peony",
-          "source": "/herbs/white-peony/"
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "Cistanches Herba",
@@ -18400,10 +18981,10 @@
           "source": "/herbs/cistanche/"
         },
         {
-          "text": "백작약(白芍)",
-          "owner": "백작약(白芍)",
-          "ownerId": "herb-white-peony",
-          "source": "/herbs/white-peony/"
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "백합(百合)",
@@ -18569,12 +19150,6 @@
       "prompt": "용안육(龍眼肉)의 생약명으로 정리된 것은?",
       "options": [
         {
-          "text": "Acanthopanacis Cortex로 표기되는 오가피 계열",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
-        },
-        {
           "text": "Astragali Radix",
           "owner": "황기(黃芪)",
           "ownerId": "herb-astragalus",
@@ -18591,9 +19166,15 @@
           "owner": "산약(山藥)",
           "ownerId": "herb-dioscorea",
           "source": "/herbs/dioscorea/"
+        },
+        {
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "용안육(龍眼肉) — 생약명: Longan Arillus",
       "source": "/herbs/longan/"
     },
@@ -19053,16 +19634,16 @@
           "source": "/herbs/magnolia-bark/"
         },
         {
-          "text": "Bupleuri Radix",
-          "owner": "시호(柴胡)",
-          "ownerId": "herb-bupleurum",
-          "source": "/herbs/bupleurum/"
-        },
-        {
           "text": "Polygalae Radix",
           "owner": "원지(遠志)",
           "ownerId": "herb-polygala",
           "source": "/herbs/polygala/"
+        },
+        {
+          "text": "Arecae Semen",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         }
       ],
       "answer": 1,
@@ -19084,16 +19665,16 @@
           "source": "/herbs/cyperus/"
         },
         {
-          "text": "신곡·신국(神麴)",
-          "owner": "신곡·신국(神麴)",
-          "ownerId": "herb-massa-medicata-fermentata",
-          "source": "/herbs/massa-medicata-fermentata/"
-        },
-        {
           "text": "후박(厚朴)",
           "owner": "후박(厚朴)",
           "ownerId": "herb-magnolia-bark",
           "source": "/herbs/magnolia-bark/"
+        },
+        {
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
         },
         {
           "text": "원지(遠志)",
@@ -19102,7 +19683,7 @@
           "source": "/herbs/polygala/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "후박(厚朴) — 생약명: Magnoliae Cortex",
       "source": "/herbs/magnolia-bark/"
     },
@@ -19187,16 +19768,16 @@
       "prompt": "후박(厚朴)의 성미·귀경으로 정리된 것은?",
       "options": [
         {
+          "text": "감·고, 한; 폐·위·대장경",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
           "text": "고·신, 온 / 비·폐경",
           "owner": "진피(陳皮)",
           "ownerId": "herb-citrus-peel",
           "source": "/herbs/citrus-peel/"
-        },
-        {
-          "text": "신, 온·유독 / 비·위·폐경",
-          "owner": "반하(半夏)",
-          "ownerId": "herb-pinellia",
-          "source": "/herbs/pinellia/"
         },
         {
           "text": "고·신, 온 / 비·위·폐·대장경",
@@ -22403,10 +22984,10 @@
           "source": "/herbs/pinellia/"
         },
         {
-          "text": "소식제창·강기화담",
-          "owner": "나복자(萊菔子·蘿蔔子)",
-          "ownerId": "herb-raphanus-seed",
-          "source": "/herbs/raphanus-seed/"
+          "text": "윤폐화담·활장통변",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
         }
       ],
       "answer": 2,
@@ -22428,16 +23009,16 @@
           "source": "/herbs/pinellia/"
         },
         {
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
           "text": "진피(陳皮)",
           "owner": "진피(陳皮)",
           "ownerId": "herb-citrus-peel",
           "source": "/herbs/citrus-peel/"
-        },
-        {
-          "text": "나복자(萊菔子·蘿蔔子)",
-          "owner": "나복자(萊菔子·蘿蔔子)",
-          "ownerId": "herb-raphanus-seed",
-          "source": "/herbs/raphanus-seed/"
         },
         {
           "text": "백강잠(白殭蠶)",
@@ -23336,16 +23917,16 @@
           "source": "/herbs/rehmannia-root-fresh/"
         },
         {
-          "text": "Salvia miltiorrhiza의 뿌리와 뿌리줄기",
-          "owner": "단삼(丹蔘)",
-          "ownerId": "herb-salvia",
-          "source": "/herbs/salvia/"
+          "text": "삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         },
         {
-          "text": "모란 Paeonia suffruticosa의 뿌리껍질",
-          "owner": "목단피(牡丹皮)",
-          "ownerId": "herb-moutan",
-          "source": "/herbs/moutan/"
+          "text": "개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
@@ -23649,6 +24230,261 @@
       "answer": 2,
       "explanation": "숙지황(熟地黃) — 전통 효능: 보혈자음(補血滋陰), 익정전수(益精填髓)",
       "source": "/herbs/prepared-rehmannia/"
+    },
+    {
+      "id": "herb-psoralea-fruit-fact-생약명",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "보골지(補骨脂)·파고지의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Alpiniae Oxyphyllae Fructus",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "Lycii Fructus",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
+        },
+        {
+          "text": "Zizyphi Fructus (Jujubae Fructus)",
+          "owner": "대추·대조(大棗)",
+          "ownerId": "herb-jujube-fruit",
+          "source": "/herbs/jujube-fruit/"
+        },
+        {
+          "text": "Psoraleae Fructus",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "보골지(補骨脂)·파고지 — 생약명: Psoraleae Fructus",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-recall-생약명",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Psoraleae Fructus",
+      "options": [
+        {
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "익지인(益智仁)",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "구기자(枸杞子)",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
+        },
+        {
+          "text": "대추·대조(大棗)",
+          "owner": "대추·대조(大棗)",
+          "ownerId": "herb-jujube-fruit",
+          "source": "/herbs/jujube-fruit/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "보골지(補骨脂)·파고지 — 생약명: Psoraleae Fructus",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-fact-전통 효능",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "보골지(補骨脂)·파고지의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "온신조양·납기평천·온비지사",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "조습거풍·살충지양·온신조양",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "온비지사·온신고정·축뇨",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "보비지사·익신삽정·양심안신",
+          "owner": "연자육·연자(蓮子肉)",
+          "ownerId": "herb-lotus-seed",
+          "source": "/herbs/lotus-seed/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "보골지(補骨脂)·파고지 — 전통 효능: 온신조양·납기평천·온비지사",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-recall-전통 효능",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 온신조양·납기평천·온비지사",
+      "options": [
+        {
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "연자육·연자(蓮子肉)",
+          "owner": "연자육·연자(蓮子肉)",
+          "ownerId": "herb-lotus-seed",
+          "source": "/herbs/lotus-seed/"
+        },
+        {
+          "text": "사상자(蛇床子)",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "익지인(益智仁)",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "보골지(補骨脂)·파고지 — 전통 효능: 온신조양·납기평천·온비지사",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-fact-기원·약용 부위",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "보골지(補骨脂)·파고지의 기원·약용 부위으로 정리된 것은?",
+      "options": [
+        {
+          "text": "삼지구엽초 Epimedium koreanum Nakai 등 매자나무과 식물의 지상부",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
+          "text": "빈랑나무 Areca catechu L., 야자과의 말린 성숙 종자",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "보골지(補骨脂)·파고지 — 기원·약용 부위: 개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-recall-기원·약용 부위",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "기원·약용 부위: 개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+      "options": [
+        {
+          "text": "보골지(補骨脂)·파고지",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "숙지황(熟地黃)",
+          "owner": "숙지황(熟地黃)",
+          "ownerId": "herb-prepared-rehmannia",
+          "source": "/herbs/prepared-rehmannia/"
+        },
+        {
+          "text": "산수유(山茱萸)",
+          "owner": "산수유(山茱萸)",
+          "ownerId": "herb-cornus-fructus",
+          "source": "/herbs/cornus-fructus/"
+        },
+        {
+          "text": "육종용(肉蓯蓉)",
+          "owner": "육종용(肉蓯蓉)",
+          "ownerId": "herb-cistanche",
+          "source": "/herbs/cistanche/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "보골지(補骨脂)·파고지 — 기원·약용 부위: 개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-fact-성미·귀경",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "보골지(補骨脂)·파고지의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "신·고, 온; 비·신경",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
+          "text": "신·감, 온; 간·신경",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
+        },
+        {
+          "text": "신·고, 온; 신경. 소독(小毒)으로 기록",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "감, 온 / 간·신경",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "보골지(補骨脂)·파고지 — 성미·귀경: 신·고, 온; 비·신경",
+      "source": "/herbs/psoralea-fruit/"
     },
     {
       "id": "herb-pueraria-fact-생약명",
@@ -24131,31 +24967,31 @@
       "prompt": "나복자(萊菔子·蘿蔔子)의 생약명으로 정리된 것은?",
       "options": [
         {
+          "text": "Arecae Semen",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
           "text": "Polygalae Radix",
           "owner": "원지(遠志)",
           "ownerId": "herb-polygala",
           "source": "/herbs/polygala/"
         },
         {
-          "text": "Crataegi Fructus",
-          "owner": "산사(山楂)",
-          "ownerId": "herb-hawthorn",
-          "source": "/herbs/hawthorn/"
+          "text": "Trichosanthis Semen",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
         },
         {
           "text": "Raphani Semen",
           "owner": "나복자(萊菔子·蘿蔔子)",
           "ownerId": "herb-raphanus-seed",
           "source": "/herbs/raphanus-seed/"
-        },
-        {
-          "text": "Aurantii Fructus Immaturus",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "나복자(萊菔子·蘿蔔子) — 생약명: Raphani Semen",
       "source": "/herbs/raphanus-seed/"
     },
@@ -24174,25 +25010,25 @@
           "source": "/herbs/polygala/"
         },
         {
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
           "text": "나복자(萊菔子·蘿蔔子)",
           "owner": "나복자(萊菔子·蘿蔔子)",
           "ownerId": "herb-raphanus-seed",
           "source": "/herbs/raphanus-seed/"
-        },
-        {
-          "text": "산사(山楂)",
-          "owner": "산사(山楂)",
-          "ownerId": "herb-hawthorn",
-          "source": "/herbs/hawthorn/"
-        },
-        {
-          "text": "지실(枳實)",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
         }
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "나복자(萊菔子·蘿蔔子) — 생약명: Raphani Semen",
       "source": "/herbs/raphanus-seed/"
     },
@@ -25954,12 +26790,6 @@
           "source": "/herbs/dioscorea/"
         },
         {
-          "text": "신·고, 온; 신경. 소독(小毒)으로 기록",
-          "owner": "사상자(蛇床子)",
-          "ownerId": "herb-cnidium-fruit",
-          "source": "/herbs/cnidium-fruit/"
-        },
-        {
           "text": "감, 온 / 간·신경",
           "owner": "두충(杜仲)",
           "ownerId": "herb-eucommia",
@@ -25970,9 +26800,15 @@
           "owner": "오미자(五味子)",
           "ownerId": "herb-schisandra",
           "source": "/herbs/schisandra/"
+        },
+        {
+          "text": "신·감, 온; 간·신경",
+          "owner": "음양곽(淫羊藿)·삼지구엽초",
+          "ownerId": "herb-epimedium-herb",
+          "source": "/herbs/epimedium-herb/"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "오미자(五味子) — 성미·귀경: 산·감, 온; 폐·심·신경을 중심으로 설명",
       "source": "/herbs/schisandra/"
     },
@@ -26656,10 +27492,10 @@
           "source": "/herbs/lotus-seed/"
         },
         {
-          "text": "Persicae Semen",
-          "owner": "도인(桃仁)",
-          "ownerId": "herb-peach-kernel",
-          "source": "/herbs/peach-kernel/"
+          "text": "Trichosanthis Semen",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
         }
       ],
       "answer": 1,
@@ -27173,6 +28009,261 @@
       "answer": 1,
       "explanation": "천화분(天花粉) — 귀경: 폐·위",
       "source": "/herbs/trichosanthes-root/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-fact-생약명",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "과루인(瓜蔞仁)·괄루인의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Trichosanthis Semen",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "Arecae Semen",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "Aurantii Fructus Immaturus",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
+          "text": "Raphani Semen",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 생약명: Trichosanthis Semen",
+      "source": "/herbs/trichosanthes-seed/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-recall-생약명",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Trichosanthis Semen",
+      "options": [
+        {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "나복자(萊菔子·蘿蔔子)",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 생약명: Trichosanthis Semen",
+      "source": "/herbs/trichosanthes-seed/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-fact-전통 효능",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "과루인(瓜蔞仁)·괄루인의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "소식제창·강기화담",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        },
+        {
+          "text": "파기소적, 화담산비",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
+          "text": "이기건비(理氣健脾), 조습화담(燥濕化痰)",
+          "owner": "진피(陳皮)",
+          "ownerId": "herb-citrus-peel",
+          "source": "/herbs/citrus-peel/"
+        },
+        {
+          "text": "윤폐화담·활장통변",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 전통 효능: 윤폐화담·활장통변",
+      "source": "/herbs/trichosanthes-seed/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-recall-전통 효능",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 윤폐화담·활장통변",
+      "options": [
+        {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "진피(陳皮)",
+          "owner": "진피(陳皮)",
+          "ownerId": "herb-citrus-peel",
+          "source": "/herbs/citrus-peel/"
+        },
+        {
+          "text": "나복자(萊菔子·蘿蔔子)",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 전통 효능: 윤폐화담·활장통변",
+      "source": "/herbs/trichosanthes-seed/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-fact-기원·약용 부위",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "과루인(瓜蔞仁)·괄루인의 기원·약용 부위으로 정리된 것은?",
+      "options": [
+        {
+          "text": "빈랑나무 Areca catechu L., 야자과의 말린 성숙 종자",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "향부자 Cyperus rotundus의 뿌리줄기",
+          "owner": "향부자(香附子)",
+          "ownerId": "herb-cyperus",
+          "source": "/herbs/cyperus/"
+        },
+        {
+          "text": "개암풀 Psoralea corylifolia L., 콩과의 말린 성숙 과실",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 기원·약용 부위: 하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자",
+      "source": "/herbs/trichosanthes-seed/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-recall-기원·약용 부위",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "기원·약용 부위: 하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자",
+      "options": [
+        {
+          "text": "백두구(白豆蔻)",
+          "owner": "백두구(白豆蔻)",
+          "ownerId": "herb-white-cardamom",
+          "source": "/herbs/white-cardamom/"
+        },
+        {
+          "text": "빈랑(檳榔)",
+          "owner": "빈랑(檳榔)",
+          "ownerId": "herb-areca-seed",
+          "source": "/herbs/areca-seed/"
+        },
+        {
+          "text": "후박(厚朴)",
+          "owner": "후박(厚朴)",
+          "ownerId": "herb-magnolia-bark",
+          "source": "/herbs/magnolia-bark/"
+        },
+        {
+          "text": "과루인(瓜蔞仁)·괄루인",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 기원·약용 부위: 하늘타리 Trichosanthes kirilowii, 박과의 말린 성숙 종자",
+      "source": "/herbs/trichosanthes-seed/"
+    },
+    {
+      "id": "herb-trichosanthes-seed-fact-성미·귀경",
+      "cardId": "herb-trichosanthes-seed",
+      "category": "화담·이기·소식",
+      "kind": "fact",
+      "prompt": "과루인(瓜蔞仁)·괄루인의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "고·신, 온 / 비·위·폐·대장경",
+          "owner": "후박(厚朴)",
+          "ownerId": "herb-magnolia-bark",
+          "source": "/herbs/magnolia-bark/"
+        },
+        {
+          "text": "신·감, 평 / 폐·비·위",
+          "owner": "나복자(萊菔子·蘿蔔子)",
+          "ownerId": "herb-raphanus-seed",
+          "source": "/herbs/raphanus-seed/"
+        },
+        {
+          "text": "감·고, 한; 폐·위·대장경",
+          "owner": "과루인(瓜蔞仁)·괄루인",
+          "ownerId": "herb-trichosanthes-seed",
+          "source": "/herbs/trichosanthes-seed/"
+        },
+        {
+          "text": "고·신·산, 미한 / 비·위·대장",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "과루인(瓜蔞仁)·괄루인 — 성미·귀경: 감·고, 한; 폐·위·대장경",
+      "source": "/herbs/trichosanthes-seed/"
     },
     {
       "id": "herb-tsaoko-fruit-fact-생약명",
@@ -28128,16 +29219,16 @@
       "prompt": "백작약(白芍)의 성미·귀경으로 정리된 것은?",
       "options": [
         {
+          "text": "신·고, 온; 비·신경",
+          "owner": "보골지(補骨脂)·파고지",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "고·산, 평 / 간·신경",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
-        },
-        {
-          "text": "고·감·삽, 미온; 간·심·신경",
-          "owner": "하수오(何首烏)·적하수오",
-          "ownerId": "herb-polygonum-multiflorum-root",
-          "source": "/herbs/polygonum-multiflorum-root/"
         },
         {
           "text": "고·산, 미한 / 간·비",

@@ -56,6 +56,8 @@ last_reviewed: '2026-10-07'
 |---|---|---|
 | [녹용](../cervi-parvum-cornu.md) | 보신양·익정혈·강근골을 함께 보는 동물성 보익 본초 | [공진단](../../formulas/gongjin-dan.md) 및 녹용 가미 보익 처방에서 전체 허약 양상과 함께 판단 |
 | [두충](../eucommia.md) | 보간신·강근골; 오래된 요슬무력과 근골 허약의 배합축 | [독활기생탕](../../formulas/duhuo-jisheng-tang.md) · [우귀환](../../formulas/yougui-wan.md) |
+| [보골지·파고지](../psoralea-fruit.md) | 온신조양·온비지사 | [수태환의 냉한 양상 가감](../../formulas/shoutai-wan.md#original-pattern-course); 원방 4미와 구분 |
+| [음양곽](../epimedium-herb.md) | 보신양·강근골·거풍습 | [진리다](../../formulas/jinlida.md)의 구성 본초; 복합제 연구와 구분 |
 | [토사자](../cuscuta-seed.md) | 보신익정·양간명목에 고삽을 겸함 | [좌귀환](../../formulas/zuogui-wan.md) · [우귀환](../../formulas/yougui-wan.md) · [수태환](../../formulas/shoutai-wan.md) |
 | [육종용](../cistanche.md) | 보신양·익정혈과 윤장통변을 함께 봄 | [제천전](../../formulas/jichuan-jian.md)에서 보익과 윤장의 연결축; [육종용·당귀·백자인의 차이](../../network/tonic-formula-compare.md#tonic-bowel-herbs) |
 | [산수유](../cornus-fructus.md) | 간신을 보하면서 정·땀·소변 등의 허증성 누출을 거두는 수렴축 | [육미지황환](../../authority/formulas/liuwei-dihuang-wan.md) · [공진단](../../formulas/gongjin-dan.md) |

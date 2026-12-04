@@ -10,6 +10,8 @@ tags: [방제학, 시경반하탕, 보험한약]
 
 ## 출전과 배합 {#formula-composition}
 
+[과루인](../herbs/trichosanthes-seed.md)은 씨를 쓰는 약재이며, 과루 전체·과루피·천화분과 구분합니다.
+
 시호·황금은 소양과 열, 길경·지각·청피는 흉격·기체, 반하·과루인·행인은 담과 기침에 연결해 설명할 수 있습니다. 생강·감초가 배합을 받칩니다.
 
 [《방약합편》 시경반하탕](https://koreantk.com/ktkp2014/prescription/prescription-view.view?tempLang=ko&preCd=P0004158)

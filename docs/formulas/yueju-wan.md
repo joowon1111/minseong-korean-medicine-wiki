@@ -34,6 +34,8 @@ search_primary_queries: [월국환, 월국환 구성]
 
 ### 《의방집해》의 육울별 가미와 제형 {#six-stagnations-modifications}
 
+기울에 더하는 [빈랑](../herbs/areca-seed.md#formula-roles)의 소적·하기 배합과 안전성을 함께 확인합니다.
+
 > 香附開氣鬱，蒼朮燥濕鬱，撫芎調血鬱，梔子解火鬱，神麯消食鬱。
 
 **해석:** 향부자는 기울, 창출은 습울, 천궁은 혈울, 치자는 화울, 신곡은 식울을 나누어 설명합니다. 이 다섯 축은 따로 떨어진 진단 목록보다 서로 얽힌 정체를 푸는 배합으로 읽습니다. [방의·가미 원문](https://jicheng.tw/tcm/book/醫方集解/index.html)

@@ -6632,7 +6632,7 @@
       "id": "areca-seed-source-name",
       "type": "Herb",
       "label": "빈랑",
-      "page": "formulas/fenxin-qiyin.md#source-dose-original",
+      "page": "herbs/areca-seed.md",
       "definition": "분심기음 구성에 檳榔으로 기록된 약명. 같은 처방의 大腹皮와 별도 약미이며 기원·가공은 실제 규격 원료로 확인한다.",
       "aliases": [
         "檳榔"
@@ -10860,7 +10860,7 @@
       "id": "trichosanthes-seed",
       "type": "Herb",
       "label": "과루인",
-      "page": "sasang-formula-cards/hyeongbangdojeok-san.md#source-formulation",
+      "page": "herbs/trichosanthes-seed.md",
       "definition": "사상처방 수록문에 과루인로 기재된 약미. 원문 약명·약용 부위·포제와 용량은 출전별 관계에서 확인한다.",
       "aliases": []
     },
@@ -11096,7 +11096,7 @@
       "id": "psoralea-fruit-source-name",
       "type": "Herb",
       "label": "파고지",
-      "page": "sasang-formula-library/osuyubujairijung-tang.md#guideline-composition",
+      "page": "herbs/psoralea-fruit.md",
       "definition": "오수유부자이중탕 지침의 파고지(破故紙) 약명. 기존 해설의 보골지(補骨脂)와 대조하며 원료 기원·규격·가공은 조제 자료에서 확인한다.",
       "aliases": [
         "破故紙",
@@ -11417,6 +11417,29 @@
       "definition": "자신육태환 공식 구성의 鹿角霜 약미. 원료·포제 표기 교질 추출 후 남은 뿔의 가공물를 보존한다.",
       "aliases": [
         "鹿角霜"
+      ]
+    },
+    {
+      "id": "epimedium-herb",
+      "type": "Herb",
+      "label": "음양곽",
+      "page": "herbs/epimedium-herb.md",
+      "definition": "Epimedium속 기원식물의 지상부 약재. 기원종·포제품과 진리다 시험 제제의 구성 조건을 구분한다.",
+      "aliases": [
+        "淫羊藿",
+        "선령비",
+        "삼지구엽초"
+      ]
+    },
+    {
+      "id": "jinlida-plos-2015",
+      "type": "Formula",
+      "label": "진리다 — 2015 시험 복합과립제",
+      "page": "formulas/jinlida.md#composition",
+      "definition": "PLOS ONE 2015 시험의 17종 복합과립제 구성. 음양곽 단독 효능과 구분한다.",
+      "aliases": [
+        "진리다",
+        "Jinlida"
       ]
     }
   ],
@@ -38585,6 +38608,15 @@
       "source": "conditions/assisted-reproduction-support.md#zyp-formula-reasoning",
       "scope": "공유하는 네 약 계열의 골격 비교. 포제·추가 약미·제형·용량은 제제별로 구분하며 효능 동등성을 뜻하지 않는다.",
       "quote": "수태환과 토사자·상기생·속단·아교 계열의 골격을 공유하면서 보익 약군 등을 더한 구성이며, 아교의 포제와 환제 제조도 별도로 확인합니다."
+    },
+    {
+      "id": "jinlida-plos-2015--containsHerb--epimedium-herb",
+      "subject": "jinlida-plos-2015",
+      "predicate": "containsHerb",
+      "object": "epimedium-herb",
+      "source": "formulas/jinlida.md#composition",
+      "scope": "PLOS ONE 2015 임상시험의 17종 복합과립제 구성약. 음양곽의 개별 용량·포제는 이 문장에 미기재. 복합제 임상효과를 음양곽 단독 효능으로 추론하지 않음.",
+      "quote": "인삼·황정·창출·고삼·맥문동·지황·하수오·산수유·복령·패란·황련·지모·음양곽·단삼·갈근·여지핵·지골피로 구성된 과립제입니다. 구성은 [2015년 임상시험 원문의 제조·구성 설명](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130550)을 따릅니다."
     }
   ]
 }
