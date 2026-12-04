@@ -47,6 +47,8 @@ tags: [본초학, 아교, 처방구성, 원문해석]
 
 [자감초탕 송본](../formulas/zhigancao-tang.md#song-dose-preparation)은 아교를 제외한 여덟 약을 먼저 달이고, [동의보감 수록형](../formulas/zhigancao-tang.md#donguibogam-version)은 아교주를 넣는 기록입니다. [저령탕](../formulas/zhuling-tang.md#processing)은 네 약을 달인 뒤 아교를 녹입니다. 같은 ‘후입’이라도 실제 원료·포제품과 탕전·추출 공정을 남겨야 처방을 재현할 수 있습니다.
 
+[자신육태환](../conditions/assisted-reproduction-support.md#zyp-composition)의 공식 구성은 아교주(阿膠珠)로 표기합니다. 수태환 원방의 아교를 물에 녹여 환을 만드는 기록과 포제·제형을 나누어 비교합니다.
+
 ## 기원·포제·사용 시 확인점 {#identity-processing}
 
 당나귀 가죽 아교와 다른 동물 교질·식품 젤라틴을 구분합니다. 원전에 아교를 뒤에 녹여 넣는 교화법이 있으면 탕에 처음부터 넣는 재료와 구별해 기록합니다.

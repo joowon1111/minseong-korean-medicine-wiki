@@ -103,6 +103,8 @@ last_reviewed: 2026-09-17
 
 출혈 감소나 특정 호르몬 변화만으로 유산 예방 효과와 임신 중 장기 안전성이 확정됐다고 해석하지 않습니다.
 
+현대 자신육태환은 수태환의 네 약 계열을 바탕으로 보익 약군 등을 더한 제제입니다. [15종 구성·포제·방해와 IVF 임상시험](../conditions/assisted-reproduction-support.md#zyp-composition)에서 고전 원방과 시험 완제품의 차이를 비교할 수 있습니다.
+
 ## 출전과 문헌
 
 - 한국전통지식포탈. [활태 치료에 사용된 수태환의 문헌적 고찰](https://koreantk.com/ktkp2014/thesis/thesis-view.view?ctrlNo=DJHHBH_2001_v10n1_93&tempLang=ko).

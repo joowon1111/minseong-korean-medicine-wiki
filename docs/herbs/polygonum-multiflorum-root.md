@@ -31,6 +31,8 @@ tags: [본초학, 하수오, 적하수오, 제하수오, 보혈]
 
 [진리다](../formulas/jinlida.md)처럼 하수오가 포함된 복합제의 연구도 전체 제제의 구성과 대상자를 기준으로 읽습니다. 복합제 결과만으로 하수오 한 약재의 효과를 분리할 수는 없습니다.
 
+[자신육태환의 15종 구성](../conditions/assisted-reproduction-support.md#zyp-composition)은 제하수오(製何首烏)를 명시합니다. 이 제제에서는 생하수오·백하수오와 구분해 기록하며, 출산 결과는 복합제 전체의 임상시험 결과로 확인합니다.
+
 ## 연구와 간기능 확인 {#safety}
 
 하수오 관련 간손상은 사람에서 보고되어 있습니다. [국내 입원 환자 25례 보고](https://pubmed.ncbi.nlm.nih.gov/22195249/)는 안전성 신호를 보여주는 증례군이며, 복용자 전체의 발생률을 산출한 연구는 아닙니다. 생품·포제품과 용량·기간·병용약을 확인하며, 포제했다는 사실만으로 간손상 위험이 없어졌다고 판단하지 않습니다.
@@ -42,3 +44,7 @@ tags: [본초학, 하수오, 적하수오, 제하수오, 보혈]
 - [홍콩침례대 하수오 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00130) — 기원과 생품·포제품
 - [홍콩 위생서 하수오·제하수오 안내](https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents12.html) — 전통 효능 차이·안전성
 - [본초학](index.md) · [보혈·활혈 본초군](categories/blood.md) · [한약 안전 안내](../herbal-integrated/safety.md)
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
