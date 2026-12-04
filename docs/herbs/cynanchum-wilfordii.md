@@ -26,7 +26,7 @@ last_reviewed: '2026-09-22'
 | 이름 | 기원 | 핵심 구분 |
 |---|---|---|
 | 백하수오·백수오 | *Cynanchum wilfordii* | 이 문서의 대상. 소음인 처방에 수록된 白何首烏를 읽을 때 연결 |
-| 적하수오·하수오 | *Polygonum multiflorum* (현 *Reynoutria multiflora*로도 분류) | 전통 효능·포제·안전 자료가 별도인 다른 약재. 하수오 관련 간손상 자료를 백하수오에 그대로 옮기지 않음 |
+| [적하수오·하수오](polygonum-multiflorum-root.md) | *Polygonum multiflorum* (현 *Reynoutria multiflora*로도 분류) | 전통 효능·포제·안전 자료가 별도인 다른 약재. 하수오 관련 간손상 자료를 백하수오에 그대로 옮기지 않음 |
 | 이엽우피소 | *Cynanchum auriculatum* | 외형이 비슷해 혼입 이력이 있는 별도 기원. 백수오와 동일 원료로 취급하지 않음 |
 
 2015년 문헌고찰은 한국에서 이 세 원료의 명칭·기원·용도가 서로 다르며 정확한 감별이 필요하다고 정리했습니다. 따라서 제품명보다 **학명, 사용 부위, 검사성적과 공급망**을 확인하는 것이 먼저입니다. [Lee 등, 2015](https://pubmed.ncbi.nlm.nih.gov/26539235/)

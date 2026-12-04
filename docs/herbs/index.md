@@ -68,10 +68,17 @@ last_reviewed: '2026-10-07'
 - [포황](cattail-pollen.md) · [삼칠](notoginseng.md) — 지혈과 혈행 관련 배합, 포제·기원 확인
 - [애엽](mugwort-leaf.md) — 온경지혈·산한지통, 뜸쑥 원료와 구분
 
+### 피부 소양·평간명목
+
+- [백질려·질려자](tribulus-fruit.md) — 소풍지양·평간명목과 당귀음자 배합
+- [사상자](cnidium-fruit.md) — 조습거풍·살충지양, 내복·외용 구분
+- [석결명](haliotis-shell.md) — 전복 껍데기의 평간잠양·청간명목과 천마구등음 배합
+
 ### 보혈·양혈·활혈
 
 [아교](donkey-hide-gelatin.md) · [몰약](myrrh.md) · [오령지](trogopterus-feces.md) · [소목](sappan-heartwood.md) — 처방 속 약량과 원전 해석
 
+- [하수오·적하수오](polygonum-multiflorum-root.md) — 생품·제하수오의 역할과 백하수오·야교등 감별
 - [당귀](angelica.md) — 보혈하면서 혈행을 돕는 대표 본초
 - [숙지황](prepared-rehmannia.md) — 보혈자음·익정
 - [백작약](white-peony.md) — 양혈렴음·유간지통
