@@ -175,7 +175,7 @@ def herb_cards():
                 'taxillus', 'gentiana-macrophylla', 'earthworm',
                 'donkey-hide-gelatin', 'deer-antler-gelatin', 'turtle-plastron-gelatin',
                 'maltose', 'arisaema', 'prepared-soybean',
-                'aster-root', 'zanthoxylum'}
+                'aster-root', 'zanthoxylum', 'pyritum'}
     result = []
     for p in sorted((DOCS / 'herbs').glob('*.md')):
         if p.stem in excluded:
