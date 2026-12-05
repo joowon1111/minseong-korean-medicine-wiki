@@ -20,9 +20,12 @@ description: 골쇄보의 보신강골·속상지통 효능을 손상 회복의 
 
 - [두충](eucommia.md): 오래된 요슬허약에서 보간신·강근골의 축이 선명합니다.
 - [속단](dipsacus.md): 보간신·강근골과 속절상, 고충의 전통적 활용을 함께 봅니다.
+- [자연동·산골](pyritum.md): 산어지통·접골속근에 쓰는 광물약으로, 기원·포제와 외상성 어혈 배합을 구분합니다.
 - [우슬](achyranthes.md): 활혈거어·인혈하행을 겸해 처방에서 움직임과 방향성이 다릅니다.
 
 → [두충·속단·우슬·골쇄보 비교](../herbal-integrated/herb-comparisons.md#kidney-bone-herbs)
+
+[골절 후 회복](../conditions/fracture-recovery.md#fracture-herbs)에서 자연동·골쇄보·속단의 쓰임을 고정·유합·재활 단계와 함께 확인합니다.
 
 ## 현대 연구를 읽는 기준
 

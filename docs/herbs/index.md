@@ -76,6 +76,8 @@ last_reviewed: '2026-10-07'
 
 ### 보혈·양혈·활혈
 
+- [자연동·산골](pyritum.md) — 골절·타박에 쓰는 광물약의 산어지통·접골속근, 포제와 품질관리
+
 [아교](donkey-hide-gelatin.md) · [몰약](myrrh.md) · [오령지](trogopterus-feces.md) · [소목](sappan-heartwood.md) — 처방 속 약량과 원전 해석
 
 - [하수오·적하수오](polygonum-multiflorum-root.md) — 생품·제하수오의 역할과 백하수오·야교등 감별
