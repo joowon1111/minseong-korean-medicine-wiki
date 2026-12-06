@@ -19,11 +19,15 @@
       const status=root.querySelector('[data-map-status]');
       const painStart=root.querySelector('[data-map-pain]');
       const params=new URL(location.href).searchParams;
-      let code=validCode(params.get('point')), pain=params.get('mode')==='pain';
+      let code=validCode(params.get('point')), pain=false;
+      // Every page visit starts with acupoints; pain mode is an explicit button action.
+      const initialUrl=new URL(location.href);
+      ['mode','region','symptom'].forEach(k=>initialUrl.searchParams.delete(k));
+      if(initialUrl.href!==location.href) history.replaceState(null,'',initialUrl);
       let region=regions.has(params.get('region')) ? params.get('region') : '';
       let symptom=/^[0-3]$/.test(params.get('symptom') || '') ? Number(params.get('symptom')) : -1;
       function target() {
-        const url=new URL('/assets/acupoint-3d/index.html?v=20261206-pain',location.origin);
+        const url=new URL('/assets/acupoint-3d/index.html?v=20261206-acu-default',location.origin);
         if(pain) { url.searchParams.set('mode','pain'); if(region) url.searchParams.set('region',region); if(symptom>=0) url.searchParams.set('symptom',String(symptom)); }
         else if(code) url.searchParams.set('point',code);
         return url;
@@ -58,7 +62,7 @@
       };
       window.addEventListener('message',onMessage);
       listeners.set(root,onMessage);
-      if(code || pain) open();
+      open();
     });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
