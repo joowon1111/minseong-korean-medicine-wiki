@@ -1,0 +1,19 @@
+.mode-switch{height:58px;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px;border-bottom:1px solid var(--line);background:var(--panel)}
+.mode-switch button{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:7px 18px;min-height:40px;font-weight:600;font-size:14px}
+.mode-switch button[aria-pressed="true"]{background:var(--chip-on);border-color:var(--chip-on);color:var(--chip-on-ink)}
+.app{height:calc(100% - 58px)}
+#pane-pain{min-width:0}#pain-stage-hint{position:absolute;bottom:12px;left:12px;right:12px;margin:0;padding:7px 10px;background:var(--panel);border:1px solid var(--line);border-radius:3px;font-size:12px;text-align:center;pointer-events:none}
+body[data-mode="pain"] .toggles,body[data-mode="pain"] #today-point{display:none}
+.pain-intro{margin:0 0 12px;font-weight:650;font-size:18px}.pain-intro span{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+#pain-regions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:20px}
+#pain-regions button{min-width:0;min-height:40px;padding:7px 3px;border:1px solid var(--line);border-radius:3px;background:var(--panel);font-size:12px}
+#pain-regions button:hover{border-color:var(--accent)}#pain-regions button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);font-weight:650}
+#pain-detail{border-top:1px solid var(--line);padding-top:16px}#pain-detail h2{font-size:23px;margin:0 0 6px;letter-spacing:-.04em}#pain-detail>p{font-size:13px;color:var(--muted);margin:0 0 14px}
+.pain-symptoms{display:flex;flex-direction:column;gap:7px}.pain-symptoms>button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;border:1px solid var(--line);border-radius:4px;background:var(--panel);padding:12px;font-size:14px;min-height:48px;line-height:1.5}
+.pain-symptoms>button::after{content:'＋';flex:none;color:var(--muted)}.pain-symptoms>button[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft);font-weight:600}.pain-symptoms>button[aria-expanded="true"]::after{content:'−'}
+.pain-answer{padding:2px 8px 12px;font-size:13px}.pain-answer p{margin:5px 0 8px;color:var(--muted)}.pain-answer a{display:block;padding:7px 0;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.pain-more{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pain-more button,.pain-more a{border:1px solid var(--line);background:var(--panel);border-radius:3px;padding:7px 9px;font-size:12px;min-height:38px;text-decoration:none}
+.pain-safety{margin-top:16px;padding:10px 12px;border-left:3px solid var(--accent);background:var(--accent-soft);font-size:12px;line-height:1.7}.pain-safety a{display:block;margin-top:4px}
+.pain-context{font-size:11px;color:var(--muted);line-height:1.7;margin:16px 0 8px}
+#pain-detail>details{border-bottom:1px solid var(--line);padding:10px 0}#pain-detail>details>summary{cursor:pointer;font-weight:600;min-height:30px}
+@media(max-width:860px){.app{height:auto}.mode-switch{position:sticky;top:0;z-index:10}.stage{height:54svh;min-height:380px}#pain-stage-hint{font-size:11px;left:8px;right:8px;bottom:8px;padding:6px}body[data-mode="pain"] .panel{gap:12px}#pain-regions{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#pain-regions button{font-size:11px}.mode-switch button{font-size:13px;padding:7px 14px}}
