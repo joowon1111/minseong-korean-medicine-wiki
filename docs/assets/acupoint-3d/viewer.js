@@ -167,11 +167,12 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
   });
 
   // ---------- 상태 ----------
-  const state = { sel: null, filter: null, lines: true, labels: true, xray: false, bones: false, muscle: false, organs: false, hair: false };
+  const state = { mode: 'acu', sel: null, filter: null, lines: true, labels: true, xray: false, bones: false, muscle: false, organs: false, hair: false };
   const internalOn = () => state.bones || state.muscle || state.organs;
   const seeThrough = () => state.xray || internalOn();
   const grey = new THREE.Color('#9aa39f');
   function paintPoints() {
+    ptObj.visible = ringObj.visible = hlObj.visible = state.mode !== 'pain';
     const c = new THREE.Color();
     INST.forEach((t, k) => {
       const p = POINTS[t.i], m = MER[p.mer];
@@ -185,7 +186,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     MERIDIANS.forEach(m => {
       const on = !state.filter || state.filter === m.c;
       lineMats[m.c].opacity = state.filter ? (on ? 0.95 : 0.1) : 0.72;
-      lineObjs[m.c].forEach(o => { o.visible = state.lines; });
+      lineObjs[m.c].forEach(o => { o.visible = state.lines && state.mode !== 'pain'; });
     });
     if (state.sel !== null) {
       const ids = PINST[state.sel];
@@ -274,7 +275,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     }
   }
   canvas.addEventListener('pointerup', endPtr);
-  canvas.addEventListener('pointercancel', endPtr);
+  canvas.addEventListener('pointercancel', e => { ptrs.delete(e.pointerId); drag = null; canvas.classList.remove('dragging'); });
   canvas.addEventListener('wheel', e => { e.preventDefault(); tween = null; cam.dist = Math.min(560, Math.max(16, cam.dist * Math.exp(e.deltaY * 0.0012))); }, { passive: false });
   function pan(dx, dy) {
     const k = cam.dist * Math.tan(camera.fov * D2R / 2) * 2 / Math.max(1, stage.clientHeight);
@@ -292,6 +293,13 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
   }
   function pick(cx, cy) {
     const r = canvas.getBoundingClientRect(), x = cx - r.left, y = cy - r.top;
+    if (state.mode === 'pain') {
+      ray.setFromCamera(new THREE.Vector2(x / r.width * 2 - 1, 1 - y / r.height * 2), camera);
+      ray.far = camera.far;
+      const hit = ray.intersectObjects([...bodyMeshes, ...L.face.meshes], false)[0];
+      if (hit) window.dispatchEvent(new CustomEvent('acu:body-pick', { detail: hit.point }));
+      return;
+    }
     const cand = [];
     INST.forEach((t, k) => {
       const s = screenOf(t.lp); if (s.z > 1) return;
@@ -311,6 +319,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     return labelPool[k];
   }
   function updateLabels() {
+    if (state.mode === 'pain') { labelPool.forEach(el => { el.hidden = true; }); return; }
     const W = stage.clientWidth, H = stage.clientHeight, placed = [];
     const list = [];
     const hlTag = {}; HL.forEach(h => { hlTag[h.id] = h; list.push(h.id); });
@@ -439,9 +448,12 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     if (!Number.isInteger(i) || i < 0 || i >= POINTS.length) return;
     state.sel = i; paintPoints(); renderDetail(); renderList();
     const selected = POINTS[i];
-    const url = new URL(window.location.href); url.searchParams.set('point', selected.code);
-    history.replaceState(null, '', url);
-    if (window.parent !== window) window.parent.postMessage({type:'minseong-acupoint-select',code:selected.code}, window.location.origin);
+    if (!opt.preserveRoute) {
+      const url = new URL(window.location.href); url.searchParams.set('point', selected.code);
+      if (state.mode !== 'pain') { url.searchParams.delete('mode'); url.searchParams.delete('region'); url.searchParams.delete('symptom'); }
+      history.replaceState(null, '', url);
+      if (window.parent !== window) window.parent.postMessage({type:'minseong-acupoint-select',code:selected.code}, window.location.origin);
+    }
     if (opt.focus) { focusPoint(i); showStage(); }
   }
 
@@ -526,13 +538,13 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
   tb.addEventListener('click', () => { root.dataset.theme = curTheme() === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('acuTheme', root.dataset.theme); } catch (e) {} paintTheme(); });
   mq.addEventListener && mq.addEventListener('change', paintTheme);
   paintTheme();
-  window.__acu = { cam, goTo, VIEWS, select: i => select(i, { focus: true }), setFilter, state, updateSkin, INST, resetView, emptyHtml, setHighlight, focusMany, focusAt, MER, PINST, showStage, selectRaw: select, hideSel() { state.sel = null; ringA.fill(0); ringGeo.attributes.aalpha.needsUpdate = true; paintPoints(); } };
+  window.__acu = { scene, camera, bodyMeshes, faceMeshes: L.face.meshes, cam, goTo, VIEWS, select: i => select(i, { focus: true }), setMode(mode) { state.mode = mode; paintPoints(); }, setFilter, state, updateSkin, INST, resetView, emptyHtml, setHighlight, focusMany, focusAt, MER, PINST, showStage, selectRaw: select, hideSel() { state.sel = null; ringA.fill(0); ringGeo.attributes.aalpha.needsUpdate = true; paintPoints(); } };
 
   // 시작 상태: 족삼리 선택, 전신 정면
   renderChips();
   const initialCode = (new URL(location.href).searchParams.get('point') || 'ST36').toUpperCase();
   const initial = POINTS.findIndex(p => p.code === initialCode);
-  select(initial < 0 ? POINTS.findIndex(p => p.code === 'ST36') : initial);
+  select(initial < 0 ? POINTS.findIndex(p => p.code === 'ST36') : initial, {preserveRoute: new URL(location.href).searchParams.get('mode') === 'pain'});
   document.getElementById('today-point').addEventListener('click', () => {
     const now = new Date(), kst = new Date(now.getTime()+9*60*60*1000);
     const day = Math.floor((Date.UTC(kst.getUTCFullYear(),kst.getUTCMonth(),kst.getUTCDate())-Date.UTC(kst.getUTCFullYear(),0,1))/86400000);
@@ -540,18 +552,24 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     select(POINTS.findIndex(p => p.code === todayCode),{focus:true});
   });
   document.getElementById('share-point').addEventListener('click', async () => {
-    if (state.sel === null) return;
-    const url = new URL('/acupoint-network/3d-map/',location.origin); url.searchParams.set('point',POINTS[state.sel].code);
+    if (state.sel === null && state.mode !== 'pain') return;
+    const url = new URL('/acupoint-network/3d-map/',location.origin);
+    if (state.mode === 'pain') {
+      const current = new URL(location.href);
+      ['mode','region','symptom'].forEach(key => { if (current.searchParams.has(key)) url.searchParams.set(key,current.searchParams.get(key)); });
+    } else url.searchParams.set('point',POINTS[state.sel].code);
     const status = document.getElementById('share-status');
-    try { await navigator.clipboard.writeText(url.href); status.textContent='선택한 경혈 링크를 복사했습니다.'; }
+    try { await navigator.clipboard.writeText(url.href); status.textContent='선택한 화면의 주소를 복사했습니다.'; }
     catch (_) { const input=document.getElementById('share-fallback'); input.hidden=false; input.value=url.href; input.select(); status.textContent='아래 주소를 복사하세요.'; }
   });
+  window.PainExplorer.init(window.__acu);
   $('#loading').remove();
   requestAnimationFrame(frame);
 })();
 
 
   } catch (error) {
+    if (window.PainExplorer) window.PainExplorer.fallback();
     const loading=document.getElementById('loading');
     if(loading) { loading.replaceChildren(); const text=document.createElement('p'); text.textContent='3D 표시를 불러오지 못했습니다. 새로고침하거나 2D 경혈 아틀라스를 이용하세요.'; const link=document.createElement('a');link.href='/acupoint-network/standard-atlas/';link.target='_top';link.textContent='2D 경혈 아틀라스 열기 →';loading.append(text,link); }
     console.error('3D 경혈 지도:',error.message);
