@@ -1,7 +1,7 @@
 ---
 title: 3D 경혈 지도
-description: 인체 모형을 회전·확대하며 14경맥 361경혈을 찾고, 표준 위치 설명·주치 출처·경락 경로·하루 경혈 카드로 이어지는 입체 경혈 지도입니다.
-tags: [3D 경혈 지도, 경혈 동인, 경혈, 경락, 침구, 361경혈]
+description: 3D 인체 모형을 돌려 14경맥 361경혈을 찾거나, 아픈 부위를 눌러 증상·질환·치료 문서로 이동합니다. 어깨·허리·무릎 등 부위 이름 버튼으로도 통증을 찾을 수 있습니다.
+tags: [3D 경혈 지도, 경혈 동인, 경혈, 경락, 침구, 361경혈, 부위별 통증, 통증 부위로 찾기]
 status: 검토완료
 hide:
   - toc
@@ -14,16 +14,18 @@ hide:
 <div class="acupoint-3d-shell" data-acupoint-3d>
   <div class="acupoint-3d-controls">
     <button type="button" class="md-button md-button--primary" data-map-start>3D 지도 열기</button>
+    <button type="button" class="md-button" data-map-pain>통증 부위로 찾기</button>
     <button type="button" class="md-button" data-map-fullscreen hidden>전체 화면</button>
     <a class="md-button" data-map-direct href="/assets/acupoint-3d/index.html" target="_blank" rel="noopener">넓은 화면으로 열기 ↗</a>
   </div>
   <p data-map-status role="status">지도를 열면 3D 인체 자료를 불러옵니다. 휴대전화에서도 회전·확대와 경혈 검색을 사용할 수 있습니다.</p>
-  <iframe data-map-frame title="3D 경혈 지도: 인체 회전·경혈 검색·상세 문서 연결" loading="lazy" allow="fullscreen; clipboard-write" hidden></iframe>
+  <iframe data-map-frame title="3D 경혈 지도: 경혈 검색·통증 부위 선택·상세 문서 연결" loading="lazy" allow="fullscreen; clipboard-write" hidden></iframe>
 </div>
 
 ## 이렇게 살펴보세요
 
 - **경혈 찾기:** 한글명·한자·코드로 검색하거나 몸의 점을 선택합니다. `족삼리`, `合谷`, `ST36`처럼 입력해 보세요.
+- **통증 부위로 찾기:** 몸을 돌려 아픈 부위를 누르거나 부위 이름 버튼을 선택합니다. ‘팔을 들거나 옷을 입을 때 어깨가 아파요’처럼 가까운 증상 문장을 고르면 관련 질환의 감별·치료·생활관리 문서로 이어집니다. 선택한 화면은 ‘주소 복사’로 다시 열 수 있습니다.
 - **경락 살펴보기:** 경락 버튼으로 표시 범위를 좁히고 정면·후면·측면 또는 부위별 보기로 이동합니다.
 - **조직 겹쳐 보기:** 골격·근육·장기 표시와 투시를 켜 모형 안에서의 위치 관계를 살펴봅니다.
 - **자료 이어 읽기:** 선택한 경혈의 위치·주치·배혈 상세 문서, 경락 경로, 하루 경혈 카드로 이동합니다. 주치·활용의 자료 출처도 따로 확인할 수 있습니다.
