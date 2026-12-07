@@ -51,6 +51,11 @@
       })();
     </script>
   {% endif %}
-  {{ super() }}
+  {% set theme_scripts = super() %}
+  {% if config.extra.archive_search %}
+    {{ theme_scripts | replace(config.extra.archive_search.original, config.extra.archive_search.bundle) }}
+  {% else %}
+    {{ theme_scripts }}
+  {% endif %}
 {% endblock %}
 
