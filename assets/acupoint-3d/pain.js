@@ -49,7 +49,9 @@
       symptom('배가 아프고 쥐어짜는 느낌이에요', condition('abdominal-pain','복통의 위치·원인·위험신호 보기')),
       symptom('식후에 더부룩하고 명치가 불편해요', condition('dyspepsia','소화불량 보기')),
       symptom('생리할 때 아랫배가 아파요', condition('dysmenorrhea','생리통·월경통 보기'))
-    ], guide: 'abdominal-pain' },
+    ], safety: '갑작스러운 극심한 복통, 실신·의식 저하, 피를 토함·검은변·많은 혈변이 있으면 119 또는 응급실로 가세요. 임신 가능성이 있고 아랫배 통증과 질출혈·심한 어지럼이 함께 있어도 즉시 응급 평가를 받으세요.',
+    safetySameDay: '오른쪽 아랫배로 모이며 심해지는 통증, 발열·황달, 반복 구토·소변 감소가 있으면 오늘 진료받으세요.',
+    safetyAnchor: '_2', guide: 'abdominal-pain' },
     { id: 'lowback', label: '허리', at: [0,108,-10], back: true, symptoms: [
       symptom('허리를 삐끗했거나 움직일 때 아파요', condition('low-back-pain','허리통증·요통의 원인·치료 보기')),
       symptom('허리에서 다리까지 저리고 당겨요', condition('lumbar-disc-herniation','허리디스크 보기'), condition('sciatica','좌골신경통 보기')),
@@ -104,6 +106,32 @@
     return y > 6 ? 'ankle' : 'foot';
   }
 
+  // Share wording, link and accessible markup with the model-failure list.
+  function safetyNotice(region) {
+    if (!region.safety) return null;
+    const notice = document.createElement('aside');
+    notice.className = 'pain-safety';
+    notice.setAttribute('aria-label', region.label + ' 위험신호');
+    function paragraph(label, text) {
+      const p = document.createElement('p');
+      if (label) {
+        const title = document.createElement('strong');
+        title.textContent = label;
+        p.append(title, document.createTextNode(' '));
+      }
+      p.append(document.createTextNode(text));
+      notice.append(p);
+    }
+    paragraph(region.safetySameDay ? '즉시 응급진료' : '', region.safety);
+    if (region.safetySameDay) paragraph('당일 진료', region.safetySameDay);
+    const link = document.createElement('a');
+    link.href = '/conditions/' + region.guide + '/' + (region.safetyAnchor ? '#' + region.safetyAnchor : '');
+    link.target = '_top';
+    link.textContent = region.safetySameDay ? '복통의 응급·당일 진료 기준 자세히 보기 →' : '위험신호 자세히 보기 →';
+    notice.append(link);
+    return notice;
+  }
+
   function init(api) {
     const $ = s => document.querySelector(s);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -153,7 +181,9 @@
         return;
       }
       const r = selected;
-      $('#pain-detail').innerHTML = `<h2>${r.label} 통증</h2><p>지금 느끼는 증상과 가까운 문장을 누르세요.</p><div class="pain-symptoms">${r.symptoms.map((s,i) => `<button type="button" data-symptom="${i}" aria-expanded="${active === i}" aria-controls="pain-answer-${i}">${esc(s.text)}</button><div class="pain-answer" id="pain-answer-${i}" ${active === i ? '' : 'hidden'}><p>아래 문서에서 원인 구분, 치료와 생활관리를 확인하세요.</p>${s.links.map(l => `<a href="${l.href}" target="_top">${esc(l.label)} →</a>`).join('')}</div>`).join('')}</div><div class="pain-more"><button type="button" data-pain-focus>모형에서 보기</button><a href="/conditions/${r.guide}/" target="_top">${r.label} 전체 안내 →</a></div>${r.safety ? `<aside class="pain-safety">${esc(r.safety)}<a href="/conditions/${r.guide}/" target="_top">위험신호 자세히 보기 →</a></aside>` : ''}`;
+      $('#pain-detail').innerHTML = `<h2>${r.label} 통증</h2><p>지금 느끼는 증상과 가까운 문장을 누르세요.</p><div class="pain-symptoms">${r.symptoms.map((s,i) => `<button type="button" data-symptom="${i}" aria-expanded="${active === i}" aria-controls="pain-answer-${i}">${esc(s.text)}</button><div class="pain-answer" id="pain-answer-${i}" ${active === i ? '' : 'hidden'}><p>아래 문서에서 원인 구분, 치료와 생활관리를 확인하세요.</p>${s.links.map(l => `<a href="${l.href}" target="_top">${esc(l.label)} →</a>`).join('')}</div>`).join('')}</div><div class="pain-more"><button type="button" data-pain-focus>모형에서 보기</button><a href="/conditions/${r.guide}/" target="_top">${r.label} 전체 안내 →</a></div>`;
+      const notice = safetyNotice(r);
+      if (notice) $('#pain-detail').insertBefore(notice, r.safetySameDay ? $('#pain-detail .pain-symptoms') : null);
     }
     function focusRegion() {
       if (!selected) return;
@@ -209,7 +239,8 @@
       const group=document.createElement('details'), title=document.createElement('summary');title.textContent=r.label;group.append(title);
       const body=document.createElement('div');body.className='pain-answer';
       r.symptoms.forEach(s=>{const p=document.createElement('p');p.textContent=s.text;body.append(p);s.links.forEach(l=>{const a=document.createElement('a');a.href=l.href;a.target='_top';a.textContent=l.label+' →';body.append(a);});});
-      if(r.safety){const p=document.createElement('p');p.textContent=r.safety;body.append(p);}
+      const notice = safetyNotice(r);
+      if (notice) body.insertBefore(notice, r.safetySameDay ? body.firstChild : null);
       group.append(body);detail.append(group);
     });
   }
