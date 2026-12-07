@@ -17,6 +17,12 @@ async function checkAbdominalSafety(scope) {
   try{
     for(const [name,viewport] of [['desktop',{width:1440,height:1000}],['mobile',{width:390,height:844}]]){
       const context=await browser.newContext({viewport,reducedMotion:'reduce'}),page=await context.newPage(),errors=[];
+      // Software WebGL on shared runners can stall the compositor during
+      // document teardown and scroll stability checks. Keep the same real
+      // interactions and assertions, with bounded budgets for that renderer.
+      page.setDefaultTimeout(60000);
+      page.setDefaultNavigationTimeout(90000);
+      console.log(`${name}: checking real WebGL and pain navigation`);
       page.on('pageerror',e=>errors.push(e.message));
       let heavy=0;page.on('request',r=>{if(r.url().includes('/acupoint-3d/model.json'))heavy++;});
       await page.goto(base+'/acupoint-network/3d-map/');
@@ -128,6 +134,7 @@ async function checkAbdominalSafety(scope) {
       await page.mouse.click(abdomen.x,abdomen.y);
       await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
       await checkAbdominalSafety(page.locator('#pain-detail'));
+      console.log(`${name}: abdominal safety and model picking passed; checking reload`);
       // Selecting the region already writes this exact URL with replaceState.
       // Force a new document instead of navigating to that same history entry;
       // the following UI checks still wait for the real WebGL initialization.
@@ -148,6 +155,33 @@ async function checkAbdominalSafety(scope) {
       await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>Promise.reject(new Error('unavailable'))}}));
       await page.locator('#share-point').click();
       assert.equal(new URL(await page.locator('#share-fallback').inputValue()).searchParams.get('region'),'lowback');
+      console.log(`${name}: safety reload passed; checking 13 appended symptom routes`);
+      // Verify every appended symptom route on mobile and desktop.
+      for(const [region,index,expected] of [
+        ['jaw',3,'/conditions/temporomandibular-disorder/'],
+        ['shoulder',3,'/conditions/rotator-cuff-pain/'],
+        ['elbow',3,'/nerve-entrapment/ulnar-entrapment/'],
+        ['wrist',4,'/conditions/wrist-pain/#tfcc'],
+        ['wrist',5,'/conditions/rheumatoid-arthritis/'],
+        ['chest',3,'/conditions/intercostal-neuralgia/'],
+        ['abdomen',3,'/conditions/ibs/'],
+        ['thigh',3,'/nerve-entrapment/meralgia-paresthetica/'],
+        ['knee',3,'/conditions/knee-pain/#swelling-locking-giving-way'],
+        ['knee',4,'/conditions/knee-pain/#swelling-locking-giving-way'],
+        ['calf',3,'/conditions/leg-heaviness/#claudication'],
+        ['ankle',3,'/nerve-entrapment/tarsal-tunnel/'],
+        ['foot',3,'/nerve-entrapment/tarsal-tunnel/']
+      ]){
+        await page.goto(base+`/assets/acupoint-3d/index.html?mode=pain&region=${region}&symptom=${index}`);
+        await page.locator(`[data-symptom="${index}"][aria-expanded="true"]`).waitFor();
+        const link=page.locator(`#pain-answer-${index} a`).first();
+        assert.equal(await link.getAttribute('href'),expected);
+        await link.click();
+        const destination=new URL(expected,base);
+        await page.waitForURL(url=>url.pathname===destination.pathname && url.hash===destination.hash);
+        await page.locator('main h1').waitFor();
+        assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),region+' document overflow');
+      }
       await page.goto(base+'/assets/acupoint-3d/index.html?mode=pain&region=hip&symptom=3');
       await page.locator('[data-symptom="3"][aria-expanded="true"]').waitFor();
       const lateralLink=page.locator('#pain-answer-3 a');
@@ -166,6 +200,15 @@ async function checkAbdominalSafety(scope) {
       await painFrame.locator('[data-region="shoulder"]').click();
       await painFrame.locator('[data-symptom="0"]').click();
       await page.waitForURL(url=>url.searchParams.get('region')==='shoulder' && url.searchParams.get('symptom')==='0');
+      // Parent routing must accept selections beyond the old four-item limit.
+      for(const [region,index] of [['wrist',5],['knee',4]]){
+        await painFrame.locator(`[data-region="${region}"]`).click();
+        await painFrame.locator(`[data-symptom="${index}"]`).click();
+        await page.waitForURL(url=>url.searchParams.get('region')===region && url.searchParams.get('symptom')===String(index));
+        const wide=new URL(await page.locator('[data-map-direct]').getAttribute('href'),base);
+        assert.equal(wide.searchParams.get('symptom'),String(index));
+      }
+
       await page.reload();
       await page.frameLocator('[data-map-frame]').locator('.mode-switch [data-mode="acu"][aria-pressed="true"]').waitFor();
       assert.equal(new URL(page.url()).searchParams.has('mode'),false);
@@ -183,6 +226,8 @@ async function checkAbdominalSafety(scope) {
       await page.locator('#loading a').filter({hasText:'2D 경혈 아틀라스'}).waitFor();
       assert.equal(await page.locator('#loading a').getAttribute('href'),'/acupoint-network/standard-atlas/');
       assert.equal(await page.locator('#pain-detail>details').count(),16);
+    assert.equal(await page.locator('#pain-detail a[href="/nerve-entrapment/ulnar-entrapment/"]').count(),1);
+    assert.equal(await page.locator('#pain-detail a[href="/nerve-entrapment/tarsal-tunnel/"]').count(),2);
       const abdomen=page.locator('#pain-detail>details').filter({has:page.locator('summary', {hasText:'배·아랫배'})});
       await abdomen.locator('summary').click();
       await checkAbdominalSafety(abdomen);

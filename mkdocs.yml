@@ -11,7 +11,7 @@ extra_javascript:
   - assets/content-provenance.js?v=20261025
   - assets/reading-layout.js?v=20261202-accessibility
   - assets/article-sharing.js?v=20261014
-  - assets/acupoint-3d/launch.js?v=20261206-acu-default
+  - assets/acupoint-3d/launch.js?v=20261207-regions
   - assets/archive-tools/search-core.js?v=20261009-03
   - assets/archive-tools/ai-client.js?v=20261009-03
   - assets/archive-tools/tools.js?v=20261013-full-formulas
