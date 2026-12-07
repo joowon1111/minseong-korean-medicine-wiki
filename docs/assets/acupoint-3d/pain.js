@@ -61,7 +61,8 @@
     { id: 'hip', label: '골반·엉덩이', at: [12,89,-9], back: true, symptoms: [
       symptom('엉덩이가 깊숙이 아프고 앉으면 심해져요', condition('buttock-pain','엉덩이통증 보기'), condition('piriformis-syndrome','이상근증후군과 비교하기')),
       symptom('사타구니·고관절이 아프고 다리 돌리기가 힘들어요', condition('hip-pain','고관절통증 보기')),
-      symptom('골반이나 회음부가 묵직하고 아파요', condition('pelvic-pain','골반통의 원인 비교하기'))
+      symptom('골반이나 회음부가 묵직하고 아파요', condition('pelvic-pain','골반통의 원인 비교하기')),
+      symptom('옆으로 눕거나 계단을 오를 때 엉덩이 바깥쪽이 아파요', { href: '/conditions/hip-pain/#lateral-hip-rehab', label: '옆엉덩이 통증의 감별·단계별 재활 보기' })
     ], guide: 'hip-pain' },
     { id: 'thigh', label: '허벅지', at: [8,66,5], symptoms: [
       symptom('허벅지가 당기거나 걸을 때 아파요', condition('thigh-pain','허벅지통증 보기')),
