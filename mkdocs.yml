@@ -1,5 +1,5 @@
 site_name: 민성 한의학 아카이브
-site_description: 한의학 정보·자료·연구를 함께 찾아보는 공개 지식 아카이브입니다. 한의학 기초·입문, 고전 원문·해설, 본초·한약 처방, 361경혈·3D 지도, 사상의학과 임상근거를 연결하고, 출처와 관계를 갖춘 한의학 데이터로 축적합니다.
+site_description: 민성한의원이 운영하는 비상업 교육·학술 아카이브입니다. 한의학 고전 원문·풀이, 본초·한약 처방, WHO 표준 361경혈·3D 지도, 사상의학과 임상연구를 출처·관련 문서와 함께 찾아볼 수 있습니다.
 site_url: https://wiki.minseong.co.kr/
 site_author: 민성 한의학 아카이브
 copyright: © 2026 민성 한의학 아카이브 · <a href="/guide/content-use/">콘텐츠 이용 안내</a> · <a href="https://minseong.co.kr/" target="_blank" rel="noopener">민성한의원 공식 홈페이지 ↗</a>
@@ -43,6 +43,7 @@ extra:
   generator: false
   homepage_title: 민성 한의학 아카이브 | 한의학 정보·자료·연구·데이터
 hooks:
+- tools/lazy_search.py
 - tools/ontology_views.py
 - tools/daily_solar_stories.py
 - tools/page_assets.py

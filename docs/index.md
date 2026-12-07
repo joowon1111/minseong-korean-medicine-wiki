@@ -1,6 +1,6 @@
 ---
 title: 민성 한의학 아카이브 | 한의학 정보·자료·연구·데이터
-description: 한의학 정보·자료·연구를 함께 찾아보는 공개 지식 아카이브입니다. 한의학 기초·입문, 고전 원문·해설, 본초·한약 처방, 361경혈·3D 지도, 사상의학과 임상근거를 연결하고, 출처와 관계를 갖춘 한의학 데이터로 축적합니다.
+description: 민성한의원이 운영하는 비상업 교육·학술 아카이브입니다. 한의학 고전 원문·풀이, 본초·한약 처방, WHO 표준 361경혈·3D 지도, 사상의학과 임상연구를 출처·관련 문서와 함께 찾아볼 수 있습니다.
 hide:
   - toc
 ---
@@ -31,6 +31,20 @@ hide:
 <a class="ms-card" href="learning/"><strong><svg class="ms-card-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5-10-5Z"/><path d="M6 11v6c4 3 8 3 12 0v-6M22 9v8"/></svg> 한의학 공부·입문 학습실</strong><span>과목별 자료·학습카드·해설 퀴즈</span></a>
 <a class="ms-card" href="classical-stories/"><strong><svg class="ms-card-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Z"/><path d="M12 6v14M6 9h3m6 0h3M6 12h3m6 0h3"/></svg> 민성의담 旻城醫潭</strong><span>왕실 진료·치험례·본초·처방 유래·한의학 칼럼</span></a>
 </div>
+
+## 무엇을 알고 있나요?
+
+| 현재 알고 있는 정보 | 가장 빠른 시작점 | 확인할 수 있는 내용 |
+|---|---|---|
+| 상한론·금궤요략·동의보감·동의수세보원 원문을 읽고 싶어요 | [한의학 고전 원문·해석](classics-reader/index.md) | 책별 목차, 판본과 조문, 원문 풀이와 관련 처방 |
+| 한의학 기초를 공부하거나 과목별로 복습하고 싶어요 | [한의학 공부·입문 학습실](learning/index.md) | 과목별 학습카드·해설 문제·복습 |
+| 병명은 모르지만 불편한 증상을 알아요 | [증상으로 찾기](symptom-integrated/index.md) | 생활 표현에 맞는 증상 설명·위험신호·관련 질환 |
+| 진단명이나 의심 질환을 알고 있어요 | [질환별 보기](conditions/index.md) | 검사·감별·한약·침구치료·생활관리·임상연구 |
+| 본초나 처방 이름을 알고 있어요 | [본초·방제 한눈에 보기](herbal-integrated/index.md) | 약재의 기원·효능, 처방의 구성·출전과 유사 처방 비교 |
+| 혈자리의 위치나 아픈 부위를 몸에서 찾고 싶어요 | [3D 경혈 지도](acupoint-network/3d-map.md) · [361경혈 아틀라스](acupoint-network/standard-atlas.md) | 이름·코드·부위로 찾고 위치·해부학·주치의 상세 문서로 이동 |
+| 침·전침·약침과 경혈이 궁금해요 | [침구·치료 한눈에 보기](acupuncture-integrated/index.md) | 치료별 활용, 경혈·경락·해부학과 연구 자료 |
+| 체질·소증·사상처방을 찾고 있어요 | [사상의학 한눈에 보기](sasang-integrated/index.md) | 체질별 평소 소증·현재 병증·원전과 처방 |
+| 한의학 연구·근거와 논문 출처를 확인하고 싶어요 | [한의학 연구·임상근거 안내](portal/evidence.md) | 연구 대상·비교한 치료·주요 결과와 PMID·DOI 출처 |
 
 <section aria-labelledby="home-classics-title">
 <h2 id="home-classics-title">한의학 고전 바로 읽기</h2>
@@ -206,19 +220,6 @@ hide:
 <a href="sasang-integrated/">사상체질</a>
 </div>
 
-## 무엇을 알고 있나요?
-
-| 현재 알고 있는 정보 | 가장 빠른 시작점 |
-|---|---|
-| 상한론·금궤요략·동의보감·동의수세보원 원문을 읽고 싶어요 | [한의학 고전 원문·해석](classics-reader/index.md) |
-| 한의학 기초를 공부하거나 과목별로 복습하고 싶어요 | [한의학 공부·입문 학습실](learning/index.md) |
-| 병명은 모르지만 불편한 증상을 알아요 | [증상으로 찾기](symptom-integrated/index.md) |
-| 진단명이나 의심 질환을 알고 있어요 | [질환별 보기](conditions/index.md) |
-| 본초나 처방 이름을 알고 있어요 | [본초·방제 한눈에 보기](herbal-integrated/index.md) |
-| 침·전침·약침과 경혈이 궁금해요 | [침구·치료 한눈에 보기](acupuncture-integrated/index.md) |
-| 체질·소증·사상처방을 찾고 있어요 | [사상의학 한눈에 보기](sasang-integrated/index.md) |
-| 한의학 연구·근거와 논문 출처를 확인하고 싶어요 | [한의학 연구·임상근거 안내](portal/evidence.md) |
-
 ## 핵심 주제별로 둘러보기
 
 [보익·피로·회복](pillar/tonic-recovery.md) · [통증·근골격](pillar/pain-musculoskeletal.md) · [수면·정서·신경](pillar/sleep-neuro.md) · [소화·비위](pillar/digestion-spleen-stomach.md) · [호흡·비염·면역](pillar/respiratory-rhinitis-immune.md) · [순환기·심혈관](pillar/circulation-cardiovascular.md) · [피부·두피·모발](pillar/skin-hair.md) · [소아·성장](pillar/pediatrics.md) · [여성건강](pillar/womens-health.md) · [비뇨·남성건강](pillar/urology-mens-health.md) · [대사·건강검진](pillar/metabolic-checkup.md) · [면역·만성염증·질병·노화](immune-allergy/inflammation-pain.md)
@@ -264,7 +265,7 @@ hide:
       "@id": "https://wiki.minseong.co.kr/#website",
       "url": "https://wiki.minseong.co.kr/",
       "name": "민성 한의학 아카이브",
-      "description": "한의학 정보·자료·연구를 함께 찾아보는 공개 지식 아카이브입니다. 한의학 기초·입문, 고전 원문·해설, 본초·한약 처방, 361경혈·3D 지도, 사상의학과 임상근거를 연결하고, 출처와 관계를 갖춘 한의학 데이터로 축적합니다.",
+      "description": "민성한의원이 운영하는 비상업 교육·학술 아카이브입니다. 한의학 고전 원문·풀이, 본초·한약 처방, WHO 표준 361경혈·3D 지도, 사상의학과 임상연구를 출처·관련 문서와 함께 찾아볼 수 있습니다.",
       "inLanguage": "ko-KR",
       "publisher": {
         "@id": "https://wiki.minseong.co.kr/#publisher"
