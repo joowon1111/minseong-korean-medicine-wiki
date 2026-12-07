@@ -120,6 +120,7 @@ last_reviewed: 2026-08-22
 
 ## 관련 지식망
 
+- [혀가 말리고 말이 끊겼다 — 이제마가 지켜본 합곡 자침](../../classical-stories/sasang/hegu-acupuncture-speech-record.md) — 『동의수세보원』 소음인 범론 8-24의 자침 기록과 체질별 경혈 연구 제안
 - [경혈 임상 지식망](../../acupoint-network/index.md)
 - [경락·경맥 임상 지식망](../../meridian-network/index.md)
 - [임상 핵심 배혈](../../network/acupuncture-clinical-map.md#_4)
