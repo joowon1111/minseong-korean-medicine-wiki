@@ -17,6 +17,12 @@ async function checkAbdominalSafety(scope) {
   try{
     for(const [name,viewport] of [['desktop',{width:1440,height:1000}],['mobile',{width:390,height:844}]]){
       const context=await browser.newContext({viewport,reducedMotion:'reduce'}),page=await context.newPage(),errors=[];
+      // Software WebGL on shared runners can stall the compositor during
+      // document teardown and scroll stability checks. Keep the same real
+      // interactions and assertions, with bounded budgets for that renderer.
+      page.setDefaultTimeout(60000);
+      page.setDefaultNavigationTimeout(90000);
+      console.log(`${name}: checking real WebGL and pain navigation`);
       page.on('pageerror',e=>errors.push(e.message));
       let heavy=0;page.on('request',r=>{if(r.url().includes('/acupoint-3d/model.json'))heavy++;});
       await page.goto(base+'/acupoint-network/3d-map/');
@@ -128,6 +134,7 @@ async function checkAbdominalSafety(scope) {
       await page.mouse.click(abdomen.x,abdomen.y);
       await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
       await checkAbdominalSafety(page.locator('#pain-detail'));
+      console.log(`${name}: abdominal safety and model picking passed; checking reload`);
       // Selecting the region already writes this exact URL with replaceState.
       // Force a new document instead of navigating to that same history entry;
       // the following UI checks still wait for the real WebGL initialization.
@@ -148,6 +155,7 @@ async function checkAbdominalSafety(scope) {
       await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>Promise.reject(new Error('unavailable'))}}));
       await page.locator('#share-point').click();
       assert.equal(new URL(await page.locator('#share-fallback').inputValue()).searchParams.get('region'),'lowback');
+      console.log(`${name}: safety reload passed; checking 13 appended symptom routes`);
       // Verify every appended symptom route on mobile and desktop.
       for(const [region,index,expected] of [
         ['jaw',3,'/conditions/temporomandibular-disorder/'],
