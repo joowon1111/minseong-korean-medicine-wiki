@@ -1,6 +1,7 @@
 """Validate indexable HTML identity; inventory missing and generic descriptions."""
 import argparse
 from collections import Counter
+import gzip
 import json
 from html.parser import HTMLParser
 from pathlib import Path
@@ -96,6 +97,14 @@ def audit(site):
     return inventory['page_count'], Counter(page['description'] for page in inventory['pages'])
 
 
+def validate_sitemap_formats(site):
+    """Compressed discovery must not advertise different URLs or update dates."""
+    xml = (site / 'sitemap.xml').read_bytes()
+    compressed = gzip.decompress((site / 'sitemap.xml.gz').read_bytes())
+    if compressed != xml:
+        raise ValueError('sitemap.xml.gz differs from sitemap.xml')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site-dir', type=Path, default=Path('site'))
@@ -103,10 +112,11 @@ def main():
     parser.add_argument('--report', type=Path, help='Write the description inventory and affected URLs as JSON')
     args = parser.parse_args()
     try:
+        validate_sitemap_formats(args.site_dir)
         config = yaml.safe_load(args.config_file.read_text(encoding='utf-8'))
         inventory = description_inventory(args.site_dir, config.get('site_description', ''))
         count = inventory['page_count']
-    except (ValueError, OSError, ET.ParseError) as error:
+    except (ValueError, OSError, EOFError, ET.ParseError) as error:
         print(f'SEO audit failed: {error}')
         return 1
     print(f'SEO: {count} sitemap URLs; titles, canonicals, social identity and indexability valid')

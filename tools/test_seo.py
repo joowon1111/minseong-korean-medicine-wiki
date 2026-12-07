@@ -1,8 +1,9 @@
 """Protect canonical identity and prevent accidental de-indexing."""
+import gzip
 import unittest
 from pathlib import Path
 import tempfile
-from audit_seo import description_inventory, validate
+from audit_seo import description_inventory, validate, validate_sitemap_formats
 
 
 class SEOTests(unittest.TestCase):
@@ -15,6 +16,25 @@ class SEOTests(unittest.TestCase):
 
     def test_valid_identity(self):
         self.assertEqual(validate(self.html, self.url).titles, ['문서'])
+
+    def test_sitemap_compression_preserves_dates_and_urls(self):
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            xml = b'<urlset><url><loc>https://example.org/</loc><lastmod>2026-09-07</lastmod></url></urlset>'
+            (site / 'sitemap.xml').write_bytes(xml)
+            compressed = site / 'sitemap.xml.gz'
+            with self.assertRaises(FileNotFoundError):
+                validate_sitemap_formats(site)
+            compressed.write_bytes(gzip.compress(xml, mtime=0))
+            validate_sitemap_formats(site)
+            for changed in (xml.replace(b'2026-09-07', b'2026-12-07'),
+                            xml.replace(b'example.org/', b'example.org/other/')):
+                compressed.write_bytes(gzip.compress(changed, mtime=0))
+                with self.assertRaisesRegex(ValueError, 'differs'):
+                    validate_sitemap_formats(site)
+            compressed.write_bytes(b'not a gzip stream')
+            with self.assertRaises(OSError):
+                validate_sitemap_formats(site)
 
     def test_conflicting_canonical_and_duplicate_titles_fail(self):
         for html in (self.html.replace('rel="canonical"', 'rel="alternate"'),
