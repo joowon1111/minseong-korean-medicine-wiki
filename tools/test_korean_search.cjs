@@ -614,3 +614,22 @@ test('search exposes its results and announces loading, count and cleared state'
   assert.equal(status.textContent, '');
   assert.equal(b.panel.attributes['aria-busy'], 'false');
 });
+
+test('lateral hip and gluteal tendon questions reach the hip assessment with spacing variants',async()=>{
+  const root=path.join(__dirname,'..');
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'lateral-hip-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:root});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const query of ['옆엉덩이 통증','옆엉덩이통증','중둔근 건병증','중둔근건병증','대전자 통증 증후군']){
+      await b.enter(query);
+      assert.equal(resultUrls(b)[0],'/conditions/hip-pain/',query);
+    }
+    const hip=archive.find(r=>r.url==='/conditions/hip-pain/');
+    assert.match(hip.text,/다음 날/);
+    assert.match(hip.text,/근력저하/);
+  }finally{fs.rmSync(folder,{recursive:true,force:true});}
+});
