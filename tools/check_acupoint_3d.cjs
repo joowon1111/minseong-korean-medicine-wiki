@@ -128,7 +128,11 @@ async function checkAbdominalSafety(scope) {
       await page.mouse.click(abdomen.x,abdomen.y);
       await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
       await checkAbdominalSafety(page.locator('#pain-detail'));
-      await page.goto(base+'/assets/acupoint-3d/index.html?mode=pain&region=abdomen');
+      // Selecting the region already writes this exact URL with replaceState.
+      // Force a new document instead of navigating to that same history entry;
+      // the following UI checks still wait for the real WebGL initialization.
+      assert.equal(page.url(),base+'/assets/acupoint-3d/index.html?mode=pain&region=abdomen');
+      await page.reload({waitUntil:'domcontentloaded'});
       await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
       assert.equal(await checkAbdominalSafety(page.locator('#pain-detail')), abdominalText);
       await page.locator('.pain-safety a').click();
