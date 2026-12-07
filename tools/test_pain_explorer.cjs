@@ -12,10 +12,10 @@ test('each region has an accessible document route and symmetric model selection
     assert(region.symptoms.length>=3);
     const links=[{href:'/conditions/'+region.guide+'/'}].concat(region.symptoms.flatMap(s=>s.links));
     for(const link of links){
-      assert.match(link.href,/^\/conditions\/[a-z0-9-]+\/(#[a-z0-9-]+)?$/);
+      assert.match(link.href,/^\/(conditions|nerve-entrapment)\/[a-z0-9-]+\/(#[a-z0-9_-]+)?$/);
       const [route,anchor]=link.href.split('#');
       const target=path.join(__dirname,'../docs',route.slice(1,-1)+'.md');
-      if(anchor) assert(fs.readFileSync(target,'utf8').includes('id="'+anchor+'"'),link.href);
+      if(anchor) { const source=fs.readFileSync(target,'utf8'); assert(source.includes('id="'+anchor+'"') || source.includes('{#'+anchor+'}'),link.href); }
       assert(fs.existsSync(target),link.href);
     }
   }
@@ -38,4 +38,27 @@ test('hip symptom routes remain stable when lateral pain is appended',()=>{
     '/conditions/buttock-pain/','/conditions/hip-pain/','/conditions/pelvic-pain/'
   ]);
   assert.equal(hip.symptoms[3].links[0].href,'/conditions/hip-pain/#lateral-hip-rehab');
+});
+
+// Published symptom indices identify existing links shared by readers.
+test('all published symptom indices keep their destinations after regional additions',()=>{
+  const published={
+    "head": [["/conditions/migraine/"],["/conditions/tension-headache/"],["/conditions/cervicogenic-headache/","/conditions/occipital-neuralgia/"]],
+    "jaw": [["/conditions/temporomandibular-disorder/"],["/conditions/jaw-clenching-bruxism/"],["/conditions/trigeminal-neuralgia/","/conditions/facial-pain/"]],
+    "neck": [["/conditions/neck-pain/"],["/conditions/cervical-disc-herniation/","/conditions/arm-numbness/"],["/conditions/traffic-accident-sequelae/"]],
+    "shoulder": [["/conditions/overhead-shoulder-pain/","/conditions/rotator-cuff-pain/"],["/conditions/frozen-shoulder/"],["/conditions/shoulder-pain/"]],
+    "elbow": [["/conditions/tennis-elbow/"],["/conditions/golfer-elbow/"],["/conditions/arm-numbness/"]],
+    "wrist": [["/conditions/wrist-pain/"],["/conditions/dequervain/"],["/conditions/carpal-tunnel/"],["/conditions/trigger-finger/"]],
+    "back": [["/conditions/thoracic-back-pain/","/conditions/scapular-pain/"],["/conditions/intercostal-neuralgia/"],["/conditions/shingles/"]],
+    "chest": [["/conditions/chest-tightness/"],["/conditions/intercostal-neuralgia/","/conditions/thoracic-back-pain/"],["/conditions/flank-pain/"]],
+    "abdomen": [["/conditions/abdominal-pain/"],["/conditions/dyspepsia/"],["/conditions/dysmenorrhea/"]],
+    "lowback": [["/conditions/low-back-pain/"],["/conditions/lumbar-disc-herniation/","/conditions/sciatica/"],["/conditions/standing-leg-back-pain/","/conditions/lumbar-spinal-stenosis/"],["/conditions/low-back-pain-sitting/"]],
+    "hip": [["/conditions/buttock-pain/","/conditions/piriformis-syndrome/"],["/conditions/hip-pain/"],["/conditions/pelvic-pain/"],["/conditions/hip-pain/#lateral-hip-rehab"]],
+    "thigh": [["/conditions/thigh-pain/"],["/conditions/hamstring-tightness/"],["/conditions/sciatica/"]],
+    "knee": [["/conditions/stairs-knee-pain/"],["/conditions/squatting-knee-pain/"],["/conditions/knee-pain/"]],
+    "calf": [["/conditions/calf-cramp/"],["/conditions/leg-heaviness/","/conditions/leg-swelling-evening/"],["/conditions/sciatica/"]],
+    "ankle": [["/conditions/ankle-pain/"],["/conditions/ankle-instability/"],["/conditions/achilles-pain/"]],
+    "foot": [["/conditions/morning-first-step-foot-pain/","/conditions/plantar-fasciitis/"],["/conditions/heel-pain/"],["/conditions/foot-numbness/"]]
+  };
+  for(const region of regions) assert.deepEqual(region.symptoms.slice(0,published[region.id].length).map(s=>s.links.map(l=>l.href)),published[region.id],region.id);
 });

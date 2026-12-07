@@ -633,3 +633,27 @@ test('lateral hip and gluteal tendon questions reach the hip assessment with spa
     assert.match(hip.text,/근력저하/);
   }finally{fs.rmSync(folder,{recursive:true,force:true});}
 });
+
+
+test('new regional questions retrieve existing assessment pages with spacing variants',async()=>{
+  const root=path.join(__dirname,'..');
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'regional-pain-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:root});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const [query,url] of [
+      ['약지 새끼손가락 저림','/nerve-entrapment/ulnar-entrapment/'],
+      ['허벅지 앞가쪽 화끈거림','/nerve-entrapment/meralgia-paresthetica/'],
+      ['발목 안쪽 발바닥 저림','/nerve-entrapment/tarsal-tunnel/'],
+      ['종아리 보행통','/conditions/leg-heaviness/']
+    ]) for(const text of [query,query.replace(/\s/g,'')]){
+      await b.enter(text);assert.equal(resultUrls(b)[0],url,text);
+    }
+    const calf=archive.find(r=>r.url==='/conditions/leg-heaviness/');
+    assert.match(calf.text,/급성 동맥/);
+    assert.match(calf.text,/감각/);
+  }finally{fs.rmSync(folder,{recursive:true,force:true});}
+});
