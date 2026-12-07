@@ -62,3 +62,39 @@ test('all published symptom indices keep their destinations after regional addit
   };
   for(const region of regions) assert.deepEqual(region.symptoms.slice(0,published[region.id].length).map(s=>s.links.map(l=>l.href)),published[region.id],region.id);
 });
+
+
+test('parent routing accepts every region symptom while preserving origin and default-mode checks',()=>{
+  const vm=require('node:vm');
+  const script=fs.readFileSync(path.join(__dirname,'../docs/assets/acupoint-3d/launch.js'),'utf8');
+  const events=new Map(),elements=Object.fromEntries(['data-map-frame','data-map-start','data-map-fullscreen','data-map-direct','data-map-status'].map(k=>[k,{hidden:false,addEventListener(){}}]));
+  const frame=elements['data-map-frame'];frame.contentWindow={};frame.hasAttribute=k=>k==='src' && !!frame.src;
+  const root={isConnected:true,querySelector:selector=>elements[selector.slice(1,-1)]||null};
+  const location={origin:'https://wiki.minseong.co.kr',href:'https://wiki.minseong.co.kr/acupoint-network/3d-map/?mode=pain&region=wrist&symptom=5'};
+  vm.runInNewContext(script,{
+    document:{readyState:'complete',querySelectorAll:()=>[root]},
+    window:{addEventListener:(name,handler)=>events.set(name,handler),removeEventListener(){}},
+    location,URL,history:{replaceState:(_a,_b,url)=>{location.href=String(url)}}
+  });
+  assert.equal(new URL(frame.src).searchParams.has('mode'),false,'initial view stays acupoints');
+  assert.equal(new URL(location.href).searchParams.has('mode'),false);
+  const message=events.get('message');
+  for(const region of regions) for(let index=0;index<region.symptoms.length;index++){
+    message({origin:location.origin,source:frame.contentWindow,data:{type:'minseong-pain-select',region:region.id,symptom:index}});
+    const current=new URL(location.href),direct=new URL(elements['data-map-direct'].href);
+    assert.equal(current.searchParams.get('region'),region.id);
+    assert.equal(current.searchParams.get('symptom'),String(index));
+    assert.equal(direct.searchParams.get('symptom'),String(index));
+  }
+  const valid=location.href;
+  const data={type:'minseong-pain-select',region:'wrist',symptom:5};
+  message({origin:'https://example.com',source:frame.contentWindow,data});assert.equal(location.href,valid);
+  message({origin:location.origin,source:{},data});assert.equal(location.href,valid);
+  for(const symptom of [-2,1.5,'5',NaN,Infinity,Number.MAX_SAFE_INTEGER+1]){
+    message({origin:location.origin,source:frame.contentWindow,data:{...data,symptom}});assert.equal(location.href,valid);
+  }
+  message({origin:location.origin,source:frame.contentWindow,data:{...data,region:'unknown'}});assert.equal(location.href,valid);
+  message({origin:location.origin,source:frame.contentWindow,data:{type:'minseong-acupoint-select',code:'ST36'}});
+  assert.equal(new URL(location.href).searchParams.get('point'),'ST36');
+  assert.equal(new URL(location.href).searchParams.has('mode'),false);
+});

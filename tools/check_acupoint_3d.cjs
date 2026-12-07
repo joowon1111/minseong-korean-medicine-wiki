@@ -192,6 +192,15 @@ async function checkAbdominalSafety(scope) {
       await painFrame.locator('[data-region="shoulder"]').click();
       await painFrame.locator('[data-symptom="0"]').click();
       await page.waitForURL(url=>url.searchParams.get('region')==='shoulder' && url.searchParams.get('symptom')==='0');
+      // Parent routing must accept selections beyond the old four-item limit.
+      for(const [region,index] of [['wrist',5],['knee',4]]){
+        await painFrame.locator(`[data-region="${region}"]`).click();
+        await painFrame.locator(`[data-symptom="${index}"]`).click();
+        await page.waitForURL(url=>url.searchParams.get('region')===region && url.searchParams.get('symptom')===String(index));
+        const wide=new URL(await page.locator('[data-map-direct]').getAttribute('href'),base);
+        assert.equal(wide.searchParams.get('symptom'),String(index));
+      }
+
       await page.reload();
       await page.frameLocator('[data-map-frame]').locator('.mode-switch [data-mode="acu"][aria-pressed="true"]').waitFor();
       assert.equal(new URL(page.url()).searchParams.has('mode'),false);
