@@ -14,7 +14,7 @@
       symptom('입을 벌리거나 씹을 때 턱이 아파요', condition('temporomandibular-disorder','턱관절장애의 감별·치료 보기')),
       symptom('아침에 턱이 뻐근하고 이를 꽉 물어요', condition('jaw-clenching-bruxism','이갈이·이악물기 보기')),
       symptom('얼굴이 전기 오듯 짧게 찌릿해요', condition('trigeminal-neuralgia','삼차신경통 보기'), condition('facial-pain','안면통증 원인 비교하기')),
-      symptom('턱이 걸리고 입이 잘 벌어지거나 다물어지지 않아요', condition('temporomandibular-disorder','턱 잠김·입 벌어짐 제한의 평가와 관리 보기'))
+      symptom('턱이 걸리고 입을 벌리거나 다물기 어려워요', condition('temporomandibular-disorder','턱 잠김·입 벌어짐 제한의 평가와 관리 보기'))
     ], guide: 'temporomandibular-disorder' },
     { id: 'neck', label: '목·뒷목', at: [0,146,-3], symptoms: [
       symptom('목이 뻣뻣하고 돌릴 때 아파요', condition('neck-pain','목통증의 원인·치료 보기')),
