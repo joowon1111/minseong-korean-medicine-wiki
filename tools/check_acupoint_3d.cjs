@@ -1,9 +1,19 @@
 /* Acceptance checks for actual WebGL rendering, archive navigation and graceful failure. */
 const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
 const base=process.env.ARCHIVE_TEST_BASE||'http://127.0.0.1:8766';
+async function checkAbdominalSafety(scope) {
+  const notice = scope.locator('.pain-safety');
+  assert.equal(await notice.count(), 1);
+  await notice.waitFor({state:'visible'});
+  const text = await notice.innerText();
+  for (const phrase of ['즉시 응급진료','119','극심한 복통','실신','피를 토함','검은변','많은 혈변','임신 가능성','질출혈','당일 진료','오른쪽 아랫배','발열·황달','반복 구토·소변 감소']) assert(text.includes(phrase), phrase);
+  assert.equal(await notice.locator('a').getAttribute('href'), '/conditions/abdominal-pain/#_2');
+  assert.equal(await notice.locator('a').getAttribute('target'), '_top');
+  return text;
+}
 (async()=>{
   fs.mkdirSync('archive-browser-results',{recursive:true});
-  const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH||undefined,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   try{
     for(const [name,viewport] of [['desktop',{width:1440,height:1000}],['mobile',{width:390,height:844}]]){
       const context=await browser.newContext({viewport,reducedMotion:'reduce'}),page=await context.newPage(),errors=[];
@@ -100,6 +110,32 @@ const base=process.env.ARCHIVE_TEST_BASE||'http://127.0.0.1:8766';
       await page.locator('[data-symptom="0"]').click();
       await page.screenshot({path:`archive-browser-results/${name}-pain-symptoms.png`});
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await page.locator('[data-region="abdomen"]').focus(); await page.keyboard.press('Enter');
+      const abdominalText = await checkAbdominalSafety(page.locator('#pain-detail'));
+      assert(await page.locator('#pain-detail').evaluate(el=>el.querySelector('.pain-safety').compareDocumentPosition(el.querySelector('.pain-symptoms')) & Node.DOCUMENT_POSITION_FOLLOWING));
+      for (let i=0;i<3;i++) await page.locator('[data-symptom="0"]').click();
+      assert.equal(await checkAbdominalSafety(page.locator('#pain-detail')), abdominalText);
+      await page.locator('.pain-safety').scrollIntoViewIfNeeded();
+      await page.screenshot({path:`archive-browser-results/${name}-pain-abdomen.png`});
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await page.locator('[data-region="neck"]').click();
+      assert.equal(await page.locator('#pain-detail .pain-safety').count(),0);
+      await page.locator('#stage').scrollIntoViewIfNeeded();
+      const abdomen=await page.evaluate(()=>{
+        const p=new THREE.Vector3(0,110,11).project(window.__acu.camera),b=document.getElementById('gl').getBoundingClientRect();
+        return {x:b.left+(p.x+1)/2*b.width,y:b.top+(1-p.y)/2*b.height};
+      });
+      await page.mouse.click(abdomen.x,abdomen.y);
+      await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
+      await checkAbdominalSafety(page.locator('#pain-detail'));
+      await page.goto(base+'/assets/acupoint-3d/index.html?mode=pain&region=abdomen');
+      await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
+      assert.equal(await checkAbdominalSafety(page.locator('#pain-detail')), abdominalText);
+      await page.locator('.pain-safety a').click();
+      await page.waitForURL('**/conditions/abdominal-pain/#_2');
+      assert.equal(await page.locator('h2#_2').innerText(), '지금 어디에서 진료받아야 하나요?¶');
+      await page.goto(base+'/assets/acupoint-3d/index.html?mode=pain&region=abdomen');
+      await page.locator('#pain-detail h2').filter({hasText:'배·아랫배 통증'}).waitFor();
       await page.locator('[data-region="lowback"]').click();
       await page.locator('[data-pain-focus]').click();
       await page.waitForFunction(()=>Math.abs(Math.abs(window.__acu.cam.theta)-Math.PI)<0.001);
@@ -125,12 +161,25 @@ const base=process.env.ARCHIVE_TEST_BASE||'http://127.0.0.1:8766';
       assert.deepEqual(errors,[]);
       await context.close();
     }
-    const page=await browser.newPage();
-    await page.route('**/acupoint-3d/model.json',route=>route.abort());
-    await page.goto(base+'/assets/acupoint-3d/index.html');
-    await page.locator('#loading a').filter({hasText:'2D 경혈 아틀라스'}).waitFor();
-    assert.equal(await page.locator('#loading a').getAttribute('href'),'/acupoint-network/standard-atlas/');
-    assert.equal(await page.locator('#pain-detail>details').count(),16);
+    for (const viewport of [{width:1440,height:1000},{width:390,height:844}]) {
+      const page=await browser.newPage({viewport});
+      await page.route('**/acupoint-3d/model.json',route=>route.abort());
+      await page.goto(base+'/assets/acupoint-3d/index.html');
+      await page.locator('#loading a').filter({hasText:'2D 경혈 아틀라스'}).waitFor();
+      assert.equal(await page.locator('#loading a').getAttribute('href'),'/acupoint-network/standard-atlas/');
+      assert.equal(await page.locator('#pain-detail>details').count(),16);
+      const abdomen=page.locator('#pain-detail>details').filter({has:page.locator('summary', {hasText:'배·아랫배'})});
+      await abdomen.locator('summary').click();
+      await checkAbdominalSafety(abdomen);
+      assert.equal(await abdomen.locator('.pain-answer').evaluate(el=>el.firstElementChild.className), 'pain-safety');
+      await abdomen.locator('.pain-safety').scrollIntoViewIfNeeded();
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await page.screenshot({path:`archive-browser-results/${viewport.width}-pain-abdomen-fallback.png`});
+      await abdomen.locator('.pain-safety a').click();
+      await page.waitForURL('**/conditions/abdominal-pain/#_2');
+      assert(await page.locator('h2#_2').count());
+      await page.close();
+    }
     console.log('3D map: mobile/desktop WebGL, default acupoint start, explicit pain switch, search, filters, layers, permalinks, daily point, layout and fallback passed.');
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});
