@@ -9,6 +9,11 @@
     const match = /^(LU|LI|ST|SP|HT|SI|BL|KI|PC|TE|GB|LR|GV|CV)([1-9][0-9]?)$/.exec(value || '');
     return match && Number(match[2]) <= limits[match[1]] ? value : null;
   }
+  function validSymptomIndex(value) {
+    const n=Number(value);
+    // The embedded explorer validates membership in the chosen region.
+    return /^(0|[1-9][0-9]*)$/.test(value || '') && Number.isSafeInteger(n) ? n : -1;
+  }
   function init() {
     for (const [root,handler] of listeners) if (!root.isConnected) { window.removeEventListener('message',handler); listeners.delete(root); }
     document.querySelectorAll('[data-acupoint-3d]').forEach(root => {
@@ -25,9 +30,9 @@
       ['mode','region','symptom'].forEach(k=>initialUrl.searchParams.delete(k));
       if(initialUrl.href!==location.href) history.replaceState(null,'',initialUrl);
       let region=regions.has(params.get('region')) ? params.get('region') : '';
-      let symptom=/^[0-3]$/.test(params.get('symptom') || '') ? Number(params.get('symptom')) : -1;
+      let symptom=validSymptomIndex(params.get('symptom'));
       function target() {
-        const url=new URL('/assets/acupoint-3d/index.html?v=20261206-acu-default',location.origin);
+        const url=new URL('/assets/acupoint-3d/index.html?v=20261207-regions',location.origin);
         if(pain) { url.searchParams.set('mode','pain'); if(region) url.searchParams.set('region',region); if(symptom>=0) url.searchParams.set('symptom',String(symptom)); }
         else if(code) url.searchParams.set('point',code);
         return url;
@@ -52,7 +57,7 @@
           ['mode','region','symptom'].forEach(k=>url.searchParams.delete(k));url.searchParams.set('point',code);
         } else if(event.data?.type==='minseong-pain-select') {
           if(event.data.region!=='' && !regions.has(event.data.region)) return;
-          const n=event.data.symptom; if(!Number.isInteger(n) || n < -1 || n > 3) return;
+          const n=event.data.symptom; if(!Number.isSafeInteger(n) || n < -1) return;
           pain=true;code=null;region=event.data.region;symptom=n;
           ['point','region','symptom'].forEach(k=>url.searchParams.delete(k));url.searchParams.set('mode','pain');
           if(region) url.searchParams.set('region',region);if(symptom>=0) url.searchParams.set('symptom',String(symptom));
