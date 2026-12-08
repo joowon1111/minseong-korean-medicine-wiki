@@ -47,10 +47,14 @@ last_reviewed: 2026-08-19
 | [장경악·장개빈](zhang-jingyue.md) | 음양·허손·보법과 처방 분류 | 유경·[경악전서](../classics/jingyue-quanshu.md)·좌귀환·우귀환 |
 | [오우가·오유성](wu-youke.md) | 여기(戾氣)·구비 침입·막원과 온역의 전변 | 온역론·달원음 |
 | [엽천사·엽계](ye-tianshi.md) | 위기영혈변증과 세밀한 의안 | 온열론·임증지남의안·[위기영혈](../wenbing-network/index.md#wei-qi-ying-xue) |
+| [설생백·설설](xue-shengbai.md) | 습열과 비위·기기의 관계 | 습열조변·습열병편의 전승 |
 | [오국통·오당](wu-jutong.md) | 삼초의 병위·치법·처방 연결 | [온병조변](../classics/wenbing-tiaobian.md)·은교산·상국음 |
+| [왕맹영·왕사웅](wang-mengying.md) | 온병 문헌의 선별·대조·주석 | 온열경위·원문과 웅안(雄按)의 구별 |
 | [왕청임](wang-qingren.md) | 기허혈어·기체혈어와 보기·행기·활혈의 배합 | 의림개착·보양환오탕·혈부축어탕·소복축어탕 |
 
 [주단계 이후의 학설 비교](../history/index.md#post-danxi-schools)에서는 온보·온역·온병·어혈의 각 논의가 사상의학·부양론과 어떤 질문을 달리하는지 살펴볼 수 있습니다.
+
+[온병사대가 비교](../history/index.md#wenbing-four-masters)에서는 엽천사·설생백·오국통·왕맹영의 병기·치법·처방·편찬을 함께 살핍니다. 설생백은 청대의 설설(薛雪)이며, 위의 명대 설기(薛己, 설립재)와는 다른 인물입니다.
 
 ## 인물마다 어떤 질문이 다른가요? {#reading-questions}
 
