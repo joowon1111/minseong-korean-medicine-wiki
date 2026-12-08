@@ -45,7 +45,7 @@ description: 황백의 청열조습·사화해독·퇴허열 효능과 하초 �
 | 대표 처방 | 함께 보는 본초 | 황백의 역할 |
 |---|---|---|
 | [황련해독탕](../formulas/huanglian-jiedu-tang.md) | 황련·황금·치자 | 삼초의 실열·화독 가운데 하초 청열조습 축 |
-| 이묘산 | 창출 | 황백의 청열과 창출의 조습을 결합해 하초 습열·각슬종통을 다룸 |
+| [이묘산](../formulas/ermiao-san.md#source-dose-original) | 창출 | 황백의 청열과 창출의 조습을 결합해 습열의 근골 통증을 다룸 |
 | [대보음환·대보환](../physicians/zhu-danxi.md#dabuyin-wan) | 숙지황·귀판·지모 | 음정을 기르는 4미 배합에서 지모와 함께 화를 조절 |
 | [지백지황환](../formulas/liuwei-dihuang-wan.md#zhibai-dihuang) | 지모·숙지황·산수유·산약·택사·복령·목단피 | 육미지황환의 자음축에 지모·황백의 퇴허열을 더함 |
 | [자음강화탕](../formulas/ziyin-jianghuo-tang.md) | 지모·지황·맥문동·당귀·백작약 | 자음양혈 배합 안에서 허화를 내리는 역할 |
@@ -55,6 +55,8 @@ description: 황백의 청열조습·사화해독·퇴허열 효능과 하초 �
 ### 조습과 자음강화는 함께 쓰는 약재에서 구별합니다 {#dampness-vs-yin-fire}
 
 황백·창출의 조합은 습열과 정체를 조절하는 청열조습(淸熱燥濕)에 무게가 있습니다. 황백·지모에 숙지황·귀판을 함께 두는 대보환은 음정 보충과 화의 조절을 배치하고, 지백지황환은 육미의 보익·수습 조절을 바탕으로 삼습니다. 자음강화탕에는 양혈·윤조와 건비·이기가 함께 들어갑니다. **습의 정체가 주된지, 음혈의 소모와 건조가 주된지**에 따라 황백이 맡는 역할을 비교합니다. [지모의 배합](anemarrhena.md#danxi-zhibai-pair) · [대보음환·지백지황환·자음강화탕 비교](../formulas/ziyin-jianghuo-tang.md#yin-fire-formula-comparison)
+
+《단계심법》 이묘산은 황백을 **炒**, 창출을 **米泔浸炒**로 기록하고 가루를 조복하는 제법을 설명합니다. 후대 《의학정전》 삼묘환에는 황백의 酒拌略炒와 4량·창출 6량·우슬 2량의 환제 배합이 기록되어 있습니다. [이묘산의 원전과 후대 등분 해설](../formulas/ermiao-san.md#source-dose-original) · [삼묘환·사묘환 비교](../formulas/ermiao-san.md#two-three-four-miao)
 
 ## 기원·포제·성분을 구분합니다 {#processing}
 

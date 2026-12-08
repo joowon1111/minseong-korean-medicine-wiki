@@ -110,6 +110,7 @@ last_reviewed: '2026-09-21'
 
 ### 통증·근골격 {#_11}
 
+- [이묘산·삼묘환·사묘환](ermiao-san.md) — 황백·창출의 청열조습, 우슬·의이인 배합과 출전별 비율·제형 비교
 - [작약감초탕](shaoyao-gancao-tang.md) — 근육경련·쥐
 - [독활기생탕](duhuo-jisheng-tang.md) · [갈근탕](gegen-tang.md) · [계지가갈근탕](guizhi-jia-gegen-tang.md)
 - [여신탕](yeosin-tang.md) — 좌섬·염좌 뒤 국소 요통과 움직임 제한

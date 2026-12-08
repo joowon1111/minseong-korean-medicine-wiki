@@ -11418,6 +11418,17 @@
       "aliases": [
         "鹿角霜"
       ]
+    },
+    {
+      "id": "ermiao-san-danxi",
+      "type": "Formula",
+      "label": "이묘산 — 단계심법 2미 산제 수록형",
+      "page": "formulas/ermiao-san.md#source-dose-original",
+      "definition": "단계심법 권4 통풍의 황백·창출 두 약을 가루로 조복하는 수록형. 원문 약미표의 분량 미기재와 후대 등분 해설을 구분한다.",
+      "aliases": [
+        "이묘산",
+        "二妙散"
+      ]
     }
   ],
   "predicates": {
@@ -38585,6 +38596,24 @@
       "source": "conditions/assisted-reproduction-support.md#zyp-formula-reasoning",
       "scope": "공유하는 네 약 계열의 골격 비교. 포제·추가 약미·제형·용량은 제제별로 구분하며 효능 동등성을 뜻하지 않는다.",
       "quote": "수태환과 토사자·상기생·속단·아교 계열의 골격을 공유하면서 보익 약군 등을 더한 구성이며, 아교의 포제와 환제 제조도 별도로 확인합니다."
+    },
+    {
+      "id": "ermiao-san-danxi--containsHerb--phellodendron",
+      "subject": "ermiao-san-danxi",
+      "predicate": "containsHerb",
+      "object": "phellodendron",
+      "source": "formulas/ermiao-san.md#source-dose-original",
+      "scope": "단계심법 권4 통풍의 이묘산 2미 산제 수록형. 황백 炒·창출 米泔浸炒. 확인한 전사본 약미표에는 분량 수치가 없으며 후대 등분·현대 g와 삼묘환·사묘환의 추가 약미는 이 수록형에 합치지 않는다. 생강즙은 조복 재료로 구분한다.",
+      "quote": "| [황백](../herbs/phellodendron.md) · 黃柏 | 별도 분량 기재 없음 | 炒: 볶음 | 청열조습으로 습에 겹친 열을 조절 |"
+    },
+    {
+      "id": "ermiao-san-danxi--containsHerb--atractylodes-lancea",
+      "subject": "ermiao-san-danxi",
+      "predicate": "containsHerb",
+      "object": "atractylodes-lancea",
+      "source": "formulas/ermiao-san.md#source-dose-original",
+      "scope": "단계심법 권4 통풍의 이묘산 2미 산제 수록형. 황백 炒·창출 米泔浸炒. 확인한 전사본 약미표에는 분량 수치가 없으며 후대 등분·현대 g와 삼묘환·사묘환의 추가 약미는 이 수록형에 합치지 않는다. 생강즙은 조복 재료로 구분한다.",
+      "quote": "| [창출](../herbs/atractylodes-lancea.md) · 蒼朮 | 별도 분량 기재 없음 | 米泔浸炒: 쌀뜨물 침지 후 볶음 | 조습건비로 습의 정체와 운화를 함께 조절 |"
     }
   ]
 }
