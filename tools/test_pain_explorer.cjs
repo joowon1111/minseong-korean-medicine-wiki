@@ -68,7 +68,7 @@ test('parent routing accepts every region symptom while preserving origin and de
   const vm=require('node:vm');
   const script=fs.readFileSync(path.join(__dirname,'../docs/assets/acupoint-3d/launch.js'),'utf8');
   const events=new Map(),elements=Object.fromEntries(['data-map-frame','data-map-start','data-map-fullscreen','data-map-direct','data-map-status'].map(k=>[k,{hidden:false,addEventListener(){}}]));
-  const frame=elements['data-map-frame'];frame.contentWindow={};frame.hasAttribute=k=>k==='src' && !!frame.src;
+  const frame=elements['data-map-frame'];frame.contentWindow={};frame.dataset={};frame.hasAttribute=k=>k==='src' && !!frame.src;
   const root={isConnected:true,querySelector:selector=>elements[selector.slice(1,-1)]||null};
   const location={origin:'https://wiki.minseong.co.kr',href:'https://wiki.minseong.co.kr/acupoint-network/3d-map/?mode=pain&region=wrist&symptom=5'};
   vm.runInNewContext(script,{
@@ -77,6 +77,8 @@ test('parent routing accepts every region symptom while preserving origin and de
     location,URL,history:{replaceState:(_a,_b,url)=>{location.href=String(url)}}
   });
   assert.equal(new URL(frame.src).searchParams.has('mode'),false,'initial view stays acupoints');
+  assert.equal(frame.dataset.painRegion,'wrist');
+  assert.equal(frame.dataset.painSymptom,'5');
   assert.equal(new URL(location.href).searchParams.has('mode'),false);
   const message=events.get('message');
   for(const region of regions) for(let index=0;index<region.symptoms.length;index++){
