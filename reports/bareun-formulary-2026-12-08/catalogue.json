@@ -203,8 +203,9 @@
     "paths": [
       "docs/formulas/shengmai-san.md"
     ],
-    "state": "동명 기존 문서 발견·출전별 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 16,
@@ -343,9 +344,12 @@
     "source_labels": [
       "증치준승"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/xiangru-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 26,
@@ -555,8 +559,9 @@
     "paths": [
       "docs/formulas/bazheng-san.md"
     ],
-    "state": "동명 기존 문서 발견·출전별 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 41,
@@ -594,9 +599,12 @@
     "source_labels": [
       "심씨존생서방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/erxiang-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 44,
@@ -621,8 +629,9 @@
     "paths": [
       "docs/formulas/jiaoai-tang.md"
     ],
-    "state": "유사명·별칭 관련문서 발견·동일성 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "state": "기존 상세 문서 검수·유지: 금궤 본문과 의방집해 약량 구분",
+    "catalogue_source_is_verified_origin": false,
+    "review_batch": 2
   },
   {
     "number": 46,
@@ -646,9 +655,12 @@
     "source_labels": [
       "염씨소아방론"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/shengma-gegen-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 48,
@@ -672,9 +684,12 @@
     "source_labels": [
       "세의득효방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/qiongxin-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 50,
@@ -720,9 +735,12 @@
     "source_labels": [
       "심씨존생서방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/qingxin-buxue-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 54,
@@ -758,9 +776,12 @@
     "source_labels": [
       "심씨존생서방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/ziyin-ningshen-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 57,
@@ -797,9 +818,12 @@
       "심씨존생서방",
       "세의득효방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/chailing-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 60,
@@ -823,9 +847,12 @@
     "source_labels": [
       "이동원방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/tiantai-wuyao-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 62,
@@ -864,8 +891,9 @@
     "paths": [
       "docs/formulas/guibi-tang.md"
     ],
-    "state": "동명 기존 문서 발견·출전별 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 65,
@@ -995,9 +1023,12 @@
     "source_labels": [
       "태평혜민화제국방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/shishen-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 75,
@@ -1008,9 +1039,12 @@
       "동의보감",
       "역로방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/shaoyao-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 76,
@@ -1033,9 +1067,12 @@
     "source_labels": [
       "심씨존생서방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/qingshang-fangfeng-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 78,
@@ -1045,9 +1082,12 @@
     "source_labels": [
       "심씨존생서방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/qingxin-wendan-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 79,
@@ -1353,9 +1393,12 @@
     "source_labels": [
       "천금방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/xuxuming-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 102,
@@ -1443,9 +1486,12 @@
     "source_labels": [
       "장결고방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/zhizhu-wan.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 109,
@@ -1467,9 +1513,12 @@
     "source_labels": [
       "이동원방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/gehua-jiecheng-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 111,
@@ -1544,9 +1593,12 @@
     "source_labels": [
       "본초연의방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/sangpiaoxiao-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
   },
   {
     "number": 117,
