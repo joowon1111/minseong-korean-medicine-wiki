@@ -124,6 +124,8 @@ search_primary_queries: [주단계, 주진형, 격치여론, 국방발휘, 단�
 
 원문에는 황백의 볶음, 지모의 주침초, 숙지황의 주증, 귀판의 수자(酥炙)를 구분하고 돼지 척수와 꿀로 환을 만드는 제법을 기록합니다. **약미의 비율은 황백:지모:숙지황:귀판＝2:2:3:3**이며 역사적 제조 배합입니다. 실제 처방에서는 음허·화왕의 정도와 식욕·대변·소화 반응, 약재 규격과 제형을 함께 확인합니다. [황백](../herbs/phellodendron.md)·[지모](../herbs/anemarrhena.md)·[숙지황](../herbs/prepared-rehmannia.md)
 
+[대보음환·지백지황환·자음강화탕의 배합 비교](../formulas/ziyin-jianghuo-tang.md#yin-fire-formula-comparison)에서는 지모·황백을 공통으로 쓰면서 귀판·삼보삼사·양혈건비 약군이 각각 어떻게 달라지는지 확인할 수 있습니다. 지백지황환의 추가 약량과 포제도 [《의방집해》·《만병회춘》 수록본](../formulas/liuwei-dihuang-wan.md#zhibai-source-variants)으로 나누어 대조합니다.
+
 ### 사물·사군자·이진의 가감 원칙 {#base-formula-principles}
 
 「비방」의 기본방 운용은 단계 의학이 기·혈·담을 함께 다루었음을 보여줍니다. **혈허에는 [사물탕](../formulas/siwu-tang.md), 기허에는 [사군자탕](../formulas/sijunzi-tang.md), 담에는 [이진탕](../formulas/erchen-tang.md)**을 바탕으로 주증과 겸증에 맞는 약재를 더합니다. 각 기본방은 단계가 계승해 활용한 처방이며, 자음강화·행기해울·소식화위와 보익·거담의 관계를 비교하는 기준이 됩니다. [《단계심법》 「비방」](https://zh.wikisource.org/zh-hant/丹溪心法#秘方一百)
