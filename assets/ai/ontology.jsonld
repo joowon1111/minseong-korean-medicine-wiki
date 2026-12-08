@@ -5527,6 +5527,31 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ermiao-san-danxi",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/ermiao-san/#source-dose-original"
+      },
+      "skos:altLabel": [
+        "이묘산",
+        "二妙散"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "단계심법 권4 통풍의 황백·창출 두 약을 가루로 조복하는 수록형. 원문 약미표의 분량 미기재와 후대 등분 해설을 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "이묘산 — 단계심법 2미 산제 수록형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#eucommia",
       "@type": [
         "skos:Concept",
@@ -34835,6 +34860,52 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "이진탕 — 국방 수록형에 대한 기존 본문의 후대 방제학적 변증 해설. 원전 직접 인용·현대 질환 진단·치료효과와 구분하며 수록형과 동반 증후를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ermiao-san-danxi--containsHerb--atractylodes-lancea",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [창출](../herbs/atractylodes-lancea.md) · 蒼朮 | 별도 분량 기재 없음 | 米泔浸炒: 쌀뜨물 침지 후 볶음 | 조습건비로 습의 정체와 운화를 함께 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/ermiao-san/#source-dose-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#atractylodes-lancea"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ermiao-san-danxi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "단계심법 권4 통풍의 이묘산 2미 산제 수록형. 황백 炒·창출 米泔浸炒. 확인한 전사본 약미표에는 분량 수치가 없으며 후대 등분·현대 g와 삼묘환·사묘환의 추가 약미는 이 수록형에 합치지 않는다. 생강즙은 조복 재료로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ermiao-san-danxi--containsHerb--phellodendron",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [황백](../herbs/phellodendron.md) · 黃柏 | 별도 분량 기재 없음 | 炒: 볶음 | 청열조습으로 습에 겹친 열을 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/ermiao-san/#source-dose-original"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#phellodendron"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ermiao-san-danxi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "단계심법 권4 통풍의 이묘산 2미 산제 수록형. 황백 炒·창출 米泔浸炒. 확인한 전사본 약미표에는 분량 수치가 없으며 후대 등분·현대 g와 삼묘환·사묘환의 추가 약미는 이 수록형에 합치지 않는다. 생강즙은 조복 재료로 구분한다."
       }
     },
     {
