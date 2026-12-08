@@ -95516,7 +95516,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--anemarrhena",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [지모](../herbs/anemarrhena.md) · 知母 | 5푼 | 별도 포제 표기 없음 | 열을 조절하면서 음액 소모를 함께 살핌 |"
+        "@value": "| [지모](../herbs/anemarrhena.md) · 知母 | 5分 | 별도 포제 표기 없음 | 열을 조절하면서 음액 소모를 함께 살핌 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
@@ -95539,7 +95539,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--angelica",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [당귀](../herbs/angelica.md) · 當歸 | 1전2푼 | 술로 씻음 | 혈을 기르면서 혈행을 조절 |"
+        "@value": "| [당귀](../herbs/angelica.md) · 當歸 | 1전(錢) 2分 | 술로 씻음 | 혈을 기르면서 혈행을 조절 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
@@ -95608,7 +95608,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--citrus-peel",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [진피](../herbs/citrus-peel.md) · 陳皮 | 7푼 | 별도 포제 표기 없음 | 이기·조습으로 팽만과 담습을 조절 |"
+        "@value": "| [진피](../herbs/citrus-peel.md) · 陳皮 | 7分 | 별도 포제 표기 없음 | 이기·조습으로 팽만과 담습을 조절 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
@@ -95631,7 +95631,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--fresh-rehmannia",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [생지황](../herbs/fresh-rehmannia.md) · 生地黃 | 8푼 | 별도 포제 표기 없음 | 음액을 보존하고 혈분의 열을 조절 |"
+        "@value": "| [생지황](../herbs/fresh-rehmannia.md) · 生地黃 | 8分 | 별도 포제 표기 없음 | 음액을 보존하고 혈분의 열을 조절 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
@@ -95654,7 +95654,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--licorice",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [감초](../herbs/licorice.md) · 甘草 | 5푼 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |"
+        "@value": "| [감초](../herbs/licorice.md) · 甘草 | 5分 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
@@ -95700,7 +95700,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--phellodendron",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [황백](../herbs/phellodendron.md) · 黃柏 | 5푼 | 껍질 제거·꿀물로 볶음 | 고한한 청열·조습축 |"
+        "@value": "| [황백](../herbs/phellodendron.md) · 黃柏 | 5分 | 껍질 제거·꿀물로 볶음 | 고한한 청열·조습축 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
@@ -95746,7 +95746,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-ziyin-jianghuo-tang-wanbing--containsHerb--white-peony",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| [백작약](../herbs/white-peony.md) · 白芍 | 2전3푼 | 술로 씻음 | 양혈·유근·완급의 축을 맡음 |"
+        "@value": "| [백작약](../herbs/white-peony.md) · 白芍 | 2전(錢) 3分 | 술로 씻음 | 양혈·유근·완급의 축을 맡음 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/ziyin-jianghuo-tang/#_3"
