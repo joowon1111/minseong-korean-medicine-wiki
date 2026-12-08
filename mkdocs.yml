@@ -1460,8 +1460,10 @@ nav:
       - 명·청대 본초·보법·온병학:
         - 이시진: physicians/li-shizhen.md
         - 장경악: physicians/zhang-jingyue.md
+        - 오우가·오유성: physicians/wu-youke.md
         - 엽천사: physicians/ye-tianshi.md
         - 오국통: physicians/wu-jutong.md
+        - 왕청임: physicians/wang-qingren.md
     - 한의학 고전:
       - classics/index.md
       - 황제내경: classics/huangdi-neijing.md
