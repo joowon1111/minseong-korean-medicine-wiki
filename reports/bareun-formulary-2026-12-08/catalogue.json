@@ -1,0 +1,2372 @@
+[
+  {
+    "number": 1,
+    "names": [
+      "甘草湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/gancao-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 2,
+    "names": [
+      "桔梗湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/jiegeng-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 3,
+    "names": [
+      "芍藥甘草湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/shaoyao-gancao-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 4,
+    "names": [
+      "桔梗枳殼湯"
+    ],
+    "source_labels": [
+      "유증활인서"
+    ],
+    "paths": [
+      "docs/formulas/jiegeng-zhike-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 5,
+    "names": [
+      "六一散"
+    ],
+    "source_labels": [
+      "상한표본",
+      "유하간방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 6,
+    "names": [
+      "橘皮湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/chenpi-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 7,
+    "names": [
+      "佛手散"
+    ],
+    "source_labels": [
+      "서문중방"
+    ],
+    "paths": [
+      "docs/formulas/bulsu-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 8,
+    "names": [
+      "回生散"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/huisheng-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 9,
+    "names": [
+      "桂枝湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/guizhi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 10,
+    "names": [
+      "三白湯"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/sanbai-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 11,
+    "names": [
+      "黃芩丸"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 12,
+    "names": [
+      "黃連湯"
+    ],
+    "source_labels": [
+      "장결고방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 13,
+    "names": [
+      "雞鳴散"
+    ],
+    "source_labels": [
+      "삼인방"
+    ],
+    "paths": [
+      "docs/formulas/jiming-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 14,
+    "names": [
+      "玉屏風散"
+    ],
+    "source_labels": [
+      "세의득효방"
+    ],
+    "paths": [
+      "docs/formulas/yupingfeng-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 15,
+    "names": [
+      "生脈飲",
+      "生脈散"
+    ],
+    "source_labels": [
+      "醫錄方（사진 세부 판독 재확인 필요）",
+      "내외상변혹론"
+    ],
+    "paths": [
+      "docs/formulas/shengmai-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 16,
+    "names": [
+      "麻黃湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/mahuang-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 17,
+    "names": [
+      "三拗湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/sanao-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 18,
+    "names": [
+      "葛根湯",
+      "桂枝加葛根湯"
+    ],
+    "source_labels": [
+      "금궤요략방",
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/gegen-tang.md",
+      "docs/formulas/guizhi-jia-gegen-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 19,
+    "names": [
+      "吳茱萸湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/wuzhuyu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 20,
+    "names": [
+      "平胃散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/pingwei-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 21,
+    "names": [
+      "小承氣湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/xiaochengqi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 22,
+    "names": [
+      "甘麥大棗湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/gan-mai-da-zao-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 23,
+    "names": [
+      "香蘇散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/xiangsu-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 24,
+    "names": [
+      "二陳湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/erchen-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 25,
+    "names": [
+      "香薷散"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 26,
+    "names": [
+      "麥門冬湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/maidong-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 27,
+    "names": [
+      "理中湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/lizhong-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 28,
+    "names": [
+      "五苓散"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/wuling-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 29,
+    "names": [
+      "四君子湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/sijunzi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 30,
+    "names": [
+      "四物湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/siwu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 31,
+    "names": [
+      "當歸四逆湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/danggui-sini-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 32,
+    "names": [
+      "導赤散"
+    ],
+    "source_labels": [
+      "전을방"
+    ],
+    "paths": [
+      "docs/formulas/daochi-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 33,
+    "names": [
+      "溫膽湯"
+    ],
+    "source_labels": [
+      "천금방"
+    ],
+    "paths": [
+      "docs/formulas/wendan-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 34,
+    "names": [
+      "四七湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/banxia-houpo-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 35,
+    "names": [
+      "小柴胡湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/xiaochaihu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 36,
+    "names": [
+      "大柴胡湯"
+    ],
+    "source_labels": [
+      "상한론",
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/dachaihu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 37,
+    "names": [
+      "當歸散"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/danggui-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 38,
+    "names": [
+      "六味地黃丸"
+    ],
+    "source_labels": [
+      "전을방"
+    ],
+    "paths": [
+      "docs/formulas/liuwei-dihuang-wan.md"
+    ],
+    "state": "유사명·별칭 관련문서 발견·동일성 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 39,
+    "names": [
+      "逍遙散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/xiaoyao-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 40,
+    "names": [
+      "八正散"
+    ],
+    "source_labels": [
+      "위생보감방"
+    ],
+    "paths": [
+      "docs/formulas/bazheng-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 41,
+    "names": [
+      "黃連解毒湯"
+    ],
+    "source_labels": [
+      "외대비요"
+    ],
+    "paths": [
+      "docs/formulas/huanglian-jiedu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 42,
+    "names": [
+      "清胃散"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/qingwei-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 43,
+    "names": [
+      "二香散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 44,
+    "names": [
+      "犀角地黃湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 45,
+    "names": [
+      "芎歸膠艾湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/jiaoai-tang.md"
+    ],
+    "state": "유사명·별칭 관련문서 발견·동일성 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 46,
+    "names": [
+      "桂枝茯苓丸"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/guizhi-fuling-wan.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 47,
+    "names": [
+      "升麻葛根湯"
+    ],
+    "source_labels": [
+      "염씨소아방론"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 48,
+    "names": [
+      "木防己湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/mufangji-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 49,
+    "names": [
+      "芎辛散"
+    ],
+    "source_labels": [
+      "세의득효방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 50,
+    "names": [
+      "起枕散"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "의림개착 표기 사용자 확인·대조 전사본에서 해당 처방 미발견",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 51,
+    "names": [
+      "加味調中益氣湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 52,
+    "names": [
+      "潤肺除嗽飲"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 53,
+    "names": [
+      "清心補血湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 54,
+    "names": [
+      "導痰湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/daotan-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 55,
+    "names": [
+      "養臟湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 56,
+    "names": [
+      "滋陰寧神湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 57,
+    "names": [
+      "艾附煖宮丸"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 58,
+    "names": [
+      "胃苓湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/weiling-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 59,
+    "names": [
+      "柴苓湯"
+    ],
+    "source_labels": [
+      "심씨존생서방",
+      "세의득효방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 60,
+    "names": [
+      "大黃牧丹皮湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/dahuang-mudanpi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 61,
+    "names": [
+      "天台烏藥散"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 62,
+    "names": [
+      "川芎茶調散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/chuanxiong-chatiao-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 63,
+    "names": [
+      "敗毒散"
+    ],
+    "source_labels": [
+      "유증활인서"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 64,
+    "names": [
+      "歸脾湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/guibi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 65,
+    "names": [
+      "疏經活血湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/shujing-huoxue-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 66,
+    "names": [
+      "桃仁四物湯"
+    ],
+    "source_labels": [
+      "중의사전"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 67,
+    "names": [
+      "柴梗半夏湯"
+    ],
+    "source_labels": [
+      "동의보감"
+    ],
+    "paths": [
+      "docs/formulas/sigyeong-banha-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 68,
+    "names": [
+      "炙甘草湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/zhigancao-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 69,
+    "names": [
+      "十全大補湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/shi-quan-da-bu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 70,
+    "names": [
+      "仙方活命飲"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 71,
+    "names": [
+      "滋陰降火湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/ziyin-jianghuo-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 72,
+    "names": [
+      "蔘蘇飲"
+    ],
+    "source_labels": [
+      "역간방"
+    ],
+    "paths": [
+      "docs/formulas/renshen-suyin.md"
+    ],
+    "state": "유사명·별칭 관련문서 발견·동일성 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 73,
+    "names": [
+      "神授太乙散"
+    ],
+    "source_labels": [
+      "의방유취방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 74,
+    "names": [
+      "十神湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 75,
+    "names": [
+      "芍藥湯"
+    ],
+    "source_labels": [
+      "동의보감",
+      "역로방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 76,
+    "names": [
+      "托裏消毒飲",
+      "托裏消毒散"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 77,
+    "names": [
+      "清上防風湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 78,
+    "names": [
+      "清心溫膽湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 79,
+    "names": [
+      "荊芥連翹湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/jingjie-lianqiao-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 80,
+    "names": [
+      "蠲葱散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 81,
+    "names": [
+      "開結舒筋湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 82,
+    "names": [
+      "洗肝明目湯"
+    ],
+    "source_labels": [
+      "동의보감"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 83,
+    "names": [
+      "通經湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 84,
+    "names": [
+      "消腫飲子"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 85,
+    "names": [
+      "桃仁承氣湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/taohe-chengqi-tang.md"
+    ],
+    "state": "유사명·별칭 관련문서 발견·동일성 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 86,
+    "names": [
+      "不換金正氣散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/buhuanjin-zhengqi-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 87,
+    "names": [
+      "藿香正氣散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/huoxiang-zhengqi-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 88,
+    "names": [
+      "補中益氣湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/buzhong-yiqi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 89,
+    "names": [
+      "烏藥順氣散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/wuyao-shunqi-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 90,
+    "names": [
+      "清暑益氣湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/qingshu-yiqi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 91,
+    "names": [
+      "釣藤散"
+    ],
+    "source_labels": [
+      "본사방"
+    ],
+    "paths": [
+      "docs/formulas/gouteng-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 92,
+    "names": [
+      "清熱瀉濕湯"
+    ],
+    "source_labels": [
+      "정전"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 93,
+    "names": [
+      "龍膽瀉肝湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/longdan-xiegan-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 94,
+    "names": [
+      "蔘朮健脾湯"
+    ],
+    "source_labels": [
+      "동의보감",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/samchul-geonbi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 95,
+    "names": [
+      "雙和湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/ssanghwa-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 96,
+    "names": [
+      "抑肝散"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/yigan-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 97,
+    "names": [
+      "十六味流氣飲"
+    ],
+    "source_labels": [
+      "육과준승방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 98,
+    "names": [
+      "血府逐瘀湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/xuefu-zhuyu-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 99,
+    "names": [
+      "五積散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/wuji-san.md",
+      "docs/formulas/wujisan.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 100,
+    "names": [
+      "防風通聖散"
+    ],
+    "source_labels": [
+      "유하간방"
+    ],
+    "paths": [
+      "docs/formulas/fangfeng-tongsheng-san.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 101,
+    "names": [
+      "小續命湯"
+    ],
+    "source_labels": [
+      "천금방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 102,
+    "names": [
+      "通氣驅風湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 103,
+    "names": [
+      "獨活寄生湯"
+    ],
+    "source_labels": [
+      "천금방"
+    ],
+    "paths": [
+      "docs/formulas/duhuo-jisheng-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 104,
+    "names": [
+      "消風散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/xiaofeng-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 105,
+    "names": [
+      "行血解毒湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 106,
+    "names": [
+      "瓊玉膏"
+    ],
+    "source_labels": [
+      "주단계방"
+    ],
+    "paths": [
+      "docs/formulas/gyeongok-go.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 107,
+    "names": [
+      "百合固金丸"
+    ],
+    "source_labels": [
+      "조무암방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 108,
+    "names": [
+      "枳朮丸"
+    ],
+    "source_labels": [
+      "장결고방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 109,
+    "names": [
+      "滌痰湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 110,
+    "names": [
+      "葛花解醒湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 111,
+    "names": [
+      "黃芪湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "의림개착 표기 사용자 확인·대조 전사본에서 해당 처방 미발견",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 112,
+    "names": [
+      "當歸六黃湯"
+    ],
+    "source_labels": [
+      "유하간방",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/danggui-liuhuang-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 113,
+    "names": [
+      "養心湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 114,
+    "names": [
+      "細辛湯"
+    ],
+    "source_labels": [
+      "안과심시요함방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 115,
+    "names": [
+      "清上蠲痛湯"
+    ],
+    "source_labels": [
+      "수세보원"
+    ],
+    "paths": [
+      "docs/formulas/qingshang-juantong-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 116,
+    "names": [
+      "桑螵蛸散"
+    ],
+    "source_labels": [
+      "본초연의방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 117,
+    "names": [
+      "透膿散"
+    ],
+    "source_labels": [
+      "외과정종방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 118,
+    "names": [
+      "桂枝龍骨牡蠣湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/guizhi-jia-longgu-muli-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 119,
+    "names": [
+      "木香順氣湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 120,
+    "names": [
+      "蘇子降氣湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/suzi-jiangqi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 121,
+    "names": [
+      "五黃散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 122,
+    "names": [
+      "上下分消導氣湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 123,
+    "names": [
+      "鈎藤飲"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 124,
+    "names": [
+      "寧志化痰湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 125,
+    "names": [
+      "清疝湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 126,
+    "names": [
+      "清臟湯"
+    ],
+    "source_labels": [
+      "만병회춘",
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 127,
+    "names": [
+      "益氣安神湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 128,
+    "names": [
+      "升麻解毒湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 129,
+    "names": [
+      "大延胡索散"
+    ],
+    "source_labels": [
+      "육과준승방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 130,
+    "names": [
+      "十味導赤散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 131,
+    "names": [
+      "實腸散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 132,
+    "names": [
+      "枳殼散"
+    ],
+    "source_labels": [
+      "유증보제본사방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 133,
+    "names": [
+      "清熱調血湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 134,
+    "names": [
+      "必效散"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 135,
+    "names": [
+      "全生活血湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 136,
+    "names": [
+      "和血潤腸湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 137,
+    "names": [
+      "清暈化痰湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 138,
+    "names": [
+      "滋陰健脾湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/jaeum-geonbi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 139,
+    "names": [
+      "眞人化鐵湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 140,
+    "names": [
+      "半夏白朮天麻湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/banxia-baizhu-tianma-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 141,
+    "names": [
+      "升麻黃連湯"
+    ],
+    "source_labels": [
+      "동의보감"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 142,
+    "names": [
+      "犀角升麻湯"
+    ],
+    "source_labels": [
+      "본사방",
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 143,
+    "names": [
+      "升麻胃風湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 144,
+    "names": [
+      "滋腎明目湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 145,
+    "names": [
+      "消毒湯"
+    ],
+    "source_labels": [
+      "단계심법방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 146,
+    "names": [
+      "滋陰地黃湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 147,
+    "names": [
+      "黃連湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 148,
+    "names": [
+      "清熱解鬱湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 149,
+    "names": [
+      "行氣香蘇散"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 150,
+    "names": [
+      "清上瘀血湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 151,
+    "names": [
+      "下乳天漿飲（사진 판독 재확인 필요）"
+    ],
+    "source_labels": [
+      "양의대전방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 152,
+    "names": [
+      "川芎肉桂湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 153,
+    "names": [
+      "蔘芎元"
+    ],
+    "source_labels": [
+      "유하간방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 154,
+    "names": [
+      "人蔘黃芪湯"
+    ],
+    "source_labels": [
+      "맥결방"
+    ],
+    "paths": [
+      "docs/formulas/renshen-huangqi-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 155,
+    "names": [
+      "滋血養筋湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 156,
+    "names": [
+      "逐瘀湯"
+    ],
+    "source_labels": [
+      "직지방",
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 157,
+    "names": [
+      "蔘芪湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 158,
+    "names": [
+      "星香湯",
+      "星香散"
+    ],
+    "source_labels": [
+      "간역방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 159,
+    "names": [
+      "牛黃清心元"
+    ],
+    "source_labels": [
+      "출전 표기 없음"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 160,
+    "names": [
+      "清熱二陳湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 161,
+    "names": [
+      "清肺飲"
+    ],
+    "source_labels": [
+      "직지방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 162,
+    "names": [
+      "六鬱湯"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/yukwul-tang.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 163,
+    "names": [
+      "黃連地黃湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 164,
+    "names": [
+      "退黃散"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 165,
+    "names": [
+      "當歸鬚散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/danggui-susan.md"
+    ],
+    "state": "동명 기존 문서 발견·출전별 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 166,
+    "names": [
+      "調經種玉湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/tiaojing-zhongyu-tang.md"
+    ],
+    "state": "의림개착 표기 사용자 확인·대조 전사본에서 해당 처방 미발견",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 167,
+    "names": [
+      "歸元湯",
+      "復元湯"
+    ],
+    "source_labels": [
+      "강목방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 168,
+    "names": [
+      "膠艾四物湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 169,
+    "names": [
+      "和痛湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 170,
+    "names": [
+      "紫菀湯"
+    ],
+    "source_labels": [
+      "강목방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 171,
+    "names": [
+      "安榮散"
+    ],
+    "source_labels": [
+      "득효방",
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 172,
+    "names": [
+      "芎蘇散"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/xiongsu-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 173,
+    "names": [
+      "羚羊角湯"
+    ],
+    "source_labels": [
+      "정전방",
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 174,
+    "names": [
+      "茯苓湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 175,
+    "names": [
+      "柴胡抑肝湯"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 176,
+    "names": [
+      "滋陰至寶湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 177,
+    "names": [
+      "蔘朮半夏湯"
+    ],
+    "source_labels": [
+      "정전방",
+      "소아방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 178,
+    "names": [
+      "固眞湯"
+    ],
+    "source_labels": [
+      "강목방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 179,
+    "names": [
+      "當歸飲"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/danggui-yinzi.md"
+    ],
+    "state": "유사명·별칭 관련문서 발견·동일성 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 180,
+    "names": [
+      "延經散"
+    ],
+    "source_labels": [
+      "方與輗方（사진 판독 재확인 필요）",
+      "周方藏方（사진 판독 재확인 필요）"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 181,
+    "names": [
+      "治肩背拘急方"
+    ],
+    "source_labels": [
+      "中山孺州方（사진 판독 재확인 필요）"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 182,
+    "names": [
+      "桑皮散"
+    ],
+    "source_labels": [
+      "직지방"
+    ],
+    "paths": [],
+    "state": "초벌 전사·원전 대조 대기",
+    "catalogue_source_is_verified_origin": false
+  }
+]
