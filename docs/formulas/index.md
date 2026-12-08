@@ -89,6 +89,8 @@ last_reviewed: '2026-09-21'
 
 - [시령탕](chailing-tang.md) · [지출환](zhizhu-wan.md) · [갈화해성탕](gehua-jiecheng-tang.md) — 소양·수습, 비위·식적, 주상 뒤 소화불편의 배합 비교
 
+- [도담탕](daotan-tang.md#daotan-ditan-comparison) · [척담탕](ditan-tang.md) — 제생방 전승과 직접 대조 수록형의 6미·9미, 남성 법제·인삼·창포·죽여 비교
+
 ### 이기·해울 {#_9}
 - [육울탕](yukwul-tang.md) · [월국환](yueju-wan.md) · [시호소간산](chaihu-shugan-san.md) · [반하후박탕](banxia-houpo-tang.md)
 - [분심기음](fenxin-qiyin.md) · [오약순기산](wuyao-shunqi-san.md) — 흉복 비체·수습과 풍사·지체통의 차이를 비교
@@ -153,6 +155,8 @@ last_reviewed: '2026-09-21'
 - [시호가용골모려탕](chaihu-jia-longgu-muli-tang.md) — 흉만·번경·심계·수면 불안정의 복합 증후와 불면·정서 임상연구
 
 - [청심보혈탕](qingxin-buxue-tang.md) · [청심온담탕](qingxin-wendan-tang.md) · [자음녕신탕·자음영신탕](ziyin-ningshen-tang.md) — 심씨존생서의 혈분·담·허약·번조 배합 비교
+
+- [영지화담탕·녕지화담탕](ningzhi-huatan-tang.md) — 심씨존생서의 화담·안신·보익 9미와 경과에 따른 양혈 기록
 
 ### 허로·회복과 소화가 함께 있을 때 {#_15}
 

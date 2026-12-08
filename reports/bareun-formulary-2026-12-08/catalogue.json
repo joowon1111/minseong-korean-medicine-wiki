@@ -753,8 +753,9 @@
     "paths": [
       "docs/formulas/daotan-tang.md"
     ],
-    "state": "동명 기존 문서 발견·출전별 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3
   },
   {
     "number": 55,
@@ -806,8 +807,9 @@
     "paths": [
       "docs/formulas/weiling-tang.md"
     ],
-    "state": "동명 기존 문서 발견·출전별 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3
   },
   {
     "number": 59,
@@ -1501,9 +1503,13 @@
     "source_labels": [
       "제생방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/ditan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3,
+    "source_verification_note": "목차 濟生方 표기 유지. 의방집해 嚴氏 인용과 증치준승 직접 구성 대조; 현존 제생방 대조 전사에서 해당 처방명 미발견."
   },
   {
     "number": 110,
@@ -1696,9 +1702,12 @@
     "source_labels": [
       "심씨존생서방"
     ],
-    "paths": [],
-    "state": "초벌 전사·원전 대조 대기",
-    "catalogue_source_is_verified_origin": false
+    "paths": [
+      "docs/formulas/ningzhi-huatan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3
   },
   {
     "number": 125,
