@@ -39547,7 +39547,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guibi-donguibogam--containsHerb--aucklandia",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| 목향 | 5푼 |"
+        "@value": "| 목향 | 五分 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/guibi-tang/#donguibogam-version"
@@ -39639,7 +39639,7 @@
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guibi-donguibogam--containsHerb--licorice",
       "@type": "rdf:Statement",
       "dcterms:description": {
-        "@value": "| 감초 | 3푼 |"
+        "@value": "| 감초 | 三分 |"
       },
       "dcterms:source": {
         "@id": "https://wiki.minseong.co.kr/formulas/guibi-tang/#donguibogam-version"
