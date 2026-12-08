@@ -259,8 +259,10 @@
     document.getElementById('pain-regions').hidden=true;
     document.getElementById('pain-skip').hidden=true;
     const params = new URL(location.href).searchParams;
-    const selected = params.get('mode') === 'pain' && regions.find(r => r.id === params.get('region'));
-    const index = params.has('symptom') ? Number(params.get('symptom')) : -1;
+    const shared = root.frameElement?.dataset;
+    const region = params.get('mode') === 'pain' ? params.get('region') : shared?.painRegion;
+    const selected = regions.find(r => r.id === region);
+    const index = params.has('symptom') ? Number(params.get('symptom')) : Number(shared?.painSymptom ?? -1);
     let destination = null;
     document.querySelector('.pain-intro').textContent='부위별 증상·치료 안내';
     const detail=document.getElementById('pain-detail'); detail.replaceChildren();

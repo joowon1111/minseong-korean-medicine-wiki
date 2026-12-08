@@ -59,6 +59,14 @@ const viewer='/assets/acupoint-3d/index.html';
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
       // A failed model must retain both the shared region and the symptom target.
       await page.route('**/acupoint-3d/model.json',route=>route.abort());
+      await page.goto(base+'/acupoint-network/3d-map/?mode=pain&region=knee&symptom=4');
+      const frame=page.frameLocator('[data-map-frame]');
+      const sharedTarget=frame.locator('.pain-shared-symptom');
+      await sharedTarget.waitFor();
+      assert.equal(await sharedTarget.innerText(),regions.find(r=>r.id==='knee').symptoms[4].text);
+      assert(await sharedTarget.evaluate(el=>el===document.activeElement));
+      assert.equal(await frame.locator('#pain-detail>details[open] summary').innerText(),'무릎');
+      assert.equal(new URL(page.url()).searchParams.has('mode'),false,'parent retains its default acupoint route rule');
       for(const [region,symptom] of [['shoulder','0'],['wrist','5'],['knee','4'],['abdomen','0'],['knee',null],['knee','99'],['knee','1.5'],['missing','0']]) {
         const query=new URLSearchParams({mode:'pain',region});if(symptom!==null)query.set('symptom',symptom);
         const url=base+viewer+'?'+query;

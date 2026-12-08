@@ -31,6 +31,11 @@
       if(initialUrl.href!==location.href) history.replaceState(null,'',initialUrl);
       let region=regions.has(params.get('region')) ? params.get('region') : '';
       let symptom=validSymptomIndex(params.get('symptom'));
+      // Preserve a shared pain destination for model failure while starting in acupoints.
+      if (params.get('mode') === 'pain' && region) {
+        frame.dataset.painRegion=region;
+        frame.dataset.painSymptom=String(symptom);
+      }
       function target() {
         const url=new URL('/assets/acupoint-3d/index.html?v=20261207-regions',location.origin);
         if(pain) { url.searchParams.set('mode','pain'); if(region) url.searchParams.set('region',region); if(symptom>=0) url.searchParams.set('symptom',String(symptom)); }
