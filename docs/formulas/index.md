@@ -14,6 +14,7 @@ last_reviewed: '2026-09-21'
 <!-- MINSEONG_ONE_SHOT_FIX_V2 -->
 ## 관련 핵심 문서 {#_2}
 
+- [바른 방제학 · 처방과 출전별 구성](bareun-formulary.md) — 목차의 출전별 약미·제형·감별 비교
 - [방제 찾기](../herbal-integrated/formulas.md)
 - [본초 찾기](../herbal-integrated/herbs.md)
 - [처방 선택 원리](../herbal-integrated/formula-selection-guide.md)
