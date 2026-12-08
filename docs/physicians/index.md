@@ -1,6 +1,6 @@
 ---
 title: 의가·인물
-description: 한국의 주요 의가, 금원사대가, 명·청대 본초·보법·온병학의 인물을 대표 저술·학설·처방과 연결합니다.
+description: 한국의 주요 의가, 금원사대가, 명·청대 온보론·온역론·위기영혈·삼초변증·어혈론의 인물을 대표 저술과 처방으로 연결합니다.
 tags: [의가, 한의학사]
 status: 검토완료
 last_reviewed: 2026-08-19
@@ -37,14 +37,18 @@ last_reviewed: 2026-08-19
 | [이동원·이고](li-dongyuan.md) | 비위·원기·내상과 승양 | [비위론](../classics/piwei-lun.md)·[보중익기탕](../formulas/buzhong-yiqi-tang.md) |
 | [주단계·주진형](zhu-danxi.md) | 양유여음부족·상화와 담·울 | [격치여론](zhu-danxi.md#gezhiyulun)·[국방발휘](zhu-danxi.md#jufang-fahui)·[단계심법](zhu-danxi.md#danxi-xinfa)·[대표 처방](zhu-danxi.md#representative-formulas) |
 
-## 명·청대의 본초·보법·온병학 {#ming-qing}
+## 명·청대의 본초·보법·온병학·어혈론 {#ming-qing}
 
 | 의가 | 핵심 관점 | 대표 문헌·연결 |
 |---|---|---|
 | [이시진](li-shizhen.md) | 본초의 분류·명칭과 약물 설명의 대조 | 본초강목·[본초 탐색](../herbal-integrated/herbs.md) |
 | [장경악·장개빈](zhang-jingyue.md) | 음양·허손·보법과 처방 분류 | 유경·[경악전서](../classics/jingyue-quanshu.md)·좌귀환·우귀환 |
+| [오우가·오유성](wu-youke.md) | 여기(戾氣)·구비 침입·막원과 온역의 전변 | 온역론·달원음 |
 | [엽천사·엽계](ye-tianshi.md) | 위기영혈변증과 세밀한 의안 | 온열론·임증지남의안·[위기영혈](../wenbing-network/index.md#wei-qi-ying-xue) |
 | [오국통·오당](wu-jutong.md) | 삼초의 병위·치법·처방 연결 | [온병조변](../classics/wenbing-tiaobian.md)·은교산·상국음 |
+| [왕청임](wang-qingren.md) | 기허혈어·기체혈어와 보기·행기·활혈의 배합 | 의림개착·보양환오탕·혈부축어탕·소복축어탕 |
+
+[주단계 이후의 학설 비교](../history/index.md#post-danxi-schools)에서는 온보·온역·온병·어혈의 각 논의가 사상의학·부양론과 어떤 질문을 달리하는지 살펴볼 수 있습니다.
 
 ## 인물마다 어떤 질문이 다른가요? {#reading-questions}
 
@@ -55,6 +59,8 @@ last_reviewed: 2026-08-19
 | 피로·보익·회복 | [이동원](li-dongyuan.md)·[주단계](zhu-danxi.md)·[장경악](zhang-jingyue.md) | 비위·기, 음의 소모, 음양·정혈의 허손을 어떻게 구분하는가? |
 | 소화·정체와 허실 | [장종정](zhang-congzheng.md)·[이동원](li-dongyuan.md)·[주단계](zhu-danxi.md) | 먼저 풀어야 할 병리와 보충해야 할 바탕은 무엇인가? |
 | 열성 병증과 전변 | [유완소](liu-wansu.md)·[엽천사](ye-tianshi.md)·[오국통](wu-jutong.md) | 화열, 병의 깊이, 장부 기능과 병위를 각각 어떻게 보는가? |
+| 유행병의 병인과 전염 | [오우가](wu-youke.md)·[오국통](wu-jutong.md) | 집단 유행을 어떤 공통 원인·침입 경로·전변으로 설명했는가? |
+| 혈행의 정체와 허실 | [왕청임](wang-qingren.md) | 어혈에 기허·기체·한이 겹치면 보기·행기·온경의 비중이 어떻게 달라지는가? |
 | 약재와 처방서 | [이시진](li-shizhen.md)·[허준](heo-jun.md)·[황도연](hwang-doyeon.md) | 약물을 구분하는 작업과 처방을 찾아 쓰는 편집은 어떻게 다른가? |
 | 개인차와 임상 기록 | [이제마](lee-je-ma.md)·[엽천사](ye-tianshi.md)·[김영훈](kim-young-hoon.md) | 개인차를 이론으로 분류하는 일과 진료 경과를 기록하는 일은 어떻게 다른가? |
 
