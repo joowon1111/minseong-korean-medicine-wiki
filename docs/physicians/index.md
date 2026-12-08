@@ -42,6 +42,8 @@ last_reviewed: 2026-08-19
 | 의가 | 핵심 관점 | 대표 문헌·연결 |
 |---|---|---|
 | [이시진](li-shizhen.md) | 본초의 분류·명칭과 약물 설명의 대조 | 본초강목·[본초 탐색](../herbal-integrated/herbs.md) |
+| [설기·설립재](xue-ji.md) | 비위·간신의 허손과 보익 처방·의안 | 내과적요·외과추요·여과촬요 |
+| [조헌가](zhao-xianke.md) | 명문·선천 수화와 육미·팔미의 운용 | 의관·[명대 온보론 비교](../history/index.md#ming-tonification) |
 | [장경악·장개빈](zhang-jingyue.md) | 음양·허손·보법과 처방 분류 | 유경·[경악전서](../classics/jingyue-quanshu.md)·좌귀환·우귀환 |
 | [오우가·오유성](wu-youke.md) | 여기(戾氣)·구비 침입·막원과 온역의 전변 | 온역론·달원음 |
 | [엽천사·엽계](ye-tianshi.md) | 위기영혈변증과 세밀한 의안 | 온열론·임증지남의안·[위기영혈](../wenbing-network/index.md#wei-qi-ying-xue) |
