@@ -16902,7 +16902,7 @@
       "object": "aucklandia",
       "source": "formulas/guibi-tang.md#donguibogam-version",
       "scope": "동의보감 귀비탕의 목향 수록량. 역사적 수록량과 현대 1일량을 구분한다.",
-      "quote": "| 목향 | 5푼 |"
+      "quote": "| 목향 | 五分 |"
     },
     {
       "id": "guibi-donguibogam--containsHerb--licorice",
@@ -16911,7 +16911,7 @@
       "object": "licorice",
       "source": "formulas/guibi-tang.md#donguibogam-version",
       "scope": "동의보감 귀비탕의 감초 수록량. 역사적 수록량과 현대 1일량을 구분한다.",
-      "quote": "| 감초 | 3푼 |"
+      "quote": "| 감초 | 三分 |"
     },
     {
       "id": "guibi-donguibogam--containsHerb--fresh-ginger",
