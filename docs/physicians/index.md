@@ -35,7 +35,7 @@ last_reviewed: 2026-08-19
 | [유완소·유하간](liu-wansu.md) | 화열의 발생과 변화, 한량파 | 소문현기원병식·선명론방·[방풍통성산](../formulas/fangfeng-tongsheng-san.md) |
 | [장종정·장자화](zhang-congzheng.md) | 사기를 제거하는 공사론, 한·토·하 | 유문사친·공법과 보법의 관계 |
 | [이동원·이고](li-dongyuan.md) | 비위·원기·내상과 승양 | [비위론](../classics/piwei-lun.md)·[보중익기탕](../formulas/buzhong-yiqi-tang.md) |
-| [주단계·주진형](zhu-danxi.md) | 자음·상화와 담·울 | 격치여론·단계심법·[월국환](../formulas/yueju-wan.md) |
+| [주단계·주진형](zhu-danxi.md) | 양유여음부족·상화와 담·울 | [격치여론](zhu-danxi.md#gezhiyulun)·[국방발휘](zhu-danxi.md#jufang-fahui)·[단계심법](zhu-danxi.md#danxi-xinfa)·[대표 처방](zhu-danxi.md#representative-formulas) |
 
 ## 명·청대의 본초·보법·온병학 {#ming-qing}
 
