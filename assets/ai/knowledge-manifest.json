@@ -2,7 +2,7 @@
   "base_url": "https://wiki.minseong.co.kr",
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
-  "content_sha256": "8c21d9e23310742b78931f40f44b9bafb7d84a5583a3b7e82fadc2b443a98861",
+  "content_sha256": "d68e5a2f1d95b3a9e6d9f5c9b389d9a40df65aee9af7d17e6f68f9dda353693b",
   "entity_count": 2312,
   "entity_types": {
     "acupoint": 410,
@@ -51,11 +51,11 @@
     "statement_count": 2688
   },
   "red_flag_section_entities": 279,
-  "relation_count": 31347,
+  "relation_count": 31352,
   "relation_types": {
-    "links_to": 12009,
+    "links_to": 12012,
     "links_to_acupoint": 2514,
-    "links_to_condition": 6079,
+    "links_to_condition": 6081,
     "links_to_evidence": 244,
     "links_to_formula": 6523,
     "links_to_herb": 3771,
