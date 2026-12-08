@@ -189,8 +189,16 @@
       $('#share-status').textContent=''; $('#share-fallback').hidden=true;
       if (parent !== window) parent.postMessage({type:'minseong-pain-select',region:selected?.id || '',symptom:active},location.origin);
     }
+    // Keep the original controls connected while the selected detail changes.
+    $('#pain-regions').innerHTML = regions.map(r => `<button type="button" data-region="${r.id}" aria-pressed="false" aria-controls="pain-detail">${r.label}</button>`).join('');
+    $('#pain-skip').addEventListener('click', () => {
+      $('#pain-detail [data-symptom]')?.focus();
+    });
     function render() {
-      $('#pain-regions').innerHTML = regions.map(r => `<button type="button" data-region="${r.id}" aria-pressed="${selected?.id === r.id}">${r.label}</button>`).join('');
+      $('#pain-regions').querySelectorAll('[data-region]').forEach(button => {
+        button.setAttribute('aria-pressed', String(selected?.id === button.dataset.region));
+      });
+      $('#pain-skip').hidden = !selected;
       if (!selected) {
         $('#pain-detail').innerHTML='<h2>아픈 부위를 골라 주세요</h2><p>정면·후면으로 돌려 몸을 누르거나, 부위 이름을 선택하세요.</p>';
         return;
@@ -210,6 +218,7 @@
       const r = regions.find(r => r.id === id); if (!r) return;
       selected=r; active=-1; render(); tint(); syncRoute();
       $('#pain-stage-hint').textContent=r.label+' 선택됨 · 증상 문장에서 관련 자료를 찾아보세요';
+      $('#pain-selection-status').textContent=r.label+' 선택됨 · 증상 '+r.symptoms.length+'개';
       if (fromBody && innerWidth <= 860) $('#pain-detail').scrollIntoView({block:'start',behavior:'auto'});
     }
     function setMode(mode, initialLoad = false) {
@@ -248,16 +257,32 @@
     document.getElementById('pane-acu').hidden=true;
     document.getElementById('pane-pain').hidden=false;
     document.getElementById('pain-regions').hidden=true;
+    document.getElementById('pain-skip').hidden=true;
+    const params = new URL(location.href).searchParams;
+    const selected = params.get('mode') === 'pain' && regions.find(r => r.id === params.get('region'));
+    const index = params.has('symptom') ? Number(params.get('symptom')) : -1;
+    let destination = null;
     document.querySelector('.pain-intro').textContent='부위별 증상·치료 안내';
     const detail=document.getElementById('pain-detail'); detail.replaceChildren();
     regions.forEach(r=>{
       const group=document.createElement('details'), title=document.createElement('summary');title.textContent=r.label;group.append(title);
       const body=document.createElement('div');body.className='pain-answer';
-      r.symptoms.forEach(s=>{const p=document.createElement('p');p.textContent=s.text;body.append(p);s.links.forEach(l=>{const a=document.createElement('a');a.href=l.href;a.target='_top';a.textContent=l.label+' →';body.append(a);});});
+      if (r === selected) { group.open = true; destination = title; }
+      r.symptoms.forEach((s,i)=>{
+        const p=document.createElement('p');p.textContent=s.text;body.append(p);
+        if (r === selected && Number.isInteger(index) && i === index) {
+          p.className='pain-shared-symptom';p.tabIndex=-1;destination=p;
+        }
+        s.links.forEach(l=>{const a=document.createElement('a');a.href=l.href;a.target='_top';a.textContent=l.label+' →';body.append(a);});
+      });
       const notice = safetyNotice(r);
       if (notice) body.insertBefore(notice, r.safetySameDay ? body.firstChild : null);
       group.append(body);detail.append(group);
     });
+    if (destination) {
+      destination.focus({preventScroll:true});
+      destination.scrollIntoView({block:'center'});
+    }
   }
   const exports = { regions, classify, init, fallback };
   if (typeof module !== 'undefined' && module.exports) module.exports=exports;
