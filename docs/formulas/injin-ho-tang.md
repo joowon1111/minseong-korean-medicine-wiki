@@ -22,7 +22,7 @@ tags: [방제학, 인진호탕, 퇴황산, 인진퇴황산, 보험한약]
 
 용담사간탕도 청열·이습의 방향을 갖지만, 인진호탕은 인진호·치자·대황으로 습열발황과 복부의 그득함을 함께 다루는 배합입니다. [간담실화·습열과 습열발황의 비교](../zangfu-pattern-network/liver-gallbladder.md#biliary-pattern-formulas)
 
-### 퇴황산: 기본 구성과 대황·인삼 가미의 구분 {#tuihuang-wanbing-shoushi-comparison}
+### 퇴황산·인진퇴황산: 기본 구성과 대황·인삼 가미 {#tuihuang-wanbing-shoushi-comparison}
 
 [《만병회춘》 권2 「傷寒」의 퇴황산(退黃散)](https://www.theqi.com/cmed/oldbook/book117/b117_04.html)은 몸·눈의 황색과 소변 변화를 설명하며 다음 약명을 열거합니다. [중의급성 전사](https://jicheng.tw/tcm/book/萬病回春/index.html)에서도 같은 기록을 확인할 수 있습니다.
 
