@@ -105,7 +105,7 @@ class OntologyViews(unittest.TestCase):
     def test_explicit_variants_compare_shared_and_distinct_ingredient_ids(self):
         text = views.variant_comparisons(self.payload)
         panels = text.split('<details class="ontology-variant-comparison">')[1:]
-        self.assertEqual(len(panels), 26)
+        self.assertEqual(len(panels), 30)
         suanzaoren = next(p for p in panels if '산조인탕' in p.split('</summary>')[0])
         common = suanzaoren.split('</p>', 1)[0]
         self.assertIn('공통으로 등록된 본초 (3)', common)
@@ -125,7 +125,7 @@ class OntologyViews(unittest.TestCase):
         self.assertIn('감초 3량·대조 12매', text)
         self.assertIn('백복령 48량', text)
         self.assertIn('백복령 24량', text)
-        self.assertEqual(text.count('class="ontology-variant-records"'), 26)
+        self.assertEqual(text.count('class="ontology-variant-records"'), 30)
         for record in self.payload['@graph']:
             if record['@type'] == 'rdf:Statement' and record['rdf:predicate']['@id'] == 'km:sharesNameWith':
                 self.assertIn(record['dcterms:source']['@id'], text)
@@ -340,8 +340,8 @@ class OntologyViews(unittest.TestCase):
                 views.on_page_markdown(views.HERB_MARKER, page=page, config=config, files=[])
 
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 82, 'jujube-fruit': 62, 'cinnamon-twig': 30,
-                    'pinellia': 44, 'moschus': 2, 'cervi-parvum-cornu': 3,
+        expected = {'fresh-ginger': 83, 'jujube-fruit': 63, 'cinnamon-twig': 30,
+                    'pinellia': 45, 'moschus': 2, 'cervi-parvum-cornu': 3,
                     'cornus-fructus': 12, 'dried-ginger': 24}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
