@@ -154,6 +154,13 @@ tags: [본초학, 처방구성, 원문약명]
 - [지각산 — 본사방 심하비민 4미형](../formulas/zhike-san.md#source-composition): 檳榔의 약량·포제·배합을 해당 수록 절에서 확인합니다.
 - [진인화철탕 — 만병회춘 수록형](../formulas/zhenren-huatie-tang.md#source-composition): 檳榔의 약량·포제·배합을 해당 수록 절에서 확인합니다.
 
+## 남궁 — 南芎 원문명 {#nanxiong-source-name}
+
+《고금의감》의 조경종옥탕은 **南芎 四錢**이라고 적습니다. 원문 약명을 보존하면서 관련 수록본의 川芎 표기·약용 부위와 현대 원료 정보를 함께 비교합니다.
+
+- [조경종옥탕 — 고금의감 13미형](../formulas/tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs): 歸身·南芎의 원문 표기, 포제와 四劑 제법을 확인합니다.
+- [천궁의 기원·가공과 품질](chuanxiong.md#processing)
+
 ## 출전별 구성 처방과 조제 조건 {#ontology-herb-formula-sources}
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

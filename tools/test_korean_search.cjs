@@ -17,6 +17,28 @@ const rows = [
 
 const resultUrls = (b) => [...b.panel.innerHTML.matchAll(/class="ms-ksearch-item" href="([^"]+)"/g)].map(m => m[1]);
 
+test('menstrual formula source questions reach existing detailed sections with spacing variants', async () => {
+  const root=path.join(__dirname,'..');
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'menstrual-source-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:root});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const [query,url] of [
+      ['조경종옥탕 고금의감','/formulas/tiaojing-zhongyu-tang/'],
+      ['조경종옥탕 출전별 구성','/formulas/tiaojing-zhongyu-tang/'],
+      ['애부난궁환 구성','/formulas/bareun-formulary/'],
+      ['청열조혈탕 구성','/conditions/dysmenorrhea/']]) {
+      for(const q of [query,query.replace(/\s/g,'')]) {
+        await b.enter(q);
+        assert.equal(resultUrls(b)[0],url,q);
+      }
+    }
+  } finally {fs.rmSync(folder,{recursive:true,force:true});}
+});
+
 test('source variant questions and spacing variants reach the precise formula article', async () => {
   const root=path.join(__dirname,'..');
   const folder=fs.mkdtempSync(path.join(os.tmpdir(),'source-variant-search-'));
