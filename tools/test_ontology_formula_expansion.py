@@ -172,6 +172,7 @@ class FormulaExpansionTests(unittest.TestCase):
             integrated_sources = {
                 'conditions/assisted-reproduction-support.md#zyp-composition',
                 'conditions/dysmenorrhea.md#qingre-tiaoxue-menstrual',
+                'conditions/dizziness.md#qingyun-huatan-wanbing-version',
             }
             self.assertTrue(s['source'].startswith((
                 'formulas/', 'sasang-formula-cards/',
