@@ -3580,6 +3580,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bulsu-san-zhunsheng-xu-wenzhong",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bulsu-san/#zhunsheng-xu-wenzhong-version"
+      },
+      "skos:altLabel": [
+        "불수산"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "증치준승 여과의 徐文仲 귀속 수록형. 당귀 六兩·천궁 四兩의 3:2 제조분에서 매회 三錢을 취한다. 張氏方等分 주석은 별도이며 보제본사방의 매회 二錢과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "불수산 — 증치준승 서문중 인용형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bupleurum",
       "@type": [
         "skos:Concept",
@@ -9443,6 +9467,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "황련탕 — 만병회춘 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-tang-zhunsheng-jiegu-three",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/huanglian-tang-wanbing/#jiegu-three-herb-version"
+      },
+      "skos:altLabel": [
+        "황련탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "증치준승 유방 下血의 潔古 인용 수록형. 후대 의서의 귀속 기록이며 만병회춘 9미와 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "황련탕 — 증치준승 장결고 인용 3미형"
       }
     },
     {
@@ -17959,6 +18007,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "삼소음 — 태평혜민화제국방 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "skos:altLabel": [
+        "삼소음"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "삼소음 — 국방의 이간방 인용 10미형"
       }
     },
     {
@@ -29655,6 +29727,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "skos:altLabel": [
+        "옥병풍산"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "옥병풍산 — 대만 기준방 탕제 첨가형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#zanthoxylum",
       "@type": [
         "skos:Concept",
@@ -34090,6 +34186,75 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "불수산 — 보제본사방 수록형에 대한 기존 본문의 후대 방제학적 변증 해설. 원전 직접 인용·현대 질환 진단·치료효과와 구분하며 수록형과 동반 증후를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-bulsu-san-zhunsheng-xu-wenzhong--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 《증치준승》 催生神妙佛手散 | [당귀](../herbs/angelica.md) 六兩·[천궁](../herbs/chuanxiong.md) 四兩 | 거친 가루에서 매회 三錢; 물에 달인 뒤 술을 넣고 한 번 끓이는 기록 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bulsu-san/#zhunsheng-xu-wenzhong-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bulsu-san-zhunsheng-xu-wenzhong"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 여과의 徐文仲 귀속 수록형. 당귀 六兩·천궁 四兩의 3:2 제조분에서 매회 三錢을 취한다. 張氏方等分 주석은 별도이며 보제본사방의 매회 二錢과 구분한다. 기본 구성. 물에 달인 뒤 술을 넣는 순서. 임신 중 통증·출혈의 현대 평가와 고전의 귀속을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-bulsu-san-zhunsheng-xu-wenzhong--containsHerb--chuanxiong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| 《증치준승》 催生神妙佛手散 | [당귀](../herbs/angelica.md) 六兩·[천궁](../herbs/chuanxiong.md) 四兩 | 거친 가루에서 매회 三錢; 물에 달인 뒤 술을 넣고 한 번 끓이는 기록 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bulsu-san/#zhunsheng-xu-wenzhong-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chuanxiong"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bulsu-san-zhunsheng-xu-wenzhong"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 여과의 徐文仲 귀속 수록형. 당귀 六兩·천궁 四兩의 3:2 제조분에서 매회 三錢을 취한다. 張氏方等分 주석은 별도이며 보제본사방의 매회 二錢과 구분한다. 기본 구성. 물에 달인 뒤 술을 넣는 순서. 임신 중 통증·출혈의 현대 평가와 고전의 귀속을 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-bulsu-san-zhunsheng-xu-wenzhong--sharesNameWith--bulsu-san-benshi",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "같은 **3:2 제조 비례**라도 한 번 취하는 가루의 양은 두 수록본에서 다릅니다. 준승의 張氏方等分 주석은 당귀·천궁의 등분형을 별기한 것으로 보존합니다. 徐文仲라는 인명과 張氏方이라는 주석도 각각의 문맥에 귀속합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bulsu-san/#zhunsheng-xu-wenzhong-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bulsu-san-benshi"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#bulsu-san-zhunsheng-xu-wenzhong"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 여과의 徐文仲 귀속 수록형. 당귀 六兩·천궁 四兩의 3:2 제조분에서 매회 三錢을 취한다. 張氏方等分 주석은 별도이며 보제본사방의 매회 二錢과 구분한다. 동명 처방의 출전별 배합·제법 비교."
       }
     },
     {
@@ -47003,6 +47168,98 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "황련탕 — 만병회춘 수록형. 기본 구성. 원문 약명 芍藥. 표의 원문량·포제와 해당 출전 절의 제법을 함께 적용한다. 역사량과 공식 DB의 g 수록값은 각각 표시한다. 수록 조건: 각 一錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-huanglian-tang-zhunsheng-jiegu-three--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [當歸](../herbs/angelica.md) | 五錢 | 혈분을 조화시키는 축 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/huanglian-tang-wanbing/#jiegu-three-herb-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-tang-zhunsheng-jiegu-three"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 유방 下血의 潔古 인용 수록형. 후대 의서의 귀속 기록이며 만병회춘 9미와 구분한다. 기본 구성. 황련·당귀 각 五錢, 감초 炙 二錢半. 제조비 2:2:1; 매회 五錢 수전."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-huanglian-tang-zhunsheng-jiegu-three--containsHerb--coptis",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [黃連](../herbs/coptis.md) | 五錢 | 습열을 청리하는 중심 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/huanglian-tang-wanbing/#jiegu-three-herb-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#coptis"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-tang-zhunsheng-jiegu-three"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 유방 下血의 潔古 인용 수록형. 후대 의서의 귀속 기록이며 만병회춘 9미와 구분한다. 기본 구성. 황련·당귀 각 五錢, 감초 炙 二錢半. 제조비 2:2:1; 매회 五錢 수전."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-huanglian-tang-zhunsheng-jiegu-three--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [甘草 炙](../herbs/licorice.md) | 二錢半 | 중기를 조화하고 배합을 완화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/huanglian-tang-wanbing/#jiegu-three-herb-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-tang-zhunsheng-jiegu-three"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 유방 下血의 潔古 인용 수록형. 후대 의서의 귀속 기록이며 만병회춘 9미와 구분한다. 기본 구성. 황련·당귀 각 五錢, 감초 炙 二錢半. 제조비 2:2:1; 매회 五錢 수전."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-huanglian-tang-zhunsheng-jiegu-three--sharesNameWith--huanglian-tang-wanbing-wanbing",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "전체 제조 비례는 **황련:당귀:자감초=2:2:1**이고, 원문은 이 배합에서 **매회 五錢을 취해 물에 달인다**고 기록합니다. 전체 원료량과 한 번 달이는 양을 구분합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/huanglian-tang-wanbing/#jiegu-three-herb-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-tang-wanbing-wanbing"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#huanglian-tang-zhunsheng-jiegu-three"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "증치준승 유방 下血의 潔古 인용 수록형. 후대 의서의 귀속 기록이며 만병회춘 9미와 구분한다. 동명 처방의 출전별 배합·제법 비교."
       }
     },
     {
@@ -61931,6 +62188,259 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "삼소음 — 태평혜민화제국방 수록형에 대한 기존 본문의 후대 방제학적 변증 해설. 원전 직접 인용·현대 질환 진단·치료효과와 구분하며 수록형과 동반 증후를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--citrus-aurantium-immature",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-aurantium-immature"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--ginseng",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ginseng"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--perilla-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#perilla-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--peucedanum-root",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#peucedanum-root"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--pinellia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#pinellia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--platycodon",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#platycodon"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--containsHerb--pueraria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#pueraria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 기본 구성의 약명 대조만 등록. 개별 약량·포제·매회량 미확정."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-renshen-suyin-guofang-yijian-note-ten--sharesNameWith--renshen-suyin-guofang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "국방의 약명표와 ‘목향을 뺀 10미’ 주석을 대조하면 [자소엽](../herbs/perilla-leaf.md)·[갈근](../herbs/pueraria.md)·[반하](../herbs/pinellia.md)·[전호](../herbs/peucedanum-root.md)·[인삼](../herbs/ginseng.md)·[복령](../herbs/poria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md)·[감초](../herbs/licorice.md)·[진피](../herbs/citrus-peel.md)을 남긴 구성입니다. 이는 국방 주석에 근거한 약미 대조이며, 이간방 원저의 약량·포제·전탕 첨가재료는 해당 원저를 별도로 확인합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/renshen-suyin/#jufang-yijian-comparison"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-suyin-guofang-yijian-note-ten"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "국방 주석의 不用木香只十味를 국방 약명표와 대조한 인용 10미형. 이간방 원저를 직접 대조한 약량·포제 기록과 구분하며 국방 11미형의 약량·생강·대조를 전용하지 않는다. 동명 처방의 출전별 배합·제법 비교."
       }
     },
     {
@@ -106932,6 +107442,144 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "옥병풍산 — 단계심법 수록형에 대한 기존 본문의 후대 방제학적 변증 해설. 원전 직접 인용·현대 질환 진단·치료효과와 구분하며 수록형과 동반 증후를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yupingfeng-taiwan-standard-decoction--containsHerb--astragalus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [황기](../herbs/astragalus.md) | 15g |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#astragalus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다. 기본 구성. 황기 15g·방풍 5g·백출 5g, 현대 1일 음편량."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yupingfeng-taiwan-standard-decoction--containsHerb--atractylodes",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 각 5g |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#atractylodes"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다. 기본 구성. 황기 15g·방풍 5g·백출 5g, 현대 1일 음편량."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yupingfeng-taiwan-standard-decoction--containsHerb--fresh-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [생강](../herbs/fresh-ginger.md)·[대조](../herbs/jujube-fruit.md) | 각각 3g·2g; 탕제 첨가 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다. 탕제 첨가재료. 생강 3g·대조 2g; 전통 제제에는 넣지 않는다는 공식 조건."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yupingfeng-taiwan-standard-decoction--containsHerb--jujube-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [생강](../herbs/fresh-ginger.md)·[대조](../herbs/jujube-fruit.md) | 각각 3g·2g; 탕제 첨가 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jujube-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다. 탕제 첨가재료. 생강 3g·대조 2g; 전통 제제에는 넣지 않는다는 공식 조건."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yupingfeng-taiwan-standard-decoction--containsHerb--saposhnikovia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 각 5g |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#saposhnikovia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다. 기본 구성. 황기 15g·방풍 5g·백출 5g, 현대 1일 음편량."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-yupingfeng-taiwan-standard-decoction--sharesNameWith--yupingfeng-danxi",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "공식 자료는 전통 제제에서는 생강·대조를 넣지 않는다고 별기합니다. 황기:방풍:백출은 **3:1:1**로, 《단계심법》의 1:1:2 및 《의방집해》의 4:1:2와 다릅니다. 현대 기준의 g, 고전의 제조 배합량, 실제 제품의 추출량·복용량을 각각 기록해야 임상시험 제제와 비교할 수 있습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/yupingfeng-san/#taiwan-standard-formula"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-danxi"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#yupingfeng-taiwan-standard-decoction"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "대만 중의약사 기준방의 현대 탕제 수록형. 기본 3미의 3:1:1과 생강·대조의 탕제 첨가 조건을 함께 기록한다. g은 공식 1일 음편량이며 단계심법의 제조량과 구분한다. 동명 처방의 출전별 배합·제법 비교."
       }
     },
     {
