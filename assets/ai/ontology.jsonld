@@ -652,6 +652,54 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "skos:altLabel": [
+        "애부난궁환"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "애부난궁환 — 고금의감 6미형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "skos:altLabel": [
+        "애부난궁환"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "애부난궁환 — 만병회춘 8미형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ailanthus-bark-source-name",
       "@type": [
         "skos:Concept",
@@ -13209,6 +13257,31 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#nanxiong-source-name",
+      "@type": [
+        "skos:Concept",
+        "km:Herb"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/herbs/formulary-material-names/#nanxiong-source-name"
+      },
+      "skos:altLabel": [
+        "南芎",
+        "남궁"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "고금의감 조경종옥탕의 南芎 원문명을 보존하는 개념. 수록량·약용 부위·현대 원료는 각각의 문헌과 규격에 따라 확인한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "남궁 — 南芎 원문명"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#notopterygium",
       "@type": [
         "skos:Concept",
@@ -17669,6 +17742,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "청폐음 — 인재직지방론 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "skos:altLabel": [
+        "청열조혈탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "청열조혈탕 — 고금의감 기본 11미형"
       }
     },
     {
@@ -28094,6 +28191,54 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "skos:altLabel": [
+        "조경종옥탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "조경종옥탕 — 공식 DB B 13미형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "skos:altLabel": [
+        "조경종옥탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "조경종옥탕 — 고금의감 13미형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-tang-wanbing",
       "@type": [
         "skos:Concept",
@@ -30398,6 +30543,351 @@
       },
       "rdfs:range": {
         "@id": "rdf:JSON"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 기본 구성의 약명 대조. 개별 약량은 이 절의 대조 범위에 넣지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--containsHerb--chuanxiong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chuanxiong"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 기본 구성의 약명 대조. 개별 약량은 이 절의 대조 범위에 넣지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 기본 구성의 약명 대조. 개별 약량은 이 절의 대조 범위에 넣지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--containsHerb--mugwort-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#mugwort-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 기본 구성의 약명 대조. 개별 약량은 이 절의 대조 범위에 넣지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--containsHerb--prepared-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#prepared-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 기본 구성의 약명 대조. 개별 약량은 이 절의 대조 범위에 넣지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 기본 구성의 약명 대조. 개별 약량은 이 절의 대조 범위에 넣지 않는다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-gujin-six--sharesNameWith--aifu-nuangong-wanbing-eight",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "[《고금의감》의 동명방](https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html)은 [향부자](../herbs/cyperus.md)·[애엽](../herbs/mugwort-leaf.md)·[당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지](../herbs/prepared-rehmannia.md)의 **6미형**으로, 현호색·감초가 있는 위 8미형과 구별합니다. 조경종옥탕의 탕제와는 향부자·애엽의 제조 비중, 관계·건강·오수유 및 현호색의 배치를 비교할 수 있습니다. [조경종옥탕 수록형 비교](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs)"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-gujin-six"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-gujin-six"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감의 향부자·애엽·당귀·천궁·백작약·숙지 6미 약명 대조. 이 절은 약미만 대조하며 만병회춘 8미형의 약량·포제·매회 환 수를 전용하지 않는다. 출전·제형별 동명 수록형을 비교한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지황](../herbs/prepared-rehmannia.md) | 각 一兩 | 사물 계열의 양혈·조경·혈분 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 각 一兩. 白芍 酒炒·熟地黃 薑汁炒."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--chuanxiong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지황](../herbs/prepared-rehmannia.md) | 각 一兩 | 사물 계열의 양혈·조경·혈분 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chuanxiong"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 각 一兩. 白芍 酒炒·熟地黃 薑汁炒."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--corydalis",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [현호색(玄胡索子)](../herbs/corydalis.md) | 二兩 | 기혈 정체의 통증 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#corydalis"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 玄胡索子 炒 二兩."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자(南香附米)](../herbs/cyperus.md) | 一斤 | 가장 큰 제조 비중으로 이기·조경을 담당 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 南香附米 一斤·四制."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [감초](../herbs/licorice.md) | 八錢 | 완급·배합 조화 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 甘草 生用 八錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--mugwort-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [애엽(北艾葉)](../herbs/mugwort-leaf.md) | 四兩 | 온경·산한의 배합축 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#mugwort-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 北艾葉 四兩·醋浸炒."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--prepared-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지황](../herbs/prepared-rehmannia.md) | 각 一兩 | 사물 계열의 양혈·조경·혈분 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#prepared-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 각 一兩. 白芍 酒炒·熟地黃 薑汁炒."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-aifu-nuangong-wanbing-eight--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[숙지황](../herbs/prepared-rehmannia.md) | 각 一兩 | 사물 계열의 양혈·조경·혈분 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/bareun-formulary/#aifu-nuangong-wanbing-version"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#aifu-nuangong-wanbing-eight"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "만병회춘 권6 調經 수록형. 제조 총량과 오동자 크기 환의 매회 七八十丸을 구분한다. 醋糊는 제환 재료이며 기본 약미에 합치지 않는다. 기본 구성. 각 一兩. 白芍 酒炒·熟地黃 薑汁炒."
       }
     },
     {
@@ -60440,6 +60930,259 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "청폐음 — 인재직지방론 수록형. 기본 구성. 원문 약명 荊芥. 표의 원문량·포제와 해당 출전 절의 제법을 함께 적용한다. 역사량과 공식 DB의 g 수록값은 각각 표시한다. 수록 조건: 각 三分."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[생지황](../herbs/fresh-rehmannia.md) | 혈분 조절과 양혈·활혈의 바탕 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--chuanxiong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[생지황](../herbs/fresh-rehmannia.md) | 혈분 조절과 양혈·활혈의 바탕 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chuanxiong"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--coptis",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [황련](../herbs/coptis.md)·[목단피](../herbs/moutan.md) | 청열·량혈과 혈분 울체 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#coptis"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--corydalis",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#corydalis"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--fresh-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[생지황](../herbs/fresh-rehmannia.md) | 혈분 조절과 양혈·활혈의 바탕 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--moutan",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [황련](../herbs/coptis.md)·[목단피](../herbs/moutan.md) | 청열·량혈과 혈분 울체 조절 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#moutan"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--peach-kernel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#peach-kernel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--safflower",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#safflower"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[생지황](../herbs/fresh-rehmannia.md) | 혈분 조절과 양혈·활혈의 바탕 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingre-tiaoxue-gujin-eleven--containsHerb--zedoary-rhizome",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/conditions/dysmenorrhea/#qingre-tiaoxue-menstrual"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#zedoary-rhizome"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingre-tiaoxue-gujin-eleven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다."
       }
     },
     {
@@ -98712,6 +99455,673 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "의방집해 기본 13미와 봉밀 제환. 생지황 酒洗 四兩, 인삼·현삼·단삼·복령·길경·원지 각 五錢, 산조인·백자인·천문동·맥문동·당귀·오미자 각 一兩은 원문의 연속 열거를 묶어 읽은 해석이다. 현삼·단삼·원지·산조인·백자인·천문동·맥문동·오미자의 炒, 백자인 研去油, 당귀 酒洗를 보존한다. 茯苓一用茯神은 대용 기록이다. 봉밀은 제환 재료, 硃砂為衣는 역사적 환의, 燈心湯은 복용 매개로 구분한다. 임와 一丸 또는 함화 기록이며 현대 주사 제외 제제의 실제 구성·용량은 제품별 확인한다. 원전 주치와 구별한 후대 변증·배합 맥락이며, 본문의 동반 증후·원인 평가·경과 확인을 함께 따른다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--angelica",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[숙지황](../herbs/prepared-rehmannia.md)·[진피](../herbs/citrus-peel.md) | 각 3.75g | 양혈·보혈과 이기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3.75g. 당귀 酒洗."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--chuanxiong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [천궁](../herbs/chuanxiong.md) | 5.625g | 행기활혈·조경 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#chuanxiong"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 5.625g."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[숙지황](../herbs/prepared-rehmannia.md)·[진피](../herbs/citrus-peel.md) | 각 3.75g | 양혈·보혈과 이기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3.75g. 당귀 酒洗."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--corydalis",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(초)](../herbs/dried-ginger.md)·[백복령](../herbs/poria.md)·[백작약](../herbs/white-peony.md)·[목단피](../herbs/moutan.md)·[오수유](../herbs/evodia-fruit.md)·[현호색](../herbs/corydalis.md) | 각 3g | 온경·건비·양혈·활혈·지통 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#corydalis"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3g. 건강은 볶음 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [향부자(초)](../herbs/cyperus.md) | 5.625g | 소간이기·조경 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 5.625g·볶음."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--dried-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(초)](../herbs/dried-ginger.md)·[백복령](../herbs/poria.md)·[백작약](../herbs/white-peony.md)·[목단피](../herbs/moutan.md)·[오수유](../herbs/evodia-fruit.md)·[현호색](../herbs/corydalis.md) | 각 3g | 온경·건비·양혈·활혈·지통 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dried-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3g. 건강은 볶음 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--evodia-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(초)](../herbs/dried-ginger.md)·[백복령](../herbs/poria.md)·[백작약](../herbs/white-peony.md)·[목단피](../herbs/moutan.md)·[오수유](../herbs/evodia-fruit.md)·[현호색](../herbs/corydalis.md) | 각 3g | 온경·건비·양혈·활혈·지통 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#evodia-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3g. 건강은 볶음 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--guangui-classical-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [관계](../herbs/cinnamon-bark.md)·[숙애](../herbs/mugwort-leaf.md) | 각 1.875g | 온경산한·조경 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guangui-classical-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 1.875g. 熟艾 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--moutan",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(초)](../herbs/dried-ginger.md)·[백복령](../herbs/poria.md)·[백작약](../herbs/white-peony.md)·[목단피](../herbs/moutan.md)·[오수유](../herbs/evodia-fruit.md)·[현호색](../herbs/corydalis.md) | 각 3g | 온경·건비·양혈·활혈·지통 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#moutan"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3g. 건강은 볶음 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--mugwort-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [관계](../herbs/cinnamon-bark.md)·[숙애](../herbs/mugwort-leaf.md) | 각 1.875g | 온경산한·조경 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#mugwort-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 1.875g. 熟艾 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--prepared-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀](../herbs/angelica.md)·[숙지황](../herbs/prepared-rehmannia.md)·[진피](../herbs/citrus-peel.md) | 각 3.75g | 양혈·보혈과 이기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#prepared-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3.75g. 당귀 酒洗."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(초)](../herbs/dried-ginger.md)·[백복령](../herbs/poria.md)·[백작약](../herbs/white-peony.md)·[목단피](../herbs/moutan.md)·[오수유](../herbs/evodia-fruit.md)·[현호색](../herbs/corydalis.md) | 각 3g | 온경·건비·양혈·활혈·지통 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3g. 건강은 볶음 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--containsHerb--white-poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(초)](../herbs/dried-ginger.md)·[백복령](../herbs/poria.md)·[백작약](../herbs/white-peony.md)·[목단피](../herbs/moutan.md)·[오수유](../herbs/evodia-fruit.md)·[현호색](../herbs/corydalis.md) | 각 3g | 온경·건비·양혈·활혈·지통 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 기본 구성. DB 각 3g. 건강은 볶음 표기를 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-database-b-thirteen--sharesNameWith--tiaojing-zhongyu-gujin-thirteen",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "한국전통지식포탈 [조경종옥탕 B](https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0004001&tempLang=ko)는 출전란에 『고금의감』·『방약합편』을 함께 적고 다음 13미를 현대 g값으로 제공합니다. 이는 **DB 항목의 수록값**이며, 위에서 직접 대조한 고금의감 전사의 약량과 별도로 보존합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#database-b-formulation"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-database-b-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "KTKP P0004001의 현대 g 수록값. 고금의감 역사량을 환산한 표와 구분하며 DB 원료명·포제를 따른다. 전탕 생강은 이 DB 구성에 추가하지 않는다. 출전·제형별 동명 수록형을 비교한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--angelica-body-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀신(歸身)](../herbs/angelica.md)·[남궁(南芎)](../herbs/formulary-material-names.md#nanxiong-source-name) | 각 四錢 | 만병회춘의 당귀·천궁과 같은 수록량 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#angelica-body-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 歸身 酒洗·南芎 각 四錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--citrus-peel",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [백복령](../herbs/poria.md)·[진피](../herbs/citrus-peel.md)·[향부자](../herbs/cyperus.md) | 각 三錢 | 만병회춘은 향부자 六錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#citrus-peel"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 白茯 去皮·陳皮·香附 炒 각 三錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--corydalis",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(炮)](../herbs/dried-ginger.md)·[목단피](../herbs/moutan.md)·[현호색](../herbs/corydalis.md) | 각 三錢 | 만병회춘의 건강은 조건부 가미이며 炒 표기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#corydalis"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 乾薑 炮·丹皮·玄胡索 각 三錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--cyperus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [백복령](../herbs/poria.md)·[진피](../herbs/citrus-peel.md)·[향부자](../herbs/cyperus.md) | 각 三錢 | 만병회춘은 향부자 六錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#cyperus"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 白茯 去皮·陳皮·香附 炒 각 三錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--dried-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(炮)](../herbs/dried-ginger.md)·[목단피](../herbs/moutan.md)·[현호색](../herbs/corydalis.md) | 각 三錢 | 만병회춘의 건강은 조건부 가미이며 炒 표기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dried-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 乾薑 炮·丹皮·玄胡索 각 三錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--evodia-fruit",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [오수유](../herbs/evodia-fruit.md) | 四錢 | 두 수록본 모두 炒 표기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#evodia-fruit"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 吳茱萸 炒 四錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--fresh-ginger",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "방후의 **上銼四劑**는 위 배합을 썰어 네 제로 나누는 기록입니다. [생강 三片](../herbs/fresh-ginger.md)을 더해 물 一碗半을 一碗으로 달입니다. 원문의 제조 총량과 한 제량을 구분하고, 아래 DB의 현대 g값과는 각각의 자료로 비교합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#fresh-ginger"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 전탕 추가재료. 한 제마다 生薑 三片. 기본 13미·제조 총량·四劑와 구분."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--guangui-classical-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [관계](../herbs/cinnamon-bark.md)·[숙애](../herbs/mugwort-leaf.md) | 각 二錢 | 고금의감 13미의 구성에 포함 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guangui-classical-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 官桂·熟艾 각 二錢. 熟艾 원문 가공명을 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--moutan",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [건강(炮)](../herbs/dried-ginger.md)·[목단피](../herbs/moutan.md)·[현호색](../herbs/corydalis.md) | 각 三錢 | 만병회춘의 건강은 조건부 가미이며 炒 표기 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#moutan"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 乾薑 炮·丹皮·玄胡索 각 三錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--mugwort-leaf",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [관계](../herbs/cinnamon-bark.md)·[숙애](../herbs/mugwort-leaf.md) | 각 二錢 | 고금의감 13미의 구성에 포함 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#mugwort-leaf"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 官桂·熟艾 각 二錢. 熟艾 원문 가공명을 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--nanxiong-source-name",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [당귀신(歸身)](../herbs/angelica.md)·[남궁(南芎)](../herbs/formulary-material-names.md#nanxiong-source-name) | 각 四錢 | 만병회춘의 당귀·천궁과 같은 수록량 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#nanxiong-source-name"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 歸身 酒洗·南芎 각 四錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--prepared-rehmannia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [숙지황(熟地黃)](../herbs/prepared-rehmannia.md) | 六錢 | 고금의감은 酒洗를 명시 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#prepared-rehmannia"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 熟地黃 酒洗 六錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--white-peony",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [백작약(白芍)](../herbs/white-peony.md) | 二錢 | 만병회춘은 三錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-peony"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 白芍 二錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--containsHerb--white-poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "| [백복령](../herbs/poria.md)·[진피](../herbs/citrus-peel.md)·[향부자](../herbs/cyperus.md) | 각 三錢 | 만병회춘은 향부자 六錢 |"
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#white-poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:containsHerb"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 기본 구성. 白茯 去皮·陳皮·香附 炒 각 三錢."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-tiaojing-zhongyu-gujin-thirteen--sharesNameWith--tiaojing-zhongyu-tang-wanbing",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "이 배열을 그대로 기록하며, 만병회춘의 **기본 10미＋조건부 가미** 구조와 나누어 봅니다. 향부자·백작약의 약량 차이까지 확인하면 같은 이름 안에서도 이기·양혈·온경의 비중을 비교할 수 있습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/tiaojing-zhongyu-tang/#gujin-yijian-thirteen-herbs"
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-tang-wanbing"
+      },
+      "rdf:predicate": {
+        "@id": "km:sharesNameWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#tiaojing-zhongyu-gujin-thirteen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "고금의감 권11 求嗣의 姚少參方 수록형. 기본 13미의 원문 제조량을 四劑로 나누고 생강 三片을 전탕에 더한다. 약량·炮·酒洗와 조건부 문장을 해당 수록본에 귀속한다. 출전·제형별 동명 수록형을 비교한다."
       }
     },
     {
