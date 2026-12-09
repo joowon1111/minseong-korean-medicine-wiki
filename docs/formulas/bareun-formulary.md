@@ -46,6 +46,8 @@ tags: [방제학, 바른방제학, 출전별구성]
 | 25. [향유산·향유음](xiangru-san.md) | 證治準繩 | 향유·백편두·후박 3미와 황련 가미·5미형 비교 |
 | 43. [이향산](erxiang-san.md) | 沈氏尊生書 | 향유·향부자 중심 8미와 생강·목과·총백 |
 | 59. [시령탕](chailing-tang.md) | 沈氏尊生書 / 世醫得效方 | 소시호탕·오령산 합방과 수록본별 추가 약재 |
+| 119. [목향순기탕 · 목향순기산 비교](xiangsha-liujunzi-tang.md#muxiang-shunqi-shenshi-variants) | 沈氏尊生書方 | 심씨 목향순기산의 복통 10미형·종창 7미형; 湯·散 표기 구분 |
+| 160. [청열이진탕](erchen-tang.md#qingre-erchen-shenshi-version) | 만병회춘 | 직접 대조한 심씨 번위 10미형·각 一錢·강조매 별기 |
 | 61. [천태오약산](tiantai-wuyao-san.md) | 李東垣方 | 기체·한응의 산통과 천련자·파두 제법 |
 | 75. [작약탕](shaoyao-tang.md) | 東醫寶鑑 / 易老方 | 보명집의 9미·행혈조기; 습열 이질의 배합 |
 | 12. [황련탕 · 장결고 인용형](huanglian-tang-wanbing.md#jiegu-three-herb-version) | 張潔古方 | 증치준승의 潔古 표기·3미형·매회 五錢 |
@@ -150,6 +152,7 @@ tags: [방제학, 바른방제학, 출전별구성]
 | 152. [천궁육계탕](chuanxiong-rougui-tang.md) | 이동원방 | 한습·혈분 12미, 도인의 개수·용매 |
 | 173. [영양각탕](lingyangjiao-tang.md) | 정전방 / 증치준승 | 증치준승 근비 7미와 영양각탕 이방 구분 |
 | 51. [가미조중익기탕](#jiawei-tiaozhong-yiqi) | 李東垣方 | 의학정전의 동원 인용 11미와 심씨 12미 |
+| 137. [청훈화담탕](../conditions/dizziness.md#qingyun-huatan-wanbing-version) | 의림개착 | 만병회춘 12미·원문 分·기허와 혈허·열의 별도 가감 |
 
 ## 수록본에 따라 달라지는 구성·약량 {#source-version-details}
 
