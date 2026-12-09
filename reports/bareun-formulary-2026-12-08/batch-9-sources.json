@@ -1,0 +1,31 @@
+{
+  "baseline_main": "f2e07ce9d8daf910919c1644c7eea6c492b473d3",
+  "date": "2026-12-09",
+  "catalogue_unchanged": true,
+  "held_entries_preserved": 47,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 176,
+      "source": "萬病回春 卷六 婦人科 虛勞 滋陰至寶湯",
+      "url": "https://jicheng.tw/tcm/book/萬病回春/index.html",
+      "composition": "當歸、白朮、白芍、白茯苓、陳皮、知母、貝母、香附、地骨皮、麥門冬各八分；薄荷、柴胡、甘草各三分",
+      "verified_passage": "上銼一劑，用煨生薑三片，水煎溫服。",
+      "target": "docs/formulas/ziyin-jianghuo-tang.md#ziyin-zhibao-wanbing-version",
+      "scope": "Wanbing gynecology fatigue context and 13-herb composition only; ginger separate; classical Fen preserved; Yilin Gaicuo correspondence remains held"
+    },
+    {
+      "number": 107,
+      "source": "醫方集解 補養之劑 百合固金湯（趙蕺庵）",
+      "url": "https://jicheng.tw/tcm/book/醫方集解/index.html",
+      "verified_passage": "治肺傷咽痛，喘嗽痰血",
+      "composition": "生地黃、熟地黃、麥冬、百合、芍藥、當歸、貝母、生甘草、元參、桔梗",
+      "unresolved_dose_collation": {"main_transcription": "麥冬（錢半）", "list_transcription": "麥冬〔半錢〕", "list_url": "https://jicheng.tw/tcm/book/醫方集解_條列版/index.html", "database_url": "https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0011943&tempLang=ko", "database_difference": "麥門冬1.875g and 知母 listed; 貝母 absent; no correction or harmonization asserted"},
+      "modern_standard": "https://dep.mohw.gov.tw/DOCMAP/cp-866-5536-108.html",
+      "modern_material_reference": "https://dep.mohw.gov.tw/DOCMAP/fp-871-5929-108.html",
+      "modern_scope": "Taiwan standard explicitly names 川貝母 and traditional honey addition; not a claim of Korean regulatory approval, textbook match or historical dose conversion",
+      "target": "docs/conditions/cough.md#baihe-gujin-yifang-version",
+      "scope": "10-herb composition and original attribution only; catalogue Wan/Tang and person-name identity remain held; no historical dosage table added; hemoptysis evaluation retained"
+    }
+  ]
+}
