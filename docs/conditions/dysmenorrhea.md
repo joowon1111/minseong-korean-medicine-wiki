@@ -1,4 +1,5 @@
 ---
+search_primary_queries: ["생리통", "월경통", "청열조혈탕", "청열조혈탕 구성", "청열조혈탕 가미"]
 title: 생리통·월경통
 description: 생리 때 배와 허리가 아픈 원발성 생리통과 자궁내막증·자궁선근증 등 이차성 원인을 구분하고 한약·침·뜸·생활관리를 안내합니다.
 tags:
@@ -137,9 +138,9 @@ last_reviewed: 2026-09-06
 
 | 고금의감의 기본 11미 | 배합을 설명하는 역할 |
 |---|---|
-| 당귀·천궁·백작약·생지황 | 혈분 조절과 양혈·활혈의 바탕 |
-| 황련·목단피 | 청열·량혈과 혈분 울체 조절 |
-| 향부자·현호색·도인·홍화·봉아출(蓬莪朮) | 행기지통·활혈거어 |
+| [당귀](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[백작약](../herbs/white-peony.md)·[생지황](../herbs/fresh-rehmannia.md) | 혈분 조절과 양혈·활혈의 바탕 |
+| [황련](../herbs/coptis.md)·[목단피](../herbs/moutan.md) | 청열·량혈과 혈분 울체 조절 |
+| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |
 
 이 수록본은 개별 약량 없이 **上一劑，水煎，溫服**이라고 적고, 열이 있을 때 시호·황금을 더하는 가감을 별기합니다. 따라서 기본 11미와 가미 2미를 나누고, 약량 미기재를 등분 배합으로 바꾸지 않습니다. [중의급성의 같은 원문](https://jicheng.tw/tcm/book/古今醫鑑/index.html) · [공식 DB의 수록 구성](https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0003218&tempLang=ko)
 
