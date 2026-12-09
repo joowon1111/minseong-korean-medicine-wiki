@@ -161,6 +161,24 @@ tags: [본초학, 처방구성, 원문약명]
 - [조경종옥탕 — 고금의감 13미형](../formulas/tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs): 歸身·南芎의 원문 표기, 포제와 四劑 제법을 확인합니다.
 - [천궁의 기원·가공과 품질](chuanxiong.md#processing)
 
+## 정향 — 丁香 원문명 {#clove-source-name}
+
+이 기록의 丁香 약명과 제조량을 보존합니다.
+
+- [목향순기산 — 잡병원류서촉 종창 7미형](../formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven): 제조량과 매회량을 각각 확인합니다.
+
+## 단향 — 檀香 원문명 {#sandalwood-source-name}
+
+이 기록의 檀香 약명과 제조량을 보존합니다.
+
+- [목향순기산 — 잡병원류서촉 종창 7미형](../formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven): 제조량과 매회량을 각각 확인합니다.
+
+## 구인 — 蔻仁 원문명 {#cardamom-kouren-source-name}
+
+이 기록은 蔻仁으로 적습니다. 백두구·초두구 등의 기원·약용 부위는 해당 수록본과 실제 원료 규격을 대조해 확인합니다.
+
+- [목향순기산 — 잡병원류서촉 종창 7미형](../formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven): 제조량과 매회량을 각각 확인합니다.
+
 ## 출전별 구성 처방과 조제 조건 {#ontology-herb-formula-sources}
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -13,6 +13,7 @@ tags:
 - 청훈화담탕
 status: 검토완료
 last_reviewed: 2026-09-21
+search_primary_queries: [청훈화담탕 구성, 청훈화담탕 만병회춘]
 ---
 # 어지럼·현훈
 

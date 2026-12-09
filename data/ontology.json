@@ -12436,6 +12436,83 @@
       "aliases": [
         "청열조혈탕"
       ]
+    },
+    {
+      "id": "clove-source-name",
+      "type": "Herb",
+      "label": "정향 — 丁香 원문명",
+      "page": "herbs/formulary-material-names.md#clove-source-name",
+      "definition": "잡병원류서촉 목향순기산 종창 7미형의 丁香 원문명. 수록명·제조량·매회량을 보존하고 실제 원료의 기원·약용 부위는 별도 대조한다.",
+      "aliases": [
+        "정향",
+        "丁香"
+      ]
+    },
+    {
+      "id": "sandalwood-source-name",
+      "type": "Herb",
+      "label": "단향 — 檀香 원문명",
+      "page": "herbs/formulary-material-names.md#sandalwood-source-name",
+      "definition": "잡병원류서촉 목향순기산 종창 7미형의 檀香 원문명. 수록명·제조량·매회량을 보존하고 실제 원료의 기원·약용 부위는 별도 대조한다.",
+      "aliases": [
+        "단향",
+        "檀香"
+      ]
+    },
+    {
+      "id": "cardamom-kouren-source-name",
+      "type": "Herb",
+      "label": "구인 — 蔻仁 원문명",
+      "page": "herbs/formulary-material-names.md#cardamom-kouren-source-name",
+      "definition": "잡병원류서촉 목향순기산 종창 7미형의 蔻仁 원문명. 수록명·제조량·매회량을 보존하고 실제 원료의 기원·약용 부위는 별도 대조한다.",
+      "aliases": [
+        "구인",
+        "蔻仁"
+      ]
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten",
+      "type": "Formula",
+      "label": "청열이진탕 — 잡병원류서촉 번위 10미형",
+      "page": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "definition": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도.",
+      "aliases": [
+        "청열이진탕",
+        "清熱二陳湯"
+      ]
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten",
+      "type": "Formula",
+      "label": "목향순기산 — 잡병원류서촉 복부통증 10미형",
+      "page": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "definition": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재.",
+      "aliases": [
+        "목향순기산",
+        "木香順氣散"
+      ]
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven",
+      "type": "Formula",
+      "label": "목향순기산 — 잡병원류서촉 종창 7미형",
+      "page": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "definition": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다.",
+      "aliases": [
+        "목향순기산",
+        "木香順氣散"
+      ]
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve",
+      "type": "Formula",
+      "label": "청훈화담탕 — 만병회춘 현훈 12미형",
+      "page": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "definition": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존.",
+      "aliases": [
+        "청훈화담탕",
+        "清暈化痰湯"
+      ]
     }
   ],
   "predicates": {
@@ -45606,6 +45683,402 @@
       "source": "conditions/dysmenorrhea.md#qingre-tiaoxue-menstrual",
       "scope": "고금의감 권11 婦人科의 清熱調血湯. 氣血俱實의 월경 직전 간헐 복통 문맥과 上一劑水煎溫服 제법을 보존한다. 개별 약량·등분·현대 g값을 추정하지 않는다. 기본 구성. 개별 약량 미기재; 等分으로 보충하지 않는다. 發熱時 시호·황금은 조건부 가미로 구분한다.",
       "quote": "| [향부자](../herbs/cyperus.md)·[현호색](../herbs/corydalis.md)·[도인](../herbs/peach-kernel.md)·[홍화](../herbs/safflower.md)·[봉아출(蓬莪朮)](../herbs/zedoary-rhizome.md) | 행기지통·활혈거어 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--pinellia",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "pinellia",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢.",
+      "quote": "| 반하·진피·적복령·감초 | 각각 一錢 | 화담·이기·삼습·화중의 이진탕 계열 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--citrus-peel",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢.",
+      "quote": "| 반하·진피·적복령·감초 | 각각 一錢 | 화담·이기·삼습·화중의 이진탕 계열 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--red-poria",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "red-poria",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢.",
+      "quote": "| 반하·진피·적복령·감초 | 각각 一錢 | 화담·이기·삼습·화중의 이진탕 계열 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--licorice",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢.",
+      "quote": "| 반하·진피·적복령·감초 | 각각 一錢 | 화담·이기·삼습·화중의 이진탕 계열 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--ginseng",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢.",
+      "quote": "| 인삼·백출 | 각각 一錢 | 비위의 부족을 보완 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--atractylodes",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢.",
+      "quote": "| 인삼·백출 | 각각 一錢 | 비위의 부족을 보완 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--amomum",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "amomum",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 一錢.",
+      "quote": "| 사인 | 一錢 | 중초의 기체·습체를 조절 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--bamboo-shavings",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "bamboo-shavings",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢; 山梔 원문명.",
+      "quote": "| 죽여·산치(山梔)·맥문동 | 각각 一錢 | 청열·화위와 진액 보완 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--gardenia",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "gardenia",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢; 山梔 원문명.",
+      "quote": "| 죽여·산치(山梔)·맥문동 | 각각 一錢 | 청열·화위와 진액 보완 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--ophiopogon",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 기본 구성. 각 一錢; 山梔 원문명.",
+      "quote": "| 죽여·산치(山梔)·맥문동 | 각각 一錢 | 청열·화위와 진액 보완 |"
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--fresh-ginger",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 별기 추가재료. 생강 三片.",
+      "quote": "생강 三片·대조 二枚·오매 一個는 개수로 별기합니다. 이 수록형은 **주약 10미를 각 一錢으로 제시한 배합**이므로, 국방 이진탕의 제조 비례나 단순한 ‘이진탕＋황련’ 가미방과 구분됩니다. 반하·진피의 조습화담에 인삼·백출의 보기건비, 죽여·치자·맥문동의 청열·진액 배합을 함께 둔 점을 비교합니다."
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--jujube-fruit",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 별기 추가재료. 대조 二枚.",
+      "quote": "생강 三片·대조 二枚·오매 一個는 개수로 별기합니다. 이 수록형은 **주약 10미를 각 一錢으로 제시한 배합**이므로, 국방 이진탕의 제조 비례나 단순한 ‘이진탕＋황련’ 가미방과 구분됩니다. 반하·진피의 조습화담에 인삼·백출의 보기건비, 죽여·치자·맥문동의 청열·진액 배합을 함께 둔 점을 비교합니다."
+    },
+    {
+      "id": "qingre-erchen-shenshi-fanwei-ten--containsHerb--mume-fruit",
+      "subject": "qingre-erchen-shenshi-fanwei-ten",
+      "predicate": "containsHerb",
+      "object": "mume-fruit",
+      "source": "formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "잡병원류서촉 噎塞反胃關格源流 翻胃 수록형. 기본 10미 각 一錢, 생강·대조·오매의 개수 기록 별도. 별기 추가재료. 오매 一個.",
+      "quote": "생강 三片·대조 二枚·오매 一個는 개수로 별기합니다. 이 수록형은 **주약 10미를 각 一錢으로 제시한 배합**이므로, 국방 이진탕의 제조 비례나 단순한 ‘이진탕＋황련’ 가미방과 구분됩니다. 반하·진피의 조습화담에 인삼·백출의 보기건비, 죽여·치자·맥문동의 청열·진액 배합을 함께 둔 점을 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--aucklandia",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "aucklandia",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--cyperus",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "cyperus",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--areca-seed-source-name",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "areca-seed-source-name",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--green-citrus-peel",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "green-citrus-peel",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--citrus-peel",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--magnolia-bark",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "magnolia-bark",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--atractylodes-lancea",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "atractylodes-lancea",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--citrus-aurantium-immature",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "citrus-aurantium-immature",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--licorice",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--containsHerb--amomum",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "containsHerb",
+      "object": "amomum",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-abdominal-ten",
+      "scope": "잡병원류서촉 腹少腹病源流 治腹少腹病方 氣滯 수록형. 개별 약량·등분·복용량 미기재. 기본 구성. 약미만 대조하며 종창 7미형의 제조량·매회량을 옮기지 않는다.",
+      "quote": "[《잡병원류서촉》 「腹少腹病源流」의 木香順氣散](https://jicheng.tw/tcm/book/雜病源流犀燭/index.html)은 기체로 배가 아프고 크게 팽만한 문맥에 놓입니다. 「治腹少腹病方」에는 **목향·향부자·빈랑·청피·진피·후박·창출·지각·감초·사인 10미**를 적습니다. 이 항목에는 개별 약량·등분·복용량이 기재되지 않아 다른 수록본의 수치를 보충하지 않고 약미를 비교합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--clove-source-name",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "clove-source-name",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 각 二兩.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--sandalwood-source-name",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "sandalwood-source-name",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 각 二兩.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--aucklandia",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "aucklandia",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 각 二兩.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--cardamom-kouren-source-name",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "cardamom-kouren-source-name",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 각 二兩.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--agastache",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "agastache",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 각 八兩; 감초는 炙甘草.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--licorice",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 각 八兩; 감초는 炙甘草.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-swelling-seven--containsHerb--amomum",
+      "subject": "muxiang-shunqi-shenshi-swelling-seven",
+      "predicate": "containsHerb",
+      "object": "amomum",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "잡병원류서촉 腫脹源流（痞滿）7미 산제. 제조량과 매회 二錢을 구분한다. 기본 구성. 제조량 四兩.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "muxiang-shunqi-shenshi-abdominal-ten--sharesNameWith--muxiang-shunqi-shenshi-swelling-seven",
+      "subject": "muxiang-shunqi-shenshi-abdominal-ten",
+      "predicate": "sharesNameWith",
+      "object": "muxiang-shunqi-shenshi-swelling-seven",
+      "source": "formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven",
+      "scope": "같은 의서의 木香順氣散 이름만 공유한다. 복부통증 10미형과 종창 7미 산제의 구성을 각각 보존한다.",
+      "quote": "같은 의서의 「腫脹源流（痞滿）」에도 이름이 같은 **7미 산제**가 있습니다. 이 기록은 정향·단향·목향·구인(蔻仁) 각 二兩, 곽향·자감초 각 八兩, 사인 四兩의 제조량과 매회 二錢을 별기합니다. **복부통증 10미형과 종창 7미형을 별개의 수록형으로 보존**하고, 향사육군자탕 및 목차의 ‘목향순기탕’과도 이름·제형·구성을 각각 대조합니다."
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--citrus-peel",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "citrus-peel",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 一錢半; 진피 去白, 반하 薑汁炒, 복령 去皮.",
+      "quote": "| 진피·반하·복령 | 각 一錢半; 진피 去白, 반하 薑汁炒, 복령 去皮 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--pinellia",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "pinellia",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 一錢半; 진피 去白, 반하 薑汁炒, 복령 去皮.",
+      "quote": "| 진피·반하·복령 | 각 一錢半; 진피 去白, 반하 薑汁炒, 복령 去皮 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--poria",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "poria",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 一錢半; 진피 去白, 반하 薑汁炒, 복령 去皮.",
+      "quote": "| 진피·반하·복령 | 각 一錢半; 진피 去白, 반하 薑汁炒, 복령 去皮 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--licorice",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 三分.",
+      "quote": "| 감초 | 三分 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--chuanxiong",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 八分; 황금 酒炒.",
+      "quote": "| 천궁·황금 | 각 八分; 황금 酒炒 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--scutellaria",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "scutellaria",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 八分; 황금 酒炒.",
+      "quote": "| 천궁·황금 | 각 八分; 황금 酒炒 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--angelica-dahurica",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "angelica-dahurica",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 七分.",
+      "quote": "| 백지·강활 | 각 七分 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--notopterygium",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "notopterygium",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 七分.",
+      "quote": "| 백지·강활 | 각 七分 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--citrus-immature",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "citrus-immature",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 一錢, 麩炒.",
+      "quote": "| 지실 | 一錢; 麩炒 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--arisaema",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "arisaema",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 六分; 남성 薑汁炒.",
+      "quote": "| 남성·방풍·세신 | 각 六分; 남성 薑汁炒 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--saposhnikovia",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "saposhnikovia",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 六分; 남성 薑汁炒.",
+      "quote": "| 남성·방풍·세신 | 각 六分; 남성 薑汁炒 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--asarum",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "asarum",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 기본 구성. 각 六分; 남성 薑汁炒.",
+      "quote": "| 남성·방풍·세신 | 각 六分; 남성 薑汁炒 |"
+    },
+    {
+      "id": "qingyun-huatan-wanbing-twelve--containsHerb--fresh-ginger",
+      "subject": "qingyun-huatan-wanbing-twelve",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 전탕 추가재료. 三片. 방후의 조건별 가감약은 기본 약미에 추가하지 않는다.",
+      "quote": "한 제를 썰어 생강 三片을 더하고 물에 달여 따뜻하게 복용한다는 기록입니다. 分은 수록본의 원문 단위로 보존합니다. 방후는 기허에 인삼 七分과 백출, 열에 황련 六分, 혈허에 천궁·당귀 각 一錢을 더하는 가감을 따로 싣습니다. **백출의 가미량은 이 문장에 없으며**, 기본방의 천궁 八分과 방후의 천궁 一錢도 각각의 기록으로 구분합니다."
     }
   ]
 }
