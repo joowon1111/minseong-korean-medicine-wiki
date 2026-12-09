@@ -64,6 +64,7 @@ tags: [방제학, 바른방제학, 출전별구성]
 | 139. [진인화철탕](zhenren-huatie-tang.md) | 만병회춘 | 17미·빈랑의 비중과 적취 문맥 |
 | 149. [행기향소산](xingqi-xiangsu-san.md) | 만병회춘 | 기본 9미와 창출·총백·소식약 가미 |
 | 156. [축어탕](zhuyu-tang.md) | 직지방 / 증치준승 | 혈분·통변 14미와 다른 축어방 구분 |
+| 164. [퇴황산 · 인진퇴황산 비교](injin-ho-tang.md#tuihuang-wanbing-shoushi-comparison) | 의림개착 | 만병회춘 11미·약량 미기재와 공정현 수세보원의 약량·조건부 가미 |
 
 귤피탕의 귤피·생강, 회생산의 진피·곽향은 같은 두 약짜리 처방이면서도 구역·한과 방향화습의 비중이 다릅니다. 목방기탕은 수음·열·기허가 함께 제시되어, 중초 불편만으로 선택하는 처방과 구분합니다.
 
@@ -156,6 +157,7 @@ tags: [방제학, 바른방제학, 출전별구성]
 | 173. [영양각탕](lingyangjiao-tang.md) | 정전방 / 증치준승 | 증치준승 근비 7미와 영양각탕 이방 구분 |
 | 51. [가미조중익기탕](#jiawei-tiaozhong-yiqi) | 李東垣方 | 의학정전의 동원 인용 11미와 심씨 12미 |
 | 137. [청훈화담탕](../conditions/dizziness.md#qingyun-huatan-wanbing-version) | 의림개착 | 만병회춘 12미·원문 分·기허와 혈허·열의 별도 가감 |
+| 92. [청열사습탕](ermiao-san.md#qingre-xieshi-shenshi-version) | 정전 | 직접 대조한 심씨 13미·황백 鹽酒炒·통증과 부종·열의 별도 가감 |
 
 ## 수록본에 따라 달라지는 구성·약량 {#source-version-details}
 
