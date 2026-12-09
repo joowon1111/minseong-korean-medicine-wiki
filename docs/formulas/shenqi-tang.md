@@ -16,8 +16,8 @@ search_primary_queries: [삼기탕, 삼기탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 人參·黃耆 蜜水炒·當歸·生地黃·白朮 去蘆·芍藥 炒·茯苓 去皮 | 각 一錢 | 보기·혈분·건비 |
-| 升麻·桔梗·陳皮·甘草 炙 | 각 五分 | 승거·기기 소통·조화 |
+| [人參](../herbs/ginseng.md)·[黃耆 蜜水炒](../herbs/astragalus.md)·[當歸](../herbs/angelica.md)·[生地黃](../herbs/fresh-rehmannia.md)·[白朮 去蘆](../herbs/atractylodes.md)·[芍藥 炒](../herbs/white-peony.md#processing)·[茯苓 去皮](../herbs/poria.md) | 각 一錢 | 보기·혈분·건비 |
+| [升麻](../herbs/cimicifuga.md)·[桔梗](../herbs/platycodon.md)·[陳皮](../herbs/citrus-peel.md)·[甘草 炙](../herbs/licorice.md) | 각 五分 | 승거·기기 소통·조화 |
 
 생강·대조와 달여 식전에 복용하는 기록이며, 허한 가감의 건강은 기본 목록과 별도로 적습니다.
 

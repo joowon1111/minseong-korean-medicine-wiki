@@ -58,6 +58,9 @@ last_reviewed: 2026-10-08
 
 혈분·이기의 배합을 공유하면서 온통 약미와 용매의 상세 표기가 다른 사례입니다. 실제 탕약·추출제·임상시험 제제의 구성표를 확인해 어떤 수록형인지 명시합니다.
 
+
+수록 약명별 본초: [당귀미](../herbs/angelica.md) · [적작약](../herbs/red-peony.md) · [오약](../herbs/lindera-root.md) · [향부자](../herbs/cyperus.md) · [소목](../herbs/sappan-heartwood.md) · [홍화](../herbs/safflower.md) · [도인](../herbs/peach-kernel.md) · [감초](../herbs/licorice.md)
+
 ### 흉복협통의 원문과 기·혈을 함께 푸는 이유 {#trauma-qi-blood-original}
 
 > 治打撲以致氣凝血結，胸腹脅痛，或寒熱。

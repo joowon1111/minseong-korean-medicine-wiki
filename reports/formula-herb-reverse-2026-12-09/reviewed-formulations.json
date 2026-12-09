@@ -1,0 +1,991 @@
+[
+  {
+    "path": "formulas/liuyi-san.md",
+    "formula": "liuyi-san-shanghan-biaoben",
+    "label": "육일산 — 상한표본심법유췌 수록형",
+    "source": "formulas/liuyi-san.md#source-composition",
+    "herbs": [
+      "talc",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/huangqin-wan.md",
+    "formula": "huangqin-wan-zhengzhi-youke-dysentery-seven",
+    "label": "황금환 — 증치준승 유과 이질 7미형",
+    "source": "formulas/huangqin-wan.md#source-composition",
+    "herbs": [
+      "scutellaria",
+      "trichosanthes-root",
+      "coptis",
+      "angelica",
+      "ailanthus-bark-source-name",
+      "terminalia-chebula-source-name",
+      "mume-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/wuling-san.md",
+    "formula": "wuling-jinkui",
+    "label": "오령산 — 금궤요략 담음해수병 수록형",
+    "source": "formulas/wuling-san.md#jinkui-version",
+    "herbs": [
+      "alisma",
+      "polyporus",
+      "poria",
+      "atractylodes",
+      "cinnamon-twig"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/runfei-chusou-yin.md",
+    "formula": "runfei-chusou-yin-shenshi",
+    "label": "윤폐제수음 — 심씨존생서 수록형",
+    "source": "formulas/runfei-chusou-yin.md#source-composition",
+    "herbs": [
+      "tussilago-flower",
+      "aster-root",
+      "ephedra",
+      "citrus-peel",
+      "gypsum",
+      "pinellia",
+      "platycodon",
+      "mulberry-root-bark",
+      "citrus-aurantium-immature",
+      "mume-fruit",
+      "poppy-capsule-history",
+      "apricot-kernel",
+      "mint",
+      "licorice",
+      "schisandra",
+      "fresh-ginger",
+      "tea-leaf-source-name"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/yangzang-tang.md",
+    "formula": "yangzang-tang-zhengzhi-leifang",
+    "label": "양장탕 — 증치준승·유방 수록형",
+    "source": "formulas/yangzang-tang.md#source-composition",
+    "herbs": [
+      "ginseng",
+      "atractylodes",
+      "angelica",
+      "white-peony",
+      "aucklandia",
+      "licorice",
+      "cinnamon-bark",
+      "nutmeg-source-name",
+      "poppy-capsule-history",
+      "terminalia-flesh-source-name"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/dahuang-mudanpi-tang.md",
+    "formula": "dahuang-mudan-jinkui",
+    "label": "대황목단탕 — 금궤요략 瓜子 수록형",
+    "source": "formulas/dahuang-mudanpi-tang.md#jinkui-composition",
+    "herbs": [
+      "rhubarb",
+      "moutan",
+      "peach-kernel",
+      "guazi-jinkui-source-name",
+      "mirabilite"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/baidu-san.md",
+    "formula": "baidu-san-huoren",
+    "label": "패독산 — 유증활인서 수록형",
+    "source": "formulas/baidu-san.md#source-composition",
+    "herbs": [
+      "notopterygium",
+      "angelica-pubescens",
+      "peucedanum-root",
+      "bupleurum",
+      "chuanxiong",
+      "citrus-aurantium-immature",
+      "white-poria",
+      "platycodon",
+      "ginseng",
+      "licorice",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/sigyeong-banha-tang.md",
+    "formula": "sigyeong-banha-donguibogam-db",
+    "label": "시경반하탕 — 동의보감 인용 DB 9미형",
+    "source": "formulas/sigyeong-banha-tang.md#donguibogam-version",
+    "herbs": [
+      "bupleurum",
+      "pinellia",
+      "trichosanthes-seed",
+      "scutellaria",
+      "citrus-aurantium-immature",
+      "platycodon",
+      "green-citrus-peel",
+      "apricot-kernel",
+      "licorice",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/xianfang-huoming-yin.md",
+    "formula": "xianfang-huoming-yin-zhengzhi-yangyi",
+    "label": "선방활명음 — 증치준승·양의 수록형",
+    "source": "formulas/xianfang-huoming-yin.md#source-composition",
+    "herbs": [
+      "frankincense-source-name",
+      "saposhnikovia",
+      "angelica-dahurica",
+      "beimu-source-name",
+      "red-peony",
+      "angelica-tail-source-name",
+      "myrrh",
+      "gleditsia-spine-source-name",
+      "trichosanthes-root",
+      "licorice-node-source-name",
+      "pangolin-scale-history",
+      "citrus-peel",
+      "honeysuckle"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/ziyin-jianghuo-tang.md",
+    "formula": "ziyin-jianghuo-shenshi-eleven",
+    "label": "자음강화탕 — 심씨존생서 신수부족 11미형",
+    "source": "formulas/ziyin-jianghuo-tang.md#shenshi-variants",
+    "herbs": [
+      "angelica",
+      "white-peony",
+      "fresh-rehmannia",
+      "prepared-rehmannia",
+      "atractylodes",
+      "asparagus-root",
+      "ophiopogon",
+      "citrus-peel",
+      "anemarrhena",
+      "phellodendron",
+      "licorice",
+      "fresh-ginger",
+      "jujube-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/tuoli-xiaodu-san.md",
+    "formula": "tuoli-xiaodu-san-yixue-rumen",
+    "label": "탁리소독산·탁리소독음 — 의학입문 수록형",
+    "source": "formulas/tuoli-xiaodu-san.md#source-composition",
+    "herbs": [
+      "ginseng",
+      "astragalus",
+      "angelica",
+      "shaoyao-source-name",
+      "atractylodes",
+      "poria",
+      "citrus-peel",
+      "forsythia",
+      "angelica-dahurica",
+      "honeysuckle",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/jingjie-lianqiao-tang.md",
+    "formula": "jingjie-lianqiao-shenshi-ear",
+    "label": "형개연교탕 — 심씨존생서 耳膿 수록형",
+    "source": "formulas/jingjie-lianqiao-tang.md#shenshi-version",
+    "herbs": [
+      "schizonepeta",
+      "forsythia",
+      "saposhnikovia",
+      "angelica",
+      "chuanxiong",
+      "white-peony",
+      "bupleurum",
+      "scutellaria",
+      "citrus-aurantium-immature",
+      "gardenia",
+      "angelica-dahurica",
+      "platycodon",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/kaijie-shujin-tang.md",
+    "formula": "kaijie-shujin-tang-shenshi",
+    "label": "개결서근탕 — 심씨존생서 수록형",
+    "source": "formulas/kaijie-shujin-tang.md#source-composition",
+    "herbs": [
+      "perilla-zisu-source-name",
+      "citrus-peel",
+      "cyperus",
+      "lindera-root",
+      "chuanxiong",
+      "angelica",
+      "notopterygium",
+      "atractylodes-lancea",
+      "arisaema",
+      "pinellia",
+      "cinnamon-twig",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/xigan-mingmu-tang.md",
+    "formula": "xigan-mingmu-tang-donguibogam-db",
+    "label": "세간명목탕 — 동의보감 회춘 인용 DB 19미형",
+    "source": "formulas/xigan-mingmu-tang.md#source-composition",
+    "herbs": [
+      "notopterygium",
+      "saposhnikovia",
+      "schizonepeta",
+      "mint",
+      "vitex-fruit",
+      "gamgukhwa-source-name",
+      "platycodon",
+      "scutellaria",
+      "coptis",
+      "gardenia",
+      "gypsum",
+      "cassia-seed-source-name",
+      "tribulus-fruit",
+      "angelica-tail-source-name",
+      "chuanxiong",
+      "red-peony",
+      "fresh-rehmannia",
+      "licorice",
+      "forsythia"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/tongjing-tang.md",
+    "formula": "tongjing-tang-fuke-yuchi",
+    "label": "통경탕 — 부과옥척 수록형",
+    "source": "formulas/tongjing-tang.md#source-composition",
+    "herbs": [
+      "angelica",
+      "sparganium-source-name",
+      "zedoary-rhizome",
+      "aucklandia",
+      "prepared-rehmannia",
+      "guangui-classical-source-name",
+      "safflower",
+      "sappan-heartwood",
+      "dragon-blood-source-name"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/gouteng-san.md",
+    "formula": "gouteng-san-benshi",
+    "label": "조등산 — 본사방 복령·복신 11미형",
+    "source": "formulas/gouteng-san.md#benshi-original",
+    "herbs": [
+      "uncaria",
+      "citrus-peel",
+      "pinellia",
+      "ophiopogon",
+      "poria",
+      "poria-spirit",
+      "ginseng",
+      "gamgukhwa-source-name",
+      "saposhnikovia",
+      "licorice",
+      "gypsum",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/shiliuwei-liuqi-yin.md",
+    "formula": "shiliuwei-liuqi-yin-zhengzhi-yangyi",
+    "label": "십육미유기음 — 증치준승·양의 수록형",
+    "source": "formulas/shiliuwei-liuqi-yin.md#source-composition",
+    "herbs": [
+      "chuanxiong",
+      "angelica",
+      "shaoyao-source-name",
+      "saposhnikovia",
+      "guangui-classical-source-name",
+      "platycodon",
+      "angelica-dahurica",
+      "perilla-zisu-source-name",
+      "ginseng",
+      "astragalus",
+      "licorice",
+      "aucklandia",
+      "areca-seed-source-name",
+      "magnolia-bark",
+      "lindera-root",
+      "citrus-aurantium-immature"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/tongqi-qufeng-tang.md",
+    "formula": "tongqi-qufeng-tang-shenshi",
+    "label": "통기구풍탕 — 심씨존생서 수록형",
+    "source": "formulas/tongqi-qufeng-tang.md#source-composition",
+    "herbs": [
+      "lindera-root",
+      "chuanxiong",
+      "angelica-dahurica",
+      "platycodon",
+      "citrus-peel",
+      "atractylodes",
+      "licorice",
+      "ephedra",
+      "citrus-aurantium-immature",
+      "ginseng",
+      "fresh-ginger",
+      "jujube-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/xingxue-jiedu-tang.md",
+    "formula": "xingxue-jiedu-tang-zabing-yuanliu",
+    "label": "행혈해독탕 — 잡병원류서촉 수록형",
+    "source": "formulas/xingxue-jiedu-tang.md#source-composition",
+    "herbs": [
+      "ginseng",
+      "atractylodes",
+      "astragalus",
+      "angelica-tail-source-name",
+      "fresh-rehmannia",
+      "prepared-rehmannia",
+      "notopterygium",
+      "angelica-pubescens",
+      "poria",
+      "chuanxiong",
+      "citrus-peel",
+      "licorice",
+      "sappan-heartwood",
+      "safflower",
+      "honeysuckle",
+      "frankincense-source-name",
+      "myrrh",
+      "apricot-kernel",
+      "peach-kernel"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/yangxin-tang.md",
+    "formula": "yangxin-tang-zhengzhi-leifang",
+    "label": "양심탕 — 증치준승·유방 수록형",
+    "source": "formulas/yangxin-tang.md#source-composition",
+    "herbs": [
+      "astragalus",
+      "poria-spirit",
+      "white-poria",
+      "pinellia-ferment",
+      "angelica",
+      "chuanxiong",
+      "polygala",
+      "ziziphus-seed",
+      "lagui-source-name",
+      "thuja-seed",
+      "schisandra",
+      "ginseng",
+      "licorice",
+      "fresh-ginger",
+      "jujube-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/xixin-tang.md",
+    "formula": "xixin-tang-shenshi-yaohan",
+    "label": "세신탕 — 심시요함 수록형",
+    "source": "formulas/xixin-tang.md#source-composition",
+    "herbs": [
+      "asarum",
+      "citrus-peel",
+      "chuanxiong",
+      "pinellia",
+      "angelica-pubescens",
+      "white-poria",
+      "angelica-dahurica",
+      "licorice",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/shangxia-fenxiao-daoqi-tang.md",
+    "formula": "shangxia-fenxiao-daoqi-tang-wanbing",
+    "label": "상하분소도기탕 — 만병회춘 수록형",
+    "source": "formulas/shangxia-fenxiao-daoqi-tang.md#source-composition",
+    "herbs": [
+      "coptis",
+      "citrus-aurantium-immature",
+      "platycodon",
+      "mulberry-root-bark",
+      "chuanxiong",
+      "poria",
+      "magnolia-bark",
+      "green-citrus-peel",
+      "cyperus",
+      "pinellia",
+      "gualou-source-name",
+      "alisma",
+      "akebia-stem",
+      "areca-seed-source-name",
+      "barley-malt",
+      "licorice",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/qingzang-tang.md",
+    "formula": "qingzang-tang-wanbing",
+    "label": "청장탕 — 만병회춘 수록형",
+    "source": "formulas/qingzang-tang.md#source-composition",
+    "herbs": [
+      "angelica",
+      "sanguisorba-root",
+      "chuanxiong",
+      "sophora-fruit-source-name",
+      "fresh-rehmannia",
+      "white-peony",
+      "coptis",
+      "biota-leaf",
+      "donkey-hide-gelatin",
+      "scutellaria",
+      "gardenia",
+      "phellodendron"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/yiqi-anshen-tang.md",
+    "formula": "yiqi-anshen-tang-shenshi-dream",
+    "label": "익기안신탕 — 심씨존생서 치몽방 복신·밀황기형",
+    "source": "formulas/yiqi-anshen-tang.md#source-composition",
+    "herbs": [
+      "angelica",
+      "poria-spirit",
+      "fresh-rehmannia",
+      "ophiopogon",
+      "ziziphus-seed",
+      "polygala",
+      "ginseng",
+      "astragalus",
+      "bile-prepared-arisaema",
+      "bamboo-leaf",
+      "licorice",
+      "coptis",
+      "fresh-ginger",
+      "jujube-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/shengma-jiedu-tang.md",
+    "formula": "shengma-jiedu-tang-zhengzhi-youke",
+    "label": "승마해독탕 — 증치준승·유과 수록형",
+    "source": "formulas/shengma-jiedu-tang.md#source-composition",
+    "herbs": [
+      "cimicifuga",
+      "pueraria",
+      "schizonepeta-spike-source-name",
+      "bupleurum",
+      "peucedanum-root",
+      "arctium",
+      "platycodon",
+      "saposhnikovia",
+      "notopterygium",
+      "red-peony",
+      "lophatherum-source-name",
+      "forsythia",
+      "ginseng",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/shiwei-daochi-san.md",
+    "formula": "shiwei-daochi-san-shenshi",
+    "label": "십미도적산 — 심씨존생서 수록형",
+    "source": "formulas/shiwei-daochi-san.md#source-composition",
+    "herbs": [
+      "digupi",
+      "coptis",
+      "scutellaria",
+      "ophiopogon",
+      "pinellia",
+      "poria-spirit",
+      "red-peony",
+      "akebia-stem",
+      "fresh-rehmannia",
+      "licorice",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/shichang-san.md",
+    "formula": "shichang-san-shenshi",
+    "label": "실장산 — 심씨존생서 수록형",
+    "source": "formulas/shichang-san.md#source-composition",
+    "herbs": [
+      "magnolia-bark",
+      "nutmeg-source-name",
+      "terminalia-pericarp-source-name",
+      "amomum",
+      "citrus-peel",
+      "atractylodes-lancea",
+      "red-poria",
+      "aucklandia",
+      "licorice",
+      "fresh-ginger",
+      "jujube-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/zhike-san.md",
+    "formula": "zhike-san-benshi-epigastric-four",
+    "label": "지각산 — 본사방 심하비민 4미형",
+    "source": "formulas/zhike-san.md#source-composition",
+    "herbs": [
+      "citrus-aurantium-immature",
+      "atractylodes",
+      "cyperus",
+      "areca-seed-source-name"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/quansheng-huoxue-tang.md",
+    "formula": "quansheng-huoxue-tang-lanshi",
+    "label": "전생활혈탕 — 난실비장 수록형",
+    "source": "formulas/quansheng-huoxue-tang.md#source-composition",
+    "herbs": [
+      "safflower",
+      "vitex-fruit",
+      "asarum",
+      "fresh-rehmannia",
+      "prepared-rehmannia",
+      "gaoben-source-name",
+      "chuanxiong",
+      "saposhnikovia",
+      "notopterygium",
+      "angelica-pubescens",
+      "licorice",
+      "bupleurum",
+      "angelica-body-source-name",
+      "pueraria",
+      "white-peony",
+      "cimicifuga"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/zhenren-huatie-tang.md",
+    "formula": "zhenren-huatie-tang-wanbing",
+    "label": "진인화철탕 — 만병회춘 수록형",
+    "source": "formulas/zhenren-huatie-tang.md#source-composition",
+    "herbs": [
+      "sparganium-source-name",
+      "zedoary-rhizome",
+      "green-citrus-peel",
+      "citrus-peel",
+      "massa-medicata-fermentata",
+      "hawthorn",
+      "cyperus",
+      "citrus-immature",
+      "magnolia-bark",
+      "coptis",
+      "angelica",
+      "chuanxiong",
+      "peach-kernel",
+      "safflower",
+      "aucklandia",
+      "areca-seed-source-name",
+      "licorice",
+      "fresh-ginger",
+      "jujube-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/xijiao-shengma-tang.md",
+    "formula": "xijiao-shengma-tang-zhengzhi-leifang",
+    "label": "서각승마탕 — 증치준승·유방 수록형",
+    "source": "formulas/xijiao-shengma-tang.md#source-composition",
+    "herbs": [
+      "rhinoceros-horn-history",
+      "cimicifuga",
+      "saposhnikovia",
+      "notopterygium",
+      "angelica-dahurica",
+      "scutellaria",
+      "baifuzi-source-name",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/zishen-mingmu-tang.md",
+    "formula": "zishen-mingmu-tang-wanbing",
+    "label": "자신명목탕 — 만병회춘 수록형",
+    "source": "formulas/zishen-mingmu-tang.md#source-composition",
+    "herbs": [
+      "angelica",
+      "chuanxiong",
+      "white-peony",
+      "fresh-rehmannia",
+      "prepared-rehmannia",
+      "platycodon",
+      "ginseng",
+      "gardenia",
+      "coptis",
+      "angelica-dahurica",
+      "vitex-fruit",
+      "chrysanthemum",
+      "licorice",
+      "tea-leaf-source-name",
+      "juncus-pith-source-name"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/ziyin-dihuang-tang.md",
+    "formula": "ziyin-dihuang-tang-wanbing",
+    "label": "자음지황탕 — 만병회춘 수록형",
+    "source": "formulas/ziyin-dihuang-tang.md#source-composition",
+    "herbs": [
+      "prepared-rehmannia",
+      "dioscorea",
+      "cornus-fruit",
+      "angelica",
+      "chuanxiong",
+      "white-peony",
+      "moutan",
+      "alisma",
+      "white-poria",
+      "phellodendron",
+      "acorus",
+      "anemarrhena",
+      "polygala"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/huanglian-tang-wanbing.md",
+    "formula": "huanglian-tang-wanbing-wanbing",
+    "label": "황련탕 — 만병회춘 수록형",
+    "source": "formulas/huanglian-tang-wanbing.md#source-composition",
+    "herbs": [
+      "coptis",
+      "gardenia",
+      "fresh-rehmannia",
+      "ophiopogon",
+      "angelica",
+      "shaoyao-source-name",
+      "mint",
+      "rhinoceros-horn-history",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/xingqi-xiangsu-san.md",
+    "formula": "xingqi-xiangsu-san-wanbing",
+    "label": "행기향소산 — 만병회춘 수록형",
+    "source": "formulas/xingqi-xiangsu-san.md#source-composition",
+    "herbs": [
+      "perilla-zisu-source-name",
+      "citrus-peel",
+      "cyperus",
+      "lindera-root",
+      "chuanxiong",
+      "notopterygium",
+      "citrus-aurantium-immature",
+      "ephedra",
+      "licorice",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": [
+      "| 蒼朮 | 습이 있을 때 가미 | 기본 목록과 별도 |"
+    ]
+  },
+  {
+    "path": "formulas/chuanxiong-rougui-tang.md",
+    "formula": "chuanxiong-rougui-tang-lanshi",
+    "label": "천궁육계탕 — 난실비장 수록형",
+    "source": "formulas/chuanxiong-rougui-tang.md#source-composition",
+    "herbs": [
+      "stephania-root",
+      "saposhnikovia",
+      "massa-medicata-fermentata",
+      "angelica-pubescens",
+      "chuanxiong",
+      "bupleurum",
+      "cinnamon-bark",
+      "angelica-tip-source-name",
+      "licorice",
+      "atractylodes-lancea",
+      "peach-kernel",
+      "notopterygium"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/zhuyu-tang.md",
+    "formula": "zhuyu-tang-zhengzhi-leifang",
+    "label": "축어탕 — 증치준승·유방 수록형",
+    "source": "formulas/zhuyu-tang.md#source-composition",
+    "herbs": [
+      "chuanxiong",
+      "angelica-dahurica",
+      "red-peony",
+      "dried-rehmannia",
+      "citrus-aurantium-immature",
+      "donkey-hide-gelatin",
+      "poria",
+      "trogopterus-feces",
+      "zedoary-rhizome",
+      "poria-spirit",
+      "akebia-stem",
+      "licorice",
+      "peach-kernel",
+      "rhubarb"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/shenqi-tang.md",
+    "formula": "shenqi-tang-wanbing",
+    "label": "삼기탕 — 만병회춘 수록형",
+    "source": "formulas/shenqi-tang.md#source-composition",
+    "herbs": [
+      "ginseng",
+      "astragalus",
+      "angelica",
+      "fresh-rehmannia",
+      "atractylodes",
+      "shaoyao-source-name",
+      "poria",
+      "cimicifuga",
+      "platycodon",
+      "citrus-peel",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/qingfei-yin.md",
+    "formula": "qingfei-yin-zhizhi",
+    "label": "청폐음 — 인재직지방론 수록형",
+    "source": "formulas/qingfei-yin.md#source-composition",
+    "herbs": [
+      "peucedanum-root",
+      "schizonepeta",
+      "mulberry-root-bark",
+      "licorice",
+      "citrus-aurantium-immature",
+      "anemarrhena",
+      "beimu-source-name",
+      "mint",
+      "red-poria",
+      "platycodon",
+      "perilla-zisu-source-name",
+      "donkey-hide-gelatin",
+      "apricot-kernel",
+      "asparagus-root",
+      "fresh-ginger",
+      "mume-fruit"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/huanglian-dihuang-tang.md",
+    "formula": "huanglian-dihuang-tang-wanbing",
+    "label": "황련지황탕 — 만병회춘 수록형",
+    "source": "formulas/huanglian-dihuang-tang.md#source-composition",
+    "herbs": [
+      "coptis",
+      "fresh-rehmannia",
+      "trichosanthes-root",
+      "schisandra",
+      "angelica",
+      "ginseng",
+      "pueraria",
+      "white-poria",
+      "ophiopogon",
+      "licorice",
+      "fresh-ginger",
+      "jujube-fruit",
+      "bamboo-leaf"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/danggui-susan.md",
+    "formula": "danggui-susan-shenshi-eight",
+    "label": "당귀수산 — 잡병원류서촉 8미형",
+    "source": "formulas/danggui-susan.md#shenshi-eight-herbs",
+    "herbs": [
+      "angelica-tail-source-name",
+      "red-peony",
+      "lindera-root",
+      "cyperus",
+      "sappan-heartwood",
+      "safflower",
+      "peach-kernel",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/jiaoai-siwu-tang.md",
+    "formula": "jiaoai-siwu-tang-wanbing",
+    "label": "교애사물탕 — 만병회춘 수록형",
+    "source": "formulas/jiaoai-siwu-tang.md#source-composition",
+    "herbs": [
+      "angelica",
+      "chuanxiong",
+      "white-peony",
+      "prepared-rehmannia",
+      "donkey-hide-gelatin",
+      "scutellaria",
+      "atractylodes",
+      "amomum",
+      "cyperus",
+      "mugwort-leaf",
+      "glutinous-rice-source-name"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/ziwan-tang.md",
+    "formula": "ziwan-tang-yixue-gangmu",
+    "label": "자완탕 — 의학강목 수록형",
+    "source": "formulas/ziwan-tang.md#source-composition",
+    "herbs": [
+      "aster-root",
+      "asparagus-root",
+      "platycodon",
+      "licorice",
+      "apricot-kernel",
+      "mulberry-root-bark",
+      "bamboo-shavings",
+      "honey"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/anrong-san.md",
+    "formula": "anrong-san-zhengzhi-leifang",
+    "label": "안영산 — 증치준승·유방 수록형",
+    "source": "formulas/anrong-san.md#source-composition",
+    "herbs": [
+      "ophiopogon",
+      "tongcao-historical-source-name",
+      "talc",
+      "angelica",
+      "juncus-pith-source-name",
+      "licorice",
+      "ginseng",
+      "asarum"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/lingyangjiao-tang.md",
+    "formula": "lingyangjiao-tang-zhengzhi-leifang",
+    "label": "영양각탕 — 증치준승·유방 수록형",
+    "source": "formulas/lingyangjiao-tang.md#source-composition",
+    "herbs": [
+      "antelope-horn-source-name",
+      "cinnamon-bark",
+      "aconite",
+      "angelica-pubescens",
+      "white-peony",
+      "saposhnikovia",
+      "chuanxiong",
+      "fresh-ginger"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/chaihu-yigan-tang.md",
+    "formula": "chaihu-yigan-tang-yixue-rumen",
+    "label": "시호억간탕 — 의학입문 수록형",
+    "source": "formulas/chaihu-yigan-tang.md#source-composition",
+    "herbs": [
+      "bupleurum",
+      "red-peony",
+      "moutan",
+      "green-citrus-peel",
+      "forsythia",
+      "fresh-rehmannia",
+      "digupi",
+      "cyperus",
+      "atractylodes-lancea",
+      "gardenia",
+      "chuanxiong",
+      "licorice",
+      "massa-medicata-fermentata"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/guzhen-tang.md",
+    "formula": "guzhen-tang-yixue-gangmu",
+    "label": "고진탕 — 의학강목 수록형",
+    "source": "formulas/guzhen-tang.md#source-composition",
+    "herbs": [
+      "cimicifuga",
+      "bupleurum",
+      "notopterygium",
+      "licorice",
+      "alisma",
+      "gentian-root",
+      "anemarrhena",
+      "phellodendron"
+    ],
+    "excluded_conditional_rows": []
+  },
+  {
+    "path": "formulas/sangpi-san.md",
+    "formula": "sangpi-san-zhizhi",
+    "label": "상피산 — 인재직지방론 수록형",
+    "source": "formulas/sangpi-san.md#source-composition",
+    "herbs": [
+      "mint",
+      "platycodon",
+      "chuanxiong",
+      "saposhnikovia",
+      "mulberry-root-bark",
+      "scutellaria",
+      "peucedanum-root",
+      "bupleurum",
+      "perilla-zisu-source-name",
+      "red-poria",
+      "citrus-aurantium-immature",
+      "licorice"
+    ],
+    "excluded_conditional_rows": []
+  }
+]

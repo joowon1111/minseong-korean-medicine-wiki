@@ -16,7 +16,7 @@ search_primary_queries: [안영산, 안영산 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 麥門冬 去心·通草·滑石·當歸·燈芯·甘草·人參·細辛 | 각 五分 | 통림·진액·혈분과 보익의 배합 |
+| [麥門冬 去心](../herbs/ophiopogon.md)·[通草](../herbs/tetrapanax-pith.md)·[滑石](../herbs/talc.md)·[當歸](../herbs/angelica.md)·[燈芯](../herbs/formulary-material-names.md#juncus-pith-source-name)·[甘草](../herbs/licorice.md)·[人參](../herbs/ginseng.md)·[細辛](../herbs/asarum.md) | 각 五分 | 통림·진액·혈분과 보익의 배합 |
 
 이 수록형은 물에 달이는 기록입니다. 목차의 散과 실제 수전 제법을 함께 표시합니다.
 

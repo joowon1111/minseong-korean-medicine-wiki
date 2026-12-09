@@ -18,8 +18,8 @@ search_primary_queries: [축어탕, 축어탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 川芎·白芷·赤芍藥·乾地黃·枳殼·阿膠·茯苓·五靈脂·蓬朮·茯神·木通·甘草 生 | 각 一錢 | 혈분·기체·수습을 함께 조절 |
-| 桃仁 去皮尖炒·大黃 | 각 一錢半 | 활혈·통변의 비중 |
+| [川芎](../herbs/chuanxiong.md)·[白芷](../herbs/angelica-dahurica.md)·[赤芍藥](../herbs/red-peony.md)·[乾地黃](../herbs/rehmannia-root-fresh.md#processing)·[枳殼](../herbs/citrus-aurantium-immature.md)·[阿膠](../herbs/donkey-hide-gelatin.md)·[茯苓](../herbs/poria.md)·[五靈脂](../herbs/trogopterus-feces.md)·[蓬朮](../herbs/zedoary-rhizome.md)·[茯神](../herbs/poria-spirit.md)·[木通](../herbs/akebia-stem.md)·[甘草 生](../herbs/licorice.md) | 각 一錢 | 혈분·기체·수습을 함께 조절 |
+| [桃仁 去皮尖炒](../herbs/peach-kernel.md)·[大黃](../herbs/rhubarb.md) | 각 一錢半 | 활혈·통변의 비중 |
 
 전체를 二服으로 나누고 물·생강 三片·꿀 三匙를 함께 달이는 기록입니다. 위 약량표를 그대로 현대 한 번 복용량으로 옮기지 않습니다.
 

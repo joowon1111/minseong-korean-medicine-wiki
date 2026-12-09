@@ -16,9 +16,9 @@ search_primary_queries: [행기향소산, 행기향소산 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 紫蘇·陳皮·香附·烏藥·川芎·羌活·枳殼 麩炒·麻黃·甘草 | 각 약의 절대량 미기재 | 기본 9미 |
+| [紫蘇](../herbs/perilla-leaf.md)·[陳皮](../herbs/citrus-peel.md)·[香附](../herbs/cyperus.md)·[烏藥](../herbs/lindera-root.md)·[川芎](../herbs/chuanxiong.md)·[羌活](../herbs/notopterygium.md)·[枳殼 麩炒](../herbs/citrus-aurantium-immature.md)·[麻黃](../herbs/ephedra.md)·[甘草](../herbs/licorice.md) | 각 약의 절대량 미기재 | 기본 9미 |
 | 蒼朮 | 습이 있을 때 가미 | 기본 목록과 별도 |
-| 生薑 | 三片 | 전탕 추가 |
+| [生薑](../herbs/fresh-ginger.md) | 三片 | 전탕 추가 |
 
 잘게 썰어 생강 三片과 물에 달이는 수록형입니다.
 

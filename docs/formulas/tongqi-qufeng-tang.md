@@ -16,10 +16,10 @@ search_primary_queries: [통기구풍탕, 통기구풍탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 烏藥 | 一錢半 | 행기·통증의 중심 |
-| 川芎·白芷·桔梗·陳皮·白朮·甘草 | 각 一錢 | 두면부 소통·이기·건비 |
-| 麻黃·枳殼·人參 | 각 五分 | 선폐·행기와 보기 |
-| 生薑·大棗 | 三片·二枚 | 전탕 추가재료 |
+| [烏藥](../herbs/lindera-root.md) | 一錢半 | 행기·통증의 중심 |
+| [川芎](../herbs/chuanxiong.md)·[白芷](../herbs/angelica-dahurica.md)·[桔梗](../herbs/platycodon.md)·[陳皮](../herbs/citrus-peel.md)·[白朮](../herbs/atractylodes.md)·[甘草](../herbs/licorice.md) | 각 一錢 | 두면부 소통·이기·건비 |
+| [麻黃](../herbs/ephedra.md)·[枳殼](../herbs/citrus-aurantium-immature.md)·[人參](../herbs/ginseng.md) | 각 五分 | 선폐·행기와 보기 |
+| [生薑](../herbs/fresh-ginger.md)·[大棗](../herbs/jujube-fruit.md) | 三片·二枚 | 전탕 추가재료 |
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 

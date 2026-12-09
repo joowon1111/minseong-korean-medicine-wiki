@@ -16,9 +16,9 @@ status: 검토완료
 
 | 원문 구성 | 수록량·포제 |
 |---|---|
-| 鉤藤·陳皮·半夏·麥門冬·茯苓·茯神·人參·甘菊花·防風 | 각 半兩 |
-| 甘草 | 一分·炙 |
-| 石膏 | 一兩·生 |
+| [鉤藤](../herbs/uncaria.md)·[陳皮](../herbs/citrus-peel.md)·[半夏](../herbs/pinellia.md)·[麥門冬](../herbs/ophiopogon.md)·[茯苓](../herbs/poria.md)·[茯神](../herbs/poria-spirit.md)·[人參](../herbs/ginseng.md)·[甘菊花](../herbs/chrysanthemum.md)·[防風](../herbs/saposhnikovia.md) | 각 半兩 |
+| [甘草](../herbs/licorice.md) | 一分·炙 |
+| [石膏](../herbs/gypsum.md) | 一兩·生 |
 
 기본 11미에 **복령·복신을 각각** 적습니다. 제조분에서 매회 四錢을 취해 생강 七片·물 一盞半과 달이는 기록으로, 생강은 전탕 추가재료입니다. 반하는 끓는 물에 일곱 번 씻어 잘라 말리고, 진피는 거백, 맥문동은 거심, 복신은 거목으로 기록합니다. 감초의 分은 원문 단위를 보존하고 해당 역사적 단위와 현대 g을 별도로 확인합니다.
 

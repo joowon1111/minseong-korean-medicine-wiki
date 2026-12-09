@@ -16,9 +16,9 @@ search_primary_queries: [실장산, 실장산 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 厚朴·肉果·訶子皮·砂仁·陳皮·蒼朮·赤苓 | 각 一錢 | 중초의 습·기체와 수렴을 함께 조절 |
-| 木香·炙草 | 각 五分 | 행기·조화 |
-| 生薑·大棗 | 三片·二枚 | 전탕 추가 |
+| [厚朴](../herbs/magnolia-bark.md)·[肉果](../herbs/formulary-material-names.md#nutmeg-source-name)·[訶子皮](../herbs/formulary-material-names.md#terminalia-pericarp-source-name)·[砂仁](../herbs/amomum.md)·[陳皮](../herbs/citrus-peel.md)·[蒼朮](../herbs/atractylodes-lancea.md)·[赤苓](../herbs/poria.md#red-poria-in-formulas) | 각 一錢 | 중초의 습·기체와 수렴을 함께 조절 |
+| [木香](../herbs/aucklandia.md)·[炙草](../herbs/licorice.md) | 각 五分 | 행기·조화 |
+| [生薑](../herbs/fresh-ginger.md)·[大棗](../herbs/jujube-fruit.md) | 三片·二枚 | 전탕 추가 |
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 

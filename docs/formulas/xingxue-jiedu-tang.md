@@ -16,12 +16,12 @@ search_primary_queries: [행혈해독탕, 행혈해독탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 人參·白朮·黃耆·歸尾·生地·熟地 | 각 一錢 | 기혈·진액을 받치는 바탕 |
-| 羌活·獨活·茯苓·川芎·陳皮·炙草 | 각 八分 | 기기·수습·혈분·소통 |
-| 蘇木·紅花 | 각 五分 | 어체의 혈분 배합 |
-| 金銀花 | 二錢 | 청열·종독의 배합 |
-| 乳香·沒藥 | 각 一錢 | 혈분·산결 |
-| 杏仁泥·桃仁泥 | 각 六分 | 별도 진흙처럼 가는 제법 표기 |
+| [人參](../herbs/ginseng.md)·[白朮](../herbs/atractylodes.md)·[黃耆](../herbs/astragalus.md)·[歸尾](../herbs/angelica.md)·[生地](../herbs/fresh-rehmannia.md)·[熟地](../herbs/prepared-rehmannia.md) | 각 一錢 | 기혈·진액을 받치는 바탕 |
+| [羌活](../herbs/notopterygium.md)·[獨活](../herbs/angelica-pubescens.md)·[茯苓](../herbs/poria.md)·[川芎](../herbs/chuanxiong.md)·[陳皮](../herbs/citrus-peel.md)·[炙草](../herbs/licorice.md) | 각 八分 | 기기·수습·혈분·소통 |
+| [蘇木](../herbs/sappan-heartwood.md)·[紅花](../herbs/safflower.md) | 각 五分 | 어체의 혈분 배합 |
+| [金銀花](../herbs/honeysuckle.md) | 二錢 | 청열·종독의 배합 |
+| [乳香](../herbs/formulary-material-names.md#frankincense-source-name)·[沒藥](../herbs/myrrh.md) | 각 一錢 | 혈분·산결 |
+| [杏仁泥](../herbs/apricot-kernel.md)·[桃仁泥](../herbs/peach-kernel.md) | 각 六分 | 별도 진흙처럼 가는 제법 표기 |
 
 행인·도인은 泥, 유향·몰약은 분말로 처리하는 별도 단계가 기록됩니다. 현대 탕제에 그대로 옮길 때에는 제형·원료와 조제 공정을 각각 검토합니다.
 

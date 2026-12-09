@@ -77,7 +77,13 @@ class OntologyPages(unittest.TestCase):
         self.assertEqual(len(clause['statement_ids']), 1)
         for slug in ('perilla-leaf', 'magnolia-bark'):
             herb = self.pages[BASE + '/herbs/' + slug + '/']
-            self.assertEqual(herb['concept_ids'], [RESOURCE + '#' + slug])
+            expected = [slug]
+            if slug == 'perilla-leaf':
+                # The shared article now also preserves unqualified 紫蘇 by its
+                # own identity; it must not replace the explicit leaf concept.
+                expected.append('perilla-zisu-source-name')
+            self.assertEqual(herb['concept_ids'],
+                             [RESOURCE + '#' + key for key in expected])
             records = [n for n in herb['payload']['@graph'] if n['@type'] == 'rdf:Statement'
                        and n['rdf:subject']['@id'] == RESOURCE + '#banxia-houpo-jinkui']
             self.assertEqual(len(records), 1)

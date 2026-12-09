@@ -16,11 +16,11 @@ search_primary_queries: [서각승마탕, 서각승마탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 犀角 鎊 | 七錢 | 고전 원료명·처리 표기 |
-| 升麻 | 五錢 | 소산·상부 배합 |
-| 防風·羌活 | 각 五錢半 | 거풍·소산 |
-| 白芷·黃芩·白附子 | 각 二錢半 | 두면부·청열·담풍의 층 |
-| 甘草 | 一錢五分 | 조화 |
+| [犀角 鎊](../herbs/rhinoceros-horn-history.md) | 七錢 | 고전 원료명·처리 표기 |
+| [升麻](../herbs/cimicifuga.md) | 五錢 | 소산·상부 배합 |
+| [防風](../herbs/saposhnikovia.md)·[羌活](../herbs/notopterygium.md) | 각 五錢半 | 거풍·소산 |
+| [白芷](../herbs/angelica-dahurica.md)·[黃芩](../herbs/scutellaria.md)·[白附子](../herbs/formulary-material-names.md#baifuzi-source-name) | 각 二錢半 | 두면부·청열·담풍의 층 |
+| [甘草](../herbs/licorice.md) | 一錢五分 | 조화 |
 
 전체 제조분에서 매회 七錢을 취해 물에 달이는 기록입니다. 고전 약량표를 현재 환자의 자가 조제량으로 옮기지 않습니다.
 

@@ -16,10 +16,10 @@ search_primary_queries: [상하분소도기탕, 상하분소도기탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 黃連 薑汁炒·枳殼 麩炒·桔梗·桑白皮 蜜炙·川芎·茯苓·厚朴 薑汁炒·青皮·香附 | 각 二兩 | 청열·이기·화담과 기기의 승강 |
-| 半夏·栝蔞·澤瀉·木通·檳榔·麥芽 | 각 一兩 | 담·수습·식적을 함께 조절 |
-| 甘草 | 三錢 | 조화 |
-| 生薑 | 三片 | 전탕 추가 |
+| [黃連 薑汁炒](../herbs/coptis.md)·[枳殼 麩炒](../herbs/citrus-aurantium-immature.md)·[桔梗](../herbs/platycodon.md)·[桑白皮 蜜炙](../herbs/mulberry-root-bark.md)·[川芎](../herbs/chuanxiong.md)·[茯苓](../herbs/poria.md)·[厚朴 薑汁炒](../herbs/magnolia-bark.md)·[青皮](../herbs/green-citrus-peel.md)·[香附](../herbs/cyperus.md) | 각 二兩 | 청열·이기·화담과 기기의 승강 |
+| [半夏](../herbs/pinellia.md)·[栝蔞](../herbs/formulary-material-names.md#gualou-source-name)·[澤瀉](../herbs/alisma.md)·[木通](../herbs/akebia-stem.md)·[檳榔](../herbs/formulary-material-names.md#areca-seed-source-name)·[麥芽](../herbs/barley-malt.md) | 각 一兩 | 담·수습·식적을 함께 조절 |
+| [甘草](../herbs/licorice.md) | 三錢 | 조화 |
+| [生薑](../herbs/fresh-ginger.md) | 三片 | 전탕 추가 |
 
 원문은 썰어 달이는 법과 신곡 풀로 환을 만드는 법을 모두 제시하며, 환제명은 분소환(分消丸)입니다. 제조분의 兩과 매회 환 수를 별도로 기록합니다.
 

@@ -16,6 +16,7 @@ last_reviewed: '2026-10-07'
 
 | 찾는 방법 | 추천 출발점 |
 |---|---|
+| 고전 처방의 약명·부위·추가재료를 확인하고 싶어요 | [원문 약명과 구성 출처](formulary-material-names.md) |
 | 약재 이름을 알고 있어요 | 아래의 **대표 본초 바로가기** 또는 좌측 본초학 메뉴 |
 | 피로·불면·소화불량처럼 증상부터 찾고 싶어요 | [증상·치법으로 본초·방제 찾기](../herbal-integrated/by-symptom-treatment.md) |
 | 비슷한 약재의 차이가 궁금해요 | [주요 본초 비교·감별](../herbal-integrated/herb-comparisons.md) |

@@ -16,8 +16,8 @@ search_primary_queries: [황련지황탕, 황련지황탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 黃連·生地黃·天花粉·五味子·川當歸·人參·乾葛·白茯苓·麥門冬·甘草 | 각 一錢 | 기본 10미 등량 |
-| 生薑·大棗·竹葉 | 一片·一枚·十片 | 전탕 추가 |
+| [黃連](../herbs/coptis.md)·[生地黃](../herbs/fresh-rehmannia.md)·[天花粉](../herbs/trichosanthes-root.md)·[五味子](../herbs/schisandra.md)·[川當歸](../herbs/angelica.md)·[人參](../herbs/ginseng.md)·[乾葛](../herbs/pueraria.md)·[白茯苓](../herbs/poria.md)·[麥門冬](../herbs/ophiopogon.md)·[甘草](../herbs/licorice.md) | 각 一錢 | 기본 10미 등량 |
+| [生薑](../herbs/fresh-ginger.md)·[大棗](../herbs/jujube-fruit.md)·[竹葉](../herbs/bamboo-leaf.md) | 一片·一枚·十片 | 전탕 추가 |
 
 한 첩으로 달이는 법과 박하를 더한 꿀환의 함화법이 따로 기록됩니다. 탕제의 추가재료와 환제의 박하를 한 기본 목록에 합치지 않습니다.
 

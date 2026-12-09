@@ -16,10 +16,10 @@ search_primary_queries: [십육미유기음, 십육미유기음 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 川芎·當歸·芍藥 | 절대량 미기재 | 혈분을 조화 |
-| 防風·官桂·桔梗·白芷·紫蘇 | 절대량 미기재 | 소산·온통·상부 소통 |
-| 人參·黃耆·甘草 | 절대량 미기재 | 보기·회복과 조화 |
-| 木香·檳榔·厚朴·烏藥·枳殼 | 절대량 미기재 | 기의 울체를 소통 |
+| [川芎](../herbs/chuanxiong.md)·[當歸](../herbs/angelica.md)·[芍藥](../herbs/white-peony.md#processing) | 절대량 미기재 | 혈분을 조화 |
+| [防風](../herbs/saposhnikovia.md)·[官桂](../herbs/cinnamon-bark.md)·[桔梗](../herbs/platycodon.md)·[白芷](../herbs/angelica-dahurica.md)·[紫蘇](../herbs/perilla-leaf.md) | 절대량 미기재 | 소산·온통·상부 소통 |
+| [人參](../herbs/ginseng.md)·[黃耆](../herbs/astragalus.md)·[甘草](../herbs/licorice.md) | 절대량 미기재 | 보기·회복과 조화 |
+| [木香](../herbs/aucklandia.md)·[檳榔](../herbs/formulary-material-names.md#areca-seed-source-name)·[厚朴](../herbs/magnolia-bark.md)·[烏藥](../herbs/lindera-root.md)·[枳殼](../herbs/citrus-aurantium-immature.md) | 절대량 미기재 | 기의 울체를 소통 |
 
 원문 제법은 잘게 썰어 물에 달이는 방식입니다. 후대 용량을 채택할 때에는 그 책과 제형을 별도로 기록합니다.
 

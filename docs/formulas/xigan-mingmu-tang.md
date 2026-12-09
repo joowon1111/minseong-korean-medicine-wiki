@@ -14,10 +14,10 @@ search_primary_queries: [세간명목탕, 세간명목탕 구성]
 
 | 구성축 | 약재 | DB 수록량 |
 |---|---|---|
-| 소풍·두면부 소통 | 강활·방풍·형개·박하·만형자·감국·길경 | 각각 1.875g |
-| 청열·명목 | 황금·황련·치자·석고·초결명·백질려 | 각각 1.875g |
-| 혈분·진액 | 당귀미·천궁·적작약·생지황 | 각각 1.875g |
-| 배합 조화 | 감초 | 1.875g |
+| 소풍·두면부 소통 | [강활](../herbs/notopterygium.md)·[방풍](../herbs/saposhnikovia.md)·[형개](../herbs/schizonepeta.md)·[박하](../herbs/mint.md)·[만형자](../herbs/vitex-fruit.md)·[감국](../herbs/chrysanthemum.md)·[길경](../herbs/platycodon.md) | 각각 1.875g |
+| 청열·명목 | [연교](../herbs/forsythia.md)·[황금](../herbs/scutellaria.md)·[황련](../herbs/coptis.md)·[치자](../herbs/gardenia.md)·[석고](../herbs/gypsum.md)·[초결명](../herbs/formulary-material-names.md#cassia-seed-source-name)·[백질려](../herbs/tribulus-fruit.md) | 각각 1.875g |
+| 혈분·진액 | [당귀미](../herbs/angelica.md)·[천궁](../herbs/chuanxiong.md)·[적작약](../herbs/red-peony.md)·[생지황](../herbs/fresh-rehmannia.md) | 각각 1.875g |
+| 배합 조화 | [감초](../herbs/licorice.md) | 1.875g |
 
 기본 19미 등량이며, DB는 썰어서 물에 달이는 제법을 기록합니다. 감초도 같은 양으로 적혀 있어, 다른 약의 절반으로 임의 변경하지 않습니다.
 

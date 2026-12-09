@@ -148,6 +148,7 @@ def acupoints():
 
 def herb_cards():
     excluded = {'index', 'sasang-formula-reverse-index', 'astragalus-tonic-guide',
+                'formulary-material-names',
                 'alisma-extra', 'musk', 'fresh-rehmannia', 'rehmannia-preparata',
                 # Newly expanded references enter the daily herb rotation; keep the
                 # separately curated, committed quiz deck focused on its selected core.

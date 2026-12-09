@@ -16,12 +16,12 @@ search_primary_queries: [양장탕, 양장탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 人參·白朮·當歸 | 각 六錢 | 보기·건비·양혈 |
-| 白芍藥·木香 | 각 一兩六錢 | 완급·행기 |
-| 甘草·肉桂 | 각 八錢 | 조화·온통 |
-| 肉豆蔻 麵裹煨 | 半兩 | 수렴·온중 |
-| 御米殼 蜜炙 | 三兩六錢 | 역사적 수렴 원료 |
-| 訶子肉 | 一兩二錢 | 수렴 |
+| [人參](../herbs/ginseng.md)·[白朮](../herbs/atractylodes.md)·[當歸](../herbs/angelica.md) | 각 六錢 | 보기·건비·양혈 |
+| [白芍藥](../herbs/white-peony.md)·[木香](../herbs/aucklandia.md) | 각 一兩六錢 | 완급·행기 |
+| [甘草](../herbs/licorice.md)·[肉桂](../herbs/cinnamon-bark.md) | 각 八錢 | 조화·온통 |
+| [肉豆蔻 麵裹煨](../herbs/formulary-material-names.md#nutmeg-source-name) | 半兩 | 수렴·온중 |
+| [御米殼 蜜炙](../herbs/formulary-material-names.md#poppy-capsule-history) | 三兩六錢 | 역사적 수렴 원료 |
+| [訶子肉](../herbs/formulary-material-names.md#terminalia-flesh-source-name) | 一兩二錢 | 수렴 |
 
 제조분에서 매회 四錢을 취해 물 一盞半으로 八分까지 달이는 기록입니다. 부자의 조건부 추가는 기본 목록에 합치지 않습니다.
 

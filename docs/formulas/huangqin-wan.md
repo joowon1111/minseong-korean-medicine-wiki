@@ -16,15 +16,17 @@ search_primary_queries: [황금환, 황금환 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 黃芩·栝蔞根·黃連 去須微炒·當歸 銼微炒 | 각 三分 | 청열·진액·혈분 |
-| 臭樗株皮 炙微黃·訶梨勒 煨用皮 | 각 半兩 | 수렴의 배합 |
-| 烏梅肉 | 五枚·微炒 | 산수렴 |
+| [黃芩](../herbs/scutellaria.md)·[栝蔞根](../herbs/trichosanthes-root.md)·[黃連 去須微炒](../herbs/coptis.md)·[當歸 銼微炒](../herbs/angelica.md) | 각 三分 | 청열·진액·혈분 |
+| [臭樗株皮 炙微黃](../herbs/formulary-material-names.md#ailanthus-bark-source-name)·[訶梨勒 煨用皮](../herbs/formulary-material-names.md#terminalia-chebula-source-name) | 각 半兩 | 수렴의 배합 |
+| [烏梅肉](../herbs/mume-fruit.md) | 五枚·微炒 | 산수렴 |
 
 7미형은 분말을 꿀로 환제화한 기록입니다. 단미환의 환 크기·복용법을 이 7미형에 적용하지 않습니다.
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 
 위 표는 이질 문맥의 7미형입니다. 같은 책의 출혈 항목은 황금만 가루 내어 꿀로 환을 만드는 기록을 제시합니다. 방풍황금환(防風黃芩丸)은 황금·방풍 2미의 별도 처방이므로 이름에 황금환이 포함된다는 이유로 합치지 않습니다. 역사적 三分·半兩과 오매의 개수를 각각 보존합니다.
+
+원문 약명별 본초: [황금](../herbs/scutellaria.md).
 
 | 비교 처방 | 구성·증후의 차이 |
 |---|---|

@@ -16,10 +16,10 @@ search_primary_queries: [익기안신탕, 익기안신탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 當歸·茯神 | 각 一錢 | 혈분·안신의 중심 |
-| 生地·麥冬·棗仁·遠志·人參·蜜黃耆·膽星·竹葉 | 각 八分 | 음혈·진액·기허와 담·번조를 함께 봄 |
-| 甘草·黃連 | 각 四分 | 조화·청열 |
-| 生薑·大棗 | 三片·二枚 | 전탕 추가 |
+| [當歸](../herbs/angelica.md)·[茯神](../herbs/poria-spirit.md) | 각 一錢 | 혈분·안신의 중심 |
+| [生地](../herbs/fresh-rehmannia.md)·[麥冬](../herbs/ophiopogon.md)·[棗仁](../herbs/ziziphus-seed.md)·[遠志](../herbs/polygala.md)·[人參](../herbs/ginseng.md)·[蜜黃耆](../herbs/astragalus.md)·[膽星](../herbs/arisaema.md)·[竹葉](../herbs/bamboo-leaf.md) | 각 八分 | 음혈·진액·기허와 담·번조를 함께 봄 |
+| [甘草](../herbs/licorice.md)·[黃連](../herbs/coptis.md) | 각 四分 | 조화·청열 |
+| [生薑](../herbs/fresh-ginger.md)·[大棗](../herbs/jujube-fruit.md) | 三片·二枚 | 전탕 추가 |
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 

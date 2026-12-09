@@ -38,6 +38,8 @@ description: 자소엽의 해표산한·행기화위와 반하후박탕·삼소�
 
 ### 건소엽으로 기록된 구성 출처 {#ontology-herb-formula-sources}
 
+고전 처방의 紫蘇 표기는 별도의 자소 원문명으로도 조회합니다. 각 처방에서 葉·子·梗의 약용 부위를 구체적으로 적었는지 함께 확인합니다.
+
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
 ## 관련 핵심 문서 {#_5}

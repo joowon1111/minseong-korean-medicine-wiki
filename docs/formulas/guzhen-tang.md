@@ -16,9 +16,9 @@ search_primary_queries: [고진탕, 고진탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 升麻·柴胡·羌活 | 각 一錢 | 승거·소통 |
-| 甘草 炙·澤瀉 | 각 一錢半 | 조화·수습 조절 |
-| 草龍膽 炒·知母 炒·黃柏 | 각 二錢 | 청열조습 |
+| [升麻](../herbs/cimicifuga.md)·[柴胡](../herbs/bupleurum.md)·[羌活](../herbs/notopterygium.md) | 각 一錢 | 승거·소통 |
+| [甘草 炙](../herbs/licorice.md)·[澤瀉](../herbs/alisma.md) | 각 一錢半 | 조화·수습 조절 |
+| [草龍膽 炒](../herbs/gentian-root.md)·[知母 炒](../herbs/anemarrhena.md)·[黃柏](../herbs/phellodendron.md) | 각 二錢 | 청열조습 |
 
 위 8미형은 잘게 썰어 물 三盞으로 一盞까지 달이는 기록입니다. 대하 수록형의 황금 후입 제법과 구분합니다.
 

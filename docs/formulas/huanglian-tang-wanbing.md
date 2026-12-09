@@ -16,8 +16,8 @@ search_primary_queries: [황련탕, 황련탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 黃連·山梔·生地黃·麥門冬 去心·當歸·芍藥 | 각 一錢 | 청열·진액·혈분의 바탕 |
-| 薄荷·犀角·甘草 | 각 五分 | 상부 소통과 역사적 청열·조화 배합 |
+| [黃連](../herbs/coptis.md)·[山梔](../herbs/gardenia.md)·[生地黃](../herbs/fresh-rehmannia.md)·[麥門冬 去心](../herbs/ophiopogon.md)·[當歸](../herbs/angelica.md)·[芍藥](../herbs/white-peony.md#processing) | 각 一錢 | 청열·진액·혈분의 바탕 |
+| [薄荷](../herbs/mint.md)·[犀角](../herbs/rhinoceros-horn-history.md)·[甘草](../herbs/licorice.md) | 각 五分 | 상부 소통과 역사적 청열·조화 배합 |
 
 한 첩으로 썰어 물에 달이고 식후 여러 번 나누는 기록입니다. 기존 상한론형의 제법을 이 처방에 적용하지 않습니다.
 

@@ -16,10 +16,10 @@ search_primary_queries: [개결서근탕, 개결서근탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 紫蘇·陳皮·香附·烏藥 | 각 八分 | 기를 소통시키는 중심 |
-| 川芎·當歸 | 각 八分 | 혈분의 소통과 영양 |
-| 羌活·蒼朮·南星·半夏 | 각 八分 | 풍습·담습을 함께 다룸 |
-| 桂枝·甘草 | 각 四分 | 온통과 배합 조화 |
+| [紫蘇](../herbs/perilla-leaf.md)·[陳皮](../herbs/citrus-peel.md)·[香附](../herbs/cyperus.md)·[烏藥](../herbs/lindera-root.md) | 각 八分 | 기를 소통시키는 중심 |
+| [川芎](../herbs/chuanxiong.md)·[當歸](../herbs/angelica.md) | 각 八分 | 혈분의 소통과 영양 |
+| [羌活](../herbs/notopterygium.md)·[蒼朮](../herbs/atractylodes-lancea.md)·[南星](../herbs/arisaema.md)·[半夏](../herbs/pinellia.md) | 각 八分 | 풍습·담습을 함께 다룸 |
+| [桂枝](../herbs/cinnamon-twig.md)·[甘草](../herbs/licorice.md) | 각 四分 | 온통과 배합 조화 |
 
 원문은 기본 12미의 상대량을 제시합니다. 分을 그대로 보존하며 현대 하루 g 처방량과 구분합니다.
 

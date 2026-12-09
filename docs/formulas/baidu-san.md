@@ -16,9 +16,9 @@ search_primary_queries: [패독산, 패독산 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 羌活·獨活·前胡·柴胡·芎藭·枳殼·白茯苓·桔梗·人參 | 각 一兩 | 거풍습·해표·선폐·이기·보기 |
-| 甘草 炙 | 半兩 | 기본 9미 각각의 절반 |
-| 生薑 | 매회 二片 | 전탕 추가 |
+| [羌活](../herbs/notopterygium.md)·[獨活](../herbs/angelica-pubescens.md)·[前胡](../herbs/peucedanum-root.md)·[柴胡](../herbs/bupleurum.md)·[芎藭](../herbs/chuanxiong.md)·[枳殼](../herbs/citrus-aurantium-immature.md)·[白茯苓](../herbs/poria.md)·[桔梗](../herbs/platycodon.md)·[人參](../herbs/ginseng.md) | 각 一兩 | 거풍습·해표·선폐·이기·보기 |
+| [甘草 炙](../herbs/licorice.md) | 半兩 | 기본 9미 각각의 절반 |
+| [生薑](../herbs/fresh-ginger.md) | 매회 二片 | 전탕 추가 |
 
 제조분을 분말로 하여 매회 三錢, 생강 二片·물 一盞으로 달이는 법과 끓인 물에 타는 법을 기록합니다. 이 대목에 박하는 기본 목록으로 나오지 않습니다.
 

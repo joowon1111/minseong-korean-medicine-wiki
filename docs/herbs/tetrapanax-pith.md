@@ -31,4 +31,6 @@ tags: [본초학, 통초, 처방구성, 원문해석]
 
 ## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
 
+안영산의 通草는 고전 원문명으로 구분해 조회합니다. 현대 백통초·목통의 기원과 대응할 때는 해당 수록본의 약용 부위를 확인합니다.
+
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

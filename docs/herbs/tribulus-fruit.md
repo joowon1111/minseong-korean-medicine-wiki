@@ -46,3 +46,7 @@ tags: [본초학, 백질려, 질려자, 자질려, 소풍지양]
 - [중국의약대학 질려 자료](https://cmuscmr.cmu.edu.tw/sites/cmuscmr.cmu.edu.tw/files/imce/u40/046.pdf) — 귀경·감별
 - [엄씨제생방](https://jicheng.tw/tcm/book/嚴氏濟生方/index.html) 「瘡疥論治」 — 당귀음자 구성·포제
 - [본초학](index.md) · [본초 찾기](../herbal-integrated/herbs.md)
+
+## 출전별 구성 처방과 조제 조건 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
