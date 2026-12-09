@@ -18,18 +18,25 @@ const rows = [
 const resultUrls = (b) => [...b.panel.innerHTML.matchAll(/class="ms-ksearch-item" href="([^"]+)"/g)].map(m => m[1]);
 
 test('source variant questions and spacing variants reach the precise formula article', async () => {
-  const archive=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/assets/korean-search-index.json'),'utf8'));
-  const b=browser(async()=>({ok:true,json:async()=>archive}));
-  for(const [query,url] of [
-    ['황련탕 장결고','/formulas/huanglian-tang-wanbing/'],
-    ['옥병풍산 생강 대조','/formulas/yupingfeng-san/'],
-    ['불수산 매회량','/formulas/bulsu-san/'],
-    ['삼소음 목향','/formulas/renshen-suyin/']]) {
-    for(const q of [query,query.replace(/\s/g,'')]) {
-      await b.enter(q);
-      assert.equal(resultUrls(b)[0],url,q);
+  const root=path.join(__dirname,'..');
+  const folder=fs.mkdtempSync(path.join(os.tmpdir(),'source-variant-search-'));
+  try {
+    const output=path.join(folder,'index.json');
+    execFileSync(process.env.PYTHON || 'python',['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()',output],{cwd:root});
+    const archive=JSON.parse(fs.readFileSync(output,'utf8'));
+    const b=browser(async()=>({ok:true,json:async()=>archive}));
+    for(const [query,url] of [
+      ['황련탕 장결고','/formulas/huanglian-tang-wanbing/'],
+      ['옥병풍산 생강 대조','/formulas/yupingfeng-san/'],
+      ['불수산 매회량','/formulas/bulsu-san/'],
+      ['삼소음 목향','/formulas/renshen-suyin/']]) {
+      for(const q of [query,query.replace(/\s/g,'')]) {
+        await b.enter(q);
+        assert.equal(resultUrls(b)[0],url,q);
+      }
     }
-  }
+  } finally {fs.rmSync(folder,{recursive:true,force:true});}
 });
 
 test('mixed fatigue questions reach assessment comparison with spacing variants', async () => {
