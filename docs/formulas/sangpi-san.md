@@ -16,8 +16,8 @@ search_primary_queries: [상피산, 상피산 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 腦荷·北梗·川芎·防風·桑白皮 炒·黃芩·北前胡·柴胡·紫蘇·赤茯苓·枳殼 制 | 각 一分 | 소산·선폐·청열과 기기·혈분 |
-| 甘草 炙 | 一分半 | 조화 |
+| [腦荷](../herbs/mint.md)·[北梗](../herbs/platycodon.md)·[川芎](../herbs/chuanxiong.md)·[防風](../herbs/saposhnikovia.md)·[桑白皮 炒](../herbs/mulberry-root-bark.md)·[黃芩](../herbs/scutellaria.md)·[北前胡](../herbs/peucedanum-root.md)·[柴胡](../herbs/bupleurum.md)·[紫蘇](../herbs/perilla-leaf.md)·[赤茯苓](../herbs/poria.md#red-poria-in-formulas)·[枳殼 制](../herbs/citrus-aurantium-immature.md) | 각 一分 | 소산·선폐·청열과 기기·혈분 |
+| [甘草 炙](../herbs/licorice.md) | 一分半 | 조화 |
 
 잘게 썬 제조분에서 매회 三錢을 취해 생강·대조와 달이는 기록입니다.
 

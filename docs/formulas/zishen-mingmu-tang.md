@@ -16,9 +16,9 @@ search_primary_queries: [자신명목탕, 자신명목탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 當歸·川芎·白芍·生地·熟地 | 이 대목에 각 약 절대량 미기재 | 양혈·자음 |
-| 桔梗·人參·山梔·黃連·白芷·蔓荊子·菊花·甘草 | 기본 목록; 감초 뒤 以上減半 표기 | 보기·청열·소산과 조화 |
-| 細茶·燈芯 | 一撮·一團 | 전탕 추가재료 |
+| [當歸](../herbs/angelica.md)·[川芎](../herbs/chuanxiong.md)·[白芍](../herbs/white-peony.md)·[生地](../herbs/fresh-rehmannia.md)·[熟地](../herbs/prepared-rehmannia.md) | 이 대목에 각 약 절대량 미기재 | 양혈·자음 |
+| [桔梗](../herbs/platycodon.md)·[人參](../herbs/ginseng.md)·[山梔](../herbs/gardenia.md)·[黃連](../herbs/coptis.md)·[白芷](../herbs/angelica-dahurica.md)·[蔓荊子](../herbs/vitex-fruit.md)·[菊花](../herbs/chrysanthemum.md)·[甘草](../herbs/licorice.md) | 기본 목록; 감초 뒤 以上減半 표기 | 보기·청열·소산과 조화 |
+| [細茶](../herbs/formulary-material-names.md#tea-leaf-source-name)·[燈芯](../herbs/formulary-material-names.md#juncus-pith-source-name) | 一撮·一團 | 전탕 추가재료 |
 
 썰어 한 제로 하고 차·등심과 물에 달여 식후 복용하는 기록입니다.
 

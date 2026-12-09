@@ -16,10 +16,10 @@ search_primary_queries: [양심탕, 양심탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 黃耆 炙·茯神 去木·白茯苓 去皮·半夏曲·當歸·川芎 | 각 一錢半 | 보기·혈분·수습·담을 함께 다룸 |
-| 遠志·酸棗仁·辣桂·柏子仁·五味子·人參 | 각 一錢 | 안신·보익·온통 |
-| 甘草 炙 | 半錢 | 조화 |
-| 生薑·紅棗 | 五片·二枚 | 전탕 추가재료 |
+| [黃耆 炙](../herbs/astragalus.md)·[茯神 去木](../herbs/poria-spirit.md)·[白茯苓 去皮](../herbs/poria.md)·[半夏曲](../herbs/pinellia.md)·[當歸](../herbs/angelica.md)·[川芎](../herbs/chuanxiong.md) | 각 一錢半 | 보기·혈분·수습·담을 함께 다룸 |
+| [遠志](../herbs/polygala.md)·[酸棗仁](../herbs/ziziphus-seed.md)·[辣桂](../herbs/cinnamon-bark.md)·[柏子仁](../herbs/thuja-seed.md)·[五味子](../herbs/schisandra.md)·[人參](../herbs/ginseng.md) | 각 一錢 | 안신·보익·온통 |
+| [甘草 炙](../herbs/licorice.md) | 半錢 | 조화 |
+| [生薑](../herbs/fresh-ginger.md)·[紅棗](../herbs/jujube-fruit.md) | 五片·二枚 | 전탕 추가재료 |
 
 물 二盅·생강 五片·홍조 二枚로 달여 一盅을 취하고 식전에 복용하는 수록형입니다.
 

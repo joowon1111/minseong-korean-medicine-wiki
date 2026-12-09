@@ -16,8 +16,8 @@ search_primary_queries: [선방활명음, 선방활명음 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 滴乳香·防風·白芷·貝母·赤芍藥·當歸尾·明沒藥·皂角刺 炒·天花粉·甘草節·穿山甲 炮 | 각 一錢 | 소산·혈분·산결을 함께 배합한 역사적 목록 |
-| 陳皮·金銀花 | 각 三錢 | 이기·청열의 큰 비중 |
+| [滴乳香](../herbs/formulary-material-names.md#frankincense-source-name)·[防風](../herbs/saposhnikovia.md)·[白芷](../herbs/angelica-dahurica.md)·[貝母](../herbs/fritillaria.md#source-name-beimu)·[赤芍藥](../herbs/red-peony.md)·[當歸尾](../herbs/angelica.md)·[明沒藥](../herbs/myrrh.md)·[皂角刺 炒](../herbs/formulary-material-names.md#gleditsia-spine-source-name)·[天花粉](../herbs/trichosanthes-root.md)·[甘草節](../herbs/licorice.md)·[穿山甲 炮](../herbs/formulary-material-names.md#pangolin-scale-history) | 각 一錢 | 소산·혈분·산결을 함께 배합한 역사적 목록 |
+| [陳皮](../herbs/citrus-peel.md)·[金銀花](../herbs/honeysuckle.md) | 각 三錢 | 이기·청열의 큰 비중 |
 
 이 수록본은 술을 사용한 조제법을 적습니다. 역사적 용매·제조량과 현대의 사용 원료·제형·용량을 각각 기록합니다.
 

@@ -16,12 +16,12 @@ search_primary_queries: [전생활혈탕, 전생활혈탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 紅花 | 三分 | 혈분 소통 |
-| 蔓荊子·細辛 | 각 五分 | 상부 소통·산한 |
-| 生地黃·熟地黃 | 각 一錢 | 음혈의 바탕 |
-| 藁本·川芎 | 각 一錢五分 | 혈분·소산 |
-| 防風·羌活·獨活·炙甘草·柴胡·當歸身·葛根 | 각 二錢 | 소산·승거·혈분·조화 |
-| 白芍藥·升麻 | 각 三錢 | 완급·승거의 큰 비중 |
+| [紅花](../herbs/safflower.md) | 三分 | 혈분 소통 |
+| [蔓荊子](../herbs/vitex-fruit.md)·[細辛](../herbs/asarum.md) | 각 五分 | 상부 소통·산한 |
+| [生地黃](../herbs/fresh-rehmannia.md)·[熟地黃](../herbs/prepared-rehmannia.md) | 각 一錢 | 음혈의 바탕 |
+| [藁本](../herbs/formulary-material-names.md#gaoben-source-name)·[川芎](../herbs/chuanxiong.md) | 각 一錢五分 | 혈분·소산 |
+| [防風](../herbs/saposhnikovia.md)·[羌活](../herbs/notopterygium.md)·[獨活](../herbs/angelica-pubescens.md)·[炙甘草](../herbs/licorice.md)·[柴胡](../herbs/bupleurum.md)·[當歸身](../herbs/angelica.md)·[葛根](../herbs/pueraria.md) | 각 二錢 | 소산·승거·혈분·조화 |
+| [白芍藥](../herbs/white-peony.md)·[升麻](../herbs/cimicifuga.md) | 각 三錢 | 완급·승거의 큰 비중 |
 
 제조분을 잘게 썰어 매회 五錢을 취해 물 二盞에서 一盞까지 달이는 기록입니다. 전체 약량표와 한 번에 취하는 양을 나눕니다.
 

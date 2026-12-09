@@ -16,9 +16,9 @@ search_primary_queries: [청폐음, 청폐음 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 前胡·荊芥·桑白皮 炒·甘草 炙·枳殼 制 | 각 三分 | 소산·선폐·기기와 조화 |
-| 知母·貝母 去心炒·腦荷·赤茯苓·北梗·紫蘇·阿膠 炒·杏仁 去皮·天門冬 去心 | 각 半兩 | 청열·담·진액과 혈분 |
-| 生薑·烏梅 | 매회 三片·一枚 | 전탕 추가 |
+| [前胡](../herbs/peucedanum-root.md)·[荊芥](../herbs/schizonepeta.md)·[桑白皮 炒](../herbs/mulberry-root-bark.md)·[甘草 炙](../herbs/licorice.md)·[枳殼 制](../herbs/citrus-aurantium-immature.md) | 각 三分 | 소산·선폐·기기와 조화 |
+| [知母](../herbs/anemarrhena.md)·[貝母 去心炒](../herbs/fritillaria.md#source-name-beimu)·[腦荷](../herbs/mint.md)·[赤茯苓](../herbs/poria.md#red-poria-in-formulas)·[北梗](../herbs/platycodon.md)·[紫蘇](../herbs/perilla-leaf.md)·[阿膠 炒](../herbs/donkey-hide-gelatin.md)·[杏仁 去皮](../herbs/apricot-kernel.md)·[天門冬 去心](../herbs/ophiopogon-extra.md) | 각 半兩 | 청열·담·진액과 혈분 |
+| [生薑](../herbs/fresh-ginger.md)·[烏梅](../herbs/mume-fruit.md) | 매회 三片·一枚 | 전탕 추가 |
 
 제조분에서 매회 三錢을 취해 생강·오매와 식후 달이는 기록입니다.
 

@@ -16,9 +16,9 @@ search_primary_queries: [승마해독탕, 승마해독탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 升麻·乾葛·荊芥穗·柴胡·前胡·牛蒡子·桔梗·防風·羌活 | 절대량 미기재 | 소산·상부 기기·폐기 소통 |
-| 赤芍藥·淡竹葉·連翹 | 절대량 미기재 | 혈분·청열 |
-| 人參·甘草 | 절대량 미기재 | 보기·조화 |
+| [升麻](../herbs/cimicifuga.md)·[乾葛](../herbs/pueraria.md)·[荊芥穗](../herbs/schizonepeta.md)·[柴胡](../herbs/bupleurum.md)·[前胡](../herbs/peucedanum-root.md)·[牛蒡子](../herbs/arctium.md)·[桔梗](../herbs/platycodon.md)·[防風](../herbs/saposhnikovia.md)·[羌活](../herbs/notopterygium.md) | 절대량 미기재 | 소산·상부 기기·폐기 소통 |
+| [赤芍藥](../herbs/red-peony.md)·[淡竹葉](../herbs/bamboo-leaf.md)·[連翹](../herbs/forsythia.md) | 절대량 미기재 | 혈분·청열 |
+| [人參](../herbs/ginseng.md)·[甘草](../herbs/licorice.md) | 절대량 미기재 | 보기·조화 |
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 

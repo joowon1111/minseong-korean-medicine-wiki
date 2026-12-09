@@ -16,9 +16,9 @@ search_primary_queries: [영양각탕, 영양각탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 羚羊角·肉桂·附子·獨活 | 각 一兩三錢半 | 원문 목록의 영양각·온통·거풍습 |
-| 白芍藥·防風·芎藭 | 각 一兩 | 완급·혈분·소산 |
-| 生薑 | 매회 三片 | 전탕 추가 |
+| [羚羊角](../herbs/formulary-material-names.md#antelope-horn-source-name)·[肉桂](../herbs/cinnamon-bark.md)·[附子](../herbs/aconite.md)·[獨活](../herbs/angelica-pubescens.md) | 각 一兩三錢半 | 원문 목록의 영양각·온통·거풍습 |
+| [白芍藥](../herbs/white-peony.md)·[防風](../herbs/saposhnikovia.md)·[芎藭](../herbs/chuanxiong.md) | 각 一兩 | 완급·혈분·소산 |
+| [生薑](../herbs/fresh-ginger.md) | 매회 三片 | 전탕 추가 |
 
 거친 가루의 제조분에서 매회 五大錢을 취해 생강·물과 달이는 기록입니다. 원문량을 현재 하루 g 용량으로 일괄 환산하지 않습니다.
 

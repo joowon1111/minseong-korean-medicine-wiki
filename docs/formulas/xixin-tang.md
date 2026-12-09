@@ -16,8 +16,8 @@ search_primary_queries: [세신탕, 세신탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 細辛·廣陳皮·川芎·製半夏·獨活·白茯苓·白芷·炙甘草 | 各等分 | 산한·소통에 담·중초 조절을 배합 |
-| 生薑 | 三片 | 전탕 추가 |
+| [細辛](../herbs/asarum.md)·[廣陳皮](../herbs/citrus-peel.md)·[川芎](../herbs/chuanxiong.md)·[製半夏](../herbs/pinellia.md)·[獨活](../herbs/angelica-pubescens.md)·[白茯苓](../herbs/poria.md)·[白芷](../herbs/angelica-dahurica.md)·[炙甘草](../herbs/licorice.md) | 各等分 | 산한·소통에 담·중초 조절을 배합 |
+| [生薑](../herbs/fresh-ginger.md) | 三片 | 전탕 추가 |
 
 물 二鍾·생강 三片으로 八分까지 달이고 식후 복용하는 기록입니다. 등분은 제조 비중이며 현대의 하루량과 구분합니다.
 

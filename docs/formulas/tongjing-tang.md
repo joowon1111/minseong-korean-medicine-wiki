@@ -16,11 +16,11 @@ search_primary_queries: [통경탕, 통경탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 當歸·三稜 | 각 五錢 | 혈분·적체 |
-| 蓬朮 | 四錢 | 어체·적체 |
-| 木香·熟地·官桂 | 각 三錢 | 행기·자양·온통 |
-| 紅花·蘇木 | 각 二錢 | 혈분 소통 |
-| 血竭 | 一錢·另研 | 별도 분쇄하는 수지류 |
+| [當歸](../herbs/angelica.md)·[三稜](../herbs/formulary-material-names.md#sparganium-source-name) | 각 五錢 | 혈분·적체 |
+| [蓬朮](../herbs/zedoary-rhizome.md) | 四錢 | 어체·적체 |
+| [木香](../herbs/aucklandia.md)·[熟地](../herbs/prepared-rehmannia.md)·[官桂](../herbs/cinnamon-bark.md) | 각 三錢 | 행기·자양·온통 |
+| [紅花](../herbs/safflower.md)·[蘇木](../herbs/sappan-heartwood.md) | 각 二錢 | 혈분 소통 |
+| [血竭](../herbs/formulary-material-names.md#dragon-blood-source-name) | 一錢·另研 | 별도 분쇄하는 수지류 |
 
 탕이라는 표제와 달리 이 대목의 제법은 공통 분말로 하여 술에 복용하는 기록입니다. 명칭과 실제 제형을 함께 표시합니다.
 

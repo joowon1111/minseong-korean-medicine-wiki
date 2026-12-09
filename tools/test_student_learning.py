@@ -32,6 +32,10 @@ class StudentLearning(unittest.TestCase):
                 source = question.get('relatedSource', question['source'])
                 self.assertEqual(source, card['source'])
 
+    def test_formulary_material_reference_is_not_a_single_herb_quiz_card(self):
+        cards = self.decks['herbs']['cards']
+        self.assertFalse(any(c['id'] == 'herb-formulary-material-names' for c in cards))
+
     def test_every_source_and_diagram_exists(self):
         for deck in self.decks.values():
             records = deck['cards'] + deck['questions']

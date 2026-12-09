@@ -74,7 +74,19 @@ search_primary_queries: [자음강화탕, 자음강화탕 구성, 자음강화�
 | 혈열 항목 | 천문동 없는 10미; 생지황의 酒, 지모·황백의 鹽 표기; 백작약 一錢三分 |
 | 〔右聾〕 항목 | 생지황·당귀·황백·지모·천궁·적작약·창포·생강을 열거하는 별도 구성; 위 허로형과 구분 |
 
+〔右聾〕 별방의 본초: [생지황](../herbs/fresh-rehmannia.md) · [당귀](../herbs/angelica.md) · [황백](../herbs/phellodendron.md) · [지모](../herbs/anemarrhena.md) · [천궁](../herbs/chuanxiong.md) · [적작약](../herbs/red-peony.md) · [창포 원문명](../herbs/acorus.md) · [생강](../herbs/fresh-ginger.md).
+
 11미형과 10미형은 생강 三片·대조 二枚를 전탕 재료로 더합니다. 위 만병회춘 전사본의 백작약 二錢三分·대조 一枚와도 차이가 있습니다. **천문동의 유무, 지모·황백의 밀제·염제, 작약량과 대조 수**를 수록본별로 기록하면 자음·청열·건비 배합을 더 정확히 비교할 수 있습니다.
+
+11미형과 전탕 추가재료의 본초: [당귀](../herbs/angelica.md) · [백작약](../herbs/white-peony.md) · [생지황](../herbs/fresh-rehmannia.md) · [숙지황](../herbs/prepared-rehmannia.md) · [백출](../herbs/atractylodes.md) · [천문동](../herbs/ophiopogon-extra.md) · [맥문동](../herbs/ophiopogon.md) · [진피](../herbs/citrus-peel.md) · [지모](../herbs/anemarrhena.md) · [황백](../herbs/phellodendron.md) · [감초](../herbs/licorice.md) · [생강](../herbs/fresh-ginger.md) · [대조](../herbs/jujube-fruit.md)
+
+#### 혈열 항목의 10미·염제형 {#shenshi-blood-heat-ten}
+
+> 滋陰降火湯　〔血熱〕　白芍錢三分　當歸錢二分　熟地　麥冬　白朮各一錢　酒生地八分　陳皮七分　鹽知母　鹽黃柏　炙草各五分　薑三片　棗二枚
+
+《심씨존생서》 〔血熱〕 수록형은 백작약·당귀·숙지황·맥문동·백출·생지황·진피·지모·황백·자감초 10미입니다. 생지황은 酒, 지모·황백은 鹽으로 적었으며 생강 三片·대조 二枚를 더합니다. 위 11미형의 천문동과 밀제 지모·황백을 이 목록에 합치지 않고, 같은 책의 혈열·신수부족 문맥과 가공을 각각 확인합니다. [대조 원문](https://jicheng.tw/tcm/book/沈氏尊生書/index.html)
+
+10미형과 전탕 추가재료의 본초: [백작약](../herbs/white-peony.md) · [당귀](../herbs/angelica.md) · [숙지황](../herbs/prepared-rehmannia.md) · [맥문동](../herbs/ophiopogon.md) · [백출](../herbs/atractylodes.md) · [생지황](../herbs/fresh-rehmannia.md) · [진피](../herbs/citrus-peel.md) · [지모](../herbs/anemarrhena.md) · [황백](../herbs/phellodendron.md) · [감초](../herbs/licorice.md) · [생강](../herbs/fresh-ginger.md) · [대조](../herbs/jujube-fruit.md)
 
 ## 『방약합편』 수록 구성
 

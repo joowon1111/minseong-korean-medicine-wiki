@@ -16,11 +16,11 @@ search_primary_queries: [천궁육계탕, 천궁육계탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 酒漢防己·防風 | 각 三分 | 풍습 조절 |
-| 炒神麯·獨活 | 각 五分 | 중초·거풍습 |
-| 川芎·柴胡·肉桂·當歸梢·炙甘草·蒼朮 | 각 一錢 | 혈분·기체·온통·조습 |
-| 桃仁 | 五個 去皮尖 | 혈분 배합 |
-| 羌活 | 一錢五分 | 거풍습의 큰 비중 |
+| [酒漢防己](../herbs/stephania-root.md)·[防風](../herbs/saposhnikovia.md) | 각 三分 | 풍습 조절 |
+| [炒神麯](../herbs/massa-medicata-fermentata.md)·[獨活](../herbs/angelica-pubescens.md) | 각 五分 | 중초·거풍습 |
+| [川芎](../herbs/chuanxiong.md)·[柴胡](../herbs/bupleurum.md)·[肉桂](../herbs/cinnamon-bark.md)·[當歸梢](../herbs/angelica.md)·[炙甘草](../herbs/licorice.md)·[蒼朮](../herbs/atractylodes-lancea.md) | 각 一錢 | 혈분·기체·온통·조습 |
+| [桃仁](../herbs/peach-kernel.md) | 五個 去皮尖 | 혈분 배합 |
+| [羌活](../herbs/notopterygium.md) | 一錢五分 | 거풍습의 큰 비중 |
 
 원문은 한 번의 조제분을 술에 달이는 기록입니다. 역사적 제법과 현재 환자에게 적용할 용매·복용량은 나누어 정합니다.
 

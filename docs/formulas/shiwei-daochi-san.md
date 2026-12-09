@@ -16,8 +16,8 @@ search_primary_queries: [십미도적산, 십미도적산 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 地骨皮·黃連·黃岑·麥冬·半夏·茯神·赤芍·木通·生地·甘草 | 각 五分 | 기본 10미 등량 |
-| 生薑 | 五片 | 전탕 추가 |
+| [地骨皮](../herbs/digupi.md)·[黃連](../herbs/coptis.md)·[黃岑](../herbs/scutellaria.md)·[麥冬](../herbs/ophiopogon.md)·[半夏](../herbs/pinellia.md)·[茯神](../herbs/poria-spirit.md)·[赤芍](../herbs/red-peony.md)·[木通](../herbs/akebia-stem.md)·[生地](../herbs/fresh-rehmannia.md)·[甘草](../herbs/licorice.md) | 각 五分 | 기본 10미 등량 |
+| [生薑](../herbs/fresh-ginger.md) | 五片 | 전탕 추가 |
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 

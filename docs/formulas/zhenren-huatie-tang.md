@@ -16,10 +16,10 @@ search_primary_queries: [진인화철탕, 진인화철탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 三稜·莪朮·青皮·陳皮·神麯 炒·山楂肉·香附·枳實 麩炒·厚朴 薑製·黃連 薑汁炒·當歸·川芎·桃仁 去皮·紅花·木香 | 각 三分 | 기·혈·식적을 함께 소통 |
-| 檳榔 | 八分 | 행기·적체 |
-| 甘草 | 二分 | 배합 조화 |
-| 生薑·大棗 | 一片·一枚 | 전탕 추가 |
+| [三稜](../herbs/formulary-material-names.md#sparganium-source-name)·[莪朮](../herbs/zedoary-rhizome.md)·[青皮](../herbs/green-citrus-peel.md)·[陳皮](../herbs/citrus-peel.md)·[神麯 炒](../herbs/massa-medicata-fermentata.md)·[山楂肉](../herbs/hawthorn.md)·[香附](../herbs/cyperus.md)·[枳實 麩炒](../herbs/citrus-immature.md)·[厚朴 薑製](../herbs/magnolia-bark.md)·[黃連 薑汁炒](../herbs/coptis.md)·[當歸](../herbs/angelica.md)·[川芎](../herbs/chuanxiong.md)·[桃仁 去皮](../herbs/peach-kernel.md)·[紅花](../herbs/safflower.md)·[木香](../herbs/aucklandia.md) | 각 三分 | 기·혈·식적을 함께 소통 |
+| [檳榔](../herbs/formulary-material-names.md#areca-seed-source-name) | 八分 | 행기·적체 |
+| [甘草](../herbs/licorice.md) | 二分 | 배합 조화 |
+| [生薑](../herbs/fresh-ginger.md)·[大棗](../herbs/jujube-fruit.md) | 一片·一枚 | 전탕 추가 |
 
 잘게 썰어 한 첩으로 하고 생강·대조와 물에 달이는 기록입니다. 이름이 비슷한 화철금단·화비단과 별도 처방입니다.
 

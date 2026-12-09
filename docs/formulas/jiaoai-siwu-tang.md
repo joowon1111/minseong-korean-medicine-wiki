@@ -16,9 +16,9 @@ search_primary_queries: [교애사물탕, 교애사물탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 當歸·川芎·白芍 酒炒·熟地·阿膠 炒·條芩·白朮 去蘆·砂仁·香附 炒 | 각 약 절대량 미기재 | 양혈·지혈·건비·이기를 함께 배합 |
-| 艾葉 | 少許 | 기본 구성의 애엽 |
-| 糯米 | 一撮 | 전탕 추가 |
+| [當歸](../herbs/angelica.md)·[川芎](../herbs/chuanxiong.md)·[白芍 酒炒](../herbs/white-peony.md)·[熟地](../herbs/prepared-rehmannia.md)·[阿膠 炒](../herbs/donkey-hide-gelatin.md)·[條芩](../herbs/scutellaria.md)·[白朮 去蘆](../herbs/atractylodes.md)·[砂仁](../herbs/amomum.md)·[香附 炒](../herbs/cyperus.md) | 각 약 절대량 미기재 | 양혈·지혈·건비·이기를 함께 배합 |
+| [艾葉](../herbs/mugwort-leaf.md) | 少許 | 기본 구성의 애엽 |
+| [糯米](../herbs/formulary-material-names.md#glutinous-rice-source-name) | 一撮 | 전탕 추가 |
 
 한 첩으로 썰어 찹쌀 한 줌과 물에 달이는 기록입니다. 원문에 없는 현대 g 수치를 채우지 않습니다.
 

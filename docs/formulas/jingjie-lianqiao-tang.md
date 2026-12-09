@@ -80,6 +80,9 @@ last_reviewed: 2026-10-08
 
 심씨 수록형은 식후 따뜻하게 복용하는 기록입니다. 약량표의 七分·五分을 보존하고, 만병회춘의 等分·減半, 현대 제제의 원생약량과 각각 대조합니다. 귀의 분비물·통증은 고막·외이도 상태와 청력을 함께 살피며, 발열·심한 통증·어지럼·청력저하는 필요한 진료로 연결합니다.
 
+
+수록 약명별 본초: [형개](../herbs/schizonepeta.md) · [연교](../herbs/forsythia.md) · [방풍](../herbs/saposhnikovia.md) · [당귀](../herbs/angelica.md) · [천궁](../herbs/chuanxiong.md) · [백작약](../herbs/white-peony.md) · [시호](../herbs/bupleurum.md) · [황금](../herbs/scutellaria.md) · [지각](../herbs/citrus-aurantium-immature.md) · [치자](../herbs/gardenia.md) · [백지](../herbs/angelica-dahurica.md) · [길경](../herbs/platycodon.md) · [감초](../herbs/licorice.md)
+
 ## 『방약합편』 구성 구조
 
 | 구성축 | 주요 본초 | 처방 안에서 보는 역할 |

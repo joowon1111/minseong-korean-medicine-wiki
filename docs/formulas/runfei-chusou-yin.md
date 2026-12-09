@@ -16,10 +16,10 @@ search_primary_queries: [윤폐제수음, 윤폐제수음 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 款冬花·紫菀·麻黃·陳皮·石膏·半夏·桔梗·桑皮·枳殼·烏梅肉·罌粟殼 | 각 七分 | 선폐·담·청열·수렴이 함께 있는 역사적 목록 |
-| 杏仁·薄荷·甘草 | 각 五分 | 폐기 소통·강기·조화 |
-| 五味子 | 九粒 | 개수로 적은 수렴약 |
-| 生薑·茶葉 | 三片·三分 | 별도 추가재료 |
+| [款冬花](../herbs/tussilago-flower.md)·[紫菀](../herbs/aster-root.md)·[麻黃](../herbs/ephedra.md)·[陳皮](../herbs/citrus-peel.md)·[石膏](../herbs/gypsum.md)·[半夏](../herbs/pinellia.md)·[桔梗](../herbs/platycodon.md)·[桑皮](../herbs/mulberry-root-bark.md)·[枳殼](../herbs/citrus-aurantium-immature.md)·[烏梅肉](../herbs/mume-fruit.md)·[罌粟殼](../herbs/formulary-material-names.md#poppy-capsule-history) | 각 七分 | 선폐·담·청열·수렴이 함께 있는 역사적 목록 |
+| [杏仁](../herbs/apricot-kernel.md)·[薄荷](../herbs/mint.md)·[甘草](../herbs/licorice.md) | 각 五分 | 폐기 소통·강기·조화 |
+| [五味子](../herbs/schisandra.md) | 九粒 | 개수로 적은 수렴약 |
+| [生薑](../herbs/fresh-ginger.md)·[茶葉](../herbs/formulary-material-names.md#tea-leaf-source-name) | 三片·三分 | 별도 추가재료 |
 
 ## 배합과 증후를 함께 살피기 {#pattern-comparison}
 

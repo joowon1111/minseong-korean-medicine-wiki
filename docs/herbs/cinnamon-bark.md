@@ -34,6 +34,8 @@ last_reviewed: 2026-10-23
 
 ### 계심의 처방 수록형과 구성 출처 {#ontology-herb-formula-sources}
 
+양심탕의 辣桂와 통경탕·십육미유기음의 官桂는 원문명별로 구분해 조회합니다. 육계·계심·계지와 실제 원료·부위를 각 수록본에서 대조합니다.
+
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
 ## 원문으로 읽는 약재의 중심 {#tonic-original}

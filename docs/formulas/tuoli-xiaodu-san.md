@@ -18,9 +18,9 @@ search_primary_queries: [탁리소독산, 탁리소독음, 탁리소독산 구�
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 人參·黃耆·當歸·芍藥·白朮·茯苓·陳皮 | 각 一錢 | 보기·양혈·건비이기 |
-| 連翹·白芷·金銀花 | 각 七分 | 국소의 열·종독을 함께 조절 |
-| 甘草 | 五分 | 배합 조화 |
+| [人參](../herbs/ginseng.md)·[黃耆](../herbs/astragalus.md)·[當歸](../herbs/angelica.md)·[芍藥](../herbs/white-peony.md#processing)·[白朮](../herbs/atractylodes.md)·[茯苓](../herbs/poria.md)·[陳皮](../herbs/citrus-peel.md) | 각 一錢 | 보기·양혈·건비이기 |
+| [連翹](../herbs/forsythia.md)·[白芷](../herbs/angelica-dahurica.md)·[金銀花](../herbs/honeysuckle.md) | 각 七分 | 국소의 열·종독을 함께 조절 |
+| [甘草](../herbs/licorice.md) | 五分 | 배합 조화 |
 
 이 수록형은 물에 달여 복용하는 기록입니다. 散이라는 이름과 실제 수전 제법을 함께 확인합니다.
 

@@ -20,11 +20,11 @@ tags: [방제학, 시경반하탕, 보험한약]
 
 | 약재 | DB 수록량 |
 |---|---|
-| 시호 | 7.5g |
-| 반하·과루인·황금·지각·길경 | 각각 3.75g |
-| 청피·행인 | 각각 3g |
-| 감초 | 1.5g |
-| 생강 | 전탕 때 三片 |
+| [시호](../herbs/bupleurum.md) | 7.5g |
+| [반하](../herbs/pinellia.md)·[과루인](../herbs/formulary-material-names.md#trichosanthes-seed)·[황금](../herbs/scutellaria.md)·[지각](../herbs/citrus-aurantium-immature.md)·[길경](../herbs/platycodon.md) | 각각 3.75g |
+| [청피](../herbs/green-citrus-peel.md)·[행인](../herbs/apricot-kernel.md) | 각각 3g |
+| [감초](../herbs/licorice.md) | 1.5g |
+| [생강](../herbs/fresh-ginger.md) | 전탕 때 三片 |
 
 시호가 반하·황금·길경 각각의 두 배인 구성입니다. 길경·지각·청피의 흉격 소통과 과루인·행인의 담·기침 조절을 함께 살피며, 소시호탕의 인삼·대조를 이 기본 목록에 더하지 않습니다. 보험 기준의 생강 포함 10종 목록과 고전 처방의 기본 9미·추가 생강이라는 집계 방식도 구분합니다.
 

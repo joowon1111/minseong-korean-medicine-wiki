@@ -16,10 +16,10 @@ search_primary_queries: [자완탕, 자완탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 紫菀·天門冬 | 각 一兩 | 기침·진액의 중심 |
-| 桔梗 | 半兩 | 선폐·담의 소통 |
-| 甘草·杏仁·桑白皮 | 각 二錢半 | 강기·선폐·조화 |
-| 竹茹·蜜 | 一塊·半匙 | 전탕·마무리 추가 |
+| [紫菀](../herbs/aster-root.md)·[天門冬](../herbs/ophiopogon-extra.md) | 각 一兩 | 기침·진액의 중심 |
+| [桔梗](../herbs/platycodon.md) | 半兩 | 선폐·담의 소통 |
+| [甘草](../herbs/licorice.md)·[杏仁](../herbs/apricot-kernel.md)·[桑白皮](../herbs/mulberry-root-bark.md) | 각 二錢半 | 강기·선폐·조화 |
+| [竹茹](../herbs/bamboo-shavings.md)·[蜜](../herbs/honey.md) | 一塊·半匙 | 전탕·마무리 추가 |
 
 제조분에서 매회 三錢을 취해 죽여와 달인 뒤 거르고 꿀 半匙를 넣어 다시 二沸하는 기록입니다.
 

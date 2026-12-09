@@ -105,7 +105,7 @@ class OntologyViews(unittest.TestCase):
     def test_explicit_variants_compare_shared_and_distinct_ingredient_ids(self):
         text = views.variant_comparisons(self.payload)
         panels = text.split('<details class="ontology-variant-comparison">')[1:]
-        self.assertEqual(len(panels), 18)
+        self.assertEqual(len(panels), 26)
         suanzaoren = next(p for p in panels if '산조인탕' in p.split('</summary>')[0])
         common = suanzaoren.split('</p>', 1)[0]
         self.assertIn('공통으로 등록된 본초 (3)', common)
@@ -125,7 +125,7 @@ class OntologyViews(unittest.TestCase):
         self.assertIn('감초 3량·대조 12매', text)
         self.assertIn('백복령 48량', text)
         self.assertIn('백복령 24량', text)
-        self.assertEqual(text.count('class="ontology-variant-records"'), 18)
+        self.assertEqual(text.count('class="ontology-variant-records"'), 26)
         for record in self.payload['@graph']:
             if record['@type'] == 'rdf:Statement' and record['rdf:predicate']['@id'] == 'km:sharesNameWith':
                 self.assertIn(record['dcterms:source']['@id'], text)
@@ -293,7 +293,7 @@ class OntologyViews(unittest.TestCase):
         rows = [line for line in poria.splitlines() if line.startswith('| <a')]
         self.assertGreaterEqual(len(rows), 5)
         self.assertGreaterEqual(sum('>복령</a> |' in line for line in rows), 4)
-        self.assertEqual(sum('>적복령</a> |' in line for line in rows), 10)
+        self.assertEqual(sum('>적복령</a> |' in line for line in rows), 13)
         red = next(line for line in rows if '>적복령</a> |' in line and '동의보감 몽문 수록형' in line)
         self.assertIn('동의보감 몽문 수록형', red)
         self.assertIn('#donguibogam-version', red)
@@ -340,9 +340,9 @@ class OntologyViews(unittest.TestCase):
                 views.on_page_markdown(views.HERB_MARKER, page=page, config=config, files=[])
 
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 63, 'jujube-fruit': 54, 'cinnamon-twig': 28,
-                    'pinellia': 36, 'moschus': 2, 'cervi-parvum-cornu': 3,
-                    'cornus-fructus': 11, 'dried-ginger': 24}
+        expected = {'fresh-ginger': 82, 'jujube-fruit': 62, 'cinnamon-twig': 30,
+                    'pinellia': 44, 'moschus': 2, 'cervi-parvum-cornu': 3,
+                    'cornus-fructus': 12, 'dried-ginger': 24}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
                 source = 'herbs/' + slug + '.md'
@@ -402,7 +402,7 @@ class OntologyViews(unittest.TestCase):
         text = views.herb_formula_table(payload, 'herbs/fresh-ginger.md')
         self.assertIn(statement['skos:scopeNote']['@value'], text)
         self.assertIn('추가 조건 기록', text)
-        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 63)
+        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 82)
         extra['rdf:predicate']['@id'] = 'km:links_to_herb'
         self.assertEqual(views.herb_formula_table(payload, 'herbs/fresh-ginger.md'), original)
 

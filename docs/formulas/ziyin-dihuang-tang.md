@@ -16,9 +16,9 @@ search_primary_queries: [자음지황탕, 자음지황탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 熟地黃 | 一錢六分 | 자음의 중심 |
-| 山藥·山茱萸 去核·當歸 酒炒·川芎·白芍 煨 | 각 八分 | 자양·양혈 |
-| 牡丹皮·澤瀉·白茯苓·黃柏 酒炒·石菖蒲·知母 酒炒·遠志 去心 | 각 六分 | 청허열·수습 조절·개규 |
+| [熟地黃](../herbs/prepared-rehmannia.md) | 一錢六分 | 자음의 중심 |
+| [山藥](../herbs/dioscorea.md)·[山茱萸 去核](../herbs/cornus-fructus.md)·[當歸 酒炒](../herbs/angelica.md)·[川芎](../herbs/chuanxiong.md)·[白芍 煨](../herbs/white-peony.md) | 각 八分 | 자양·양혈 |
+| [牡丹皮](../herbs/moutan.md)·[澤瀉](../herbs/alisma.md)·[白茯苓](../herbs/poria.md)·[黃柏 酒炒](../herbs/phellodendron.md)·[石菖蒲](../herbs/acorus.md)·[知母 酒炒](../herbs/anemarrhena.md)·[遠志 去心](../herbs/polygala.md) | 각 六分 | 청허열·수습 조절·개규 |
 
 한 첩으로 썰어 물에 달이는 법과 꿀로 환을 만들어 복용하는 법을 함께 적습니다. 두 제형의 제조량·매회량을 구분합니다.
 

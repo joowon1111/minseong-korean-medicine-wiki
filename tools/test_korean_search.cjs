@@ -657,3 +657,29 @@ test('new regional questions retrieve existing assessment pages with spacing var
     assert.match(calf.text,/감각/);
   }finally{fs.rmSync(folder,{recursive:true,force:true});}
 });
+
+test('Bareun formula names and talc reverse question reach the detailed sources', async () => {
+  const root = path.join(__dirname, '..');
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'bareun-reverse-search-'));
+  try {
+    const output = path.join(folder, 'index.json');
+    execFileSync(process.env.PYTHON || 'python', ['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0,"tools"); import build_korean_search_index as m; m.OUT=Path(sys.argv[1]); m.main()', output], { cwd: root });
+    const archive = JSON.parse(fs.readFileSync(output, 'utf8'));
+    const b = browser(async () => ({ ok: true, json: async () => archive }));
+    for (const [query, target] of [
+      ['육일산', '/formulas/liuyi-san/'], ['육일 산', '/formulas/liuyi-san/'],
+      ['육일산 구성', '/formulas/liuyi-san/'], ['익원산', '/formulas/liuyi-san/'],
+      ['천수산', '/formulas/liuyi-san/'], ['황금 환', '/formulas/huangqin-wan/'],
+      ['당귀 수산', '/formulas/danggui-susan/'],
+      ['활석이 들어간 처방', '/herbs/talc/'], ['활석이들어간처방', '/herbs/talc/'],
+    ]) {
+      await b.enter(query);
+      assert.equal(resultUrls(b)[0], target, query);
+    }
+    const row = archive.find(r => r.url === '/herbs/talc/');
+    assert.match(row.text, /육일산/);
+    assert.match(row.text, /六兩/);
+    assert.match(row.text, /6:1/);
+  } finally { fs.rmSync(folder, { recursive: true, force: true }); }
+});

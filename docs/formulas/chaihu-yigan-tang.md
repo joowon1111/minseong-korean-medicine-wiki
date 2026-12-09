@@ -16,12 +16,12 @@ search_primary_queries: [시호억간탕, 시호억간탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 柴胡 | 二錢半 | 소간·기기 조절의 중심 |
-| 赤芍·牡丹皮 | 각 一錢半 | 혈분·울열 |
-| 青皮 | 二錢 | 행기해울 |
-| 連翹·生地 | 각 五分 | 청열·양혈 |
-| 地骨皮·香附·蒼朮·山梔 | 각 一錢 | 허열·기체·습과 울열 |
-| 川芎·甘草·神麯 | 七分·三分·八分 | 혈분 소통·조화·소식 |
+| [柴胡](../herbs/bupleurum.md) | 二錢半 | 소간·기기 조절의 중심 |
+| [赤芍](../herbs/red-peony.md)·[牡丹皮](../herbs/moutan.md) | 각 一錢半 | 혈분·울열 |
+| [青皮](../herbs/green-citrus-peel.md) | 二錢 | 행기해울 |
+| [連翹](../herbs/forsythia.md)·[生地](../herbs/fresh-rehmannia.md) | 각 五分 | 청열·양혈 |
+| [地骨皮](../herbs/digupi.md)·[香附](../herbs/cyperus.md)·[蒼朮](../herbs/atractylodes-lancea.md)·[山梔](../herbs/gardenia.md) | 각 一錢 | 허열·기체·습과 울열 |
+| [川芎](../herbs/chuanxiong.md)·[甘草](../herbs/licorice.md)·[神麯](../herbs/massa-medicata-fermentata.md) | 七分·三分·八分 | 혈분 소통·조화·소식 |
 
 물에 달여 공복·취침 전 복용하는 기록입니다. 원문의 分은 보존하고 현대 g으로 일괄 환산하지 않습니다.
 

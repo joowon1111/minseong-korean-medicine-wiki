@@ -18,11 +18,11 @@ search_primary_queries: [청장탕, 청장탕 구성]
 
 | 원문 약명 | 수록량·포제 | 배합 해설 |
 |---|---|---|
-| 當歸 酒洗·地榆 | 각 八分 | 혈분 조화·출혈 배합 |
-| 川芎·槐角 炒 | 각 五分 | 혈분 소통·수렴 |
-| 生地 | 二錢 | 양음·혈분의 중심 |
-| 白芍 炒·黃連 炒·柏葉 炒·阿膠 炒 | 각 六分 | 양혈·청열·지혈 |
-| 黃芩 炒·梔子 炒黑·黃柏 炒 | 각 七分 | 청열조습 |
+| [當歸 酒洗](../herbs/angelica.md)·[地榆](../herbs/sanguisorba-root.md) | 각 八分 | 혈분 조화·출혈 배합 |
+| [川芎](../herbs/chuanxiong.md)·[槐角 炒](../herbs/formulary-material-names.md#sophora-fruit-source-name) | 각 五分 | 혈분 소통·수렴 |
+| [生地](../herbs/fresh-rehmannia.md) | 二錢 | 양음·혈분의 중심 |
+| [白芍 炒](../herbs/white-peony.md)·[黃連 炒](../herbs/coptis.md)·[柏葉 炒](../herbs/biota-leaf.md)·[阿膠 炒](../herbs/donkey-hide-gelatin.md) | 각 六分 | 양혈·청열·지혈 |
+| [黃芩 炒](../herbs/scutellaria.md)·[梔子 炒黑](../herbs/gardenia.md)·[黃柏 炒](../herbs/phellodendron.md) | 각 七分 | 청열조습 |
 
 한 첩으로 썰어 물에 달이는 수록형입니다. 一方의 아교 제외·고삼 추가는 별도 변형입니다.
 
