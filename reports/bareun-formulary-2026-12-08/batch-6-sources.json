@@ -1,0 +1,42 @@
+{
+  "baseline_main": "3ab2e81fd3ad13e574d954634b89cf6faaaf9127",
+  "date": "2026-12-09",
+  "catalogue_unchanged": true,
+  "held_entries_preserved": 47,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 7,
+      "source": "證治準繩 女科 跌撲傷胎毒藥傷胎",
+      "url": "https://jicheng.tw/tcm/book/證治準繩/女科/index.html",
+      "locator": "催生神妙佛手散",
+      "verified_passage": "本出徐文仲神驗胎動方",
+      "composition": "當歸六兩、川芎四兩；張氏方等分",
+      "per_dose": "三錢",
+      "target": "docs/formulas/bulsu-san.md#zhunsheng-xu-wenzhong-version",
+      "scope": "later explicit attribution and formulation; not verified first origin or textbook-body identity"
+    },
+    {
+      "number": 72,
+      "source": "太平惠民和劑局方 卷之二 淳新添方",
+      "url": "https://www.theqi.com/cmed/oldbook/book69/b69_02.html",
+      "locator": "參蘇飲",
+      "verified_passage": "《易簡方》不用木香，只十味。",
+      "cross_checked_url": "https://jicheng.tw/tcm/book/太平惠民和劑局方/index.html",
+      "per_dose": "四錢；生薑七片、棗一個；水一盞半煎六分",
+      "target": "docs/formulas/renshen-suyin.md#jufang-yijian-comparison",
+      "scope": "Jufang's Yijian citation; not direct Yijian dose-table verification"
+    },
+    {
+      "number": 73,
+      "source": "是齋百一選方 卷之七",
+      "url": "https://jicheng.tw/tcm/book/是齋百一選方/index.html",
+      "cross_checked_url": "https://zh.wikisource.org/zh-hant/是齋百一選方/卷之七",
+      "locator": "神授太乙散",
+      "composition": "川升麻、白芍藥、紫蘇葉、香附子、乾葛、香白芷、陳皮、川芎、青皮、甘草；等分",
+      "per_dose": "三大錢；生薑三片；水一盞半煎八分",
+      "target": "docs/formulas/bareun-formulary.md#shenshou-taiyi-baixuan-version",
+      "scope": "Baixuan version only; Yifang Leiju citation and volume correspondence remains held"
+    }
+  ]
+}
