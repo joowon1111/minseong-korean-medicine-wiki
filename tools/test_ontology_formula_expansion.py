@@ -167,12 +167,16 @@ class FormulaExpansionTests(unittest.TestCase):
         for s in self.members:
             self.assertEqual(self.concepts[s['subject']]['type'], 'Formula')
             self.assertEqual(self.concepts[s['object']]['type'], 'Herb')
-            # ZYP is integrated into the existing ART article to preserve one
-            # clinical evidence page rather than duplicate the trial content.
+            # Keep source-qualified formulas in their existing clinical article:
+            # ZYP in ART care and Qingre Tiaoxue in menstrual pain care.
+            integrated_sources = {
+                'conditions/assisted-reproduction-support.md#zyp-composition',
+                'conditions/dysmenorrhea.md#qingre-tiaoxue-menstrual',
+            }
             self.assertTrue(s['source'].startswith((
                 'formulas/', 'sasang-formula-cards/',
                 'sasang-formula-library/', 'sasang-formula-dose-fingerprint/'))
-                or s['source'] == 'conditions/assisted-reproduction-support.md#zyp-composition')
+                or s['source'] in integrated_sources)
             self.assertIn('#', s['source'])
             self.assertTrue(s['scope'])
 
