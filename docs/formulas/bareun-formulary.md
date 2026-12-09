@@ -111,7 +111,9 @@ tags: [방제학, 바른방제학, 출전별구성]
 | 76. [탁리소독산·탁리소독음](tuoli-xiaodu-san.md) | 의학입문 | 기본 11미와 별방·가미 구분 |
 | 82. [세간명목탕](xigan-mingmu-tang.md) | 동의보감 | 공식 DB 19미 등량·현대 g 기록 |
 | 97. [십육미유기음](shiliuwei-liuqi-yin.md) | 육과준승방 | 약량 미기재 16미의 행기·보익·혈분 |
+| 141. [승마황련탕](../herbs/cimicifuga.md#shengma-huanglian-bogam-version) | 동의보감 | 면열 10미·주초황련과 세 약재 침지·전탕 순서 |
 | 142. [서각승마탕](xijiao-shengma-tang.md) | 본사방 / 증치준승 | 역사적 8미·제조분·현대 원료 구분 |
+| 143. [승마위풍탕](../herbs/cimicifuga.md#shengma-weifeng-dongyuan-attribution) | 이동원방 | 동의보감 東垣 인용 13미와 고금도서집성의 생강 첨가량 차이 |
 | 144. [자신명목탕](zishen-mingmu-tang.md) | 만병회춘 | 13미·자양·청열·소산과 약량 미기재 |
 | 147. [황련탕](huanglian-tang-wanbing.md) | 만병회춘 | 구설 청열 9미와 다른 황련탕 구분 |
 
