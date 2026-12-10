@@ -181,7 +181,7 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
         for (const id of group.ids) {
           const card=catalog.cards.find(c=>c.id===id);
           assert.ok((await full.locator('thead').innerText()).includes(card.title));
-          assert.equal(await full.locator('thead a').filter({hasText:card.title}).getAttribute('href'),card.source);
+          assert.equal(await full.locator('thead').getByRole('link',{name:card.title,exact:true}).getAttribute('href'),card.source);
         }
         assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,'source formulation groups fit mobile and desktop');
       }
