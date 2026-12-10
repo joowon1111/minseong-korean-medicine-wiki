@@ -5,7 +5,7 @@ title: 한약 처방 구조·비교 — 구성·배합·유사 처방 감별
 tags: [방제학, 처방구조, 비교감별, 임상추론]
 status: 검토완료
 last_reviewed: 2026-08-20
-description: 일반 방제와 체질별 사상처방 356개 자료, 58개 유사 처방 묶음을 출전·판본·구성·약량·병증·배합·감별로 비교합니다. 전체 목록 탐색과 체계·체질 필터, 원문·본초·학습 연결을 제공합니다.
+description: 일반 방제와 체질별 사상처방의 유사 처방 묶음을 출전·판본·구성·약량·병증·배합·감별로 비교합니다. 전체 목록 탐색과 체계·체질 필터, 원문·본초·학습 연결을 제공합니다.
 ---
 # 처방 구조·비교
 
@@ -13,7 +13,7 @@ description: 일반 방제와 체질별 사상처방 356개 자료, 58개 유사
 
 ## 처방을 직접 비교하기 {#interactive-comparison}
 
-일반 방제와 소음인·소양인·태음인·태양인 처방을 검색하고, **58개 유사 처방 묶음**에서 가까운 후보를 바로 열 수 있습니다. 전체 목록은 ‘다음 60개 보기’로 끝까지 탐색할 수 있으며, 체계·체질과 치법 분류를 함께 좁힐 수 있습니다.
+일반 방제와 소음인·소양인·태음인·태양인 처방을 검색하고, **유사 처방 묶음**에서 가까운 후보를 바로 열 수 있습니다. 전체 목록은 ‘다음 60개 보기’로 끝까지 탐색할 수 있으며, 체계·체질과 치법 분류를 함께 좁힐 수 있습니다.
 
 처방을 2~4개 선택하면 **출전·판본, 병증·주치, 구성·약량, 배합·치법, 유사 처방·감별, 법제·제형, 안전·관찰**을 나란히 볼 수 있습니다. 출전·구성·용량은 각 처방에서 확인한 본문 발췌와 연결합니다. 본문에서 연결된 본초를 눌러 약재의 역할을 읽고, 관련 문제로 이어서 복습해 보세요. 출전·판본·제형이 다른 약량을 하나의 기준으로 합치지 않습니다.
 
@@ -40,6 +40,8 @@ description: 일반 방제와 체질별 사상처방 356개 자료, 58개 유사
 
 | 유사 처방 묶음 | 나란히 비교할 처방 | 감별에서 볼 차이 |
 |---|---|---|
+| [담습·청열·화담 수록형](formula-structure.md?group=phlegm-heat#interactive-comparison) | 이진탕 · 청열이진탕(심씨 번위) · 청훈화담탕(만병회춘) · 온담탕 | 화담에 보기·청열·진액, 두면부 풍담, 허번 배합이 놓이는 차이 |
+| [현훈·비허·풍담·수음](formula-structure.md?group=phlegm-dizziness#interactive-comparison) | 청훈화담탕 · 반하백출천마탕 · 온담탕 · 영계출감탕 | 기본방·허실별 가감, 천마·보기·소도, 죽여·지실, 계지·복령의 차이 |
 | [담음·화담·기체](formula-structure.md?group=phlegm#interactive-comparison) | 이진탕 · 도담탕 · 정전가미이진탕 · 개울화담전 | 화담 기본방과 안신·울체·기체를 더하는 배합 |
 | [불면·허번·담위불화](formula-structure.md?group=sleep#interactive-comparison) | 귀비탕 · 산조인탕 · 온담탕 · 천왕보심단 | 기혈 회복, 허로허번, 담위불화와 심음의 차이 |
 | [불안·심계·소화 동반](formula-structure.md?group=sleep-complex#interactive-comparison) | 시호가용골모려탕 · 억간산 · 가미온담탕 · 자음건비탕 | 흉만·놀람·오심·피로 등 함께 나타나는 양상 |
@@ -48,6 +50,7 @@ description: 일반 방제와 체질별 사상처방 356개 자료, 58개 유사
 
 | 유사 처방 묶음 | 나란히 비교할 처방 | 감별에서 볼 차이 |
 |---|---|---|
+| [식후팽만·목향순기산 수록형](formula-structure.md?group=distension-variants#interactive-comparison) | 향사육군자탕 · 목향순기산 복통 10미형 · 종창 7미 산제 | 보기건비·행기제만과 동명방의 약미·제조량·매회량 구별 |
 | [비위허약·담습·기체](formula-structure.md?group=digestive#interactive-comparison) | 사군자탕 · 육군자탕 · 향사육군자탕 · 전씨이공산·이공산 | 반하·진피·목향·사인을 더하는 배합과 오심·팽만 |
 | [습체·외감·수습](formula-structure.md?group=damp#interactive-comparison) | 평위산 · 곽향정기산 · 불환금정기산 · 위령탕 | 조습화위, 외감과 중초 불편, 이수 배합의 차이 |
 | [이중·건중·복통](formula-structure.md?group=warm#interactive-comparison) | 이중탕 · 소건중탕 · 황기건중탕 · 대건중탕 | 온중과 완급의 차이, 작약·교이·황기·건강의 역할 |
@@ -145,6 +148,8 @@ description: 일반 방제와 체질별 사상처방 356개 자료, 58개 유사
 | [태양인 해역·열격](formula-structure.md?group=taeyang#interactive-comparison) | 하지 지탱과 연하·섭취 영역, 원전·후대 자료 범위 |
 
 [사상처방 전체 목록](../sasang-formula-library/index.md) · [사상 처방 감별 지도](../sasang-formula-cards/comparison-map.md) · [사상의학 탐색기](../sasang-explorer/index.md)
+
+[어지럼·오심 여섯 처방의 약미와 담습·담열·비허·수음 감별](../formula-architecture/spleen-phlegm-family.md#dizziness-nausea-formulas)에서 원문 배합과 동반 증상을 함께 확인합니다.
 
 ## 계열별 빠른 비교
 

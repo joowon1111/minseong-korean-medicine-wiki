@@ -173,6 +173,22 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       assert.equal(await full.getByRole('link',{name:'관련 문제 풀기',exact:true}).first().getAttribute('href').then(u=>new URL(u,base).searchParams.get('subject')),'sasang');
       assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       await page.screenshot({path:`archive-browser-results/${name}-expanded-sasang-comparison.png`,fullPage:false});
+      for (const groupId of ['phlegm-heat','phlegm-dizziness','distension-variants']) {
+        await page.goto(base+'/herbal-integrated/formula-structure/?group='+groupId);
+        await full.getByRole('table').waitFor();
+        const group = catalog.groups.find(g=>g.id===groupId);
+        assert.equal(await full.locator('thead th').count(),group.ids.length+1);
+        for (const id of group.ids) {
+          const card=catalog.cards.find(c=>c.id===id);
+          assert.ok((await full.locator('thead').innerText()).includes(card.title));
+          assert.equal(await full.locator('thead a').filter({hasText:card.title}).getAttribute('href'),card.source);
+        }
+        assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,'source formulation groups fit mobile and desktop');
+      }
+      for (const query of ['청훈화담탕','청 훈 화 담 탕','청열이진탕','청 열 이 진 탕']) {
+        await full.getByRole('searchbox').fill(query);
+        assert.ok((await full.locator('.archive-choice-list button').first().innerText()).startsWith(query.replace(/\s/g,'')));
+      }
       await page.goto(base+'/herbal-integrated/formula-structure/?group=women#interactive-comparison');
       await full.getByRole('table').waitFor();
       assert.match(await full.getByRole('table').innerText(),/온경탕/);
