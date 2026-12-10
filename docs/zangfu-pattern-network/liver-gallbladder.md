@@ -1,6 +1,6 @@
 ﻿---
 title: 간·담 병증
-description: 흉협고만·구고·구역의 동반 증후를 살피고 간기울결·소양불화·간담습열과 소시호탕·대시호탕 등 다섯 처방의 차이를 정리합니다.
+description: 흉협고만·구고·구역과 황달을 살피고, 인진호탕·퇴황산·인진퇴황산·용담사간탕·생간건비탕의 배합 및 상한론·금궤요략 황달 조문을 비교합니다.
 tags: [장부변증, 간, 심, 비, 폐, 신, 변증]
 status: 검토완료
 last_reviewed: 2026-08-20
@@ -63,6 +63,29 @@ last_reviewed: 2026-08-20
 | **간담실화·습열 · [용담사간탕](../formulas/longdan-xiegan-tang.md#formula-structure-reading)** | 구고와 함께 눈 충혈·번조 등 화의 양상이나, 배뇨불편·분비물 변화 등 하초의 습열 양상을 살핍니다. | 후대 구성에서 용담·황금·치자가 열을 다루고 택사·차전자 등이 습을 다룹니다. 칠미형과 후대 수록형·제품의 실제 구성을 확인합니다. |
 
 소양병의 한열왕래와 발열·오한을 동반한 급성 담도 감염은 실제 진료에서 감별이 필요합니다. 우상복부 지속통과 발열·오한·황달이 있으면 담낭·담도의 평가가 먼저입니다. 안정된 뒤에는 증후에 맞춰 처방하고, 구역·식사량·통증의 변화와 영상·검사 결과를 각각 추적합니다. [담낭·담도 평가와 한의치료](../pillar/digestion-spleen-stomach.md#biliary-korean-medicine)
+
+### 황달 조문에서 청열·이습·건비를 구분하기 {#jaundice-classical-formulas}
+
+고전의 발황(發黃)은 피부색 변화에 땀·갈증·소변·대변·섭취 상태를 함께 기록한 범주입니다. 다음 비교는 **원문 증후와 처방의 배합**을 설명합니다. 현재의 용혈성 황달·간세포 손상·담즙정체는 [혈중 빌리루빈·간효소·영상으로 감별](../conditions/liver-health.md#jaundice-assessment)합니다.
+
+| 출전과 처방 | 함께 기록한 증후·조건 | 배합과 비교할 점 |
+|---|---|---|
+| [《상한론》 236·260조 인진호탕](../classics/shanghanlun/clauses/yangming.md#clause-236) | 236조의 머리에만 나는 땀·갈증·소변불리, 260조의 귤빛 발황·복만 | 인진호·치자·대황. 대황이 기본에 들어가며 이습퇴황·청열에 통변을 결합합니다. |
+| [《상한론》 261조 치자백피탕](../classics/shanghanlun/clauses/yangming.md#clause-261) | 신황(身黃)에 발열이 동반됨 | 치자·황백·감초. 인진호탕과 달리 인진·대황 없이 청열 배합을 둡니다. |
+| [《상한론》 262조 마황연교적소두탕](../classics/shanghanlun/clauses/yangming.md#clause-262) | 어열재리(瘀熱在裏)와 발황을 기록 | 마황·連軺·적소두 등 여덟 약. 해표·청열·이수의 배합으로 설명하며 連軺의 기원·부위 해석과 제법은 해당 조문에서 확인합니다. |
+| [《금궤요략》 15.13 인진호탕](../classics/jinkui-yaolue/chapters/jaundice.md#clause-15-013) | 한열·식욕저하, 식후 어지럼·심흉불안에 이어 발황하는 곡달 | 세 약은 같아도 섭식·흉복부 증상의 경과와 수록본의 전탕 물량을 따로 확인합니다. |
+| [《금궤요략》 15.15 치자대황탕](../classics/jinkui-yaolue/chapters/jaundice.md#clause-15-015) | 주황달에 오뇌(懊憹) 또는 열통 | 치자·대황·지실·시. 인진 없이 흉복부의 답답함·정체를 함께 살핍니다. |
+| [《금궤요략》 15.18 인진오령산](../classics/jinkui-yaolue/chapters/jaundice.md#clause-15-018) | 황달에 인진오령산을 제시하고 이문을 별기 | 인진호 분말과 완성 오령산 분말의 상대량 2:1. 제형·혼합비와 역사적 分 단위를 보존합니다. |
+| [《만병회춘》 권2 퇴황산](../formulas/injin-ho-tang.md#tuihuang-wanbing-shoushi-comparison) | 몸·눈의 황색과 소변 변화를 기록. 대변실·눈의 황색·허약에 따라 가감 | 기본 11미에 황련·황금·황백·용담초 등의 청열, 목통·활석의 이습과 시호·승마를 둡니다. 약재별 약량은 미기재이고 대황·인삼은 조건부 가미입니다. |
+| [《수세보원》 권2 인진퇴황산](../formulas/injin-ho-tang.md#tuihuang-wanbing-shoushi-comparison) | 같은 계열의 발황 문맥과 가감 | 기본 11미의 약량을 명시한 별도 수록형입니다. 대변실에 대황 一錢·허약에 인삼 三錢을 가미하며, 이 양을 《만병회춘》에 소급하지 않습니다. |
+
+[《상한론》 259조](../classics/shanghanlun/clauses/yangming.md#clause-259)는 한습의 발황을 별도로 기록합니다. 《금궤요략》은 [15.16의 해표 분기](../classics/jinkui-yaolue/chapters/jaundice.md#clause-15-016), [15.20의 청열을 제한하는 조건](../classics/jinkui-yaolue/chapters/jaundice.md#clause-15-020), [15.22의 허로·소건중탕 문맥](../classics/jinkui-yaolue/chapters/jaundice.md#clause-15-022)도 함께 기록합니다. 황색 변화와 함께 한열·허실·식사·배설을 살핀다는 점이 처방 감별에 도움이 됩니다.
+
+**후대 처방의 배합을 비교하면** 퇴황산 계열은 여러 청열약과 이습약을 함께 쓰고, 인진호탕은 세 약으로 이습·청열·통변을 결합합니다. [용담사간탕](../formulas/longdan-xiegan-tang.md#original-pattern-course)은 《난실비장》 칠미형, 후대 십미형, 일본 9미 제제를 나누어 비교합니다. 칠미형은 용담·시호·택사·차전자·목통·생지황·당귀초를 두며, 황금·치자·감초가 포함된 십미 설명은 후대 수록형의 배합입니다. [생간건비탕](../formulas/saenggangunbi-tang.md#formula-structure)은 인진·택사의 이습에 백출·복령의 건비와 산사·맥아의 소식을 더해 식후 팽만·무거움·섭취 상태를 함께 살핍니다. 국내 동명 수록본과 증례 제제의 구성도 구별합니다.
+
+목통이 포함된 퇴황산 계열과 용담사간탕 수록형은 [목통의 학명·공정서 규격·사용 부위](../herbs/akebia-stem.md)를 확인해 관목통 혼입을 방지합니다. 《수세보원》은 공정현의 의서이며 이제마의 《동의수세보원》과 구별합니다. 상세 약량과 桅子·梔子 전사 차이는 [두 원문 대조표](../formulas/injin-ho-tang.md#tuihuang-wanbing-shoushi-comparison)에 보존했습니다.
+
+현대 황달의 추적은 **혈중 빌리루빈·간효소·PT/INR·증상·영상**을 기준으로 합니다. [인진호탕의 배액·간절제 연구](../formulas/injin-ho-tang.md#clinical-context)는 해당 제제와 환자군의 결과이며, 전통 치법을 공유하는 다른 처방은 각 처방의 직접 근거로 평가합니다. 발열·오한·우상복부 통증이나 의식·혈압 변화가 있으면 [급성 담관염 등 응급 평가](../conditions/liver-health.md#jaundice-urgent)를 연결합니다.
 
 ## 장부 관계
 
