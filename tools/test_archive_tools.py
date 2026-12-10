@@ -126,5 +126,42 @@ class ArchiveToolsTests(unittest.TestCase):
             self.assertEqual(cards[1]['source'],source)
             self.assertEqual(cards[1]['id'],'classical-test--one')
 
+class SourceFormulationTests(unittest.TestCase):
+    def test_nested_section_stays_with_variant_but_siblings_do_not(self):
+        body = ('# 부모 처방\n\n부모 약량 99g\n\n'
+                '## 다른 수록형 {#variant}\n\n약미 미기재량 보존\n\n'
+                '### 방후 가감\n\n인삼은 조건부 가미\n\n'
+                '## 다음 처방 {#next}\n\n다음 약량 88g\n')
+        cards = []
+        recipe = {'id': 'test-source', 'title': '수록형', 'source': '/conditions/test/#variant'}
+        builder.add_source_formulations(cards, {'/conditions/test/': (body, [])}, [recipe])
+        text = ' '.join(f['value'] for f in cards[0]['facts'])
+        self.assertIn('조건부 가미', text)
+        self.assertNotIn('99g', text)
+        self.assertNotIn('88g', text)
+        self.assertEqual(cards[0]['source'], recipe['source'])
+        self.assertEqual(cards[0]['kind'], 'formula')
+
+    def test_missing_source_fails_instead_of_using_parent(self):
+        with self.assertRaisesRegex(ValueError, 'Missing formulation source'):
+            builder.add_source_formulations([], {'/formulas/test/': ('# 부모', [])},
+                [{'id': 'missing', 'title': '없음', 'source': '/formulas/test/#absent'}])
+
+    def test_phlegm_groups_keep_qualified_versions_and_doses(self):
+        compare, _ = builder.build()
+        cards = {c['id']: c for c in compare['cards']}
+        groups = {g['id']: g for g in compare['groups']}
+        def text(id): return ' '.join(f['value'] for f in cards[id]['facts'])
+        self.assertIn('source-qingyun-huatan-wanbing', groups['phlegm-dizziness']['ids'])
+        self.assertIn('source-qingre-erchen-shenshi', groups['phlegm-heat']['ids'])
+        self.assertIn('기본 12미', text('source-qingyun-huatan-wanbing'))
+        self.assertIn('백출의 가미량은 이 문장에 없으며', text('source-qingyun-huatan-wanbing'))
+        self.assertNotIn('동반 증상을 살펴 처방을 고른 일본', text('source-qingyun-huatan-wanbing'))
+        self.assertIn('각각 一錢', text('source-qingre-erchen-shenshi'))
+        self.assertIn('개별 약량·등분·복용량이 기재되지 않아', text('source-muxiang-shunqi-abdominal'))
+        self.assertNotIn('二兩', text('source-muxiang-shunqi-abdominal'))
+        self.assertIn('매회 二錢', text('source-muxiang-shunqi-swelling'))
+        self.assertNotIn('빈랑', text('source-muxiang-shunqi-swelling'))
+
 if __name__ == '__main__':
     unittest.main()

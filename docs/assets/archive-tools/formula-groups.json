@@ -692,6 +692,79 @@
         "/classics/jinkui-yaolue/chapters/lung-cough/#clause-07-014",
         "/classics/jinkui-yaolue/chapters/lung-cough/#clause-07-013"
       ]
+    },
+    {
+      "id": "phlegm-heat",
+      "title": "담습·청열·화담 수록형",
+      "category": "담음·기체·안신",
+      "focus": "기본 화담, 보기·청열·진액, 풍담·두면부 배합과 허번의 차이",
+      "sources": [
+        "/formulas/erchen-tang/",
+        "/formulas/erchen-tang/#qingre-erchen-shenshi-version",
+        "/conditions/dizziness/#qingyun-huatan-wanbing-version",
+        "/formulas/wendan-tang/"
+      ]
+    },
+    {
+      "id": "phlegm-dizziness",
+      "title": "현훈·비허·풍담·수음",
+      "category": "담음·기체·안신",
+      "focus": "만병회춘 기본방·가감, 비위허약과 천마, 허번과 수음의 차이",
+      "sources": [
+        "/conditions/dizziness/#qingyun-huatan-wanbing-version",
+        "/formulas/banxia-baizhu-tianma-tang/",
+        "/formulas/wendan-tang/",
+        "/formulas/linggui-zhugan-tang/"
+      ]
+    },
+    {
+      "id": "distension-variants",
+      "title": "식후팽만·목향순기산 수록형",
+      "category": "담음·기체·안신",
+      "focus": "보기건비와 행기·제만, 복통 10미와 종창 7미의 구성·제형 차이",
+      "sources": [
+        "/formulas/xiangsha-liujunzi-tang/",
+        "/formulas/xiangsha-liujunzi-tang/#muxiang-shunqi-abdominal-ten",
+        "/formulas/xiangsha-liujunzi-tang/#muxiang-shunqi-swelling-seven"
+      ]
+    }
+  ],
+  "formulations": [
+    {
+      "id": "source-qingre-erchen-shenshi",
+      "title": "청열이진탕 · 심씨 번위 10미형",
+      "source": "/formulas/erchen-tang/#qingre-erchen-shenshi-version",
+      "aliases": [
+        "청열이진탕",
+        "청 열 이 진 탕"
+      ]
+    },
+    {
+      "id": "source-qingyun-huatan-wanbing",
+      "title": "청훈화담탕 · 만병회춘 12미형",
+      "source": "/conditions/dizziness/#qingyun-huatan-wanbing-version",
+      "aliases": [
+        "청훈화담탕",
+        "청 훈 화 담 탕"
+      ]
+    },
+    {
+      "id": "source-muxiang-shunqi-abdominal",
+      "title": "목향순기산 · 심씨 복통 10미형",
+      "source": "/formulas/xiangsha-liujunzi-tang/#muxiang-shunqi-abdominal-ten",
+      "aliases": [
+        "목향순기산",
+        "목 향 순 기 산"
+      ]
+    },
+    {
+      "id": "source-muxiang-shunqi-swelling",
+      "title": "목향순기산 · 심씨 종창 7미 산제",
+      "source": "/formulas/xiangsha-liujunzi-tang/#muxiang-shunqi-swelling-seven",
+      "aliases": [
+        "목향순기산",
+        "목 향 순 기 산"
+      ]
     }
   ]
 }

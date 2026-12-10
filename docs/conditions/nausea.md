@@ -43,7 +43,9 @@ last_reviewed: 2026-10-07
 | 식후 명치 그득함·조기포만 | [기능성소화불량](functional-dyspepsia.md) · 위배출 지연 |
 | 신물·가슴쓰림, 눕고 나서 악화 | [위식도역류](gerd.md) |
 | 설사·복통·발열이 갑자기 동반 | 감염성 위장염·음식 관련 원인 |
-| 고개를 돌릴 때 빙 도는 느낌 | [이석증](bppv.md) · [어지럼](dizziness.md) |
+| 돌아눕기·고개 돌리기에 짧게 빙 돎 | [이석증](bppv.md) · [유발 동작과 지속성 어지럼의 구별](dizziness.md#dizziness-timing-triggers) |
+| 일어난 직후 눈앞이 어두워짐, 구토·설사·섭취 저하 뒤 악화 | [기립혈압·맥박과 탈수·복용약 확인](orthostatic-dizziness.md#standing-vitals) |
+| 두통이 있거나 없어도 어지럼 발작·빛과 소리 민감성이 반복 | [전정편두통 감별](dizziness.md#vestibular-migraine) |
 | 지끈거리는 두통·빛과 소리 민감성 | [편두통](migraine.md) |
 | 새 약·용량 변경 뒤 시작 | 진통제·항생제·당뇨병약·철분제 등 복용약 확인 |
 | 생리 지연·임신 가능성 | 임신 확인 후 [임신 중 한의진료](pregnancy-herbal-care.md) |
@@ -62,9 +64,16 @@ last_reviewed: 2026-10-07
 | 급성 울렁거림·몸이 무겁고 설사·복부 불편 — 외감·습체 | [곽향정기산](../formulas/huoxiang-zhengqi-san.md): 방향화습·화중 |
 | 가래·흉민·묽은변·어지럼 — 담습중조 | [이진탕](../formulas/erchen-tang.md): 조습화담·이기화중 |
 | 어지럼·두중에 소화와 기력이 약함 — 비허담습·풍담 | [반하백출천마탕](../formulas/banxia-baizhu-tianma-tang.md): 건비화담·식풍 |
+| 구토·섭취 곤란에 담·열과 비위허약·진액 저하를 함께 비교 | [청열이진탕·심씨 번위 10미형](../formulas/erchen-tang.md#qingre-erchen-shenshi-version): 화담·건비에 죽여·산치·맥문동 배합 |
+| 현훈·두중에 두면부 통증과 담·열이 동반 | [청훈화담탕·만병회춘 12미형](dizziness.md#qingyun-huatan-wanbing-version): 화담·이기와 풍담·열 조절, 기허·혈허 가감 별도 |
+| 흉민·오심과 놀람·불면·다몽이 함께 변함 — 담위불화 | [온담탕](../formulas/wendan-tang.md): 죽여·지실의 화담·화위와 허번의 맥락 |
+| 명치 그득함·상충·심계와 어지럼 — 수음 | [영계출감탕](../formulas/linggui-zhugan-tang.md): 온양화음·건비이수, 기립 반응·수분 상태 확인 |
+| 식후팽만·트림·통증에 식사량·기력이 약함 — 비허·기체 | [향사육군자탕과 목향순기산 수록형 비교](../formula-architecture/spleen-phlegm-family.md#distension-qi-deficiency): 보기건비의 바탕과 행기·제만 비중 구별 |
 | 명치가 막히고 장명·배변 변화가 교차 — 한열착잡 | [반하사심탕](../formulas/banxia-xiexin-tang.md): 신개고강·화위 |
 | 식사량 저하·조기포만·피로 — 비위기허·담습 | [육군자탕](../formulas/liujunzi-tang.md): 익기건비·화담 |
 | 스트레스 때 흉협 답답함·한숨·소화불편 — 간위불화 | [소요산](../formulas/xiaoyao-san.md): 소간이기 맥락 |
+
+[여섯 담음 처방의 약미·배합 비교](../formula-architecture/spleen-phlegm-family.md#dizziness-nausea-formulas)에서는 담습·담열·비허·수음을 나누고 원문 수록형을 확인합니다. 어지럼에 따른 오심과 식사 뒤 구토, 기립 시 아찔함은 발생 순서·유발 자세·지속시간으로 구별합니다. 물을 유지하기 어려운 상태에서는 탈수·전해질을 평가하고, 회복 경과는 오심 강도·섭취량과 어지럼·보행을 각각 기록합니다.
 
 급성 감염·임신·수술·항암치료 중에는 현재 상태와 병용약, 탈수·전해질 위험을 먼저 확인하고 처방과 복용 시점을 조절합니다.
 
