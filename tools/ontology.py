@@ -5,6 +5,7 @@ become ontology concepts; assertions retain their source and scope as RDF
 reification, rather than losing their qualifications in bare semantic triples.
 """
 from pathlib import Path
+import hashlib
 import json
 import re
 from urllib.parse import urlsplit
@@ -157,16 +158,18 @@ def validate_sasang_relations(data, concepts):
         visit(key)
 
 
-def visible_source(file: Path) -> str:
+def visible_source(file: Path, *, preserve_offsets=False) -> str:
     """Return source prose without metadata, hidden markup or code examples."""
     text = file.read_text(encoding='utf-8-sig')
+    def remove(value):
+        return ''.join('\n' if c == '\n' else ' ' for c in value) if preserve_offsets else ''
     if text.startswith('---'):
         parts = text.split('---', 2)
         if len(parts) == 3:
-            text = parts[2]
-    text = re.sub(r'<!--.*?(?:-->|\Z)', '', text, flags=re.S)
+            text = remove(text[:len(text) - len(parts[2])]) + parts[2]
+    text = re.sub(r'<!--.*?(?:-->|\Z)', lambda m: remove(m[0]), text, flags=re.S)
     text = re.sub(r'<(script|style|template)\b[^>]*>.*?(?:</\1\s*>|\Z)',
-                  '', text, flags=re.I | re.S)
+                  lambda m: remove(m[0]), text, flags=re.I | re.S)
     lines = []
     fence = None
     for line in text.splitlines(keepends=True):
@@ -175,14 +178,60 @@ def visible_source(file: Path) -> str:
             if re.fullmatch(r'[ ]{0,3}' + re.escape(fence[0])
                             + '{' + str(len(fence)) + r',}[ \t]*', line.rstrip('\r\n')):
                 fence = None
+            lines.append(remove(line))
             continue
         if marker:
             fence = marker.group(1)
+            lines.append(remove(line))
             continue
         if line.startswith(('    ', '\t')):
+            lines.append(remove(line))
             continue
         lines.append(line)
-    return re.sub(r'(`+).*?\1', '', ''.join(lines))
+    return re.sub(r'(`+).*?\1', lambda m: remove(m[0]), ''.join(lines))
+
+
+def source_locator(reference: str, quote: str, docs: Path) -> dict:
+    """Bind a visible excerpt to all exact positions in its source section.
+
+    Positions count Python Unicode code points in UTF-8-sig decoded Markdown
+    with universal newlines. They are not PDF, classical edition or HTML offsets.
+    Masking excluded text retains positions and prevents hidden-text matches.
+    """
+    source_excerpt(reference, quote, docs)
+    parts = urlsplit(reference)
+    file = docs / parts.path
+    text = file.read_text(encoding='utf-8-sig')
+    masked = visible_source(file, preserve_offsets=True)
+    start, end = 0, len(masked)
+    if parts.fragment:
+        heading = re.search(r'^(#{1,6})[ \t]+[^\n]*\{#' + re.escape(parts.fragment)
+                            + r'\}[^\n]*(?:\n|$)', masked, flags=re.M)
+        start = heading.end()
+        boundary = re.search(r'^#{1,' + str(len(heading[1])) + r'}[ \t]+',
+                             masked[start:], flags=re.M)
+        if boundary:
+            end = start + boundary.start()
+    matches = []
+    cursor = start
+    while (pos := masked.find(quote, cursor, end)) >= 0:
+        stop = pos + len(quote)
+        # Masked whitespace must never manufacture an excerpt in hidden content.
+        if text[pos:stop] == quote:
+            matches.append({'start': pos, 'end': stop,
+                            'line_start': text.count('\n', 0, pos) + 1,
+                            'line_end': text.count('\n', 0, stop - 1) + 1,
+                            'prefix': text[max(start, pos - 80):pos],
+                            'suffix': text[stop:min(end, stop + 80)]})
+        cursor = pos + 1
+    if not matches:
+        raise ValueError('Excerpt has no exact source coordinates: ' + reference)
+    return {'source_path': parts.path, 'anchor': parts.fragment,
+            'representation': 'source-markdown-utf8-sig-lf-v1',
+            'offset_unit': 'unicode-codepoint', 'end_exclusive': True,
+            'source_sha256': hashlib.sha256(file.read_bytes()).hexdigest(),
+            'text_sha256': hashlib.sha256(text.encode('utf-8')).hexdigest(),
+            'matches': matches}
 
 
 def source_url(reference: str, docs: Path) -> str:
@@ -340,6 +389,11 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                   'rdfs:label': {'@value': '사상의학 소증·현증 평가 문맥', '@language': 'ko'},
                   'rdfs:domain': {'@id': 'rdf:Statement'},
                   'rdfs:range': {'@id': 'rdf:JSON'}})
+    graph.append({'@id': 'km:sourceLocator', '@type': 'rdf:Property',
+                  'rdfs:label': {'@value': '근거 발췌의 소스 버전·글자 위치', '@language': 'ko'},
+                  'rdfs:domain': {'@id': 'rdf:Statement'},
+                  'rdfs:range': {'@id': 'rdf:JSON'}})
+    locators = {}
     for item in sorted(data['statements'], key=lambda row: row['id']):
         node = {'@id': namespace + 'statement-' + item['id'], '@type': 'rdf:Statement',
                       'rdf:subject': {'@id': namespace + item['subject']},
@@ -348,6 +402,10 @@ def build_ontology(docs: Path, source: Path) -> tuple[dict, dict]:
                       'dcterms:source': {'@id': source_url(item['source'], docs)},
                       'dcterms:description': {'@value': item['quote']},
                       'skos:scopeNote': {'@value': item['scope'], '@language': 'ko'}}
+        locator_key = (item['source'], item['quote'])
+        if locator_key not in locators:
+            locators[locator_key] = source_locator(*locator_key, docs)
+        node['km:sourceLocator'] = {'@value': locators[locator_key], '@type': '@json'}
         if item.get('evidence_layer'):
             node['km:evidenceLayer'] = {'@value': item['evidence_layer']}
         if item.get('symptom_context'):

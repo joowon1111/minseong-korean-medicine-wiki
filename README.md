@@ -39,6 +39,23 @@ python tools/audit_seo.py
 
 Node.js 22와 Python 3.12를 기준으로 GitHub Actions가 검증합니다. 브라우저 반응형·검색·출처 표시 검사와 AI 서버 번들 검증은 `.github/workflows/validate.yml`을 따릅니다. `main` 병합 후 `.github/workflows/deploy.yml`이 GitHub Pages를 배포합니다.
 
+## 읽기 전용 연구 조회
+
+모델과 독립된 CLI로 기존 온톨로지의 이름·별칭, 수록형별 관계, 근거 발췌를 조회합니다. 저장소 루트에서 먼저 `python tools/build_ai_knowledge_layer.py`를 실행합니다. 실행에는 Python과 위 의존성이 필요하며 API 키는 사용하지 않습니다.
+
+```sh
+python tools/research_tools.py search 五苓散 --kind Formula
+python tools/research_tools.py statements wuling-shanghan --predicate containsHerb --direction outgoing
+python tools/research_tools.py statements wuling-jinkui --predicate containsHerb --direction outgoing
+python tools/research_tools.py statements cinnamon-twig --predicate containsHerb --direction incoming --limit 10
+```
+
+관계 응답의 `items[].@id`를 복사해 `python tools/research_tools.py passage '복사한 진술 ID'`로 발췌와 전후 문맥을 조회합니다. `search`와 `statements`는 `--offset`·`--limit`(1–100), `passage`는 `--context`(0–1000 글자)를 지원합니다. 출력은 JSON이고 같은 이름의 수록형도 별도 ID를 유지합니다. 원래 관계 진술의 출처·조건·근거 층위와 평가 문맥을 그대로 반환하며 새로운 효능·가감 관계를 추론하지 않습니다.
+
+`km:sourceLocator`의 위치는 **아카이브 소스 Markdown**을 `utf-8-sig`로 읽고 줄바꿈을 LF로 정규화한 텍스트의 유니코드 코드 포인트 기준 `[start, end)`입니다. HTML·PDF·외부 고전 DB의 오프셋과 구별합니다. 숨김·코드 영역을 제외하고 해당 절 안의 모든 일치를 보존합니다. 원본 바이트 해시와 좌표용 텍스트 해시를 함께 제공하며 `passage`는 파일 버전·좌표를 재검사하고 불일치하면 실패합니다. 생성된 JSON-LD와 매니페스트가 다른 버전이어도 CLI는 실패합니다.
+
+이 CLI는 로컬 읽기 전용 조회 도구입니다. 공개 웹의 JSON-LD에서도 위치·버전 정보를 확인할 수 있으며, ChatGPT·Claude용 원격 MCP/OAuth 연결은 별도로 구현·설정해야 합니다. 검증: `python -m unittest discover -s tools -p 'test_research_tools.py'`.
+
 ## 변경과 복구
 
 현재 문서에 내용을 통합하고 기존 URL·앵커·내부 링크·학술 출처를 유지합니다. 원문·처방 이본·원본 데이터는 이름이 같다는 이유로 병합하지 않습니다. 과거 APPLY/INSTALL 스크립트를 실행하면 오래된 내용으로 덮어쓸 수 있으므로 현재 편집·배포 절차를 우선합니다.
