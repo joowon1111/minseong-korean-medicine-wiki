@@ -344,9 +344,20 @@ last_reviewed: '2026-08-23'
 | `rdf:Statement` | `rdf:subject`·`rdf:predicate`·`rdf:object`를 한 관계로 읽음 |
 | `dcterms:source` · `skos:scopeNote` | 관계를 확인한 본문과 수록본·법제·동반 증후 등의 조건 |
 | `dcterms:description` | 해당 출처 절에서 그대로 가져온 근거 문장·표 행. 발췌와 앞뒤 문맥을 함께 확인 |
+| `km:sourceLocator` | 발췌가 있는 아카이브 Markdown의 파일 해시·글자 위치·행 번호. 같은 절에서 반복되면 모든 일치 위치를 보존 |
 | `km:sourceLayer` · `km:formulationStatus` | 개념의 출전 층위와 명칭 언급(`name-only`)·구성 확인(`documented-composition`) 상태. 속성이 있는 개념에서 확인 |
 | `km:evidenceLayer` | 관계 진술 자체의 출전 층위. 원전·후대 처방집·현대 지침·편집상 학습 분류를 구별 |
 | 매니페스트의 `ontology` | 현재 제공하는 개념·관계·관계 유형 수와 파일 SHA-256 |
+
+#### 근거 발췌의 위치와 버전 확인 {#source-bound-retrieval}
+
+각 관계의 `km:sourceLocator`는 **출처 파일과 절, 정확히 일치하는 발췌의 시작·끝 위치, 행 번호, 앞뒤 문맥과 SHA-256**을 제공합니다. 좌표는 아카이브의 Markdown을 UTF-8로 읽고 BOM을 제거하며 줄바꿈을 LF로 통일한 텍스트를 기준으로 합니다. `start`는 0부터 세는 유니코드 코드 포인트 위치이고 `end`는 발췌 다음 위치입니다. 고전 판본의 면수·원문 DB의 좌표·웹 HTML의 위치는 각 원출처에서 별도로 확인합니다.
+
+숨김 주석·코드 예제는 위치 탐색에서 제외하고, 같은 절에서 발췌가 반복되면 `matches`에 각각 남깁니다. 파일 원본의 `source_sha256`과 좌표 계산용 텍스트의 `text_sha256`을 함께 대조하여, 수정 전 자료의 위치를 새 문서에 적용하는 오류를 확인합니다.
+
+자료를 자체 연구 도구에 연결할 때는 공개 JSON-LD 또는 [저장소의 읽기 전용 조회 도구](https://github.com/joowon1111/minseong-korean-medicine-wiki/blob/main/tools/research_tools.py)를 사용할 수 있습니다. 조회 도구는 **이름·별칭 검색 → 정확한 개념 ID로 관계 조회 → 해당 진술의 발췌와 전후 문맥 확인**을 지원합니다. 각 결과에 출전별 수록형과 근거·적용 범위를 유지하며, 발췌 조회 시 소스 버전을 다시 검사합니다. 실행 방법은 [저장소 안내](https://github.com/joowon1111/minseong-korean-medicine-wiki#읽기-전용-연구-조회)를 참고합니다.
+
+예를 들어 오령산을 검색해 `wuling-shanghan`과 `wuling-jinkui`를 각각 선택하고 `containsHerb`를 조회하면, 두 수록형의 구성 기록과 약량 발췌를 비교할 수 있습니다. 약량의 원문 표기·역사적 단위·제법은 해당 출처의 설명을 함께 사용합니다. 같은 조성에 대한 문헌 기록과 현대 임상연구의 결과도 각각의 근거 범위를 유지합니다.
 
 #### 이름에서 개념 ID 고르기 {#ontology-name-resolution}
 
