@@ -176,9 +176,11 @@ class DoseRatios(unittest.TestCase):
                  and r['rdf:subject']['@id']==RESOURCE+'#wuling-shanghan'
                  and r['rdf:predicate']['@id']=='km:containsHerb'
                  and r['rdf:object']['@id']==RESOURCE+'#alisma')
-        row['skos:scopeNote']['@value']='다른 약재 一兩六銖. 원문 수록량 十八銖.'
-        with self.assertRaisesRegex(ValueError,'source-qualified formulation'):
-            resolve_profile(self.profile('wuling-shanghan'),payload,Path('docs'))
+        for scope in ('다른 약재 一兩六銖. 원문 수록량 十八銖.',
+                      '원문 수록량 一兩六銖半.'):
+            row['skos:scopeNote']['@value']=scope
+            with self.subTest(scope=scope),self.assertRaisesRegex(ValueError,'source-qualified formulation'):
+                resolve_profile(self.profile('wuling-shanghan'),payload,Path('docs'))
         raw=self.profile('wuling-shanghan');raw['formula_id']='wuling-jinkui'
         with self.assertRaises(ValueError):resolve_profile(raw,self.payload,Path('docs'))
 

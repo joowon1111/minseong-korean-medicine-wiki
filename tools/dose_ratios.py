@@ -135,7 +135,7 @@ def resolve_profile(record, payload, docs):
                 raise ValueError('Wrong, duplicate or unqualified original herb name')
             assertions = [r for r in rows if r['rdf:object']['@id'] == key]
             quantity_pattern = (
-                r'원문 수록량 ' + re.escape(amount) + r'(?![一二三四五六七八九十兩銖分])'
+                r'원문 수록량 ' + re.escape(amount) + r'(?=[.。;,，；]|$)'
                 if metrology else
                 r'(?:수록량 |값을 선택: ' + re.escape(herb['original_name']) + r' )'
                 + str(value) + UNIT_LABELS[unit] + r'(?![가-힣\d])')
