@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "baseline_main": "a795a01364a02dbc9b32c669c97d67feb20c708d",
+  "catalogue_hold_states_preserved": true,
+  "facsimile_collation_completed": false,
+  "sources": [
+    {
+      "title": "古今醫鑑·卷十·痿躄·滋筋養血湯（雲林制）",
+      "url": "https://jicheng.tw/tcm/book/古今醫鑑/index.html",
+      "checked_text": "川歸（一錢） 熟地黃（一錢五分） 白芍藥（一錢五分） 川芎（七分半） 人參（八分） 五味子（九粒） 麥門冬（去心，一錢） 黃柏（一錢） 知母（五分） 牛膝（酒浸，一錢） 杜仲（酒炒，一錢） 蒼朮（一錢） 薏苡仁（一錢） 防風（六分） 羌活（三分） 甘草（三分）",
+      "checked_additions": "筋骨痿軟，加桂枝三分，陳皮八分；如覺心煩，加黃連六分，酸棗仁炒六分，白茯神去木一錢。上銼一劑，薑、棗煎服。",
+      "scope": "16味・兩條條件加味・薑棗無數量；不合併行濕滋筋養血湯"
+    },
+    {
+      "title": "東醫寶鑑·外形篇卷之四·足·滋血養筋湯",
+      "url": "https://meridian.ai.kr/classic/東醫寶鑑/外形篇%20卷之四",
+      "checked_text": "治氣血兩虚兩足痿軟不能行動熟地黄一錢半白芍藥當歸麥門冬黄栢酒炒牛膝酒浸杜冲酒炒蒼朮薏苡仁各八分人參川芎防風知母各五分羌活甘草各三分五味子九粒右剉作一貼入薑三棗二水煎服〈醫鑑〉",
+      "scope": "公開漢文轉寫由HTTP直接取得；未再利用現代韓文譯文；未完成影印本校勘"
+    },
+    {
+      "title": "한국전통지식포탈 자혈양근탕 P0002724",
+      "url": "https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0002724&tempLang=ko",
+      "scope": "동의보감 외형편 권4 족·醫鑑 인용·16미·생강3쪽 대추2알 확인; 현대 g값을 한문 역사량에 소급하지 않음",
+      "metadata_discrepancy": "열람 시 맥문동·우슬에 술로 볶음, 황백에 술에 담금의 설명이 붙어 있어 한문 전사의 황백 酒炒·우슬 酒浸·두충 酒炒와 구분함; 원문 또는 DB의 오류로 확정하지 않음"
+    },
+    {
+      "title": "NICE NG127 1.7 Limb or facial weakness in adults",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16#limb-or-facial-weakness-in-adults",
+      "scope": "갑작스러운 약화·빠른 대칭성 약화·호흡/삼킴 기능 및 요통 동반 배뇨/배변/회음부 변화의 평가 연결"
+    }
+  ]
+}

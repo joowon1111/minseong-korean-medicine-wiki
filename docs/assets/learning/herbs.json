@@ -49,7 +49,7 @@
         },
         {
           "label": "배합 예",
-          "value": "독활기생탕 — 독활·상기생·두충 + 기혈 보익약 — 오래된 풍한습비에서 요슬부·근골과 하초를 보조 / 소경활혈탕 — 당귀·백작약·숙지황·천궁·도인 + 거풍습약 — 혈허·어혈과 풍습이 겹친 비증에서 활혈통락"
+          "value": "독활기생탕 — 독활·상기생·두충 + 기혈 보익약 — 오래된 풍한습비에서 요슬부·근골과 하초를 보조 / 자혈양근탕·자근양혈탕 — 숙지황·작약·당귀·인삼·두충에 황백·지모·창출·의이인 — 하지무력의 양혈·근골 배합; 두 원문 전사의 우슬 酒浸과 수록량 차이를 확인"
         }
       ],
       "source": "/herbs/achyranthes/",
@@ -4912,16 +4912,16 @@
           "source": "/herbs/acanthopanax-bark/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "두충(杜仲)",
           "owner": "두충(杜仲)",
           "ownerId": "herb-eucommia",
           "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         },
         {
           "text": "속단(續斷)",
@@ -8176,6 +8176,12 @@
       "context": "전통 효능: 보기승양(補氣升陽) · 익위고표(益衛固表) · 이수소종(利水消腫) · 탁독생기(托毒生肌)",
       "options": [
         {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
+        },
+        {
           "text": "육종용(肉蓯蓉)",
           "owner": "육종용(肉蓯蓉)",
           "ownerId": "herb-cistanche",
@@ -8192,15 +8198,9 @@
           "owner": "사삼(沙參·남사삼)",
           "ownerId": "herb-adenophora-root",
           "source": "/herbs/adenophora-root/"
-        },
-        {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "황기(黃芪) — 전통 효능: 보기승양(補氣升陽) · 익위고표(益衛固表) · 이수소종(利水消腫) · 탁독생기(托毒生肌)",
       "source": "/herbs/astragalus/"
     },
@@ -9631,12 +9631,6 @@
       "context": "생약명: Cervi Parvum Cornu",
       "options": [
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "녹용(鹿茸)",
           "owner": "녹용(鹿茸)",
           "ownerId": "herb-cervi-parvum-cornu",
@@ -9653,9 +9647,15 @@
           "owner": "건율(乾栗)",
           "ownerId": "herb-dried-chestnut",
           "source": "/herbs/dried-chestnut/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         }
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "녹용(鹿茸) — 생약명: Cervi Parvum Cornu",
       "source": "/herbs/cervi-parvum-cornu/"
     },
@@ -10510,16 +10510,16 @@
           "source": "/herbs/dipsacus/"
         },
         {
-          "text": "당귀(當歸)",
-          "owner": "당귀(當歸)",
-          "ownerId": "herb-angelica",
-          "source": "/herbs/angelica/"
-        },
-        {
           "text": "우슬(牛膝)",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "당귀(當歸)",
+          "owner": "당귀(當歸)",
+          "ownerId": "herb-angelica",
+          "source": "/herbs/angelica/"
         },
         {
           "text": "육종용(肉蓯蓉)",
@@ -13591,16 +13591,16 @@
       "context": "생약명: Dioscoreae Rhizoma",
       "options": [
         {
-          "text": "구기자(枸杞子)",
-          "owner": "구기자(枸杞子)",
-          "ownerId": "herb-cornus-extra",
-          "source": "/herbs/cornus-extra/"
-        },
-        {
           "text": "우슬(牛膝)",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "구기자(枸杞子)",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
         },
         {
           "text": "백편두(白扁豆)",
@@ -13809,16 +13809,16 @@
       "context": "전통 효능: 보간신·강근골 · 속절상 · 지붕루·안태",
       "options": [
         {
-          "text": "속단(續斷)",
-          "owner": "속단(續斷)",
-          "ownerId": "herb-dipsacus",
-          "source": "/herbs/dipsacus/"
-        },
-        {
           "text": "우슬(牛膝)",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "속단(續斷)",
+          "owner": "속단(續斷)",
+          "ownerId": "herb-dipsacus",
+          "source": "/herbs/dipsacus/"
         },
         {
           "text": "오가피(五加皮)",
@@ -13833,7 +13833,7 @@
           "source": "/herbs/eucommia/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "속단(續斷) — 전통 효능: 보간신·강근골 · 속절상 · 지붕루·안태",
       "source": "/herbs/dipsacus/"
     },
@@ -14585,16 +14585,16 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "속단(續斷)",
           "owner": "속단(續斷)",
           "ownerId": "herb-dipsacus",
           "source": "/herbs/dipsacus/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         }
       ],
       "answer": 1,
@@ -21047,16 +21047,16 @@
           "source": "/herbs/astragalus/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "천문동(天門冬)",
           "owner": "천문동(天門冬)",
           "ownerId": "herb-ophiopogon-extra",
           "source": "/herbs/ophiopogon-extra/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         },
         {
           "text": "맥문동(麥門冬)",
