@@ -86318,19 +86318,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 389,
-              "line_end": 16,
-              "line_start": 16,
+              "end": 445,
+              "line_end": 17,
+              "line_start": 17,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n",
-              "start": 364,
+              "start": 420,
               "suffix": "\n| 중심 병증 | 중초허한·영위불화 |\n| 대표 증상축 | 간헐적 복통·복부 긴장·피로·식욕저하·심계 |\n| 출전 | 『상한론』·『금궤요략』 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171325,19 +171325,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1745,
-              "line_end": 41,
-              "line_start": 41,
+              "end": 1801,
+              "line_end": 42,
+              "line_start": 42,
               "prefix": " 1일 g 처방으로 일괄 환산하지 않습니다.\n\n| 본초·원문 약명 | 상한론 / 금궤 수록량 | 포제·제법과 배합 |\n|---|---|---|\n",
-              "start": 1668,
+              "start": 1724,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | **2량 / 3량** | 두 수록형 모두 炙 표기. 작약과 완급·조화 |\n| "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171370,19 +171370,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2051,
-              "line_end": 45,
-              "line_start": 45,
+              "end": 2107,
+              "line_end": 46,
+              "line_start": 46,
               "prefix": "|\n| [작약](../herbs/white-peony.md) · 芍藥 | 6량 / 6량 | 계지의 두 배인 중량 관계. 리급·긴장의 완급축 |\n",
-              "start": 1979,
+              "start": 2035,
               "suffix": "\n| [교이](../herbs/maltose.md) · 膠飴 | 1승 / 1승 | 거재 뒤 녹임. 감온·건중·완급 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171415,19 +171415,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1900,
-              "line_end": 43,
-              "line_start": 43,
+              "end": 1956,
+              "line_end": 44,
+              "line_start": 44,
               "prefix": " |\n| [감초](../herbs/licorice.md) · 甘草 | **2량 / 3량** | 두 수록형 모두 炙 표기. 작약과 완급·조화 |\n",
-              "start": 1823,
+              "start": 1879,
               "suffix": "\n| [작약](../herbs/white-peony.md) · 芍藥 | 6량 / 6량 | 계지의 두 배인 중량 관계. 리급·긴장의 완급축 |\n|"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171460,19 +171460,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1822,
-              "line_end": 42,
-              "line_start": 42,
+              "end": 1878,
+              "line_end": 43,
+              "line_start": 43,
               "prefix": "|\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 두 수록형 모두 거피 표기. 영위·온통의 축 |\n",
-              "start": 1746,
+              "start": 1802,
               "suffix": "\n| [대조](../herbs/jujube-fruit.md) · 大棗 | **20매 / 12매** | 상한론은 擘 표기. 중초·영위 조화 |\n|"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171505,19 +171505,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2116,
-              "line_end": 46,
-              "line_start": 46,
+              "end": 2172,
+              "line_end": 47,
+              "line_start": 47,
               "prefix": " 완급축 |\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 / 3량 | 상한론은 切 표기. 위기·영위의 조화 |\n",
-              "start": 2052,
+              "start": 2108,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171550,19 +171550,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1978,
-              "line_end": 44,
-              "line_start": 44,
+              "end": 2034,
+              "line_end": 45,
+              "line_start": 45,
               "prefix": "|\n| [대조](../herbs/jujube-fruit.md) · 大棗 | **20매 / 12매** | 상한론은 擘 표기. 중초·영위 조화 |\n",
-              "start": 1901,
+              "start": 1957,
               "suffix": "\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 / 3량 | 상한론은 切 표기. 위기·영위의 조화 |\n| [교이]"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171595,19 +171595,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 411,
-              "line_end": 17,
-              "line_start": 17,
+              "end": 467,
+              "line_end": 18,
+              "line_start": 18,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n| 핵심 치법 | 온중보허·화리급·완급지통 |\n",
-              "start": 390,
+              "start": 446,
               "suffix": "\n| 대표 증상축 | 간헐적 복통·복부 긴장·피로·식욕저하·심계 |\n| 출전 | 『상한론』·『금궤요략』 |\n| 기본 구성 | 계지·작약·생강·대"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171640,19 +171640,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1745,
-              "line_end": 41,
-              "line_start": 41,
+              "end": 1801,
+              "line_end": 42,
+              "line_start": 42,
               "prefix": " 1일 g 처방으로 일괄 환산하지 않습니다.\n\n| 본초·원문 약명 | 상한론 / 금궤 수록량 | 포제·제법과 배합 |\n|---|---|---|\n",
-              "start": 1668,
+              "start": 1724,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | **2량 / 3량** | 두 수록형 모두 炙 표기. 작약과 완급·조화 |\n| "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171685,19 +171685,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2051,
-              "line_end": 45,
-              "line_start": 45,
+              "end": 2107,
+              "line_end": 46,
+              "line_start": 46,
               "prefix": "|\n| [작약](../herbs/white-peony.md) · 芍藥 | 6량 / 6량 | 계지의 두 배인 중량 관계. 리급·긴장의 완급축 |\n",
-              "start": 1979,
+              "start": 2035,
               "suffix": "\n| [교이](../herbs/maltose.md) · 膠飴 | 1승 / 1승 | 거재 뒤 녹임. 감온·건중·완급 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171730,19 +171730,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1900,
-              "line_end": 43,
-              "line_start": 43,
+              "end": 1956,
+              "line_end": 44,
+              "line_start": 44,
               "prefix": " |\n| [감초](../herbs/licorice.md) · 甘草 | **2량 / 3량** | 두 수록형 모두 炙 표기. 작약과 완급·조화 |\n",
-              "start": 1823,
+              "start": 1879,
               "suffix": "\n| [작약](../herbs/white-peony.md) · 芍藥 | 6량 / 6량 | 계지의 두 배인 중량 관계. 리급·긴장의 완급축 |\n|"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171775,19 +171775,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1822,
-              "line_end": 42,
-              "line_start": 42,
+              "end": 1878,
+              "line_end": 43,
+              "line_start": 43,
               "prefix": "|\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 두 수록형 모두 거피 표기. 영위·온통의 축 |\n",
-              "start": 1746,
+              "start": 1802,
               "suffix": "\n| [대조](../herbs/jujube-fruit.md) · 大棗 | **20매 / 12매** | 상한론은 擘 표기. 중초·영위 조화 |\n|"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171820,19 +171820,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2116,
-              "line_end": 46,
-              "line_start": 46,
+              "end": 2172,
+              "line_end": 47,
+              "line_start": 47,
               "prefix": " 완급축 |\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 / 3량 | 상한론은 切 표기. 위기·영위의 조화 |\n",
-              "start": 2052,
+              "start": 2108,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171865,19 +171865,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1978,
-              "line_end": 44,
-              "line_start": 44,
+              "end": 2034,
+              "line_end": 45,
+              "line_start": 45,
               "prefix": "|\n| [대조](../herbs/jujube-fruit.md) · 大棗 | **20매 / 12매** | 상한론은 擘 표기. 중초·영위 조화 |\n",
-              "start": 1901,
+              "start": 1957,
               "suffix": "\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 / 3량 | 상한론은 切 표기. 위기·영위의 조화 |\n| [교이]"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171910,19 +171910,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 411,
-              "line_end": 17,
-              "line_start": 17,
+              "end": 467,
+              "line_end": 18,
+              "line_start": 18,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n| 핵심 치법 | 온중보허·화리급·완급지통 |\n",
-              "start": 390,
+              "start": 446,
               "suffix": "\n| 대표 증상축 | 간헐적 복통·복부 긴장·피로·식욕저하·심계 |\n| 출전 | 『상한론』·『금궤요략』 |\n| 기본 구성 | 계지·작약·생강·대"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
@@ -171955,19 +171955,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1447,
-              "line_end": 35,
-              "line_start": 35,
+              "end": 1503,
+              "line_end": 36,
+              "line_start": 36,
               "prefix": "주치와 배합:** 허로성 복통과 복부의 급박한 당김을 건중·완급으로 다룹니다. 계지탕 골격에서 작약의 비중을 늘리고 교이를 더한 배합입니다.\n\n",
-              "start": 1057,
+              "start": 1113,
               "suffix": "\n\n**약량 읽기:** 표는 위 수록본의 약미·약량을 풀어 쓴 것입니다. 등분은 같은 비중이며 량·전·分은 해당 시대와 판본의 도량형을, 승·합"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee",
-          "text_sha256": "53944132177a26728cb719a2c47f5f16229a6a9eafaf44e063d8cc1ffb43daee"
+          "source_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02",
+          "text_sha256": "ad306aa660e6e20d2716679468b253a2796574ff97c660a77f2b700064fd8b02"
         }
       },
       "rdf:object": {
