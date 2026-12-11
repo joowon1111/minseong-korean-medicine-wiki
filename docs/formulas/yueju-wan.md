@@ -122,6 +122,7 @@ search_primary_queries: [월국환, 월국환 구성]
 | **월국환** | 향부자·천궁·창출·치자·신곡 5미 | 육울의 기본 골격, 비교적 간결한 행기해울 |
 | [육울탕 의학입문형](yukwul-tang.md#source-dose-original) | 기본 9미에 반하·사인 포함, 신곡은 기본 구성에 없음 | 오심·담습과 중초의 움직임을 함께 비교 |
 | [육울탕 동의보감 의감 인용형](yukwul-tang.md#donguibogam-uigam-version) | 기본 12미에 신곡·연교·패모·지각·자소엽 포함 | 담·흉민·팽만과 울열이 겹친 배합을 비교 |
+| [청열해울탕 · 만병회춘](qingre-jieyu-tang.md#pattern-comparison) | 치자·황련·지각 등을 둔 9미 탕제 | 위완통·울열 문맥에서 신곡 유무와 포제를 비교 |
 | [정전가미이진탕](jeongjeon-gami-ijin-tang.md) | 이진탕+소식·건비·이기 | 음식 적체와 담습성 소화불량 비중이 큼 |
 
 ## 가감의 의미
