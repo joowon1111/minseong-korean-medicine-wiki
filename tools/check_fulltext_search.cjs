@@ -51,12 +51,14 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       await page.close();
     }
     for (const blockedWorker of [false, true]) {
-      const page = await browser.newPage();
+      const page = await browser.newPage({viewport: {width: 390, height: 900}});
       if (blockedWorker) await page.addInitScript(() => {window.Worker = undefined;});
       else await page.route('**/korean-search-index.json.gz', route => route.fulfill({status: 503, body: 'unavailable'}));
-      await page.goto(base + '/');
+      await page.goto(base + '/', {waitUntil: 'networkidle'});
       const input = page.locator('.md-search__input');
-      if (!(await input.isVisible())) await page.locator('header [data-archive-toggle="__search"]').click();
+      const toggle = page.locator('header [data-archive-toggle="__search"]');
+      if (await toggle.isVisible()) await toggle.click();
+      await input.waitFor({state: 'visible'});
       await input.fill('42584167');
       await page.locator('#ms-ksearch-panel .ms-ksearch-item[href="/formulas/wuling-san/"]').waitFor();
       await page.close();
