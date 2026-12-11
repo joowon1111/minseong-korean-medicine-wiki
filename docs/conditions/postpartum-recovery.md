@@ -121,6 +121,8 @@ related_reading:
 
 한약은 발한 하나보다 출혈·섭취·기력·냉열과 수유를 함께 보고 설계합니다. 옷 교체 횟수·체온·심계·수면의 기록으로 회복을 확인합니다. [산후 발한의 감별·수유·치료](postpartum-sweating.md)
 
+손발 냉감과 기력 저하가 오래 남으면 출혈 뒤의 철 상태, 식사량·수면과 갑상선 기능을 함께 살핍니다. 산후 갑상선염은 두근거림·불면이 나타나는 시기와 이후 무기력·변비 등이 두드러지는 시기가 있을 수 있으며, 한 단계만 경험하는 경우도 있습니다. 증상의 시작과 변화에 따라 필요한 검사를 정합니다. [미국갑상선학회 산후 갑상선염 안내](https://www.thyroid.org/postpartum-thyroiditis/) · [수족냉증의 원인별 평가](cold-hands-feet.md)
+
 <span id="sleep-mood"></span>
 
 ### 수면과 정서 {#_9}
@@ -153,6 +155,8 @@ related_reading:
 ## 산후 한약은 단계에 따라 달라집니다 {#_12}
 
 오로·하복부 불편을 살필 때의 생화탕 계열, 기혈 회복을 돕는 팔물탕·십전대보탕 계열, 식욕·기력 또는 수면·정서를 함께 보는 보중익기탕·귀비탕 계열은 처방 목적이 다릅니다. **[산후보약의 대표 처방 비교](postpartum-herbal.md#formula-selection)**에서 각 처방의 역할과 상세 문서로 이어집니다.
+
+허약에 손발 냉감과 회복 지연이 함께 남은 경우에는 **공진단의 보익·소통 배합**도 비교할 수 있습니다. 식사·소화, 오로·빈혈과 통증·수면을 넓게 조절해야 하는지, 휴대와 복용 편의를 고려한 환제가 적합한지를 함께 살핍니다. [산후보약으로 공진단을 선택하는 기준](postpartum-herbal.md#gongjin-postpartum) · [여성·산후에서 공진단과 경옥고 비교](../compare/gongjin-vs-gyeongok.md#womens-postpartum-choice)
 
 녹용 배합 여부도 허약·냉감·소화력과 수유 상태에 맞춰 판단합니다. 고전의 [단녹용탕](../formulas/dan-nokyong-tang.md)은 난산 맥락의 처방으로 일반 산후 녹용보약과 구분하며, 출산 전의 [달생산](../formulas/dalsaeng-san.md) 역시 산후보약이 아닙니다.
 
@@ -255,6 +259,7 @@ related_reading:
 
 ## 근거와 참고자료 {#_24}
 
+- American Thyroid Association. [Postpartum Thyroiditis](https://www.thyroid.org/postpartum-thyroiditis/). 산후 피로·두근거림·변비 등 증상 변화의 원인 평가 자료.
 - World Health Organization. [Recommendations on maternal and newborn care for a positive postnatal experience](https://www.who.int/publications/i/item/9789240045989). 2022.
 - ACOG. [Optimizing Postpartum Care](https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care).
 - CDC. [Urgent maternal warning signs](https://www.cdc.gov/hearher/pregnant-postpartum/index.html).

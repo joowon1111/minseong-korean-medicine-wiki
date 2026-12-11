@@ -85,8 +85,17 @@ last_reviewed: '2026-08-29'
 - **온경탕 계열**: 하복부 냉감과 월경 이상이 함께 나타나는 경우
 - **계지복령환 계열**: 어혈성 통증·월경 불편과 말초 순환 정체가 함께 보일 때
 - **보양환오탕 계열**: 기허와 저림·운동기능 저하가 겹친 경우
+- **[공진단](../formulas/gongjin-dan.md#cold-hands-postpartum)**: 손발 냉감에 허약·정혈 소모와 활동 뒤 회복 지연이 함께 있을 때 보익·소통의 배합을 검토
 
 처방은 증상명만으로 고르지 않습니다. 빈혈·갑상선·혈관질환을 확인하고, 임신 가능성, 항응고제·혈압약 등 복용약, 간·신장 기능과 체질을 살펴 구성합니다.
+
+### 피로와 손발 냉감이 함께 있을 때 공진단을 고려하나요? {#gongjin-cold-recovery}
+
+**허약과 냉감이 겹치면 공진단의 보익·소통 배합이 맞는지 살필 수 있습니다.** 녹용의 온보·익정혈에 당귀·산수유의 정혈 보강, 사향의 소통을 더하는 처방입니다. 《시재백일선방》의 손발 냉감 관련 조문도 냉감 하나보다 타고난 허약과 전체 배합을 함께 살피도록 설명합니다. [원문과 부인과 활용 맥락](../formulas/gongjin-dan.md#gynecologic-origin)
+
+당귀사역탕 계열은 혈허·한응에 따른 손발 끝의 냉감과 통증을, 이중탕 계열은 속이 차고 식욕·대변이 불편한 양상을, 공진단은 허약·정혈 소모와 일상 회복을 중심으로 비교합니다. 출산 뒤 손발이 차면 [산후의 출혈·빈혈·수유와 처방 선택](postpartum-herbal.md#gongjin-postpartum)을 함께 확인합니다.
+
+수족냉증 진료지침의 당귀사역탕 가미방·온경탕 등 **처방별 임상연구**와 공진단의 **고전적 방의·현대 회복 상담**은 자료의 역할을 나누어 봅니다. 냉감 지속시간·보온 뒤 회복·활동량을 기록하고 재진 때 같은 기준으로 비교합니다. [수족냉증 한의표준임상진료지침](https://nikom.or.kr/nckm/module/practiceGuide/view.do?guide_idx=155) · [공진단 상담과 복용 후 평가](gongjin-dan-guide.md#followup)
 
 ## 침·전침·뜸 치료
 
@@ -170,6 +179,9 @@ last_reviewed: '2026-08-29'
 - [경맥→증상 임상 지도](../acupoint-network/by-condition.md)
 
 ## 근거와 참고자료
+
+- 사상체질의학회. [수족냉증 한의표준임상진료지침](https://nikom.or.kr/nckm/module/practiceGuide/view.do?guide_idx=155). 2021. 냉증의 원인·동반질환 평가와 처방별 근거를 확인하는 자료.
+- 임석현 외. [拱辰丹 方義에 대한 고찰 — 《동의보감》의 내용을 중심으로](https://journal.kci.go.kr/jkmc/archive/articlePdf?artiId=ART002648084). 2020. 공진단의 손발 냉감 조문과 보익·소통 배합을 해설한 원전학 연구.
 
 - Zhou F, et al. The use of acupuncture in patients with Raynaud's syndrome: a systematic review and meta-analysis of randomized controlled trials. *Acupunct Med*. 2023. PMID [35608095](https://pubmed.ncbi.nlm.nih.gov/35608095/).
 - Zhang J, et al. Effectiveness of Chinese herbal medicine for primary Raynaud's phenomenon: a systematic review and meta-analysis. *J Tradit Chin Med*. 2020. PMID [32744019](https://pubmed.ncbi.nlm.nih.gov/32744019/).
