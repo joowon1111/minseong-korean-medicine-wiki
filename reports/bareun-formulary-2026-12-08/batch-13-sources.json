@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "baseline_main": "c2451c498c7149e9b549f6bac08e01531bdfb4c5",
+  "catalogue_hold_states_preserved": true,
+  "facsimile_collation_completed": false,
+  "sources": [
+    {
+      "title": "東醫寶鑑·雜病篇卷之十·婦人·起枕散",
+      "url": "https://meridian.ai.kr/classic/東醫寶鑑/雜病篇%20卷之十",
+      "checked_text": "起枕散 治兒枕痛極苦 當歸白芍藥各二錢 川芎一錢半 白芷桂心蒲黄牧丹皮玄胡索五靈脂沒藥各七分 右剉作一貼水煎入好醋空心服〈醫鑑〉",
+      "scope": "公開漢文轉寫・不再利用現代韓文譯文；未完成影印本校勘"
+    },
+    {
+      "title": "古今醫鑑·卷十二·產後·兒枕散",
+      "url": "https://jicheng.tw/tcm/book/古今醫鑑/index.html",
+      "checked_text": "兒枕散（賈蘭峰傳） 治產後心腹痛，惡血不行，或兒枕作痛甚危。當歸（三錢） 白芍（酒炒，三錢） 川芎（二錢） 白芷 官桂 蒲黃 牡丹皮 玄胡索 五靈脂 沒藥（各一錢）；上銼一劑，水煎，入童便，空心服。",
+      "scope": "兒枕散表題・10味・藥量及製法各存；非醫林改錯對應確證"
+    },
+    {
+      "title": "古今醫鑑·卷十二·產後·和痛湯",
+      "url": "https://jicheng.tw/tcm/book/古今醫鑑/index.html",
+      "checked_text": "治小產心腹痛。當歸 川芎 白芍（酒炒） 熟地（各一錢） 玄胡索（七分） 香附（五分） 青皮（炒，五分） 桃仁（去皮，三分） 紅花（三分） 澤瀉（五分）；上銼一劑，水一鍾，童便、黃酒各半鍾，煎至一鍾溫服。",
+      "scope": "澤瀉型；各味炮製・量及歷史煎液與現代調劑分開"
+    },
+    {
+      "title": "東醫寶鑑·雜病篇卷之十·婦人·和痛湯",
+      "url": "https://meridian.ai.kr/classic/東醫寶鑑/雜病篇%20卷之十",
+      "checked_text": "和痛湯 治小産心腹痛 當歸川芎白芍藥酒炒熟地黄各一錢三分 玄胡索一錢 澤蘭香附子靑皮各八分 桃仁紅花各五分 右剉作一貼以水一鍾童便淸酒各半鍾煎服〈醫鑑〉",
+      "scope": "澤蘭型・公開漢文轉寫；醫鑑引用並非醫林改錯證據"
+    },
+    {
+      "title": "한국전통지식포탈 기침산 A·화통탕",
+      "urls": [
+        "https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0000569&tempLang=ko",
+        "https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0003750&tempLang=ko"
+      ],
+      "scope": "동의보감 醫鑑 인용·각 10미·기침산의 식초 첨가·화통탕의 택란과 현대 DB 서술 범위 확인; DB g값을 원문 역사량으로 환산하지 않음"
+    },
+    {
+      "title": "CDC Urgent Maternal Warning Signs and Symptoms",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "scope": "심한 지속 복통·과다출혈·발열·악취 분비물·실신감 평가"
+    }
+  ]
+}
