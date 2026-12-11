@@ -55542,19 +55542,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5659,
-              "line_end": 101,
-              "line_start": 101,
+              "end": 7904,
+              "line_end": 121,
+              "line_start": 121,
               "prefix": "herbs/cornus-fructus.md) · 山茱萸 | 4량 | 신선하고 과육이 충분하며 붉고 윤택한 원료 | 간신의 정혈을 돕고 수렴 |\n",
-              "start": 5591,
+              "start": 7836,
               "suffix": "\n| [사향](../herbs/moschus.md) · 麝香 | 반량 | 따로 분쇄 | 소량의 개규·통락축으로 원료와 규격 확인이 필요 |\n\n<"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gongjin-dan.md",
-          "source_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123",
-          "text_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123"
+          "source_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997",
+          "text_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997"
         }
       },
       "rdf:object": {
@@ -55587,19 +55587,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5590,
-              "line_end": 100,
-              "line_start": 100,
+              "end": 7835,
+              "line_end": 120,
+              "line_start": 120,
               "prefix": "vum-cornu.md) · 鹿茸酥 | 4량 | 소(酥, 유제품 유지)를 이용해 굽고 털과 겉껍질 제거 | 정혈·기력을 보하고 근골을 도움 |\n",
-              "start": 5500,
+              "start": 7745,
               "suffix": "\n| [당귀](../herbs/angelica.md) · 川當歸 | 4량 | 씻어 흙 제거 | 혈을 기르면서 혈행을 조절 |\n| [사향](../"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gongjin-dan.md",
-          "source_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123",
-          "text_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123"
+          "source_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997",
+          "text_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997"
         }
       },
       "rdf:object": {
@@ -55632,19 +55632,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5499,
-              "line_end": 99,
-              "line_start": 99,
+              "end": 7744,
+              "line_end": 119,
+              "line_start": 119,
               "prefix": "일괄 환산하지 않습니다.\n\n| 구성 본초·원문 약명 | 수록량 | 원문 포제의 뜻 | 배합에서의 본초 역할 |\n|---|---|---|---|\n",
-              "start": 5395,
+              "start": 7640,
               "suffix": "\n| [산수유](../herbs/cornus-fructus.md) · 山茱萸 | 4량 | 신선하고 과육이 충분하며 붉고 윤택한 원료 | 간신의 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gongjin-dan.md",
-          "source_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123",
-          "text_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123"
+          "source_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997",
+          "text_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997"
         }
       },
       "rdf:object": {
@@ -55677,19 +55677,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5736,
-              "line_end": 102,
-              "line_start": 102,
+              "end": 7981,
+              "line_end": 122,
+              "line_start": 122,
               "prefix": "혈을 돕고 수렴 |\n| [당귀](../herbs/angelica.md) · 川當歸 | 4량 | 씻어 흙 제거 | 혈을 기르면서 혈행을 조절 |\n",
-              "start": 5660,
+              "start": 7905,
               "suffix": "\n\n<span id=\"minseong-formulations\"></span>\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gongjin-dan.md",
-          "source_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123",
-          "text_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123"
+          "source_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997",
+          "text_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997"
         }
       },
       "rdf:object": {
@@ -55722,19 +55722,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5058,
-              "line_end": 91,
-              "line_start": 91,
+              "end": 7303,
+              "line_end": 111,
+              "line_start": 111,
               "prefix": "選方/index.html)\n\n**원문 발췌**\n\n> 鹿茸酥（炙，去毛皮用）　山茱萸（新好、有肉、紅潤者）　川當歸（洗去土，各四兩）　麝香（半兩，別研）\n\n",
-              "start": 4957,
+              "start": 7202,
               "suffix": "\n\n서명은 《시재백일선방(是齋百一選方)》입니다. 국내의 ‘時齋’ 표기와 구분하며, 사향은 별도로 가는 원문 공정을 확인합니다. 사향 대체품을 사"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gongjin-dan.md",
-          "source_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123",
-          "text_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123"
+          "source_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997",
+          "text_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997"
         }
       },
       "rdf:object": {
@@ -83763,19 +83763,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5058,
-              "line_end": 91,
-              "line_start": 91,
+              "end": 7303,
+              "line_end": 111,
+              "line_start": 111,
               "prefix": "選方/index.html)\n\n**원문 발췌**\n\n> 鹿茸酥（炙，去毛皮用）　山茱萸（新好、有肉、紅潤者）　川當歸（洗去土，各四兩）　麝香（半兩，別研）\n\n",
-              "start": 4957,
+              "start": 7202,
               "suffix": "\n\n서명은 《시재백일선방(是齋百一選方)》입니다. 국내의 ‘時齋’ 표기와 구분하며, 사향은 별도로 가는 원문 공정을 확인합니다. 사향 대체품을 사"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gongjin-dan.md",
-          "source_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123",
-          "text_sha256": "d1b0aed472f652b476b168e9e1e3737d6da753dbed1082f7bb2c6bb98a2c9123"
+          "source_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997",
+          "text_sha256": "1080ae53e9f97c30223c3ff48d821785ea4ff153731ff86c0898464546519997"
         }
       },
       "rdf:object": {
