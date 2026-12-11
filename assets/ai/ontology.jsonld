@@ -33135,19 +33135,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1508,
+              "end": 1522,
               "line_end": 41,
               "line_start": 41,
               "prefix": "을 조절 |\n| [복령](../herbs/poria.md) · 茯苓 | 4량 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |\n",
-              "start": 1429,
+              "start": 1443,
               "suffix": "\n| [자소엽](../herbs/perilla-leaf.md) · 乾蘇葉 | 2량 | 별도 포제 표기 없음 | 산한·행기로 표와 중초의 기체를 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a",
-          "text_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a"
+          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
+          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
         }
       },
       "rdf:object": {
@@ -33161,7 +33161,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다."
+        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다. 이 본초의 수록량 5량."
       }
     },
     {
@@ -33180,19 +33180,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1355,
+              "end": 1369,
               "line_end": 39,
               "line_start": 39,
               "prefix": "\n| [반하](../herbs/pinellia.md) · 半夏 | 1승 | 별도 포제 표기 없음 | 화담·강역으로 담습과 오심을 함께 다룸 |\n",
-              "start": 1271,
+              "start": 1285,
               "suffix": "\n| [복령](../herbs/poria.md) · 茯苓 | 4량 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |\n| [생강]"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a",
-          "text_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a"
+          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
+          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
         }
       },
       "rdf:object": {
@@ -33206,7 +33206,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다."
+        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다. 이 본초의 수록량 3량."
       }
     },
     {
@@ -33225,19 +33225,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1595,
+              "end": 1609,
               "line_end": 42,
               "line_start": 42,
               "prefix": "| [생강](../herbs/fresh-ginger.md) · 生薑 | 5량 | 별도 포제 표기 없음 | 위기를 조화하고 오심·상역을 조절 |\n",
-              "start": 1509,
+              "start": 1523,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a",
-          "text_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a"
+          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
+          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
         }
       },
       "rdf:object": {
@@ -33251,7 +33251,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다."
+        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다. 이 본초의 수록량 2량."
       }
     },
     {
@@ -33270,19 +33270,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1270,
+              "end": 1284,
               "line_end": 38,
               "line_start": 38,
               "prefix": "일괄 환산하지 않습니다.\n\n| 구성 본초·원문 약명 | 수록량 | 원문 포제의 뜻 | 배합에서의 본초 역할 |\n|---|---|---|---|\n",
-              "start": 1192,
+              "start": 1206,
               "suffix": "\n| [후박](../herbs/magnolia-bark.md) · 厚朴 | 3량 | 별도 포제 표기 없음 | 행기·조습·제만으로 흉복부 그득함을"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a",
-          "text_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a"
+          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
+          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
         }
       },
       "rdf:object": {
@@ -33296,7 +33296,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다."
+        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다. 이 본초의 수록량 1승."
       }
     },
     {
@@ -33315,19 +33315,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1428,
+              "end": 1442,
               "line_end": 40,
               "line_start": 40,
               "prefix": "](../herbs/magnolia-bark.md) · 厚朴 | 3량 | 별도 포제 표기 없음 | 행기·조습·제만으로 흉복부 그득함을 조절 |\n",
-              "start": 1356,
+              "start": 1370,
               "suffix": "\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 5량 | 별도 포제 표기 없음 | 위기를 조화하고 오심·상역을 조절 |"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a",
-          "text_sha256": "49789b93d744eca4de9d8cd2447912df2481993c8b4beda36a03828f4187882a"
+          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
+          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
         }
       },
       "rdf:object": {
@@ -33341,7 +33341,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다."
+        "@value": "금궤요략 부인잡병편의 기본 5미. 반하 1승은 부피, 후박 3량·복령 4량·생강 5량·건소엽 2량은 중량 기록이다. 건소엽은 말린 잎의 원문 명칭으로 보존하며, 후대 대칠기탕의 조말·생강 추가 방식과 구분한다. 이 본초의 수록량 4량."
       }
     },
     {
@@ -55182,19 +55182,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1626,
-              "line_end": 45,
-              "line_start": 45,
+              "end": 1663,
+              "line_end": 46,
+              "line_start": 46,
               "prefix": "액축을 함께 다룸 |\n| [마황](../herbs/ephedra.md) · 麻黃 | 3량 | 마디 제거 | 표를 열고 폐기를 펼치는 선폐축 |\n",
-              "start": 1553,
+              "start": 1590,
               "suffix": "\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 | 절편 | 위기를 조화하고 오심·상역을 조절 |\n| [감초](."
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55227,19 +55227,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1552,
-              "line_end": 44,
-              "line_start": 44,
+              "end": 1589,
+              "line_end": 45,
+              "line_start": 45,
               "prefix": "갈근](../herbs/pueraria.md) · 葛根 | 4량 | 별도 포제 표기 없음 | 해기·생진으로 항배 긴장과 진액축을 함께 다룸 |\n",
-              "start": 1485,
+              "start": 1522,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 2량 | 껍질 제거 | 영위·양기의 소통과 온경을 맡음 |\n| [생강"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55272,19 +55272,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1697,
-              "line_end": 46,
-              "line_start": 46,
+              "end": 1734,
+              "line_end": 47,
+              "line_start": 47,
               "prefix": "선폐축 |\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 2량 | 껍질 제거 | 영위·양기의 소통과 온경을 맡음 |\n",
-              "start": 1627,
+              "start": 1664,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | 2량 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |\n| [작"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55317,19 +55317,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1925,
-              "line_end": 49,
-              "line_start": 49,
+              "end": 1962,
+              "line_end": 50,
+              "line_start": 50,
               "prefix": "작약](../herbs/white-peony.md) · 芍藥 | 2량 | 별도 포제 표기 없음 | 영혈을 조화하고 긴장·리급을 완화하는 축 |\n",
-              "start": 1856,
+              "start": 1893,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55362,19 +55362,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1772,
-              "line_end": 47,
-              "line_start": 47,
+              "end": 1809,
+              "line_end": 48,
+              "line_start": 48,
               "prefix": "온경을 맡음 |\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 3량 | 절편 | 위기를 조화하고 오심·상역을 조절 |\n",
-              "start": 1698,
+              "start": 1735,
               "suffix": "\n| [작약](../herbs/white-peony.md) · 芍藥 | 2량 | 별도 포제 표기 없음 | 영혈을 조화하고 긴장·리급을 완화하는 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55407,19 +55407,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1484,
-              "line_end": 43,
-              "line_start": 43,
+              "end": 1521,
+              "line_end": 44,
+              "line_start": 44,
               "prefix": "일괄 환산하지 않습니다.\n\n| 구성 본초·원문 약명 | 수록량 | 원문 포제의 뜻 | 배합에서의 본초 역할 |\n|---|---|---|---|\n",
-              "start": 1402,
+              "start": 1439,
               "suffix": "\n| [마황](../herbs/ephedra.md) · 麻黃 | 3량 | 마디 제거 | 표를 열고 폐기를 펼치는 선폐축 |\n| [계지](../h"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55452,19 +55452,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1855,
-              "line_end": 48,
-              "line_start": 48,
+              "end": 1892,
+              "line_end": 49,
+              "line_start": 49,
               "prefix": "조절 |\n| [감초](../herbs/licorice.md) · 甘草 | 2량 | 자(굽거나 볶음) | 중초를 돕고 완급·배합 조화를 맡음 |\n",
-              "start": 1773,
+              "start": 1810,
               "suffix": "\n| [대조](../herbs/jujube-fruit.md) · 大棗 | 12매 | 쪼갬 | 비위와 영위를 조화하는 보조축 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -55497,19 +55497,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 663,
-              "line_end": 22,
-              "line_start": 22,
+              "end": 700,
+              "line_end": 23,
+              "line_start": 23,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n| 핵심 치법 | 발한해표·승진서근 |\n",
-              "start": 633,
+              "start": 670,
               "suffix": "\n| 대표 증상축 | 오한·무한·목뒤 뻣뻣함·어깨결림·두통·몸살 |\n| 기본 구성 | 갈근·마황·계지·작약·감초·생강·대조 |\n| 출전 | 『상"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {
@@ -75483,19 +75483,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2218,
-              "line_end": 54,
-              "line_start": 54,
+              "end": 2257,
+              "line_end": 55,
+              "line_start": 55,
               "prefix": "namon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | 온통하여 상충·수음을 다루는 축 |\n",
-              "start": 2128,
+              "start": 2167,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | 2량 / 2량 | 상한론은 炙 표기, 금궤 해당 목록에는 별도 포제 표기 없음"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75509,7 +75509,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다."
+        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다. 이 본초의 수록량 3량."
       }
     },
     {
@@ -75528,19 +75528,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2127,
-              "line_end": 53,
-              "line_start": 53,
+              "end": 2166,
+              "line_end": 54,
+              "line_start": 54,
               "prefix": "-|---|\n| [복령](../herbs/poria.md) · 茯苓 | 4량 / 4량 | 복신·복령피와 구별 | 건비·삼습으로 수음을 조절 |\n",
-              "start": 2029,
+              "start": 2068,
               "suffix": "\n| [백출](../herbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75554,7 +75554,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다."
+        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다. 이 본초의 수록량 3량."
       }
     },
     {
@@ -75573,19 +75573,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2318,
-              "line_end": 55,
-              "line_start": 55,
+              "end": 2357,
+              "line_end": 56,
+              "line_start": 56,
               "prefix": "erbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습하여 운화를 도움 |\n",
-              "start": 2219,
+              "start": 2258,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75599,7 +75599,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다."
+        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다. 이 본초의 수록량 2량."
       }
     },
     {
@@ -75618,19 +75618,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2028,
-              "line_end": 52,
-              "line_start": 52,
+              "end": 2067,
+              "line_end": 53,
+              "line_start": 53,
               "prefix": "다.\n\n| 구성 본초·원문 약명 | 상한론 / 금궤요략 수록량 | 포제·규격을 읽을 점 | 배합에서의 역할 |\n|---|---|---|---|\n",
-              "start": 1956,
+              "start": 1995,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75644,7 +75644,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다."
+        "@value": "금궤요략방론 담음해수병 12.16 기본 4미: 茯苓 四兩, 桂枝·白朮 各三兩, 甘草 二兩. 복령·계지·백출·감초 4:3:3:2. 대조표의 오른쪽 수록량을 적용하며 해당 처방 목록에는 桂枝 去皮·甘草 炙 표기가 없다. 이를 생감초 사용 지시로 단정하지 않는다. 물 六升으로 달여 三升을 취해 세 번으로 나누고 小便則利를 기록한 역사적 제법이다. 상한론 백출 二兩 및 심전 복령 三兩과 구별하고 현대 복용량으로 환산하지 않는다. 이 본초의 수록량 4량."
       }
     },
     {
@@ -75663,19 +75663,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2493,
-              "line_end": 59,
-              "line_start": 59,
+              "end": 3084,
+              "line_end": 73,
+              "line_start": 73,
               "prefix": "\n",
-              "start": 2367,
+              "start": 2958,
               "suffix": "\n\n| 출전의 주치 | 원문을 풀어 읽기 | 비교할 때 남길 조건 |\n|---|---|---|\n| [상한론 67조](../classics/sha"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75708,19 +75708,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2218,
-              "line_end": 54,
-              "line_start": 54,
+              "end": 2257,
+              "line_end": 55,
+              "line_start": 55,
               "prefix": "namon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | 온통하여 상충·수음을 다루는 축 |\n",
-              "start": 2128,
+              "start": 2167,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | 2량 / 2량 | 상한론은 炙 표기, 금궤 해당 목록에는 별도 포제 표기 없음"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75734,7 +75734,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다."
+        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다. 이 본초의 수록량 2량."
       }
     },
     {
@@ -75753,19 +75753,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2127,
-              "line_end": 53,
-              "line_start": 53,
+              "end": 2166,
+              "line_end": 54,
+              "line_start": 54,
               "prefix": "-|---|\n| [복령](../herbs/poria.md) · 茯苓 | 4량 / 4량 | 복신·복령피와 구별 | 건비·삼습으로 수음을 조절 |\n",
-              "start": 2029,
+              "start": 2068,
               "suffix": "\n| [백출](../herbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75779,7 +75779,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다."
+        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다. 이 본초의 수록량 3량."
       }
     },
     {
@@ -75798,19 +75798,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2318,
-              "line_end": 55,
-              "line_start": 55,
+              "end": 2357,
+              "line_end": 56,
+              "line_start": 56,
               "prefix": "erbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습하여 운화를 도움 |\n",
-              "start": 2219,
+              "start": 2258,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75824,7 +75824,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다."
+        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다. 이 본초의 수록량 2량."
       }
     },
     {
@@ -75843,19 +75843,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2028,
-              "line_end": 52,
-              "line_start": 52,
+              "end": 2067,
+              "line_end": 53,
+              "line_start": 53,
               "prefix": "다.\n\n| 구성 본초·원문 약명 | 상한론 / 금궤요략 수록량 | 포제·규격을 읽을 점 | 배합에서의 역할 |\n|---|---|---|---|\n",
-              "start": 1956,
+              "start": 1995,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75869,7 +75869,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다."
+        "@value": "상한론 송본 67조 기본 4미: 茯苓 四兩, 桂枝 三兩 去皮, 白朮 二兩, 甘草 二兩 炙. 복령·계지·백출·감초 4:3:2:2. 대조표의 왼쪽 수록량과 상한론 포제를 적용한다. 물 六升으로 달여 三升을 취하고 거재·온복하여 세 번으로 나누는 역사적 제법이며 현대 복용량으로 환산하지 않는다. 금궤요략방론·심전의 수록량과 구별한다. 이 본초의 수록량 4량."
       }
     },
     {
@@ -75888,19 +75888,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2493,
-              "line_end": 59,
-              "line_start": 59,
+              "end": 3084,
+              "line_end": 73,
+              "line_start": 73,
               "prefix": "\n",
-              "start": 2367,
+              "start": 2958,
               "suffix": "\n\n| 출전의 주치 | 원문을 풀어 읽기 | 비교할 때 남길 조건 |\n|---|---|---|\n| [상한론 67조](../classics/sha"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -75933,19 +75933,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1621,
-              "line_end": 44,
-              "line_start": 44,
+              "end": 1660,
+              "line_end": 45,
+              "line_start": 45,
               "prefix": "\n**원문 발췌**\n\n《상한론》 67조 처방문:\n\n> 茯苓（四兩）　桂枝（三兩，去皮）　白朮　甘草（炙，各二兩）\n\n《금궤요략》 12.16 처방문:\n\n",
-              "start": 1595,
+              "start": 1634,
               "suffix": "\n\n**해석·주치와 배합:** 심하의 담음과 상충·어지럼을 다루는 배합입니다. 복령·백출의 수습 조절에 계지의 온통과 감초의 조화를 두며, 반하"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -82008,19 +82008,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 403,
-              "line_end": 15,
-              "line_start": 15,
+              "end": 442,
+              "line_end": 16,
+              "line_start": 16,
               "prefix": "| 항목 | 내용 |\n|---|---|\n",
-              "start": 381,
+              "start": 420,
               "suffix": "\n| 핵심 병증 | 중양부족·담음상역 |\n| 주요 구성 골격 | 복령·계지·백출·감초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616",
-          "text_sha256": "36f65d4336fc4487b044b1f26f21905f7ef7b0831204d141ede1c39b5bd53616"
+          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
         }
       },
       "rdf:object": {
@@ -83718,19 +83718,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 632,
-              "line_end": 21,
-              "line_start": 21,
+              "end": 669,
+              "line_end": 22,
+              "line_start": 22,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n",
-              "start": 611,
+              "start": 648,
               "suffix": "\n| 중심 병증 | 태양표실에 항배강이 두드러진 양상 |\n| 대표 증상축 | 오한·무한·목뒤 뻣뻣함·어깨결림·두통·몸살 |\n| 기본 구성 | 갈"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/gegen-tang.md",
-          "source_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b",
-          "text_sha256": "3100e30f63ddd81675b4f1f8a963a3d27d2546902a23240889013eaea539af4b"
+          "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+          "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
         }
       },
       "rdf:object": {

@@ -2,6 +2,206 @@
   "profiles": [
     {
       "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-banxia-houpo-jinkui--containsHerb--fresh-ginger",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-banxia-houpo-jinkui--containsHerb--magnolia-bark",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-banxia-houpo-jinkui--containsHerb--perilla-leaf",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-banxia-houpo-jinkui--containsHerb--pinellia",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-banxia-houpo-jinkui--containsHerb--poria"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "금궤요략방론 · 부인잡병 반하후박탕방",
+        "formula_id": "banxia-houpo-jinkui",
+        "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+        "quantities": [
+          {
+            "amount_text": "一升",
+            "herbs": [
+              {
+                "id": "pinellia",
+                "original_name": "半夏"
+              }
+            ],
+            "original_text": "半夏（一升）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "magnolia-bark",
+                "original_name": "厚朴"
+              }
+            ],
+            "original_text": "厚朴（三兩）"
+          },
+          {
+            "amount_text": "四兩",
+            "herbs": [
+              {
+                "id": "poria",
+                "original_name": "茯苓"
+              }
+            ],
+            "original_text": "茯苓（四兩）"
+          },
+          {
+            "amount_text": "五兩",
+            "herbs": [
+              {
+                "id": "fresh-ginger",
+                "original_name": "生薑"
+              }
+            ],
+            "original_text": "生薑（五兩）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "perilla-leaf",
+                "original_name": "乾蘇葉"
+              }
+            ],
+            "original_text": "乾蘇葉（二兩）"
+          }
+        ],
+        "quote": "半夏（一升）　厚朴（三兩）　茯苓（四兩）　生薑（五兩）　乾蘇葉（二兩）",
+        "source": "formulas/banxia-houpo-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 886,
+            "line_end": 30,
+            "line_start": 30,
+            "prefix": "病第二十二」. [해당 문헌 확인](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n**원문 발췌**\n\n> ",
+            "start": 851,
+            "suffix": "\n\n**해석·주치와 배합:** 목에 무언가 걸린 느낌과 기울·담습의 결합을 다룹니다. 반하·후박의 강역·이기에 복령의 삼습, 생강·소엽의 화중을"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/banxia-houpo-tang.md",
+        "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
+        "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/banxia-houpo-tang/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--ephedra",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--fresh-ginger",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--jujube-fruit",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--pueraria",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-gegen-shanghan--containsHerb--shaoyao-source-name"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "상한론 송본 · 태양병 중편 갈근탕방",
+        "formula_id": "gegen-shanghan",
+        "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+        "quantities": [
+          {
+            "amount_text": "四兩",
+            "herbs": [
+              {
+                "id": "pueraria",
+                "original_name": "葛根"
+              }
+            ],
+            "original_text": "葛根（四兩）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "ephedra",
+                "original_name": "麻黃"
+              }
+            ],
+            "original_text": "麻黃（三兩，去節）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（二兩，去皮）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "fresh-ginger",
+                "original_name": "生薑"
+              }
+            ],
+            "original_text": "生薑（三兩，切）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "甘草（二兩，炙）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "shaoyao-source-name",
+                "original_name": "芍藥"
+              }
+            ],
+            "original_text": "芍藥（二兩）"
+          },
+          {
+            "amount_text": "十二枚",
+            "herbs": [
+              {
+                "id": "jujube-fruit",
+                "original_name": "大棗"
+              }
+            ],
+            "original_text": "大棗（十二枚，擘）"
+          }
+        ],
+        "quote": "葛根（四兩）　麻黃（三兩，去節）　桂枝（二兩，去皮）　生薑（三兩，切）　甘草（二兩，炙）　芍藥（二兩）　大棗（十二枚，擘）",
+        "source": "formulas/gegen-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 1115,
+            "line_end": 36,
+            "line_start": 36,
+            "prefix": "治中第六」. [해당 문헌 확인](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)\n\n**원문 발췌**\n\n> ",
+            "start": 1054,
+            "suffix": "\n\n**해석·주치와 배합:** 표증에 목·등이 당기는 항배강수가 함께 있는 문맥입니다. 갈근을 중심으로 마황·계지의 해표와 작약·생강·대조·감초"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/gegen-tang.md",
+        "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
+        "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/gegen-tang/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
         "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--cinnamon-twig",
         "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--fresh-ginger",
         "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--jujube-fruit",
@@ -88,6 +288,150 @@
         "text_sha256": "522b5e34685363bd6b5097c54a7ff684a74f0fb8f97917e48edcb5c9274675a7"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/guizhi-tang/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-jinkui--containsHerb--atractylodes",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-jinkui--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-jinkui--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-jinkui--containsHerb--poria"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "금궤요략방론 · 담음해수병 영계출감탕방",
+        "formula_id": "linggui-jinkui",
+        "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+        "quantities": [
+          {
+            "amount_text": "四兩",
+            "herbs": [
+              {
+                "id": "poria",
+                "original_name": "茯苓"
+              }
+            ],
+            "original_text": "茯苓（四兩）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              },
+              {
+                "id": "atractylodes",
+                "original_name": "白朮"
+              }
+            ],
+            "original_text": "桂枝　白朮（各三兩）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "甘草（二兩）"
+          }
+        ],
+        "quote": "茯苓（四兩）　桂枝　白朮（各三兩）　甘草（二兩）",
+        "source": "formulas/linggui-zhugan-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 1660,
+            "line_end": 45,
+            "line_start": 45,
+            "prefix": "*원문 발췌**\n\n《상한론》 67조 처방문:\n\n> 茯苓（四兩）　桂枝（三兩，去皮）　白朮　甘草（炙，各二兩）\n\n《금궤요략》 12.16 처방문:\n\n> ",
+            "start": 1636,
+            "suffix": "\n\n**해석·주치와 배합:** 심하의 담음과 상충·어지럼을 다루는 배합입니다. 복령·백출의 수습 조절에 계지의 온통과 감초의 조화를 두며, 반하"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/linggui-zhugan-tang.md",
+        "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+        "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/linggui-zhugan-tang/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-shanghan--containsHerb--atractylodes",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-shanghan--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-shanghan--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-linggui-shanghan--containsHerb--poria"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "상한론 송본 · 67조 복령계지백출감초탕방",
+        "formula_id": "linggui-shanghan",
+        "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+        "quantities": [
+          {
+            "amount_text": "四兩",
+            "herbs": [
+              {
+                "id": "poria",
+                "original_name": "茯苓"
+              }
+            ],
+            "original_text": "茯苓（四兩）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（三兩，去皮）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "atractylodes",
+                "original_name": "白朮"
+              },
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "白朮　甘草（炙，各二兩）"
+          }
+        ],
+        "quote": "茯苓（四兩）　桂枝（三兩，去皮）　白朮　甘草（炙，各二兩）",
+        "source": "formulas/linggui-zhugan-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 1613,
+            "line_end": 41,
+            "line_start": 41,
+            "prefix": "문](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n**원문 발췌**\n\n《상한론》 67조 처방문:\n\n> ",
+            "start": 1584,
+            "suffix": "\n\n《금궤요략》 12.16 처방문:\n\n> 茯苓（四兩）　桂枝　白朮（各三兩）　甘草（二兩）\n\n**해석·주치와 배합:** 심하의 담음과 상충·어지럼을 "
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/linggui-zhugan-tang.md",
+        "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
+        "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/linggui-zhugan-tang/#source-dose-original"
     },
     {
       "composition_statement_ids": [
