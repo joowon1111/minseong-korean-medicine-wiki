@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "profiles": [
+    {
+      "formula_id": "guizhi-shanghan",
+      "edition": "상한론 송본 · 태양병 상편 계지탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/guizhi-tang.md#source-dose-original",
+      "quote": "桂枝（三兩，去皮）　芍藥（三兩）　甘草（二兩，炙）　生薑（三兩，切）　大棗（十二枚，擘）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（三兩）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（二兩，炙）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩，切）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（十二枚，擘）",
+          "amount_text": "十二枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "xiaojianzhong-shanghan",
+      "edition": "상한론 송본 · 태양병 중편 소건중탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/xiaojianzhong-tang.md#source-dose-original",
+      "quote": "桂枝（三兩，去皮）　甘草（二兩，炙）　大棗（二十枚，擘）　芍藥（六兩）　生薑（三兩，切）　膠飴（一升）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（二兩，炙）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（二十枚，擘）",
+          "amount_text": "二十枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（六兩）",
+          "amount_text": "六兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩，切）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "膠飴（一升）",
+          "amount_text": "一升",
+          "herbs": [
+            {
+              "id": "maltose",
+              "original_name": "膠飴"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "xiaojianzhong-jinkui",
+      "edition": "금궤요략방론 · 혈비허로 소건중탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+      "source": "formulas/xiaojianzhong-tang.md#jinkui-dose-original",
+      "quote": "桂枝（三兩，去皮）　甘草（三兩，炙）　大棗（十二枚）　芍藥（六兩）　生薑（三兩）　膠飴（一升）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（三兩，炙）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（十二枚）",
+          "amount_text": "十二枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（六兩）",
+          "amount_text": "六兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "膠飴（一升）",
+          "amount_text": "一升",
+          "herbs": [
+            {
+              "id": "maltose",
+              "original_name": "膠飴"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "shaoyao-gancao-shanghan",
+      "edition": "상한론 송본 · 태양병 상편 작약감초탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/shaoyao-gancao-tang.md#source-dose-original",
+      "quote": "芍藥　甘草（炙，各四兩）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "芍藥　甘草（炙，各四兩）",
+          "amount_text": "四兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            },
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
