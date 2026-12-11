@@ -341,7 +341,7 @@ test('generated archive index surfaces the hub and keeps detailed research acces
   assert.ok(resultUrls(b).includes('/formulas/gongjin-dan/'));
 });
 
-function browser(fetchImpl = async () => ({ ok: true, json: async () => rows })) {
+function browser(fetchImpl = async () => ({ ok: true, json: async () => rows }), globals = {}) {
   const listeners = {};
   const classes = new Set();
   const keyListeners = [];
@@ -363,7 +363,7 @@ function browser(fetchImpl = async () => ({ ok: true, json: async () => rows }))
     addEventListener(name, fn) { if (name === "keydown") keyListeners.push(fn); },
   };
   vm.runInNewContext(script, {
-    document, setTimeout: (fn) => fn(), console: { error() {} },
+    ...globals, document, setTimeout: (fn) => fn(), console: { error() {} },
     document$: { subscribe: (fn) => subscriptions.push(fn) },
     fetch: (...args) => { requests.push(args); return fetchImpl(...args); },
   });
@@ -759,4 +759,91 @@ test('Bareun formula names and talc reverse question reach the detailed sources'
     assert.match(row.text, /六兩/);
     assert.match(row.text, /6:1/);
   } finally { fs.rmSync(folder, { recursive: true, force: true }); }
+});
+
+
+function searchWorker(fetchImpl, globals = {}) {
+  const messages = [];
+  const self = {postMessage: message => messages.push(message)};
+  vm.runInNewContext(script, {self, fetch: fetchImpl, console: {error() {}}, ...globals});
+  return {messages, send: (id, raw) => self.onmessage({data: {id, raw}})};
+}
+
+test('worker searches beyond 5000 characters and returns the matching original prose', async () => {
+  const text = '앞쪽 설명 '.repeat(1000) + '후반부에는 출전별감별이 정리되어 있습니다.';
+  const w = searchWorker(async () => ({ok: true, json: async () => [
+    {title: '긴 핵심 문서', url: '/long/', text, snippet: '앞쪽 설명'},
+  ]}));
+  await w.send(1, '출전별 감별');
+  assert.equal(w.messages[0].results[0].doc.url, '/long/');
+  assert.match(w.messages[0].results[0].doc.snippet, /출전별감별/);
+  assert.equal('text' in w.messages[0].results[0].doc, false, 'Do not copy full articles back to the UI');
+});
+
+test('worker compressed index and ordinary JSON fallback return identical results', async () => {
+  const body = JSON.stringify(rows);
+  for (const broken of [false, true]) {
+    const requests = [];
+    const w = searchWorker(async url => {
+      requests.push(url);
+      return url.endsWith('.gz') ? new Response(broken ? 'broken' : require('node:zlib').gzipSync(body)) :
+        new Response(body);
+    }, {Response, DecompressionStream});
+    await w.send(1, '불면');
+    assert.equal(w.messages[0].results[0].doc.url, '/conditions/insomnia/');
+    assert.equal(requests[0], '/assets/korean-search-index.json.gz');
+    assert.equal(requests.length, broken ? 2 : 1);
+  }
+});
+
+test('worker failure remains retryable and is distinct from no matches', async () => {
+  let attempts = 0;
+  const w = searchWorker(async () => ++attempts === 1 ? {ok: false, status: 503} :
+    {ok: true, json: async () => rows});
+  await w.send(1, '불면');
+  assert.equal(w.messages[0].error, 'full index unavailable');
+  await w.send(2, '불면');
+  assert.equal(w.messages[1].results[0].doc.url, '/conditions/insomnia/');
+});
+
+test('worker returns only the latest queued query after a shared download', async () => {
+  let finish;
+  const w = searchWorker(() => new Promise(resolve => {finish = resolve;}));
+  const first = w.send(1, '불면');
+  const latest = w.send(2, '비염');
+  finish({ok: true, json: async () => rows});
+  await Promise.all([first, latest]);
+  assert.equal(w.messages.find(m => m.id === 1).results.length, 0);
+  assert.equal(w.messages.find(m => m.id === 2).results[0].doc.url, '/conditions/rhinitis/');
+});
+
+test('progressive UI shows catalog while worker runs and Escape blocks late results', async () => {
+  let worker;
+  const b = browser(async () => ({ok: true, json: async () => rows}), {
+    Worker: class {
+      constructor() {worker = this;}
+      postMessage(message) {this.message = message;}
+    },
+  });
+  const query = b.enter('불면');
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(b.requests[0][0], '/assets/korean-search-index-catalog.json');
+  assert.equal(b.panel.attributes['aria-busy'], 'true');
+  assert.match(b.panel.innerHTML, /본문 검색 중/);
+  b.escape();
+  worker.onmessage({data: {id: worker.message.id, results: [{doc: rows[0]}]}});
+  await query;
+  assert.equal(b.panel.hidden, true);
+});
+
+test('blocked workers use complete JSON and matching snippets preserve escaped markup', async () => {
+  const text = '설명 '.repeat(2000) + '<태그>후반검색어와 원문 문맥';
+  const b = browser(async () => ({ok: true, json: async () => [
+    {title: '긴 문서', url: '/long/', text, snippet: '앞쪽 설명'},
+  ]}), {Worker: class {constructor() {throw new Error('blocked');}}});
+  await b.enter('후반 검색어');
+  assert.equal(b.requests[0][0], '/assets/korean-search-index.json');
+  assert.match(b.panel.innerHTML, /후반검색어/);
+  assert.match(b.panel.innerHTML, /&lt;태그&gt;/);
+  assert.doesNotMatch(b.panel.innerHTML, /<태그>/);
 });

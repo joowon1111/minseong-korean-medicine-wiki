@@ -30,3 +30,7 @@ __pycache__/
 /mkdocs.yml.before-*
 /mkdocs_*backup*.yml
 /APPLY_*_STATUS.txt
+
+# Derived full-text search variants are regenerated and audited before publication.
+/docs/assets/korean-search-index-catalog.json
+/docs/assets/korean-search-index.json.gz
