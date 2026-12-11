@@ -1,0 +1,138 @@
+"""Verified recipe proportions, source identity and dimension boundaries."""
+from copy import deepcopy
+from fractions import Fraction
+import json
+import hashlib
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from dose_ratios import build_dose_profiles, calculate_groups, parse_amount, resolve_profile
+from ontology import RESOURCE, build_ontology
+from research_tools import ResearchTools
+import research_tools
+
+
+class DoseRatios(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.payload, _ = build_ontology(Path('docs'), Path('data/ontology.json'))
+        cls.source = json.loads(Path('data/formula_dose_ratios.json').read_text())
+        cls.profiles = build_dose_profiles(cls.payload, Path('docs'), Path('data/formula_dose_ratios.json'))
+        cls.tools = ResearchTools(cls.payload, Path('docs'), cls.profiles)
+
+    def profile(self, key):
+        return deepcopy(next(p for p in self.source['profiles'] if p['formula_id'] == key))
+
+    def test_known_recipes_have_exact_same_unit_ratios_and_fractions(self):
+        expected = {
+            'guizhi-shanghan': {'cinnamon-twig':3, 'shaoyao-source-name':3, 'licorice':2, 'fresh-ginger':3},
+            'xiaojianzhong-shanghan': {'cinnamon-twig':3, 'licorice':2, 'shaoyao-source-name':6, 'fresh-ginger':3},
+            'xiaojianzhong-jinkui': {'cinnamon-twig':1, 'licorice':1, 'shaoyao-source-name':2, 'fresh-ginger':1},
+            'shaoyao-gancao-shanghan': {'shaoyao-source-name':1, 'licorice':1},
+        }
+        result = self.tools.ratios(list(expected))
+        for item in result['items']:
+            key = item['formula']['@id'].rsplit('#',1)[1]
+            mass = next(g for g in item['unit_groups'] if g['unit'] == '兩')
+            self.assertEqual({m['id']:m['ratio_part'] for m in mass['members']},expected[key])
+            self.assertEqual(sum(Fraction(m['within_unit_fraction']) for m in mass['members']),1)
+            self.assertEqual(mass['denominator_scope'],'ingredients-in-this-exact-original-unit-only')
+            self.assertEqual(item['profile']['record']['basis'],'original-ingredient-batch')
+        self.assertFalse(result['clinical_dose_conversion'])
+
+    def test_volume_count_and_water_are_not_added_to_mass_denominator(self):
+        result = self.tools.ratios(['xiaojianzhong-shanghan','xiaojianzhong-jinkui'])
+        for item,total,count in zip(result['items'],[14,15],[20,12]):
+            groups = {g['unit']:g for g in item['unit_groups']}
+            self.assertEqual(groups['兩']['group_quantity_sum'],total)
+            self.assertEqual(groups['枚']['members'][0]['quantity'],count)
+            self.assertEqual(groups['升']['members'][0]['quantity'],1)
+            for unit in ('枚','升'):
+                self.assertIsNone(groups[unit]['ratio_in_member_order'])
+                self.assertNotIn('within_unit_fraction',groups[unit]['members'][0])
+            self.assertNotIn('水',str(item['unit_groups']))
+        maltose = next(r for r in result['comparison_rows'] if r['herb']['@id'].endswith('#maltose'))
+        self.assertTrue(all(c['unit']=='升' and 'within_unit_fraction' not in c for c in maltose['cells']))
+
+    def test_matrix_aligns_original_herb_ids_even_when_recipe_orders_differ(self):
+        result = self.tools.ratios(['guizhi-shanghan','xiaojianzhong-shanghan','xiaojianzhong-jinkui'])
+        peony = next(r for r in result['comparison_rows'] if r['herb']['@id']==RESOURCE+'#shaoyao-source-name')
+        self.assertEqual([c['quantity'] for c in peony['cells']],[3,6,6])
+        self.assertEqual([c['within_unit_fraction'] for c in peony['cells']],['3/11','3/7','2/5'])
+        self.assertTrue(all(c['original_name']=='芍藥' for c in peony['cells']))
+
+    def test_each_four_liang_shared_phrase_applies_to_both_names(self):
+        profile = resolve_profile(self.profile('shaoyao-gancao-shanghan'),self.payload,Path('docs'))
+        mass = calculate_groups(profile)[0]
+        self.assertEqual([m['quantity'] for m in mass['members']],[4,4])
+        raw=self.profile('shaoyao-gancao-shanghan')
+        raw['quantities'][0]['herbs'].pop()
+        with self.assertRaises(ValueError):resolve_profile(raw,self.payload,Path('docs'))
+
+    def test_unsupported_units_ranges_and_ambiguous_parts_are_rejected(self):
+        for text in ('三分','三錢','十八銖','半兩','一兩半','各等分','三至六兩','0兩','零兩','-2兩','3g',3):
+            with self.subTest(text=text),self.assertRaises(ValueError):parse_amount(text)
+        self.assertEqual(parse_amount('二十枚'),(20,'枚'))
+        self.assertEqual(parse_amount('十二枚'),(12,'枚'))
+
+    def test_omitted_duplicate_wrong_name_or_unbound_quantities_fail(self):
+        for action in ('omit','duplicate','name','amount','basis'):
+            raw=self.profile('guizhi-shanghan')
+            if action=='omit':raw['quantities'].pop()
+            if action=='duplicate':raw['quantities'].append(deepcopy(raw['quantities'][0]))
+            if action=='name':raw['quantities'][0]['herbs'][0]['id']='cinnamon-bark'
+            if action=='amount':raw['quantities'][0]['amount_text']='二兩'
+            if action=='basis':raw['basis']='modern-daily-dose'
+            with self.subTest(action=action),self.assertRaises(ValueError):resolve_profile(raw,self.payload,Path('docs'))
+
+    def test_song_recipe_cannot_be_transferred_to_jinkui_formulation(self):
+        raw=self.profile('xiaojianzhong-shanghan')
+        raw['formula_id']='xiaojianzhong-jinkui'
+        with self.assertRaisesRegex(ValueError,'source-qualified formulation'):
+            resolve_profile(raw,self.payload,Path('docs'))
+
+    def test_uncurated_formula_keeps_status_and_does_not_guess_conversion(self):
+        result=self.tools.ratios(['wuling-shanghan','guizhi-shanghan'])
+        self.assertEqual(result['items'][0]['status'],'source-unit-profile-not-curated')
+        self.assertNotIn('unit_groups',result['items'][0])
+        self.assertTrue(all(c['cells'][0]['status']=='source-unit-profile-not-curated' for c in result['comparison_rows']))
+        for values in ([],['guizhi-shanghan']*2,['ginseng'],['guizhi-shanghan']*5):
+            with self.assertRaises(ValueError):self.tools.ratios(values)
+
+    def test_stale_profile_or_rdf_statement_is_rejected(self):
+        profiles=deepcopy(self.profiles)
+        profiles['profiles'][0]['source_locator']['source_sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'Dose profile source changed'):
+            ResearchTools(self.payload,Path('docs'),profiles).ratios(['guizhi-shanghan'])
+        payload=deepcopy(self.payload)
+        row=next(r for r in payload['@graph'] if r.get('@type')=='rdf:Statement'
+                 and r['rdf:subject']['@id']==RESOURCE+'#guizhi-shanghan'
+                 and r['rdf:predicate']['@id']=='km:containsHerb')
+        row['km:sourceLocator']['@value']['source_sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'Source changed'):
+            ResearchTools(payload,Path('docs'),self.profiles).ratios(['guizhi-shanghan'])
+
+    def test_duplicate_profile_registration_fails_build(self):
+        data=deepcopy(self.source);data['profiles'].append(deepcopy(data['profiles'][0]))
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/'profiles.json';path.write_text(json.dumps(data))
+            with self.assertRaisesRegex(ValueError,'Duplicate'):
+                build_dose_profiles(self.payload,Path('docs'),path)
+
+    def test_cli_rejects_dose_profile_manifest_mismatch(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);folder=root/'docs/assets/ai';folder.mkdir(parents=True)
+            raw=json.dumps(self.payload).encode()
+            (folder/'ontology.jsonld').write_bytes(raw)
+            (folder/'formula-dose-profiles.json').write_text(json.dumps(self.profiles))
+            (folder/'knowledge-manifest.json').write_text(json.dumps({
+                'ontology':{'sha256':hashlib.sha256(raw).hexdigest()},
+                'dose_profiles':{'sha256':'0'*64}}))
+            with patch.object(research_tools,'ROOT',root),patch('sys.argv',['research','ratios','guizhi-shanghan']):
+                with self.assertRaisesRegex(ValueError,'Dose profiles/manifest version mismatch'):
+                    research_tools.main()
+
+
+if __name__=='__main__':unittest.main()

@@ -23,6 +23,7 @@ from atomic_output import write_bytes
 from acupoint_record_types import supplementary_type
 from sasang_symptom_contexts import build_sasang_assessment_explorer
 from ontology import build_ontology
+from dose_ratios import build_dose_profiles
 from symptom_explorer import build_symptom_explorer
 
 
@@ -464,8 +465,11 @@ def main() -> int:
     payload_bytes = json_bytes(payload)
     ontology, ontology_stats = build_ontology(DOCS, Path("data/ontology.json"))
     ontology_bytes = json_bytes(ontology, pretty=True)
+    dose_bytes = json_bytes(build_dose_profiles(ontology, DOCS,
+                           Path('data/formula_dose_ratios.json')), pretty=True)
     manifest = {
         "ontology": {**ontology_stats, "sha256": hashlib.sha256(ontology_bytes).hexdigest()},
+        "dose_profiles": {"schema_version": "1.0", "sha256": hashlib.sha256(dose_bytes).hexdigest()},
         "schema_version": SCHEMA_VERSION,
         "base_url": BASE_URL,
         "language": "ko-KR",
@@ -480,6 +484,7 @@ def main() -> int:
         "files": {
             "knowledge_graph": "/assets/ai/knowledge-graph.json",
             "ontology": "/assets/ai/ontology.jsonld",
+            "dose_profiles": "/assets/ai/formula-dose-profiles.json",
             "schema": "/assets/ai/knowledge-schema.json"
         },
         "code_policy": "explicit_metadata_only",
@@ -491,6 +496,7 @@ def main() -> int:
         DOCS / "assets/archive-tools/symptom-contexts.json": json_bytes(build_symptom_explorer(ontology)),
         OUT_DIR / "knowledge-graph.json": payload_bytes,
         OUT_DIR / "ontology.jsonld": ontology_bytes,
+        OUT_DIR / "formula-dose-profiles.json": dose_bytes,
         OUT_DIR / "knowledge-manifest.json": json_bytes(manifest, pretty=True),
         OUT_DIR / "knowledge-schema.json": SCHEMA_SOURCE.read_bytes()
     }
