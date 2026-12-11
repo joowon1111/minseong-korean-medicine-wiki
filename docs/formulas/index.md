@@ -121,6 +121,7 @@ last_reviewed: '2026-09-21'
 - [이묘산·삼묘환·사묘환](ermiao-san.md) — 황백·창출의 청열조습, 우슬·의이인 배합과 출전별 비율·제형 비교
 - [작약감초탕](shaoyao-gancao-tang.md) — 근육경련·쥐
 - [독활기생탕](duhuo-jisheng-tang.md) · [갈근탕](gegen-tang.md) · [계지가갈근탕](guizhi-jia-gegen-tang.md)
+- [자혈양근탕·자근양혈탕](zixue-yangjin-tang.md) — 기혈 허약과 하지무력의 16미; 독활기생탕·소경활혈탕과 배합 비교
 - [여신탕](yeosin-tang.md) — 좌섬·염좌 뒤 국소 요통과 움직임 제한
 - [천궁다조산](chuanxiong-chatiao-san.md) · [청상견통탕](qingshang-juantong-tang.md#headache-formula-layers) — 소풍지통과 청열·자윤의 비중 비교
 - [소경활혈탕](shujing-huoxue-tang.md#source-herbs-and-bi-pattern) · [당귀수산](danggui-susan.md) — 오래된 복합 비증과 타박 뒤 어혈 비교
