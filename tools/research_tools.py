@@ -9,9 +9,19 @@ import json
 from pathlib import Path
 import sys
 
-from ontology import RESOURCE, source_locator, source_url
+from ontology import RESOURCE, TYPES, source_locator, source_url
 
 ROOT = Path(__file__).resolve().parents[1]
+COMPOSITION_POLICY = {
+    'coverage': 'registered-containsHerb-statements-only',
+    'missing_cell': 'not-recorded-in-curated-data',
+    'quantities': 'original-source-units-and-scope',
+    'inference_policy': 'source-qualified-retrieval-only',
+}
+
+
+def search_name(value):
+    return ''.join(value.split()).casefold()
 
 
 def global_id(key):
@@ -37,15 +47,17 @@ class ResearchTools:
                                if n.get('@type') == 'rdf:Statement'), key=lambda n: n['@id'])
 
     def search(self, query, *, kind=None, offset=0, limit=20):
-        query = query.strip().casefold()
+        query = search_name(query)
         if not query:
             raise ValueError('A nonempty concept query is required')
+        if kind is not None and kind not in TYPES:
+            raise ValueError('Unknown concept type')
         rows = []
         for key, node in self.concepts.items():
             if kind and 'km:' + kind not in node['@type']:
                 continue
             names = [node['skos:prefLabel']['@value'], *node.get('skos:altLabel', [])]
-            names = [name.casefold() for name in names]
+            names = [search_name(name) for name in names]
             if query in names or query == key.rsplit('#', 1)[-1].casefold():
                 rows.append((0, key, node))
             elif any(query in name for name in names):
@@ -74,6 +86,64 @@ class ResearchTools:
                      for prop in ('rdf:subject', 'rdf:object')}
         result['concepts'] = [self.concepts[k] for k in sorted(endpoints)]
         return result
+
+    def _selection(self, keys, kind):
+        ids = [global_id(key) for key in keys]
+        if not 2 <= len(ids) <= 4 or len(ids) != len(set(ids)):
+            raise ValueError('Select 2..4 distinct exact concept IDs')
+        if any(key not in self.concepts or 'km:' + kind not in self.concepts[key]['@type']
+               for key in ids):
+            raise ValueError('Selection needs exact ' + kind + ' concept IDs')
+        return ids
+
+    def _compositions(self, formulas=None, herbs=None):
+        return [r for r in self.records if r['rdf:predicate']['@id'] == 'km:containsHerb'
+                and (formulas is None or r['rdf:subject']['@id'] in formulas)
+                and (herbs is None or r['rdf:object']['@id'] in herbs)]
+
+    def _verify_records(self, records):
+        for record in records:
+            self.passage(record['@id'], context=0)
+
+    def compare(self, formulas):
+        """Compare registered ingredients; keep dose/adjunct scope verbatim."""
+        ids = self._selection(formulas, 'Formula')
+        records = self._compositions(formulas=ids)
+        self._verify_records(records)
+        herbs = sorted({r['rdf:object']['@id'] for r in records})
+        items, shared = [], []
+        for herb in herbs:
+            cells = []
+            for formula in ids:
+                matches = [r for r in records if r['rdf:subject']['@id'] == formula
+                           and r['rdf:object']['@id'] == herb]
+                cells.append({'formula_id': formula,
+                              'registration_status': 'recorded' if matches else COMPOSITION_POLICY['missing_cell'],
+                              'statements': matches})
+            if all(cell['statements'] for cell in cells):
+                shared.append(herb)
+            items.append({'herb': self.concepts[herb], 'cells': cells})
+        return {**COMPOSITION_POLICY, 'formulas': [self.concepts[key] for key in ids],
+                'items': items, 'shared_registered_herb_ids': shared}
+
+    def pairs(self, herbs, *, offset=0, limit=20):
+        """Find formulas with every selected herb recorded, retaining variants.
+
+        Membership includes source-qualified adjuncts. This is a query over
+        curated composition statements, not a corpus frequency or synergy score.
+        """
+        ids = self._selection(herbs, 'Herb')
+        grouped = {}
+        for row in self._compositions(herbs=ids):
+            grouped.setdefault(row['rdf:subject']['@id'], []).append(row)
+        matches = []
+        for key, records in sorted(grouped.items()):
+            if {r['rdf:object']['@id'] for r in records} == set(ids):
+                matches.append({'formula': self.concepts[key], 'statements': records})
+        result = page(matches, offset, limit)
+        self._verify_records([r for match in result['items'] for r in match['statements']])
+        return {**result, **COMPOSITION_POLICY,
+                'herbs': [self.concepts[key] for key in ids]}
 
     def passage(self, statement, *, context=160):
         if not 0 <= context <= 1000:
@@ -105,12 +175,16 @@ def main():
     commands = parser.add_subparsers(dest='command', required=True)
     search = commands.add_parser('search')
     search.add_argument('query')
-    search.add_argument('--kind')
+    search.add_argument('--kind', choices=sorted(TYPES))
     statements = commands.add_parser('statements')
     statements.add_argument('concept')
     statements.add_argument('--predicate')
     statements.add_argument('--direction', choices=['both', 'outgoing', 'incoming'], default='both')
-    for cmd in (search, statements):
+    compare = commands.add_parser('compare')
+    compare.add_argument('formulas', nargs='+')
+    pairs = commands.add_parser('pairs')
+    pairs.add_argument('herbs', nargs='+')
+    for cmd in (search, statements, pairs):
         cmd.add_argument('--offset', type=int, default=0)
         cmd.add_argument('--limit', type=int, default=20)
     passage = commands.add_parser('passage')

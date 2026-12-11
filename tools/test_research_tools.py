@@ -102,6 +102,95 @@ class ResearchRetrieval(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Source changed'):
             ResearchTools(payload, Path('docs')).passage(row['@id'])
 
+    def test_spacing_search_keeps_ranking_and_exact_herb_identities(self):
+        for plain, spaced, kind in [('오령산', '오 령 산', 'Formula'),
+                                     ('桂枝', '桂 枝', 'Herb')]:
+            self.assertEqual(self.tools.search(plain, kind=kind),
+                             self.tools.search(spaced, kind=kind))
+        with self.assertRaises(ValueError):
+            self.tools.search('계지', kind='Unknown')
+
+    def test_compare_wuling_keeps_quantities_sources_and_all_original_records(self):
+        result = self.tools.compare(['wuling-shanghan', 'wuling-jinkui'])
+        self.assertEqual(len(result['items']), 5)
+        self.assertEqual(len(result['shared_registered_herb_ids']), 5)
+        originals = {r['@id']: r for r in self.tools.records}
+        for item in result['items']:
+            for cell in item['cells']:
+                self.assertEqual(cell['registration_status'], 'recorded')
+                for row in cell['statements']:
+                    self.assertEqual(row, originals[row['@id']])
+                    self.assertEqual(row['rdf:subject']['@id'], cell['formula_id'])
+        alisma = next(item for item in result['items']
+                      if item['herb']['@id'] == RESOURCE + '#alisma')
+        song, jinkui = (cell['statements'][0] for cell in alisma['cells'])
+        self.assertIn('1량6수', song['dcterms:description']['@value'])
+        self.assertIn('一兩一分', jinkui['dcterms:description']['@value'])
+        self.assertNotEqual(song['dcterms:source'], jinkui['dcterms:source'])
+
+    def test_compare_missing_registration_is_not_an_absence_claim(self):
+        result = self.tools.compare(['suanzaoren-jinkui', 'suanzaoren-donguibogam'])
+        ginseng = next(item for item in result['items']
+                       if item['herb']['@id'] == RESOURCE + '#ginseng')
+        self.assertEqual(ginseng['cells'][0]['registration_status'], 'not-recorded-in-curated-data')
+        self.assertEqual(ginseng['cells'][0]['statements'], [])
+        self.assertTrue(ginseng['cells'][1]['statements'])
+        self.assertNotIn(RESOURCE + '#ginseng', result['shared_registered_herb_ids'])
+
+    def test_name_only_formula_does_not_borrow_its_namesakes_composition(self):
+        result = self.tools.compare(['taeeumjowi-sinchuk-mention', 'taeeumjowi-cpg-2022-eight'])
+        self.assertTrue(result['items'])
+        self.assertEqual(result['shared_registered_herb_ids'], [])
+        for item in result['items']:
+            self.assertEqual(item['cells'][0]['registration_status'], 'not-recorded-in-curated-data')
+            self.assertEqual(item['cells'][0]['statements'], [])
+            self.assertTrue(item['cells'][1]['statements'])
+
+    def test_pairs_retains_each_wuling_variant_and_supporting_rows(self):
+        result = self.tools.pairs(['polyporus', 'alisma'], limit=100)
+        rows = {match['formula']['@id']: match for match in result['items']}
+        for formula in ('wuling-shanghan', 'wuling-jinkui'):
+            match = rows[RESOURCE + '#' + formula]
+            self.assertEqual({r['rdf:object']['@id'] for r in match['statements']},
+                             {RESOURCE + '#polyporus', RESOURCE + '#alisma'})
+            self.assertTrue(all(r['rdf:subject']['@id'] == match['formula']['@id']
+                                for r in match['statements']))
+        first = self.tools.pairs(['polyporus', 'alisma'], limit=1)
+        second = self.tools.pairs(['polyporus', 'alisma'], offset=1, limit=1)
+        self.assertEqual(first['items'] + second['items'], result['items'][:2])
+        self.assertEqual(first['next_offset'], 1)
+
+    def test_pairs_preserves_decoction_adjunct_scope(self):
+        result = self.tools.pairs(['fresh-ginger', 'jujube-fruit'], limit=100)
+        guibi = next(match for match in result['items']
+                     if match['formula']['@id'] == RESOURCE + '#guibi-donguibogam')
+        self.assertTrue(all('추가' in row['skos:scopeNote']['@value']
+                            for row in guibi['statements']))
+
+    def test_composition_selection_is_bounded_and_never_expands_aliases(self):
+        for keys in (['wuling-shanghan'], ['wuling-shanghan'] * 2,
+                     ['wuling-shanghan', RESOURCE + '#wuling-shanghan'],
+                     ['wuling-shanghan', 'cinnamon-twig'], ['오령산', '五苓散']):
+            with self.subTest(keys=keys), self.assertRaises(ValueError):
+                self.tools.compare(keys)
+        with self.assertRaises(ValueError):
+            self.tools.pairs(['cinnamon-twig', 'cinnamon-bark', 'ginseng', 'poria', 'alisma'])
+        result = self.tools.pairs(['cinnamon-twig', 'cinnamon-bark'], limit=100)
+        self.assertFalse(any(match['formula']['@id'] == RESOURCE + '#wuling-shanghan'
+                             for match in result['items']))
+
+    def test_compare_and_pairs_reject_stale_evidence(self):
+        payload = deepcopy(self.payload)
+        row = next(n for n in payload['@graph'] if n.get('@type') == 'rdf:Statement'
+                   and n['rdf:subject']['@id'] == RESOURCE + '#wuling-shanghan'
+                   and n['rdf:object']['@id'] == RESOURCE + '#alisma')
+        row['km:sourceLocator']['@value']['source_sha256'] = '0' * 64
+        tools = ResearchTools(payload, Path('docs'))
+        with self.assertRaisesRegex(ValueError, 'Source changed'):
+            tools.compare(['wuling-shanghan', 'wuling-jinkui'])
+        with self.assertRaisesRegex(ValueError, 'Source changed'):
+            tools.pairs(['polyporus', 'alisma'], limit=100)
+
 
 if __name__ == '__main__':
     unittest.main()

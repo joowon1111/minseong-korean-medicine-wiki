@@ -71,6 +71,8 @@ test('source variant questions and spacing variants reach the precise formula ar
     const archive=JSON.parse(fs.readFileSync(output,'utf8'));
     const b=browser(async()=>({ok:true,json:async()=>archive}));
     for(const [query,url] of [
+      ['오령산 구성','/formulas/wuling-san/'],
+      ['소건중탕 감초 대조','/formulas/xiaojianzhong-tang/'],
       ['황련탕 장결고','/formulas/huanglian-tang-wanbing/'],
       ['옥병풍산 생강 대조','/formulas/yupingfeng-san/'],
       ['불수산 매회량','/formulas/bulsu-san/'],
