@@ -16,7 +16,7 @@ from ontology import RESOURCE, source_locator, source_url
 
 UNITS = {'兩': 'historical-mass', '升': 'historical-volume', '枚': 'count'}
 UNIT_LABELS = {'兩': '량', '升': '승', '枚': '매'}
-PROCESSING = {'去皮', '炙', '擘', '切'}
+PROCESSING = {'去皮', '炙', '擘', '切', '去節'}
 DIGITS = {c: i for i, c in enumerate('零一二三四五六七八九')}
 BASIS = 'original-ingredient-batch'
 
@@ -94,7 +94,8 @@ def resolve_profile(record, payload, docs):
                 raise ValueError('Wrong, duplicate or unqualified original herb name')
             assertions = [r for r in rows if r['rdf:object']['@id'] == key]
             if (len(assertions) != 1 or not re.search(
-                    r'(?<!\d)' + str(value) + UNIT_LABELS[unit],
+                    r'(?:수록량 |값을 선택: ' + re.escape(herb['original_name']) + r' )'
+                    + str(value) + UNIT_LABELS[unit] + r'(?![가-힣\d])',
                     assertions[0]['skos:scopeNote']['@value'])):
                 raise ValueError('Recipe quantity contradicts the source-qualified formulation')
             members.add(key)

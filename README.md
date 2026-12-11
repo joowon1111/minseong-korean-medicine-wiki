@@ -54,6 +54,9 @@ python tools/research_tools.py compare xiaojianzhong-shanghan xiaojianzhong-jink
 python tools/research_tools.py pairs polyporus alisma --limit 10
 python tools/research_tools.py ratios guizhi-shanghan xiaojianzhong-shanghan xiaojianzhong-jinkui
 python tools/research_tools.py ratios shaoyao-gancao-shanghan
+python tools/research_tools.py ratios linggui-shanghan linggui-jinkui
+python tools/research_tools.py ratios guizhi-shanghan gegen-shanghan
+python tools/research_tools.py ratios banxia-houpo-jinkui
 ```
 
 관계 응답의 `items[].@id`를 복사해 `python tools/research_tools.py passage '복사한 진술 ID'`로 발췌와 전후 문맥을 조회합니다. `search`·`statements`·`pairs`는 `--offset`·`--limit`(1–100), `passage`는 `--context`(0–1000 글자)를 지원합니다. 이름·별칭 검색은 공백 차이를 정리하며, 구성 조회는 정확한 개념 ID를 사용합니다. 출력은 JSON이고 같은 이름의 수록형도 별도 ID를 유지합니다. 원래 관계 진술의 출처·조건·근거 층위와 평가 문맥을 그대로 반환하며 새로운 효능·가감 관계를 추론하지 않습니다.
