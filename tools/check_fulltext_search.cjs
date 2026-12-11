@@ -52,7 +52,18 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
     }
     for (const blockedWorker of [false, true]) {
       const page = await browser.newPage({viewport: {width: 390, height: 900}});
-      if (blockedWorker) await page.addInitScript(() => {window.Worker = undefined;});
+      if (blockedWorker) await page.addInitScript(() => {
+        // Keep Material's own search worker available while failing only the
+        // new dedicated worker, as a CSP/startup failure would do.
+        const NativeWorker = window.Worker;
+        window.Worker = class extends NativeWorker {
+          constructor(url, options) {
+            if (String(url).includes('/assets/korean-search-185.js'))
+              throw new DOMException('Dedicated search worker unavailable', 'SecurityError');
+            super(url, options);
+          }
+        };
+      });
       else await page.route('**/korean-search-index.json.gz', route => route.fulfill({status: 503, body: 'unavailable'}));
       await page.goto(base + '/', {waitUntil: 'networkidle'});
       const input = page.locator('.md-search__input');
@@ -63,6 +74,6 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       await page.locator('#ms-ksearch-panel .ms-ksearch-item[href="/formulas/wuling-san/"]').waitFor();
       await page.close();
     }
-    console.log('PASS: 390/1440px full-text worker, lazy loading, late passages, focus, compression fallback and no-Worker fallback');
+    console.log('PASS: 390/1440px full-text worker, lazy loading, late passages, focus, compression fallback and dedicated-worker startup fallback');
   } finally {await browser.close();}
 })().catch(error => {console.error(error); process.exitCode = 1;});
