@@ -45,12 +45,20 @@ Node.js 22와 Python 3.12를 기준으로 GitHub Actions가 검증합니다. 브
 
 ```sh
 python tools/research_tools.py search 五苓散 --kind Formula
+python tools/research_tools.py search '오 령 산' --kind Formula
 python tools/research_tools.py statements wuling-shanghan --predicate containsHerb --direction outgoing
 python tools/research_tools.py statements wuling-jinkui --predicate containsHerb --direction outgoing
 python tools/research_tools.py statements cinnamon-twig --predicate containsHerb --direction incoming --limit 10
+python tools/research_tools.py compare wuling-shanghan wuling-jinkui
+python tools/research_tools.py compare xiaojianzhong-shanghan xiaojianzhong-jinkui
+python tools/research_tools.py pairs polyporus alisma --limit 10
 ```
 
-관계 응답의 `items[].@id`를 복사해 `python tools/research_tools.py passage '복사한 진술 ID'`로 발췌와 전후 문맥을 조회합니다. `search`와 `statements`는 `--offset`·`--limit`(1–100), `passage`는 `--context`(0–1000 글자)를 지원합니다. 출력은 JSON이고 같은 이름의 수록형도 별도 ID를 유지합니다. 원래 관계 진술의 출처·조건·근거 층위와 평가 문맥을 그대로 반환하며 새로운 효능·가감 관계를 추론하지 않습니다.
+관계 응답의 `items[].@id`를 복사해 `python tools/research_tools.py passage '복사한 진술 ID'`로 발췌와 전후 문맥을 조회합니다. `search`·`statements`·`pairs`는 `--offset`·`--limit`(1–100), `passage`는 `--context`(0–1000 글자)를 지원합니다. 이름·별칭 검색은 공백 차이를 정리하며, 구성 조회는 정확한 개념 ID를 사용합니다. 출력은 JSON이고 같은 이름의 수록형도 별도 ID를 유지합니다. 원래 관계 진술의 출처·조건·근거 층위와 평가 문맥을 그대로 반환하며 새로운 효능·가감 관계를 추론하지 않습니다.
+
+`compare`는 서로 다른 처방 수록형 2–4개를 받아 본초 ID별 비교표를 반환합니다. `formulas`는 열의 순서, `items[].herb`는 행의 본초, `cells[].statements`는 각 수록형의 원래 구성 진술입니다. 공통 등록 본초는 `shared_registered_herb_ids`에 모으며, 빈칸은 `not-recorded-in-curated-data`로 표시합니다. 이는 현재 자료의 등록 범위이며 원문에서의 부재 판정과 구별합니다. 명칭만 등록된 수록형도 빈칸으로 남아 구성 확인 범위를 드러냅니다.
+
+`pairs`는 서로 다른 본초 ID 2–4개가 모두 구성 관계에 등록된 수록형을 찾습니다. 각 결과에는 선택한 본초들의 근거 진술이 함께 제공됩니다. 전체 원문 코퍼스의 출현 빈도·특이도·효능 점수가 아닌, 등록된 구성 관계의 교집합입니다. 기본 약미와 전탕 추가재료의 구분, 원문 약량·포제·제법은 각 진술의 발췌와 `skos:scopeNote`에 유지합니다. `compare`와 `pairs`도 반환할 발췌의 소스 버전·위치를 재검사하며 역사적 중량·부피·개수 단위를 임의로 합산하거나 환산하지 않습니다.
 
 `km:sourceLocator`의 위치는 **아카이브 소스 Markdown**을 `utf-8-sig`로 읽고 줄바꿈을 LF로 정규화한 텍스트의 유니코드 코드 포인트 기준 `[start, end)`입니다. HTML·PDF·외부 고전 DB의 오프셋과 구별합니다. 숨김·코드 영역을 제외하고 해당 절 안의 모든 일치를 보존합니다. 원본 바이트 해시와 좌표용 텍스트 해시를 함께 제공하며 `passage`는 파일 버전·좌표를 재검사하고 불일치하면 실패합니다. 생성된 JSON-LD와 매니페스트가 다른 버전이어도 CLI는 실패합니다.
 
