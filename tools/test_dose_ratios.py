@@ -42,6 +42,40 @@ class DoseRatios(unittest.TestCase):
             self.assertEqual(item['profile']['record']['basis'],'original-ingredient-batch')
         self.assertFalse(result['clinical_dose_conversion'])
 
+    def test_new_profiles_preserve_exact_ratios_and_unit_denominators(self):
+        ids=['linggui-shanghan','linggui-jinkui','gegen-shanghan','banxia-houpo-jinkui']
+        result=self.tools.ratios(ids)
+        for item,ratio,total in zip(result['items'],['4:3:2:2','4:3:3:2','4:3:2:3:2:2','3:4:5:2'],[11,12,16,14]):
+            mass=next(g for g in item['unit_groups'] if g['unit']=='兩')
+            self.assertEqual(mass['ratio_in_member_order'],ratio)
+            self.assertEqual(mass['group_quantity_sum'],total)
+            self.assertEqual(sum(Fraction(m['within_unit_fraction']) for m in mass['members']),1)
+        leaf=next(m for g in result['items'][3]['unit_groups'] for m in g['members'] if m['id']=='perilla-leaf')
+        self.assertEqual(leaf['original_name'],'乾蘇葉')
+        volume=next(g for g in result['items'][3]['unit_groups'] if g['unit']=='升')
+        self.assertEqual(volume['members'][0]['original_amount'],'一升')
+        self.assertNotIn('within_unit_fraction',volume['members'][0])
+        self.assertIn('去節',result['items'][2]['profile']['record']['quote'])
+
+    def test_linggui_shared_each_quantities_and_variant_transplant(self):
+        result=self.tools.ratios(['linggui-shanghan','linggui-jinkui'])
+        herb=next(r for r in result['comparison_rows'] if r['herb']['@id']==RESOURCE+'#atractylodes')
+        self.assertEqual([c['quantity'] for c in herb['cells']],[2,3])
+        self.assertEqual([c['within_unit_fraction'] for c in herb['cells']],['2/11','1/4'])
+        raw=self.profile('linggui-shanghan');raw['formula_id']='linggui-jinkui'
+        with self.assertRaisesRegex(ValueError,'source-qualified formulation'):
+            resolve_profile(raw,self.payload,Path('docs'))
+
+    def test_other_herb_quantity_in_scope_cannot_validate_this_herb(self):
+        payload=deepcopy(self.payload)
+        row=next(r for r in payload['@graph'] if r.get('@type')=='rdf:Statement'
+                 and r['rdf:subject']['@id']==RESOURCE+'#banxia-houpo-jinkui'
+                 and r['rdf:object']['@id']==RESOURCE+'#magnolia-bark'
+                 and r['rdf:predicate']['@id']=='km:containsHerb')
+        row['skos:scopeNote']['@value']='다른 본초 3량. 이 본초의 수록량 4량.'
+        with self.assertRaisesRegex(ValueError,'source-qualified formulation'):
+            resolve_profile(self.profile('banxia-houpo-jinkui'),payload,Path('docs'))
+
     def test_volume_count_and_water_are_not_added_to_mass_denominator(self):
         result = self.tools.ratios(['xiaojianzhong-shanghan','xiaojianzhong-jinkui'])
         for item,total,count in zip(result['items'],[14,15],[20,12]):
@@ -103,7 +137,7 @@ class DoseRatios(unittest.TestCase):
 
     def test_stale_profile_or_rdf_statement_is_rejected(self):
         profiles=deepcopy(self.profiles)
-        profiles['profiles'][0]['source_locator']['source_sha256']='0'*64
+        next(p for p in profiles['profiles'] if p['record']['formula_id']=='guizhi-shanghan')['source_locator']['source_sha256']='0'*64
         with self.assertRaisesRegex(ValueError,'Dose profile source changed'):
             ResearchTools(self.payload,Path('docs'),profiles).ratios(['guizhi-shanghan'])
         payload=deepcopy(self.payload)

@@ -73,6 +73,9 @@ test('source variant questions and spacing variants reach the precise formula ar
     for(const [query,url] of [
       ['오령산 구성','/formulas/wuling-san/'],
       ['소건중탕 감초 대조','/formulas/xiaojianzhong-tang/'],
+      ['영계출감탕 상대 용량비','/formulas/linggui-zhugan-tang/'],
+      ['갈근탕 상대 용량비','/formulas/gegen-tang/'],
+      ['반하후박탕 상대 용량비','/formulas/banxia-houpo-tang/'],
       ['계지탕 상대 용량비','/formulas/guizhi-tang/'],
       ['소건중탕 상대 용량비','/formulas/xiaojianzhong-tang/'],
       ['작약감초탕 상대 용량비','/formulas/shaoyao-gancao-tang/'],

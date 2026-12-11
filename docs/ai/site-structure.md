@@ -380,6 +380,9 @@ last_reviewed: '2026-08-23'
 | 계지탕과 소건중탕의 작약 비중 | `ratios guizhi-shanghan xiaojianzhong-shanghan` | 각 수록형에서 兩으로 적힌 약재 묶음의 정수비·분수 비중 |
 | 소건중탕의 두 수록형 | `ratios xiaojianzhong-shanghan xiaojianzhong-jinkui` | 감초량 차이와 兩 묶음의 분모, 별도로 보존한 대조 枚·교이 升 |
 | 작약감초탕의 各四兩 | `ratios shaoyao-gancao-shanghan` | 작약·감초 각각 4兩의 1:1 배합 |
+| 영계출감탕의 백출량 차이 | `ratios linggui-shanghan linggui-jinkui` | 백출 2兩·3兩과 분모 11兩·12兩의 차이. [비교표](../formulas/linggui-zhugan-tang.md#relative-dose-ratios) |
+| 계지탕과 갈근탕의 배합 변화 | `ratios guizhi-shanghan gegen-shanghan` | 공통 본초의 원문 약량과 각 兩 묶음의 비중. [갈근탕](../formulas/gegen-tang.md#relative-dose-ratios) |
+| 반하후박탕의 중량·부피 구분 | `ratios banxia-houpo-jinkui` | 후박·복령·생강·건소엽의 3:4:5:2와 별도로 보존한 반하 1升. [비교표](../formulas/banxia-houpo-tang.md#relative-dose-ratios) |
 
 `unit_groups`는 원문 단위와 차원별 묶음이고, `ratio_in_member_order`는 그 묶음의 약재 순서에 맞춘 정수비입니다. `within_unit_fraction`의 분모는 **해당 수록형에서 같은 단위로 적힌 약재량의 합**입니다. `comparison_rows`는 본초 ID별로 열을 맞추어 수량·단위·비중을 비교합니다. 대조나 교이처럼 해당 단위에 약재가 하나뿐인 항목은 원문 수량을 보존하며 별도의 비중을 붙이지 않습니다.
 
