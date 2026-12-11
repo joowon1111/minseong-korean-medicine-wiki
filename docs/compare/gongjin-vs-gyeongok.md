@@ -3,7 +3,7 @@ search_title: "공진단과 경옥고 차이: 성분·제형·가격과 연구 �
 reader_tools: true
 title: 공진단 vs 경옥고
 description: 공진단과 경옥고의 구성·제형·품질, 가격과 효과의 차이, 병용·복용기간과 연구 비교 기준을 질문별로 정리합니다.
-keywords: [공진단 경옥고 차이, 공진단 경옥고 비교]
+keywords: [공진단 경옥고 차이, 공진단 경옥고 비교, 여성 공진단 경옥고, 산후 공진단 경옥고]
 status: 검토완료
 last_reviewed: 2026-08-22
 ---

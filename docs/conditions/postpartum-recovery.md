@@ -7,6 +7,7 @@ tags:
 - 여성건강
 - 산후보약
 - 산후풍
+keywords: [산후 공진단, 출산 후 공진단, 산후 냉감 공진단]
 status: 검토완료
 last_reviewed: 2026-09-06
 related_reading:
