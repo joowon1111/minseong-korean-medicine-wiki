@@ -41,6 +41,8 @@ last_reviewed: 2026-09-04
 
 [생화탕](../formulas/saenghwa-tang.md)·[불수산](../formulas/bulsu-san.md)의 전통적인 혈행·회복 활용이 잔류조직 배출이나 다음 유산 예방의 임상효과를 입증하는 것은 아닙니다. 출혈·감염·잔류 조직을 먼저 확인한 뒤 피로·소화·수면·빈혈과 [기혈허·혈어 등의 증후](../womens-health/fertility-patterns.md)를 따로 평가합니다. [본초 역인덱스](../herbal-integrated/herbs-for-women.md)와 [안전성](../herbal-integrated/safety.md#fertility-pregnancy-safety)을 확인합니다.
 
+소산 후 복통을 다룬 [화통탕](../formulas/hetong-tang.md#source-comparison)은 사물 계열에 행기·활혈 약미를 둔 구성입니다. 고금의감의 택사형과 동의보감의 택란형은 약량도 다릅니다. 산후 아침통의 [기침산](../formulas/qizhen-san.md#formula-comparison)·생화탕과 비교하면서, 현재의 출혈·통증·허약에 맞는 치료 목표를 정합니다.
+
 반복유산 한약 연구를 한 번의 유산 후 모든 회복 처방에 그대로 적용하지 않습니다. 호르몬·초음파·출혈·통증·정서 회복, 이후 임신과 생아출산을 서로 다른 결과로 기록합니다.
 
 ## 다음 임신은 언제 준비하나요? {#next-pregnancy}

@@ -82,6 +82,8 @@ tags: [방제학, 바른방제학, 출전별구성]
 | 15. [생맥음·생맥산](shengmai-san.md) | 醫錄方 / 內外傷辨惑論 | 증치준승 인용 醫錄의 인삼·맥문동·오미자 5:3:3 비교 |
 | 64. [귀비탕](guibi-tang.md) | 濟生方 | 초기 8미 제조분·매회 四錢과 생강·대조 |
 | 83. [통경탕](tongjing-tang.md) | 심씨존생서방 | 부과옥척 9미와 다른 통경탕 구분 |
+| 50. [기침산](qizhen-san.md) | 의림개착 | 동의보감 10미·식초 첨가와 고금의감 兒枕散의 표제·약량 비교 |
+| 169. [화통탕](hetong-tang.md) | 의림개착 | 고금의감 택사형·동의보감 택란형의 10미·약량·포제 구분 |
 | 57. [애부난궁환](#aifu-nuangong-wanbing-version) | 심씨존생서방 | 직접 대조한 만병회춘 8미형·제조분·환제 복용 단위 |
 | 133. [청열조혈탕](../conditions/dysmenorrhea.md#qingre-tiaoxue-menstrual) | 의림개착 | 고금의감 11미·약량 미기재·시호와 황금의 조건부 가미 |
 | 166. [조경종옥탕](tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs) | 의림개착 | 고금의감 13미·만병회춘 10미·공식 DB 정리값의 차이 |
