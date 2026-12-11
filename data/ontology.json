@@ -17825,7 +17825,7 @@
       "predicate": "containsHerb",
       "object": "polyporus",
       "source": "formulas/wuling-san.md#source-dose-original",
-      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 豬苓, 수록량 18수, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다.",
+      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 豬苓, 수록량 18수, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 十八銖.",
       "quote": "| [저령](../herbs/polyporus.md) · 豬苓 | 18수 | 껍질 제거 | 이수·삼습으로 소변불리와 수습을 조절 |"
     },
     {
@@ -17834,7 +17834,7 @@
       "predicate": "containsHerb",
       "object": "alisma",
       "source": "formulas/wuling-san.md#source-dose-original",
-      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 澤瀉, 수록량 1량6수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다.",
+      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 澤瀉, 수록량 1량6수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 一兩六銖.",
       "quote": "| [택사](../herbs/alisma.md) · 澤瀉 | 1량6수 | 별도 포제 표기 없음 | 수습을 내려 정체를 조절 |"
     },
     {
@@ -17843,7 +17843,7 @@
       "predicate": "containsHerb",
       "object": "atractylodes",
       "source": "formulas/wuling-san.md#source-dose-original",
-      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 白朮, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다.",
+      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 白朮, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 十八銖.",
       "quote": "| [백출](../herbs/atractylodes.md) · 白朮 | 18수 | 별도 포제 표기 없음 | 건비·조습으로 운화를 돕고 보기약을 보완 |"
     },
     {
@@ -17852,7 +17852,7 @@
       "predicate": "containsHerb",
       "object": "poria",
       "source": "formulas/wuling-san.md#source-dose-original",
-      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 茯苓, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다.",
+      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 茯苓, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 十八銖.",
       "quote": "| [복령](../herbs/poria.md) · 茯苓 | 18수 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |"
     },
     {
@@ -17861,7 +17861,7 @@
       "predicate": "containsHerb",
       "object": "cinnamon-twig",
       "source": "formulas/wuling-san.md#source-dose-original",
-      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 桂枝, 수록량 반량, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다.",
+      "scope": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 桂枝, 수록량 반량, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 半兩.",
       "quote": "| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 반량 | 껍질 제거 | 영위·양기의 소통과 온경을 맡음 |"
     },
     {
@@ -39786,7 +39786,7 @@
       "predicate": "containsHerb",
       "object": "alisma",
       "source": "formulas/wuling-san.md#jinkui-version",
-      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 택사. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 一兩一分.",
+      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 택사. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 一兩一分. 원문 수록량 一兩一分.",
       "quote": "| [택사](../herbs/alisma.md) | 一兩一分 | 一兩六銖 |"
     },
     {
@@ -39795,7 +39795,7 @@
       "predicate": "containsHerb",
       "object": "polyporus",
       "source": "formulas/wuling-san.md#jinkui-version",
-      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 저령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分.",
+      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 저령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分. 원문 수록량 三分.",
       "quote": "| [저령](../herbs/polyporus.md)·[복령](../herbs/poria.md)·[백출](../herbs/atractylodes.md) | 각각 三分 | 각각 十八銖 |"
     },
     {
@@ -39804,7 +39804,7 @@
       "predicate": "containsHerb",
       "object": "poria",
       "source": "formulas/wuling-san.md#jinkui-version",
-      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 복령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分.",
+      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 복령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分. 원문 수록량 三分.",
       "quote": "| [저령](../herbs/polyporus.md)·[복령](../herbs/poria.md)·[백출](../herbs/atractylodes.md) | 각각 三分 | 각각 十八銖 |"
     },
     {
@@ -39813,7 +39813,7 @@
       "predicate": "containsHerb",
       "object": "atractylodes",
       "source": "formulas/wuling-san.md#jinkui-version",
-      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 백출. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分.",
+      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 백출. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分. 원문 수록량 三分.",
       "quote": "| [저령](../herbs/polyporus.md)·[복령](../herbs/poria.md)·[백출](../herbs/atractylodes.md) | 각각 三分 | 각각 十八銖 |"
     },
     {
@@ -39822,7 +39822,7 @@
       "predicate": "containsHerb",
       "object": "cinnamon-twig",
       "source": "formulas/wuling-san.md#jinkui-version",
-      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 계지. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 二分.",
+      "scope": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 계지. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 二分. 원문 수록량 二分.",
       "quote": "| [계지](../herbs/cinnamon-twig.md) | 二分 | 半兩 |"
     },
     {

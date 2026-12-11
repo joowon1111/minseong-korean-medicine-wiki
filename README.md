@@ -57,6 +57,7 @@ python tools/research_tools.py ratios shaoyao-gancao-shanghan
 python tools/research_tools.py ratios linggui-shanghan linggui-jinkui
 python tools/research_tools.py ratios guizhi-shanghan gegen-shanghan
 python tools/research_tools.py ratios banxia-houpo-jinkui
+python tools/research_tools.py ratios wuling-shanghan wuling-jinkui
 ```
 
 관계 응답의 `items[].@id`를 복사해 `python tools/research_tools.py passage '복사한 진술 ID'`로 발췌와 전후 문맥을 조회합니다. `search`·`statements`·`pairs`는 `--offset`·`--limit`(1–100), `passage`는 `--context`(0–1000 글자)를 지원합니다. 이름·별칭 검색은 공백 차이를 정리하며, 구성 조회는 정확한 개념 ID를 사용합니다. 출력은 JSON이고 같은 이름의 수록형도 별도 ID를 유지합니다. 원래 관계 진술의 출처·조건·근거 층위와 평가 문맥을 그대로 반환하며 새로운 효능·가감 관계를 추론하지 않습니다.
@@ -69,9 +70,9 @@ python tools/research_tools.py ratios banxia-houpo-jinkui
 
 이 CLI는 로컬 읽기 전용 조회 도구입니다. 공개 웹의 JSON-LD에서도 위치·버전 정보를 확인할 수 있으며, ChatGPT·Claude용 원격 MCP/OAuth 연결은 별도로 구현·설정해야 합니다. 검증: `python -m unittest discover -s tools -p 'test_research_tools.py'`.
 
-`ratios`는 `data/formula_dose_ratios.json`에서 검토한 수록형 ID 1–4개를 받아 원문 단위별 상대량을 계산합니다. 생성기는 원문 재료 구절 전체와 구성 관계의 약명·수록량을 대조하고, 공개 `formula-dose-profiles.json`에 원문·출전·발췌 위치·원본 해시를 결속합니다. CLI는 매니페스트의 `dose_profiles.sha256`도 검사합니다. `comparison_rows`는 본초 ID별 비교, `unit_groups`는 수록형별·원문 단위별 묶음입니다. 정수비 `ratio_in_member_order`의 순서는 해당 묶음의 `members`에 대응하며, `within_unit_fraction`은 그 묶음 안에서만 계산한 정확한 분수입니다.
+`ratios`는 `data/formula_dose_ratios.json`에서 검토한 수록형 ID 1–4개를 받아 원문 단위별 상대량을 계산합니다. 생성기는 원문 재료 구절 전체와 구성 관계의 약명·수록량을 대조하고, 공개 `formula-dose-profiles.json`에 원문·출전·발췌 위치·원본 해시를 결속합니다. CLI는 매니페스트의 `dose_profiles.sha256`도 검사합니다. `comparison_rows`는 본초 ID별 비교, `unit_groups`는 수록형별·원문 단위별 묶음입니다. 정수비 `ratio_in_member_order`의 순서는 해당 묶음의 `members`에 대응하며, `within_unit_fraction`은 그 묶음 안에서만 계산한 정확한 분수입니다. 오령산의 도량형 환산 묶음은 아래 명시된 검토 규칙을 적용한 수록형별 중량을 분모로 사용합니다.
 
-지원 범위는 현재 확인된 1–99의 한자 정수와 兩·升·枚 표기입니다. 중량·부피·개수는 별도로 유지하고, 단위에 재료가 하나뿐이면 수량만 제공합니다. 조제용 물·복용량·현대 g 환산·군약·효능은 계산 대상에 포함하지 않습니다. 미검토 수록형은 `source-unit-profile-not-curated`를 반환하며 원문 약량 조회는 기존 `compare`로 이어집니다. 근거 변경·서로 다른 수록형의 약량 혼합·부분 누락·중복·불명확한 단위는 계산을 중단합니다. 검증: `python -m unittest discover -s tools -p 'test_dose_ratios.py'`.
+기본 지원 범위는 확인된 1–99의 한자 정수와 兩·升·枚 표기입니다. 오령산 두 수록형은 《경방예석》의 직접 대조에 한정한 `metrology` 규칙으로 十八銖·一兩六銖·半兩 및 一兩一分·三分·二分을 銖로 정규화합니다. `profile.metrology_evidence`에 해석 층위·환산 관계·주석 출전·위치·해시가 포함되며 `original_amount`는 원문을 유지합니다. 이 경우 항목 상태는 `verified-source-qualified-metrology-ratios`, 묶음 상태는 `source-qualified-normalized-unit-ratio`, 분모는 해당 수록형의 검토된 도량형 기준입니다. 규칙은 오령산 두 ID에만 허용하며 원문과 주석 어느 쪽이 바뀌어도 재검증합니다. 중량·부피·개수는 별도로 유지하고, 단위에 재료가 하나뿐이면 수량만 제공합니다. 조제용 물·복용량·현대 g 환산·군약·효능은 계산 대상에 포함하지 않습니다. 미검토 수록형은 `source-unit-profile-not-curated`를 반환하며 원문 약량 조회는 기존 `compare`로 이어집니다. 근거 변경·서로 다른 수록형의 약량 혼합·부분 누락·중복·불명확한 단위는 계산을 중단합니다. 검증: `python -m unittest discover -s tools -p 'test_dose_ratios.py'`.
 
 ## 변경과 복구
 
