@@ -485,6 +485,262 @@
     },
     {
       "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-jinkui--containsHerb--alisma",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-jinkui--containsHerb--atractylodes",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-jinkui--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-jinkui--containsHerb--polyporus",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-jinkui--containsHerb--poria"
+      ],
+      "metrology_evidence": {
+        "interpretation_kind": "later-commentary-cross-text",
+        "normalized_unit": "銖",
+        "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+        "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。",
+        "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+        "source": "formulas/wuling-san.md#wuling-metrology",
+        "source_locator": {
+          "anchor": "wuling-metrology",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 4060,
+              "line_end": 88,
+              "line_start": 88,
+              "prefix": "-reading.md#historical-fen)\n\n《경방예석(經方例釋)》 하편 오령산의 〔泉案〕은 두 처방문의 수량을 직접 대조합니다.\n\n> ",
+              "start": 4015,
+              "suffix": "\n\n“옛 단위를 살피면 24수가 1량, 6수가 1分이므로 18수는 3分, 1량 6수는 1량 1分, 반량은 2分에 해당하여 표기는 달라도 뜻은 같"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/wuling-san.md",
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+        },
+        "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#wuling-metrology",
+        "unit_relations": {
+          "一兩": 24,
+          "一分": 6,
+          "半兩": 12
+        }
+      },
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "금궤요략방론 · 담음해수병 오령산방",
+        "formula_id": "wuling-jinkui",
+        "metrology": {
+          "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+          "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。",
+          "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+          "source": "formulas/wuling-san.md#wuling-metrology"
+        },
+        "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+        "quantities": [
+          {
+            "amount_text": "一兩一分",
+            "herbs": [
+              {
+                "id": "alisma",
+                "original_name": "澤瀉"
+              }
+            ],
+            "original_text": "澤瀉（一兩一分）"
+          },
+          {
+            "amount_text": "三分",
+            "herbs": [
+              {
+                "id": "polyporus",
+                "original_name": "豬苓"
+              }
+            ],
+            "original_text": "豬苓（三分，去皮）"
+          },
+          {
+            "amount_text": "三分",
+            "herbs": [
+              {
+                "id": "poria",
+                "original_name": "茯苓"
+              }
+            ],
+            "original_text": "茯苓（三分）"
+          },
+          {
+            "amount_text": "三分",
+            "herbs": [
+              {
+                "id": "atractylodes",
+                "original_name": "白朮"
+              }
+            ],
+            "original_text": "白朮（三分）"
+          },
+          {
+            "amount_text": "二分",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（二分，去皮）"
+          }
+        ],
+        "quote": "澤瀉（一兩一分）豬苓（三分，去皮）茯苓（三分）白朮（三分）桂枝（二分，去皮）",
+        "source": "formulas/wuling-san.md#jinkui-version"
+      },
+      "source_locator": {
+        "anchor": "jinkui-version",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 3011,
+            "line_end": 66,
+            "line_start": 66,
+            "prefix": " 단위를 각각 보존합니다. [《金匱要略方論》 五苓散](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n> ",
+            "start": 2973,
+            "suffix": "\n\n| 약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|---|\n| [택사](../herbs/alisma.md) | 一兩一分 | 一兩六"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/wuling-san.md",
+        "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+        "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#jinkui-version"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-shanghan--containsHerb--alisma",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-shanghan--containsHerb--atractylodes",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-shanghan--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-shanghan--containsHerb--polyporus",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-wuling-shanghan--containsHerb--poria"
+      ],
+      "metrology_evidence": {
+        "interpretation_kind": "later-commentary-cross-text",
+        "normalized_unit": "銖",
+        "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+        "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。",
+        "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+        "source": "formulas/wuling-san.md#wuling-metrology",
+        "source_locator": {
+          "anchor": "wuling-metrology",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 4060,
+              "line_end": 88,
+              "line_start": 88,
+              "prefix": "-reading.md#historical-fen)\n\n《경방예석(經方例釋)》 하편 오령산의 〔泉案〕은 두 처방문의 수량을 직접 대조합니다.\n\n> ",
+              "start": 4015,
+              "suffix": "\n\n“옛 단위를 살피면 24수가 1량, 6수가 1分이므로 18수는 3分, 1량 6수는 1량 1分, 반량은 2分에 해당하여 표기는 달라도 뜻은 같"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/wuling-san.md",
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+        },
+        "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#wuling-metrology",
+        "unit_relations": {
+          "一兩": 24,
+          "一分": 6,
+          "半兩": 12
+        }
+      },
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "상한론 송본 · 태양병 중편 오령산방",
+        "formula_id": "wuling-shanghan",
+        "metrology": {
+          "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+          "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。",
+          "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+          "source": "formulas/wuling-san.md#wuling-metrology"
+        },
+        "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+        "quantities": [
+          {
+            "amount_text": "十八銖",
+            "herbs": [
+              {
+                "id": "polyporus",
+                "original_name": "豬苓"
+              }
+            ],
+            "original_text": "豬苓（十八銖，去皮）"
+          },
+          {
+            "amount_text": "一兩六銖",
+            "herbs": [
+              {
+                "id": "alisma",
+                "original_name": "澤瀉"
+              }
+            ],
+            "original_text": "澤瀉（一兩六銖）"
+          },
+          {
+            "amount_text": "十八銖",
+            "herbs": [
+              {
+                "id": "atractylodes",
+                "original_name": "白朮"
+              }
+            ],
+            "original_text": "白朮（十八銖）"
+          },
+          {
+            "amount_text": "十八銖",
+            "herbs": [
+              {
+                "id": "poria",
+                "original_name": "茯苓"
+              }
+            ],
+            "original_text": "茯苓（十八銖）"
+          },
+          {
+            "amount_text": "半兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（半兩，去皮）"
+          }
+        ],
+        "quote": "豬苓（十八銖，去皮）　澤瀉（一兩六銖）　白朮（十八銖）　茯苓（十八銖）　桂枝（半兩，去皮）",
+        "source": "formulas/wuling-san.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 1988,
+            "line_end": 46,
+            "line_start": 46,
+            "prefix": "治中第六」. [해당 문헌 확인](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)\n\n**원문 발췌**\n\n> ",
+            "start": 1943,
+            "suffix": "\n\n**해석·주치와 배합:** 수습과 기화불리에서 갈증·소변불리 등이 함께 나타나는 문맥입니다. 택사·저령·복령·백출의 이수건비에 계지를 두며,"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/wuling-san.md",
+        "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+        "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
         "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--cinnamon-twig",
         "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--fresh-ginger",
         "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--jujube-fruit",

@@ -98,9 +98,9 @@
 <meta name="twitter:title" content="AI·검색엔진용 사이트 구조">
 <meta name="twitter:description" content="민성 한의학 아카이브의 AI 탐색 안내. 페이지 색인·본문 JSON·한의학 온톨로지의 역할과 실제 관계 탐색, 출처 앵커·문서 버전·임상근거를 확인하는 방법을 설명합니다.">
 <meta name="archive:document-id" content="MSA-9561CC9BC7568575">
-<meta name="archive:text-sha256" content="482d17fd29ea411fefca85139a7c022853458f9a93cd6dc2a24bd2e775b9c369">
-<meta name="archive:source-sha256" content="08861fa421dd42d89a0ea0b76410eb0f71b964765b48a0874643f2a69e4554df">
-<meta name="archive:commit" content="fce7ca0ff03809e4c006ab888eadfa263d5aadbd">
+<meta name="archive:text-sha256" content="bc402d58d326ad522bcdc2234cafe80b1955dfa7db8f2f24552a7c5a4a71bc77">
+<meta name="archive:source-sha256" content="4028d817b40cef530a34dadc41e32abe9a615656b7b89bf1cbefcaaab90eb02b">
+<meta name="archive:commit" content="faff0ef563bbcd23d963dd06b5858ef387211770">
 </head>
   
   
@@ -6636,6 +6636,11 @@
 <td>작약·감초 각각 4兩의 1:1 배합</td>
 </tr>
 <tr>
+<td>오령산의 상한론·금궤 도량형</td>
+<td><code>ratios wuling-shanghan wuling-jinkui</code></td>
+<td>원문 銖·兩·分과 《경방예석》 대조에 따른 5:3:3:3:2. <a href="../../formulas/wuling-san/#wuling-metrology">원문·환산 근거</a></td>
+</tr>
+<tr>
 <td>영계출감탕의 백출량 차이</td>
 <td><code>ratios linggui-shanghan linggui-jinkui</code></td>
 <td>백출 2兩·3兩과 분모 11兩·12兩의 차이. <a href="../../formulas/linggui-zhugan-tang/#relative-dose-ratios">비교표</a></td>
@@ -6652,7 +6657,8 @@
 </tr>
 </tbody>
 </table>
-<p><code>unit_groups</code>는 원문 단위와 차원별 묶음이고, <code>ratio_in_member_order</code>는 그 묶음의 약재 순서에 맞춘 정수비입니다. <code>within_unit_fraction</code>의 분모는 <strong>해당 수록형에서 같은 단위로 적힌 약재량의 합</strong>입니다. <code>comparison_rows</code>는 본초 ID별로 열을 맞추어 수량·단위·비중을 비교합니다. 대조나 교이처럼 해당 단위에 약재가 하나뿐인 항목은 원문 수량을 보존하며 별도의 비중을 붙이지 않습니다.</p>
+<p>오령산 두 수록형은 검토된 후대 주석에 따른 도량형 환산을 지원합니다. <code>profile.metrology_evidence</code>는 주석 원문·출전·위치·해시, <code>unit_relations</code>는 적용 관계를 제공하며, 각 약재의 <code>original_amount</code>는 원문 수량입니다. 정규화 결과의 <code>unit</code>은 銖이고 <code>normalization_rule_id</code>로 규칙을 표시합니다. 항목 상태는 <code>verified-source-qualified-metrology-ratios</code>이며, 분모는 해당 수록형에서 이 규칙으로 정규화한 중량의 합입니다. 기본 기능의 원단위 비율과 구별하고 다른 처방의 分에 자동 적용하지 않습니다.</p>
+<p><code>unit_groups</code>는 원문 단위 또는 검토된 도량형 기준과 차원별 묶음이고, <code>ratio_in_member_order</code>는 그 묶음의 약재 순서에 맞춘 정수비입니다. <code>within_unit_fraction</code>의 분모는 <strong>해당 수록형에서 같은 원단위로 적힌 약재량의 합 또는 명시된 도량형 규칙으로 정규화한 합</strong>입니다. <code>comparison_rows</code>는 본초 ID별로 열을 맞추어 수량·단위·비중을 비교합니다. 대조나 교이처럼 해당 단위에 약재가 하나뿐인 항목은 원문 수량을 보존하며 별도의 비중을 붙이지 않습니다.</p>
 <p>계산 결과에는 원문 발췌와 구성 관계, 원본 위치·해시를 함께 제공하고 조회 시 다시 대조합니다. 계산용 약량 자료가 준비되지 않은 수록형은 <code>source-unit-profile-not-curated</code>로 표시하며 기존 <code>compare</code>에서 원문 약량을 확인할 수 있습니다. 銖·分·錢 등의 단위 간 환산은 해당 수록본의 도량형 근거를 확인한 범위에서 별도로 적용해야 합니다. 이 기능의 결과는 원문 조제 배합의 비교이며, 현대 g 용량·복용량·군약·치료효과는 각각의 자료로 확인합니다.</p>
 <h4 id="ontology-name-resolution">이름에서 개념 ID 고르기<a class="headerlink" href="#ontology-name-resolution" title="Permanent link">&para;</a></h4>
 <p>대표 이름과 별칭은 검색 후보를 찾는 단서입니다. 관계를 조회할 때는 <strong>개념의 종류·정의·출전과 원문 약명</strong>을 비교해 대상 ID를 고릅니다. 하나의 문서 주소를 공유하는 개념도 각각의 ID와 구성 관계를 유지합니다.</p>
@@ -7052,7 +7058,7 @@
 <h3 id="crawler-discovery">검색·수집 도구가 찾는 공개 경로<a class="headerlink" href="#crawler-discovery" title="Permanent link">&para;</a></h3>
 <p><a href="../../robots.txt">robots.txt</a>는 공개 경로의 수집 설정과 <a href="https://wiki.minseong.co.kr/sitemap.xml">sitemap.xml</a> 주소를 제공합니다. <a href="../../llms.txt">llms.txt</a>는 주제별 대표 자료와 기계 판독용 파일의 역할을 안내하며, 본문 HTML의 JSON 대체 링크와 온톨로지 설명 링크를 통해 실제 자료로 이어집니다. 출처 표기와 자료 활용 범위는 <a href="../../guide/content-use/">콘텐츠 이용 안내</a>에서 확인할 수 있습니다.</p>
 <h2 id="_3">최종 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="482d17fd29ea" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
+<p><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="bc402d58d326" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
 
 
 

@@ -86138,19 +86138,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 565,
+              "end": 599,
               "line_end": 19,
               "line_start": 19,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n",
-              "start": 544,
+              "start": 578,
               "suffix": "\n| 중심 병증 | 수습정체, 방광기화불리, 태양축수 |\n| 대표 증상축 | 갈증·소변불리·부종·두통·어지럼·구토·수양성 설사 |\n| 기본 구성"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167590,19 +167590,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3060,
+              "end": 3094,
               "line_end": 70,
               "line_start": 70,
               "prefix": " 澤瀉（一兩一分）豬苓（三分，去皮）茯苓（三分）白朮（三分）桂枝（二分，去皮）\n\n| 약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|---|\n",
-              "start": 3018,
+              "start": 3052,
               "suffix": "\n| [저령](../herbs/polyporus.md)·[복령](../herbs/poria.md)·[백출](../herbs/atractylode"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167616,7 +167616,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 택사. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 一兩一分."
+        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 택사. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 一兩一分. 원문 수록량 一兩一分."
       }
     },
     {
@@ -167635,19 +167635,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3164,
+              "end": 3198,
               "line_end": 71,
               "line_start": 71,
               "prefix": "약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|---|\n| [택사](../herbs/alisma.md) | 一兩一分 | 一兩六銖 |\n",
-              "start": 3061,
+              "start": 3095,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) | 二分 | 半兩 |\n\n금궤의 分을 현대 십진 중량인 푼으로 계산하면 두 기록의 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167661,7 +167661,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 백출. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分."
+        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 백출. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分. 원문 수록량 三分."
       }
     },
     {
@@ -167680,19 +167680,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3210,
+              "end": 3244,
               "line_end": 72,
               "line_start": 72,
               "prefix": "s.md)·[복령](../herbs/poria.md)·[백출](../herbs/atractylodes.md) | 각각 三分 | 각각 十八銖 |\n",
-              "start": 3165,
-              "suffix": "\n\n금궤의 分을 현대 십진 중량인 푼으로 계산하면 두 기록의 상대량을 오독하기 쉽습니다. 표는 각 수록본의 원문 단위를 보존한 비교이며, 역사적"
+              "start": 3199,
+              "suffix": "\n\n금궤의 分을 현대 십진 중량인 푼으로 계산하면 두 기록의 상대량을 오독하기 쉽습니다. 표는 각 수록본의 원문 단위를 보존한 비교입니다. 아래"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167706,7 +167706,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 계지. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 二分."
+        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 계지. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 二分. 원문 수록량 二分."
       }
     },
     {
@@ -167725,19 +167725,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3164,
+              "end": 3198,
               "line_end": 71,
               "line_start": 71,
               "prefix": "약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|---|\n| [택사](../herbs/alisma.md) | 一兩一分 | 一兩六銖 |\n",
-              "start": 3061,
+              "start": 3095,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) | 二分 | 半兩 |\n\n금궤의 分을 현대 십진 중량인 푼으로 계산하면 두 기록의 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167751,7 +167751,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 저령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分."
+        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 저령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分. 원문 수록량 三分."
       }
     },
     {
@@ -167770,19 +167770,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3164,
+              "end": 3198,
               "line_end": 71,
               "line_start": 71,
               "prefix": "약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|---|\n| [택사](../herbs/alisma.md) | 一兩一分 | 一兩六銖 |\n",
-              "start": 3061,
+              "start": 3095,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) | 二分 | 半兩 |\n\n금궤의 分을 현대 십진 중량인 푼으로 계산하면 두 기록의 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167796,7 +167796,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 복령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分."
+        "@value": "오령산 — 금궤요략 담음해수병 수록형. 기본 구성. 원문 약명 복령. 金匱 澤瀉 一兩一分、豬苓·茯苓·白朮各三分、桂枝二分；原文 分。 수록 조건: 각각 三分. 원문 수록량 三分."
       }
     },
     {
@@ -167815,19 +167815,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2935,
+              "end": 2969,
               "line_end": 64,
               "line_start": 64,
               "prefix": "\n",
-              "start": 2788,
+              "start": 2822,
               "suffix": "\n\n> 澤瀉（一兩一分）豬苓（三分，去皮）茯苓（三分）白朮（三分）桂枝（二分，去皮）\n\n| 약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|--"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167860,19 +167860,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2513,
+              "end": 2547,
               "line_end": 57,
               "line_start": 57,
               "prefix": "|---|\n| [저령](../herbs/polyporus.md) · 豬苓 | 18수 | 껍질 제거 | 이수·삼습으로 소변불리와 수습을 조절 |\n",
-              "start": 2443,
+              "start": 2477,
               "suffix": "\n| [백출](../herbs/atractylodes.md) · 白朮 | 18수 | 별도 포제 표기 없음 | 건비·조습으로 운화를 돕고 보기약을"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167886,7 +167886,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 澤瀉, 수록량 1량6수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다."
+        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 澤瀉, 수록량 1량6수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 一兩六銖."
       }
     },
     {
@@ -167905,19 +167905,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2598,
+              "end": 2632,
               "line_end": 58,
               "line_start": 58,
               "prefix": "수습을 조절 |\n| [택사](../herbs/alisma.md) · 澤瀉 | 1량6수 | 별도 포제 표기 없음 | 수습을 내려 정체를 조절 |\n",
-              "start": 2514,
+              "start": 2548,
               "suffix": "\n| [복령](../herbs/poria.md) · 茯苓 | 18수 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |\n| [계지"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167931,7 +167931,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 白朮, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다."
+        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 白朮, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 十八銖."
       }
     },
     {
@@ -167950,19 +167950,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2746,
+              "end": 2780,
               "line_end": 60,
               "line_start": 60,
               "prefix": " 보완 |\n| [복령](../herbs/poria.md) · 茯苓 | 18수 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |\n",
-              "start": 2673,
+              "start": 2707,
               "suffix": "\n\n### 《금궤요략》의 分 표기와 제법 {#jinkui-version}\n\n목차의 출전인 《금궤요략방론》 「담음해수병」은 오령산의 약량을 **兩"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -167976,7 +167976,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 桂枝, 수록량 반량, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다."
+        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 桂枝, 수록량 반량, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 半兩."
       }
     },
     {
@@ -167995,19 +167995,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2442,
+              "end": 2476,
               "line_end": 56,
               "line_start": 56,
               "prefix": "일괄 환산하지 않습니다.\n\n| 구성 본초·원문 약명 | 수록량 | 원문 포제의 뜻 | 배합에서의 본초 역할 |\n|---|---|---|---|\n",
-              "start": 2369,
+              "start": 2403,
               "suffix": "\n| [택사](../herbs/alisma.md) · 澤瀉 | 1량6수 | 별도 포제 표기 없음 | 수습을 내려 정체를 조절 |\n| [백출](."
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -168021,7 +168021,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 豬苓, 수록량 18수, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다."
+        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 豬苓, 수록량 18수, 포제 껍질 제거. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 十八銖."
       }
     },
     {
@@ -168040,19 +168040,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2672,
+              "end": 2706,
               "line_end": 59,
               "line_start": 59,
               "prefix": "](../herbs/atractylodes.md) · 白朮 | 18수 | 별도 포제 표기 없음 | 건비·조습으로 운화를 돕고 보기약을 보완 |\n",
-              "start": 2599,
+              "start": 2633,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 반량 | 껍질 제거 | 영위·양기의 소통과 온경을 맡음 |\n\n### "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
@@ -168066,7 +168066,7 @@
       },
       "skos:scopeNote": {
         "@language": "ko",
-        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 茯苓, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다."
+        "@value": "상한론 송본 오령산의 구성표 기본 약미. 원문 약명 茯苓, 수록량 18수, 포제 별도 포제 표기 없음. 역사적 배합의 원 단위이며 현대 1일량·제제량과 구분한다. 원문 수록량 十八銖."
       }
     },
     {
@@ -168085,19 +168085,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 596,
+              "end": 630,
               "line_end": 20,
               "line_start": 20,
               "prefix": "\n| 항목 | 내용 |\n|---|---|\n| 핵심 치법 | 이수삼습·온양화기 |\n",
-              "start": 566,
+              "start": 600,
               "suffix": "\n| 대표 증상축 | 갈증·소변불리·부종·두통·어지럼·구토·수양성 설사 |\n| 기본 구성 | 택사·저령·복령·백출·계지 |\n| 출전 | 『상한론"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3",
-          "text_sha256": "c4407b3e40c717e738eed09f9cd2c85c00ebba47b311fae2e2524f61a8e142a3"
+          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
+          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
         }
       },
       "rdf:object": {
