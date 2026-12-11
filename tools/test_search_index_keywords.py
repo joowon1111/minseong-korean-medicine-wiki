@@ -86,6 +86,13 @@ class AuthoredKeywordsTests(unittest.TestCase):
         self.assertIn('공개 본문', text)
         self.assertIn('다음 공개 본문', text)
 
+    def test_clinical_result_symbols_survive_display_excerpt_cleanup(self):
+        text = 'p > 0.05, p=0.03, -1.4%p, 95% CI -2.4~-0.38'
+        self.assertEqual(clean_markdown('## **연구 결과**\n' + text), '연구 결과 ' + text)
+        self.assertEqual(clean_markdown('!!! info "출전"\n    실제 내용'), '출전 실제 내용')
+        self.assertEqual(clean_markdown('| 결과 | 비교 |\n| --- | --- |\n| -1.4%p | p > 0.05 |'),
+                         '결과 비교 -1.4%p p > 0.05')
+
     def test_unrelated_document_does_not_inherit_other_page_keywords(self):
         self.assertNotIn("구안와사", keyword_set("요통", "허리가 아파요", {}))
 

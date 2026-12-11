@@ -98,7 +98,15 @@ def clean_markdown(body):
     visible = VisibleText()
     visible.feed(body)
     body = "".join(visible.parts)
-    body = re.sub(r"[#>*_|~=-]+", " ", body)
+    # Remove Markdown structure without changing research comparisons, negative
+    # effects or confidence intervals in the snippets shown to readers.
+    body = re.sub(r'(?m)^[ \t]*(?:!!!|\?\?\?\+?)[ \t]+[\w-]+(?:[ \t]+"([^"\n]*)")?[ \t]*$',
+                  lambda match: match[1] or "", body)
+    body = re.sub(r"(?m)^[ \t]{0,3}(?:#{1,6}[ \t]+|>[ \t]?|[-+*][ \t]+)", "", body)
+    body = body.replace("|", " ")
+    body = re.sub(r"(?m)^[ \t:=-]{3,}$", "", body)
+    body = re.sub(r"\*\*|__|~~", "", body)
+    body = re.sub(r"(?<!\w)[*_]([^*_\n]+)[*_](?!\w)", r"\1", body)
     return re.sub(r"\s+", " ", body).strip()
 
 def title_from(fm, body, path):
