@@ -72,6 +72,9 @@ test('source variant questions and spacing variants reach the precise formula ar
     const b=browser(async()=>({ok:true,json:async()=>archive}));
     for(const [query,url] of [
       ['오령산 구성','/formulas/wuling-san/'],
+      ['오령산 상대 용량비','/formulas/wuling-san/'],
+      ['오령산 출전별 배합비','/formulas/wuling-san/'],
+      ['오령산 도량형','/formulas/wuling-san/'],
       ['소건중탕 감초 대조','/formulas/xiaojianzhong-tang/'],
       ['영계출감탕 상대 용량비','/formulas/linggui-zhugan-tang/'],
       ['갈근탕 상대 용량비','/formulas/gegen-tang/'],

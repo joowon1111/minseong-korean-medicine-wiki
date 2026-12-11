@@ -189,7 +189,8 @@ class ResearchTools:
                     raise ValueError('Dose profile source changed; regenerate knowledge data')
                 records = self._compositions(formulas=[key])
                 self._verify_records(records)
-                result.update(status='verified-original-unit-ratios', profile=profile,
+                result.update(status=('verified-source-qualified-metrology-ratios'
+                                      if 'metrology_evidence' in current else 'verified-original-unit-ratios'), profile=profile,
                               composition_statements=records, unit_groups=calculate_groups(current))
             items.append(result)
         herb_ids = sorted({m['id'] for item in items for group in item.get('unit_groups', [])
@@ -206,13 +207,16 @@ class ResearchTools:
                             if member['id'] == herb:
                                 cell.update(member, status=group['status'], unit=group['unit'],
                                             dimension=group['dimension'],
+                                            denominator_scope=group['denominator_scope'],
                                             group_quantity_sum=group.get('group_quantity_sum'))
                 cells.append(cell)
             matrix.append({'herb': self.concepts[RESOURCE + '#' + herb], 'cells': cells})
         return {'items': items, 'comparison_rows': matrix,
                 'calculation_kind': 'derived-from-verified-original-quantities',
                 'inference_policy': 'documentary-quantity-comparison-only',
-                'denominator_scope': 'each-formulation-and-original-unit-separately',
+                'denominator_scope': ('each-formulation-and-reviewed-unit-basis-separately'
+                                      if any('metrology_evidence' in i.get('profile', {}) for i in items)
+                                      else 'each-formulation-and-original-unit-separately'),
                 'clinical_dose_conversion': False}
 
 

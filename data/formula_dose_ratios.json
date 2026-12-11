@@ -452,6 +452,138 @@
           ]
         }
       ]
+    },
+    {
+      "formula_id": "wuling-shanghan",
+      "edition": "상한론 송본 · 태양병 중편 오령산방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/wuling-san.md#source-dose-original",
+      "quote": "豬苓（十八銖，去皮）　澤瀉（一兩六銖）　白朮（十八銖）　茯苓（十八銖）　桂枝（半兩，去皮）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "豬苓（十八銖，去皮）",
+          "amount_text": "十八銖",
+          "herbs": [
+            {
+              "id": "polyporus",
+              "original_name": "豬苓"
+            }
+          ]
+        },
+        {
+          "original_text": "澤瀉（一兩六銖）",
+          "amount_text": "一兩六銖",
+          "herbs": [
+            {
+              "id": "alisma",
+              "original_name": "澤瀉"
+            }
+          ]
+        },
+        {
+          "original_text": "白朮（十八銖）",
+          "amount_text": "十八銖",
+          "herbs": [
+            {
+              "id": "atractylodes",
+              "original_name": "白朮"
+            }
+          ]
+        },
+        {
+          "original_text": "茯苓（十八銖）",
+          "amount_text": "十八銖",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝（半兩，去皮）",
+          "amount_text": "半兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        }
+      ],
+      "metrology": {
+        "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+        "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+        "source": "formulas/wuling-san.md#wuling-metrology",
+        "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。"
+      }
+    },
+    {
+      "formula_id": "wuling-jinkui",
+      "edition": "금궤요략방론 · 담음해수병 오령산방",
+      "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+      "source": "formulas/wuling-san.md#jinkui-version",
+      "quote": "澤瀉（一兩一分）豬苓（三分，去皮）茯苓（三分）白朮（三分）桂枝（二分，去皮）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "澤瀉（一兩一分）",
+          "amount_text": "一兩一分",
+          "herbs": [
+            {
+              "id": "alisma",
+              "original_name": "澤瀉"
+            }
+          ]
+        },
+        {
+          "original_text": "豬苓（三分，去皮）",
+          "amount_text": "三分",
+          "herbs": [
+            {
+              "id": "polyporus",
+              "original_name": "豬苓"
+            }
+          ]
+        },
+        {
+          "original_text": "茯苓（三分）",
+          "amount_text": "三分",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "白朮（三分）",
+          "amount_text": "三分",
+          "herbs": [
+            {
+              "id": "atractylodes",
+              "original_name": "白朮"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝（二分，去皮）",
+          "amount_text": "二分",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        }
+      ],
+      "metrology": {
+        "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+        "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+        "source": "formulas/wuling-san.md#wuling-metrology",
+        "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。"
+      }
     }
   ]
 }

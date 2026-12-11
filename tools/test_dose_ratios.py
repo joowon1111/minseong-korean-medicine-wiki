@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from dose_ratios import build_dose_profiles, calculate_groups, parse_amount, resolve_profile
+from dose_ratios import build_dose_profiles, calculate_groups, parse_amount, resolve_profile, WULING_METROLOGY, profile_amount
 from ontology import RESOURCE, build_ontology
 from research_tools import ResearchTools
 import research_tools
@@ -127,8 +127,77 @@ class DoseRatios(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'source-qualified formulation'):
             resolve_profile(raw,self.payload,Path('docs'))
 
+    def test_wuling_normalization_keeps_originals_and_matches_both_sources(self):
+        result=self.tools.ratios(['wuling-shanghan','wuling-jinkui'])
+        expected={'alisma':(30,5,'5/16'), 'polyporus':(18,3,'3/16'),
+                  'poria':(18,3,'3/16'), 'atractylodes':(18,3,'3/16'),
+                  'cinnamon-twig':(12,2,'1/8')}
+        for item,order in zip(result['items'],['3:5:3:3:2','5:3:3:3:2']):
+            self.assertEqual(item['status'],'verified-source-qualified-metrology-ratios')
+            evidence=item['profile']['metrology_evidence']
+            self.assertEqual(evidence['interpretation_kind'],'later-commentary-cross-text')
+            self.assertEqual(evidence['unit_relations'],{'一兩':24,'一分':6,'半兩':12})
+            self.assertTrue(evidence['source_locator']['matches'])
+            group=item['unit_groups'][0]
+            self.assertEqual(len(item['unit_groups']),1)
+            self.assertEqual(group['unit'],'銖')
+            self.assertEqual(group['group_quantity_sum'],96)
+            self.assertEqual(group['ratio_in_member_order'],order)
+            self.assertEqual(group['denominator_scope'],'ingredients-in-this-formulation-under-reviewed-metrology-only')
+            self.assertEqual(sum(Fraction(m['within_unit_fraction']) for m in group['members']),1)
+        for row in result['comparison_rows']:
+            herb=row['herb']['@id'].rsplit('#',1)[1]
+            for c in row['cells']:
+                self.assertEqual((c['quantity'],c['ratio_part'],c['within_unit_fraction']),expected[herb])
+                self.assertEqual(c['normalization_rule_id'],WULING_METROLOGY['rule_id'])
+        alisma=next(r for r in result['comparison_rows'] if r['herb']['@id']==RESOURCE+'#alisma')
+        self.assertEqual([c['original_amount'] for c in alisma['cells']],['一兩六銖','一兩一分'])
+        self.assertFalse(result['clinical_dose_conversion'])
+
+    def test_wuling_needs_exact_scoped_rule_and_reviewed_amounts(self):
+        for change in ('missing','id','factor','quote','primary','other-formula','unreviewed-amount'):
+            raw=self.profile('wuling-shanghan')
+            if change=='missing':raw.pop('metrology')
+            if change=='id':raw['metrology']['rule_id']='modern-decimal-fen'
+            if change=='factor':raw['metrology']['unit_relations']={'一分':1}
+            if change=='quote':raw['metrology']['quote']='四分為一兩'
+            if change=='primary':raw['metrology']['primary_source']='https://example.com/'
+            if change=='other-formula':raw['formula_id']='guizhi-shanghan'
+            if change=='unreviewed-amount':raw['quantities'][0]['amount_text']='一兩一錢'
+            with self.subTest(change=change),self.assertRaises(ValueError):
+                resolve_profile(raw,self.payload,Path('docs'))
+        raw=self.profile('wuling-jinkui')
+        for value in ('三錢','各等分','半升','十分','一兩半','三至六分'):
+            with self.subTest(value=value),self.assertRaises(ValueError):profile_amount(raw,value)
+
+    def test_wuling_raw_quantity_binding_rejects_other_ingredient_amount(self):
+        payload=deepcopy(self.payload)
+        row=next(r for r in payload['@graph'] if r.get('@type')=='rdf:Statement'
+                 and r['rdf:subject']['@id']==RESOURCE+'#wuling-shanghan'
+                 and r['rdf:predicate']['@id']=='km:containsHerb'
+                 and r['rdf:object']['@id']==RESOURCE+'#alisma')
+        for scope in ('다른 약재 一兩六銖. 원문 수록량 十八銖.',
+                      '원문 수록량 一兩六銖半.'):
+            row['skos:scopeNote']['@value']=scope
+            with self.subTest(scope=scope),self.assertRaisesRegex(ValueError,'source-qualified formulation'):
+                resolve_profile(self.profile('wuling-shanghan'),payload,Path('docs'))
+        raw=self.profile('wuling-shanghan');raw['formula_id']='wuling-jinkui'
+        with self.assertRaises(ValueError):resolve_profile(raw,self.payload,Path('docs'))
+
+    def test_stale_metrology_witness_or_locator_rejects_calculation(self):
+        profiles=deepcopy(self.profiles)
+        p=next(p for p in profiles['profiles'] if p['record']['formula_id']=='wuling-shanghan')
+        p['metrology_evidence']['source_locator']['source_sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'Dose profile source changed'):
+            ResearchTools(self.payload,Path('docs'),profiles).ratios(['wuling-shanghan'])
+        with tempfile.TemporaryDirectory() as temp:
+            target=Path(temp)/'formulas/wuling-san.md';target.parent.mkdir()
+            target.write_text(Path('docs/formulas/wuling-san.md').read_text().replace(WULING_METROLOGY['quote'],'變更的度量衡引文'))
+            with self.assertRaises(ValueError):
+                resolve_profile(self.profile('wuling-shanghan'),self.payload,Path(temp))
+
     def test_uncurated_formula_keeps_status_and_does_not_guess_conversion(self):
-        result=self.tools.ratios(['wuling-shanghan','guizhi-shanghan'])
+        result=self.tools.ratios(['zhenwu-shanghan','guizhi-shanghan'])
         self.assertEqual(result['items'][0]['status'],'source-unit-profile-not-curated')
         self.assertNotIn('unit_groups',result['items'][0])
         self.assertTrue(all(c['cells'][0]['status']=='source-unit-profile-not-curated' for c in result['comparison_rows']))
