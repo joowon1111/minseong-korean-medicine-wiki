@@ -3,6 +3,71 @@
 
   const INDEX_URL = "/assets/korean-search-index.json";
   const RESULT_LIMIT = 12;
+  const workerContext = typeof document === "undefined";
+  const WORKER_URL = workerContext ? "" : (document.currentScript?.src || "/assets/korean-search-185.js");
+  let worker = null;
+  let workerFailed = false;
+  let requestId = 0;
+  const pending = new Map();
+  let catalogLoading = null;
+  let indexLoadFailed = false;
+  const fetchOptions = () => ({cache: "no-cache", ...(typeof AbortSignal !== "undefined" &&
+    typeof AbortSignal.timeout === "function" ? {signal: AbortSignal.timeout(20000)} : {})});
+
+  // No index or worker is created while simply reading an article.
+  function fullSearch(raw) {
+    if (workerFailed || typeof Worker === "undefined") return null;
+    try {
+      if (!worker) {
+        worker = new Worker(WORKER_URL);
+        worker.onmessage = ({data}) => {
+          const job = pending.get(data.id);
+          if (!job) return;
+          pending.delete(data.id);
+          if (data.error) job.reject(new Error(data.error));
+          else job.resolve(data.results);
+        };
+        worker.onerror = () => {
+          workerFailed = true;
+          worker.terminate();
+          worker = null;
+          for (const job of pending.values()) job.reject(new Error("search worker failed"));
+          pending.clear();
+        };
+      }
+      return new Promise((resolve, reject) => {
+        const id = ++requestId;
+        pending.set(id, {resolve, reject});
+        worker.postMessage({id, raw});
+      });
+    } catch (error) {
+      workerFailed = true;
+      return null;
+    }
+  }
+
+  function loadCatalog() {
+    if (!catalogLoading) catalogLoading = fetch("/assets/korean-search-index-catalog.json", fetchOptions())
+      .then(r => { if (!r.ok) throw new Error("catalog unavailable"); return r.json(); })
+      .then(data => {
+        if (!Array.isArray(data)) throw new Error("invalid catalog");
+        return data.filter(validDoc).map(prepareDoc);
+      }).catch(() => { catalogLoading = null; return []; });
+    return catalogLoading;
+  }
+
+  async function fetchFullIndex() {
+    if (workerContext && typeof DecompressionStream !== "undefined") {
+      try {
+        const response = await fetch(INDEX_URL + ".gz", fetchOptions());
+        if (!response.ok || !response.body) throw new Error("compressed index unavailable");
+        return await new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).json();
+      } catch (error) { /* Retry the ordinary JSON on older/static hosts. */ }
+    }
+    const response = await fetch(INDEX_URL, fetchOptions());
+    if (!response.ok) throw new Error(`index ${response.status}`);
+    return response.json();
+  }
   let docs = null;
   let loading = null;
   let closeSearch = () => {};
@@ -53,13 +118,10 @@
   async function loadIndex() {
     if (docs) return docs;
     if (!loading) {
-      loading = fetch(INDEX_URL, { cache: "no-cache" })
-        .then((r) => {
-          if (!r.ok) throw new Error(`index ${r.status}`);
-          return r.json();
-        })
+      loading = fetchFullIndex()
         .then((data) => {
           if (!Array.isArray(data)) throw new Error('invalid index');
+          indexLoadFailed = false;
           docs = data.filter(validDoc).map(prepareDoc);
           if (docs.length !== data.length) console.error('[Minseong Search 185] invalid rows skipped');
           return docs;
@@ -68,6 +130,8 @@
           console.error("[Minseong Search 185] index load failed", err);
           // A temporary failure must not disable search until the next page load.
           loading = null;
+          indexLoadFailed = true;
+          if (workerContext) throw err;
           return [];
         });
     }
@@ -124,7 +188,7 @@
       .replace(/\s+임상 카드\s*$/, ""));
     const keys = (doc.keywords || []).map(normalize);
     const keysC = keys.map((key) => key.replace(/\s+/g, ""));
-    const text = normalize(doc.text);
+    const text = normalize(doc.text || doc.snippet);
     const textC = text.replace(/\s+/g, "");
     const primaryQueries = new Set((doc.primary_queries || []).map(compact).filter(Boolean));
     return { doc, title, titleC, primaryTitle, primaryQueries, keys, keysC, text, textC };
@@ -183,6 +247,49 @@
       .slice(0, RESULT_LIMIT);
   }
 
+  function matchSnippet(doc, raw) {
+    const source = doc.text || "";
+    const terms = queryTerms(raw).map(compact).filter(term => term.length >= 2)
+      .sort((a, b) => b.length - a.length);
+    // Match against normalized text but slice the original prose. NFKC and
+    // whitespace normalization change offsets (e.g. ＳＴ３６, repeated spaces).
+    const chars = [], offsets = [];
+    for (let pos = 0; pos < source.length;) {
+      const character = String.fromCodePoint(source.codePointAt(pos));
+      for (const normalized of compact(character)) {
+        chars.push(normalized);
+        offsets.push(pos);
+      }
+      pos += character.length;
+    }
+    const normalized = chars.join("");
+    let found = -1;
+    for (const term of terms) {
+      const position = normalized.indexOf(term);
+      if (position >= 0) { found = offsets[position]; break; }
+    }
+    if (found < 0) return doc.snippet || source.slice(0, 260);
+    const start = Math.max(0, found - 65);
+    const end = Math.min(source.length, start + 260);
+    return (start ? "…" : "") + source.slice(start, end) + (end < source.length ? "…" : "");
+  }
+
+  if (workerContext) {
+    let latest = 0;
+    self.onmessage = async ({data}) => {
+      latest = data.id;
+      try {
+        const dataRows = await loadIndex();
+        if (latest !== data.id) { self.postMessage({id: data.id, results: []}); return; }
+        const results = search(dataRows, data.raw).map(({doc}) => ({doc: {
+          title: doc.title, url: doc.url, snippet: matchSnippet(doc, data.raw)
+        }}));
+        self.postMessage({id: data.id, results});
+      } catch (error) { self.postMessage({id: data.id, error: "full index unavailable"}); }
+    };
+    return;
+  }
+
   function ensurePanel(searchRoot) {
     let panel = document.getElementById("ms-ksearch-panel");
     if (panel) return panel;
@@ -203,11 +310,22 @@
     }[m]));
   }
 
-  function render(panel, raw, results) {
-    panel.setAttribute("aria-busy", "false");
+  function setPanelHtml(panel, html) {
+    const active = document.activeElement;
+    const href = panel.contains?.(active) ? active?.getAttribute("href") : null;
+    panel.innerHTML = html;
+    if (href) {
+      const replacement = [...panel.querySelectorAll("a[href]")]
+        .find(link => link.getAttribute("href") === href);
+      (replacement || document.querySelector(".md-search__input"))?.focus();
+    }
+  }
+
+  function render(panel, raw, results, partial = false, failed = false) {
+    panel.setAttribute("aria-busy", String(partial));
     if (!raw.trim()) {
       panel.hidden = true;
-      panel.innerHTML = "";
+      setPanelHtml(panel, "");
       announce("");
       document.documentElement.classList.remove("ms-ksearch-active");
       return;
@@ -218,15 +336,17 @@
 
     const originalLink = `<a href="/classics/donguibogam/original/?q=${encodeURIComponent(raw.slice(0, 200))}#reader">동의보감 원문에서 별도로 찾기</a>`;
 
-    announce(`${raw.trim()} 검색 결과 ${results.length}개${results.length === RESULT_LIMIT ? " 우선 표시" : ""}`);
+    announce(failed ? "검색 자료를 불러오지 못했습니다. 다시 입력하면 재시도합니다." :
+      partial ? "제목·요약 검색 결과입니다. 본문 전체를 확인하고 있습니다." :
+      `${raw.trim()} 검색 결과 ${results.length}개${results.length === RESULT_LIMIT ? " 우선 표시" : ""}`);
     if (!results.length) {
-      panel.innerHTML = `
+      setPanelHtml(panel, `
         <div class="ms-ksearch-head">민성 한국어 검색</div>
         <div class="ms-ksearch-empty">
-          <strong>${escapeHtml(raw)}</strong>에 대한 자체 검색 결과가 없습니다.
+          ${failed ? "검색 자료를 불러오지 못했습니다. 다시 입력하면 재시도합니다." : partial ? "본문 전체를 검색하고 있습니다." : `<strong>${escapeHtml(raw)}</strong>에 대한 자체 검색 결과가 없습니다.`}
           <span>아래 기본 검색 결과도 함께 확인할 수 있습니다.</span>
           <span>${originalLink}</span>
-        </div>`;
+        </div>`);
       return;
     }
 
@@ -236,13 +356,13 @@
         <span class="ms-ksearch-snippet">${escapeHtml(doc.snippet || "")}</span>
       </a>`).join("");
 
-    panel.innerHTML = `
+    setPanelHtml(panel, `
       <div class="ms-ksearch-head">
         <span>민성 한국어 검색</span>
-        <small>${results.length}개 우선 표시</small>
+        <small>${partial ? "제목·요약 결과 · 본문 검색 중" : `${results.length}개 우선 표시`}</small>
       </div>
       <div class="ms-ksearch-list">${items}</div>
-      <div class="ms-ksearch-foot">증상 표현·제목·태그·본문에서 검색한 결과입니다.<br>${originalLink}</div>`;
+      <div class="ms-ksearch-foot">증상 표현·제목·태그·본문에서 검색한 결과입니다.<br>${originalLink}</div>`);
   }
 
   function install() {
@@ -280,10 +400,23 @@
       }
       announce("검색 자료를 불러오는 중입니다.");
       panel.setAttribute("aria-busy", "true");
+      const full = fullSearch(raw);
+      if (full) {
+        // Attach handlers immediately so a worker failure cannot be unhandled
+        // while the small catalog is still downloading.
+        const outcome = full.then(results => ({results}), error => ({error}));
+        const catalog = await loadCatalog();
+        if (current !== seq) return;
+        render(panel, raw, search(catalog, raw), true);
+        const result = await outcome;
+        if (current !== seq) return;
+        if (!result.error) { render(panel, raw, result.results); return; }
+      }
       const data = await loadIndex();
       if (current !== seq) return;
-      panel.setAttribute("aria-busy", "false");
-      render(panel, raw, search(data, raw));
+      render(panel, raw, search(data, raw).map(({doc}) => ({doc: {
+        ...doc, snippet: matchSnippet(doc, raw)
+      }})), false, indexLoadFailed);
     };
 
     input.addEventListener("input", run);
