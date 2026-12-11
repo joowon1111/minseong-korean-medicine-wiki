@@ -1,0 +1,344 @@
+{
+  "profiles": [
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--fresh-ginger",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--jujube-fruit",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--containsHerb--shaoyao-source-name"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "상한론 송본 · 태양병 상편 계지탕방",
+        "formula_id": "guizhi-shanghan",
+        "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+        "quantities": [
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（三兩，去皮）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "shaoyao-source-name",
+                "original_name": "芍藥"
+              }
+            ],
+            "original_text": "芍藥（三兩）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "甘草（二兩，炙）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "fresh-ginger",
+                "original_name": "生薑"
+              }
+            ],
+            "original_text": "生薑（三兩，切）"
+          },
+          {
+            "amount_text": "十二枚",
+            "herbs": [
+              {
+                "id": "jujube-fruit",
+                "original_name": "大棗"
+              }
+            ],
+            "original_text": "大棗（十二枚，擘）"
+          }
+        ],
+        "quote": "桂枝（三兩，去皮）　芍藥（三兩）　甘草（二兩，炙）　生薑（三兩，切）　大棗（十二枚，擘）",
+        "source": "formulas/guizhi-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 802,
+            "line_end": 27,
+            "line_start": 27,
+            "prefix": "治上第五」. [해당 문헌 확인](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)\n\n**원문 발췌**\n\n> ",
+            "start": 758,
+            "suffix": "\n\n**해석·주치와 배합:** 외감에서 땀이 나고 바람을 싫어하는 영위불화의 배합입니다. 계지·작약이 영위를 조화하고 생강·대조·자감초가 이를 "
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/guizhi-tang.md",
+        "source_sha256": "522b5e34685363bd6b5097c54a7ff684a74f0fb8f97917e48edcb5c9274675a7",
+        "text_sha256": "522b5e34685363bd6b5097c54a7ff684a74f0fb8f97917e48edcb5c9274675a7"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/guizhi-tang/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-shaoyao-gancao-shanghan--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-shaoyao-gancao-shanghan--containsHerb--shaoyao-source-name"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "상한론 송본 · 태양병 상편 작약감초탕방",
+        "formula_id": "shaoyao-gancao-shanghan",
+        "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+        "quantities": [
+          {
+            "amount_text": "四兩",
+            "herbs": [
+              {
+                "id": "shaoyao-source-name",
+                "original_name": "芍藥"
+              },
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "芍藥　甘草（炙，各四兩）"
+          }
+        ],
+        "quote": "芍藥　甘草（炙，各四兩）",
+        "source": "formulas/shaoyao-gancao-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 762,
+            "line_end": 21,
+            "line_start": 21,
+            "prefix": "治上第五」. [해당 문헌 확인](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)\n\n**원문 발췌**\n\n> ",
+            "start": 750,
+            "suffix": "\n\n**해석·주치와 배합:** 작약과 자감초를 같은 비중으로 두어 다리가 급히 당기는 각련급을 완급합니다. 원문 앞뒤의 치료 순서를 함께 보며,"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/shaoyao-gancao-tang.md",
+        "source_sha256": "023b6ebd628f650913afcf5db8e9a13dfc5e8af99b84f2deb3d619e73c57e511",
+        "text_sha256": "023b6ebd628f650913afcf5db8e9a13dfc5e8af99b84f2deb3d619e73c57e511"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/shaoyao-gancao-tang/#source-dose-original"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--fresh-ginger",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--jujube-fruit",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--maltose",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-jinkui--containsHerb--shaoyao-source-name"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "금궤요략방론 · 혈비허로 소건중탕방",
+        "formula_id": "xiaojianzhong-jinkui",
+        "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+        "quantities": [
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（三兩，去皮）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "甘草（三兩，炙）"
+          },
+          {
+            "amount_text": "十二枚",
+            "herbs": [
+              {
+                "id": "jujube-fruit",
+                "original_name": "大棗"
+              }
+            ],
+            "original_text": "大棗（十二枚）"
+          },
+          {
+            "amount_text": "六兩",
+            "herbs": [
+              {
+                "id": "shaoyao-source-name",
+                "original_name": "芍藥"
+              }
+            ],
+            "original_text": "芍藥（六兩）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "fresh-ginger",
+                "original_name": "生薑"
+              }
+            ],
+            "original_text": "生薑（三兩）"
+          },
+          {
+            "amount_text": "一升",
+            "herbs": [
+              {
+                "id": "maltose",
+                "original_name": "膠飴"
+              }
+            ],
+            "original_text": "膠飴（一升）"
+          }
+        ],
+        "quote": "桂枝（三兩，去皮）　甘草（三兩，炙）　大棗（十二枚）　芍藥（六兩）　生薑（三兩）　膠飴（一升）",
+        "source": "formulas/xiaojianzhong-tang.md#jinkui-dose-original"
+      },
+      "source_locator": {
+        "anchor": "jinkui-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 1714,
+            "line_end": 42,
+            "line_start": 42,
+            "prefix": "」의 소건중탕방은 다음과 같습니다. [대조한 전사문](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n> ",
+            "start": 1667,
+            "suffix": "\n\n**약량 읽기:** 표는 위 수록본의 약미·약량을 풀어 쓴 것입니다. 등분은 같은 비중이며 량·전·分은 해당 시대와 판본의 도량형을, 승·합"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/xiaojianzhong-tang.md",
+        "source_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36",
+        "text_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#jinkui-dose-original"
+    },
+    {
+      "composition_statement_ids": [
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-shanghan--containsHerb--cinnamon-twig",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-shanghan--containsHerb--fresh-ginger",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-shanghan--containsHerb--jujube-fruit",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-shanghan--containsHerb--licorice",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-shanghan--containsHerb--maltose",
+        "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-xiaojianzhong-shanghan--containsHerb--shaoyao-source-name"
+      ],
+      "record": {
+        "basis": "original-ingredient-batch",
+        "edition": "상한론 송본 · 태양병 중편 소건중탕방",
+        "formula_id": "xiaojianzhong-shanghan",
+        "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+        "quantities": [
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "cinnamon-twig",
+                "original_name": "桂枝"
+              }
+            ],
+            "original_text": "桂枝（三兩，去皮）"
+          },
+          {
+            "amount_text": "二兩",
+            "herbs": [
+              {
+                "id": "licorice",
+                "original_name": "甘草"
+              }
+            ],
+            "original_text": "甘草（二兩，炙）"
+          },
+          {
+            "amount_text": "二十枚",
+            "herbs": [
+              {
+                "id": "jujube-fruit",
+                "original_name": "大棗"
+              }
+            ],
+            "original_text": "大棗（二十枚，擘）"
+          },
+          {
+            "amount_text": "六兩",
+            "herbs": [
+              {
+                "id": "shaoyao-source-name",
+                "original_name": "芍藥"
+              }
+            ],
+            "original_text": "芍藥（六兩）"
+          },
+          {
+            "amount_text": "三兩",
+            "herbs": [
+              {
+                "id": "fresh-ginger",
+                "original_name": "生薑"
+              }
+            ],
+            "original_text": "生薑（三兩，切）"
+          },
+          {
+            "amount_text": "一升",
+            "herbs": [
+              {
+                "id": "maltose",
+                "original_name": "膠飴"
+              }
+            ],
+            "original_text": "膠飴（一升）"
+          }
+        ],
+        "quote": "桂枝（三兩，去皮）　甘草（二兩，炙）　大棗（二十枚，擘）　芍藥（六兩）　生薑（三兩，切）　膠飴（一升）",
+        "source": "formulas/xiaojianzhong-tang.md#source-dose-original"
+      },
+      "source_locator": {
+        "anchor": "source-dose-original",
+        "end_exclusive": true,
+        "matches": [
+          {
+            "end": 1049,
+            "line_end": 32,
+            "line_start": 32,
+            "prefix": "html) · [금궤요략 전사문](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n**원문 발췌**\n\n> ",
+            "start": 998,
+            "suffix": "\n\n**해석·주치와 배합:** 허로성 복통과 복부의 급박한 당김을 건중·완급으로 다룹니다. 계지탕 골격에서 작약의 비중을 늘리고 교이를 더한 배"
+          }
+        ],
+        "offset_unit": "unicode-codepoint",
+        "representation": "source-markdown-utf8-sig-lf-v1",
+        "source_path": "formulas/xiaojianzhong-tang.md",
+        "source_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36",
+        "text_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36"
+      },
+      "source_url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#source-dose-original"
+    }
+  ],
+  "schema_version": "1.0"
+}

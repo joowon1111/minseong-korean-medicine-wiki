@@ -3,6 +3,10 @@
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
   "content_sha256": "e1cbb9c8fd1888eca9e06a4c3df2c50b5ad2f8e243488cc5fd14dd1d05f0eee7",
+  "dose_profiles": {
+    "schema_version": "1.0",
+    "sha256": "f0b31ac04aebe9dceb1baba2b97f33607cdd7ae6b8f4cf7d255335360d1f5def"
+  },
   "entity_count": 2385,
   "entity_types": {
     "acupoint": 410,
@@ -34,6 +38,7 @@
     "treatment_principle_guide": 9
   },
   "files": {
+    "dose_profiles": "/assets/ai/formula-dose-profiles.json",
     "knowledge_graph": "/assets/ai/knowledge-graph.json",
     "ontology": "/assets/ai/ontology.jsonld",
     "schema": "/assets/ai/knowledge-schema.json"
@@ -46,7 +51,7 @@
   "ontology": {
     "concept_count": 1231,
     "predicate_count": 18,
-    "sha256": "1fa7a8d38b6c84a544b2d51d72c1aa8fd455a2e89e136a3e36c85af3a23736ad",
+    "sha256": "6b59a4138f2094f4e54cedf1165a209f08d3e55eb369e4baa436999d4999a5ad",
     "source_version": "1.0",
     "statement_count": 3399
   },
