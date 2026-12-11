@@ -92,11 +92,15 @@ last_reviewed: '2026-09-21'
 
 - [도담탕](daotan-tang.md#daotan-ditan-comparison) · [척담탕](ditan-tang.md) — 제생방 전승과 직접 대조 수록형의 6미·9미, 남성 법제·인삼·창포·죽여 비교
 
+- [성향탕·성향산](xingxiang-tang.md) — 남성·목향의 화담이기와 수록본별 포제·복용 단위
+
 ### 이기·해울 {#_9}
 - [육울탕](yukwul-tang.md) · [월국환](yueju-wan.md) · [시호소간산](chaihu-shugan-san.md) · [반하후박탕](banxia-houpo-tang.md)
 - [분심기음](fenxin-qiyin.md) · [오약순기산](wuyao-shunqi-san.md) — 흉복 비체·수습과 풍사·지체통의 차이를 비교
 
 - [천태오약산](tiantai-wuyao-san.md) — 하복부 기체·한응과 원전 포제의 구분
+
+- [청열해울탕](qingre-jieyu-tang.md) — 만병회춘 위완통 9미와 월국환·좌금환의 배합 비교
 
 ### 윤장·변비 {#_10}
 - [대승기탕](dachengqi-tang.md) · [소승기탕](xiaochengqi-tang.md) — 양명부실에서 구성과 사용 맥락 비교

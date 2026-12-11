@@ -2624,13 +2624,21 @@
     "source_labels": [
       "의림개착"
     ],
-    "paths": [],
+    "paths": [
+      "docs/formulas/qingre-jieyu-tang.md"
+    ],
     "state": "출전·동명방·원료 대조 보류",
     "catalogue_source_is_verified_origin": false,
     "batch_4_review": {
       "action": "보류",
       "note": "사용자 확인 醫林改錯 표기 보존; 清熱解鬱湯 미발견. 회춘·심씨의 동명 기록과 출전 구분.",
       "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_12_review": {
+      "action": "확인된 수록형의 상세 문서 추가·목차 출전 보류 유지",
+      "note": "만병회춘 권5 위완통 9미형",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
     }
   },
   {
@@ -2810,13 +2818,21 @@
     "source_labels": [
       "간역방"
     ],
-    "paths": [],
+    "paths": [
+      "docs/formulas/xingxiang-tang.md"
+    ],
     "state": "출전·동명방·원료 대조 보류",
     "catalogue_source_is_verified_origin": false,
     "batch_4_review": {
       "action": "보류",
       "note": "목차 ‘간역방’의 원서 서지와 簡易·易簡 표기 관계·직접 원전 미확보. 후대 星香湯·星香散 전승과 원저를 구분.",
       "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_12_review": {
+      "action": "확인된 수록형의 상세 문서 추가·목차 출전 보류 유지",
+      "note": "증치요결류방 易簡 인용 2미형·의방고 牛膽南星 표기",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
     }
   },
   {
