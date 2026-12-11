@@ -1,0 +1,42 @@
+"""Verify deployed full-text, compressed and preview indexes against public source."""
+import argparse
+import gzip
+import json
+from pathlib import Path
+
+from build_korean_search_index import clean_markdown, strip_frontmatter, url_from
+
+
+def audit(folder):
+    full = folder / 'korean-search-index.json'
+    compressed = full.with_suffix('.json.gz')
+    if gzip.decompress(compressed.read_bytes()) != full.read_bytes():
+        raise ValueError('Compressed search index differs from ordinary JSON')
+    rows = json.loads(full.read_text())
+    catalog = json.loads(full.with_name('korean-search-index-catalog.json').read_text())
+    expected_catalog = [{key: value for key, value in row.items() if key != 'text'} for row in rows]
+    if catalog != expected_catalog:
+        raise ValueError('Preview catalog identity or metadata differs from full index')
+    by_url = {row['url']: row for row in rows}
+    if len(by_url) != len(rows):
+        raise ValueError('Duplicate search URL')
+    expected = {}
+    for file in Path('docs').rglob('*.md'):
+        if 'templates' in file.parts:
+            continue
+        _, body = strip_frontmatter(file.read_text(encoding='utf-8-sig', errors='ignore'))
+        expected[url_from(file)] = clean_markdown(body)
+    if set(expected) != set(by_url):
+        raise ValueError('Search index must cover current public source documents exactly once')
+    for url, text in expected.items():
+        if by_url[url]['text'] != text:
+            raise ValueError(f'Incomplete or stale full text: {url}')
+    return len(rows), sum(len(text) > 5000 for text in expected.values())
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--assets-dir', type=Path, default=Path('site/assets'))
+    args = parser.parse_args()
+    count, long = audit(args.assets_dir)
+    print(f'Full-text search: {count} documents, {long} over 5000 characters; complete prose and matching compressed/catalog assets')

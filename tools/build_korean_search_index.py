@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import json
+import gzip
+from html.parser import HTMLParser
 import logging
 import re
 import yaml
@@ -48,15 +50,63 @@ def strip_frontmatter(text):
         logging.warning("Invalid search YAML; using heading fallback")
         return {}, parts[2]
 
+class VisibleText(HTMLParser):
+    """Keep reader text; exclude hidden HTML without dropping nested content."""
+    void = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        hidden = (any(value for _, value in self.stack) or tag in {"script", "style", "template"}
+                  or "hidden" in attrs or attrs.get("aria-hidden") == "true")
+        if tag not in self.void:
+            self.stack.append((tag, hidden))
+        self.parts.append(" ")
+
+    def handle_endtag(self, tag):
+        for index in range(len(self.stack) - 1, -1, -1):
+            if self.stack[index][0] == tag:
+                del self.stack[index:]
+                break
+        self.parts.append(" ")
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in self.void:
+            self.handle_endtag(tag)
+
+    def handle_data(self, data):
+        if not any(value for _, value in self.stack):
+            self.parts.append(data)
+
+
 def clean_markdown(body):
-    body = re.sub(r"```.*?```", " ", body, flags=re.S)
+    # Machine metadata, editorial comments and hidden templates are not prose.
+    body = re.sub(r"<!--.*?(?:-->|\Z)", " ", body, flags=re.S)
+    body = re.sub(r"<(script|style|template)\b[^>]*>.*?(?:</\1\s*>|\Z)",
+                  " ", body, flags=re.I | re.S)
+    body = re.sub(r"```.*?```|~~~.*?~~~", " ", body, flags=re.S)
     body = re.sub(r"`([^`]*)`", r"\1", body)
     # Strip Markdown attribute lists before punctuation removal leaves their IDs.
     body = re.sub(r"\{[ \t]*[.#][^{}\n]*\}", " ", body)
     body = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"\1", body)
     body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body)
-    body = re.sub(r"<[^>]+>", " ", body)
-    body = re.sub(r"[#>*_|~=-]+", " ", body)
+    visible = VisibleText()
+    visible.feed(body)
+    body = "".join(visible.parts)
+    # Remove Markdown structure without changing research comparisons, negative
+    # effects or confidence intervals in the snippets shown to readers.
+    body = re.sub(r'(?m)^[ \t]*(?:!!!|\?\?\?\+?)[ \t]+[\w-]+(?:[ \t]+"([^"\n]*)")?[ \t]*$',
+                  lambda match: match[1] or "", body)
+    body = re.sub(r"(?m)^[ \t]{0,3}(?:#{1,6}[ \t]+|>[ \t]?|[-+*][ \t]+)", "", body)
+    body = body.replace("|", " ")
+    body = re.sub(r"(?m)^[ \t:=-]{3,}$", "", body)
+    body = re.sub(r"\*\*|__|~~", "", body)
+    body = re.sub(r"(?<!\w)[*_]([^*_\n]+)[*_](?!\w)", r"\1", body)
     return re.sub(r"\s+", " ", body).strip()
 
 def title_from(fm, body, path):
@@ -97,7 +147,7 @@ def keyword_set(title, plain, fm):
 
 def main():
     rows = []
-    for p in DOCS.rglob("*.md"):
+    for p in sorted(DOCS.rglob("*.md")):
         if any(part in {"templates"} for part in p.parts):
             continue
 
@@ -112,19 +162,12 @@ def main():
             keys = sorted(set(keys) | {c["title"] for c in deck["cards"]} |
                           {alias for c in deck["cards"] for alias in c.get("aliases", [])})
 
-        # Curated classical explanations are searchable through their final section.
-        # The 1,580-record Donguibogam corpus remains in separate lazy-loaded JSON.
-        selected_classics = p.relative_to(DOCS).as_posix() in {
-            "classics/donguibogam/original.md", "classics/donguisusebowon/original.md"
-        }
-        excerpt = plain if selected_classics else plain[:5000]
-
-        # 검색 품질을 위해 너무 짧은 문서도 유지하되, 텍스트는 충분히 수록한다.
+        # Full visible prose is searchable, including the end of long articles.
         row = {
             "title": title,
             "url": url_from(p),
             "keywords": keys,
-            "text": excerpt,
+            "text": plain,
             "snippet": plain[:260],
             "boost": path_boost(p),
         }
@@ -138,7 +181,14 @@ def main():
         rows.append(row)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    write_bytes(OUT, json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+    payload = json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    write_bytes(OUT, payload)
+    # Deterministic gzip can be decompressed in the search worker even on hosts
+    # that serve static JSON without HTTP compression. The JSON remains a fallback.
+    write_bytes(OUT.with_suffix(".json.gz"), gzip.compress(payload, mtime=0))
+    catalog = [{key: value for key, value in row.items() if key != "text"} for row in rows]
+    write_bytes(OUT.with_name(OUT.stem + "-catalog.json"),
+                json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
     print(f"Korean search index: {len(rows)} documents -> {OUT}")
 
 if __name__ == "__main__":

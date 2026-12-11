@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const base = process.env.GUIDE_BASE_URL || 'http://127.0.0.1:8766';
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({...(process.env.CHROMIUM_PATH ? {executablePath: process.env.CHROMIUM_PATH} : {})});
   try {
     fs.mkdirSync('guide-browser-results', { recursive: true });
     for (const width of [390, 1440]) {
@@ -13,7 +13,7 @@ const base = process.env.GUIDE_BASE_URL || 'http://127.0.0.1:8766';
       const searchRequests = [];
       page.on('request', request => {
         const path = new URL(request.url()).pathname;
-        if (['/search/search_index.json', '/assets/korean-search-index.json'].includes(path)) searchRequests.push(path);
+        if (['/search/search_index.json', '/assets/korean-search-index.json', '/assets/korean-search-index.json.gz', '/assets/korean-search-index-catalog.json'].includes(path)) searchRequests.push(path);
       });
       await page.goto(base + '/', { waitUntil: 'networkidle' });
       assert.deepEqual(searchRequests, [], 'Reading the homepage must not fetch either full-text search index');
@@ -48,7 +48,9 @@ const base = process.env.GUIDE_BASE_URL || 'http://127.0.0.1:8766';
       await search.fill('Korean Medicine');
       await page.locator('a[href="/korean-medicine-guide/"]').filter({ hasText: 'Korean Medicine Guide' }).first().waitFor({ state: 'visible' });
       assert.equal(searchRequests.filter(path => path === '/search/search_index.json').length, 1, 'Native fallback search must load once on search intent');
-      assert.equal(searchRequests.filter(path => path === '/assets/korean-search-index.json').length, 1);
+      await page.waitForFunction(() => document.getElementById('ms-ksearch-panel')?.getAttribute('aria-busy') === 'false');
+      assert.equal(searchRequests.filter(path => path === '/assets/korean-search-index-catalog.json').length, 1);
+      assert.equal(searchRequests.filter(path => path === '/assets/korean-search-index.json.gz').length, 1);
       await page.goto(base + '/conditions/insomnia/?h=' + encodeURIComponent('수면'));
       await page.locator('article mark').first().waitFor({state:'attached'});
       assert.equal(searchRequests.filter(path => path === '/search/search_index.json').length, 2, 'Explicit highlight links must still load the native index');
