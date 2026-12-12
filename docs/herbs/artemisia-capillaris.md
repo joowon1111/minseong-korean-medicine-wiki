@@ -31,7 +31,7 @@ last_reviewed: '2026-09-05'
 | [오령산](../formulas/wuling-san.md)과 비교 | 오령산의 이수·화기와 인진호탕의 습열·퇴황이라는 치료 방향을 구분 |
 | [용담](gentian-root.md)과 비교 | 용담의 청열조습·사간담화와 인진의 이습퇴황을 비교 |
 
-[인진호탕](../formulas/injin-ho-tang.md)은 『상한론』 계통의 처방이며, 구성과 전통적 주치는 [홍콩침례대 방제 자료](https://sys01.lib.hkbu.edu.hk/cmed/cmfid/detail.php?id=F00148)에서 확인할 수 있습니다. 위 비교는 처방을 서로 대체하거나 스스로 합방하라는 의미가 아닙니다.
+[인진호탕](../formulas/injin-ho-tang.md)은 『상한론』 계통의 처방이며, 구성과 전통적 주치는 [홍콩침례대 방제 자료](https://sys01.lib.hkbu.edu.hk/cmed/cmfid/detail.php?id=F00148)에서 확인할 수 있습니다. 위 비교는 처방별 구성·배합 역할을 살피는 자료로, 실제 선택과 합방은 진료를 통해 정합니다.
 
 인진이 같아도 **대황을 기본에 두는 배합, 여러 청열·이습약과 함께 두는 배합, 건비·소식약을 더하는 배합**은 살피는 증후가 다릅니다. 퇴황산 두 수록형의 약량과 가미는 각각 보존하고, 목통을 포함하면 [학명·약용 부위·공정서 규격](akebia-stem.md)을 확인합니다. 공정현의 《수세보원(壽世保元)》과 이제마의 《동의수세보원》은 서로 다른 의서입니다. [간·담 처방과 고전 황달 조문 비교](../zangfu-pattern-network/liver-gallbladder.md#jaundice-classical-formulas)
 

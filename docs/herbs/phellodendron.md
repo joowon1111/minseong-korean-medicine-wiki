@@ -64,7 +64,7 @@ description: 황백의 청열조습·사화해독·퇴허열 효능과 하초 �
 
 원전 대조에서도 포제를 나누어 확인합니다. 《단계심법》 대보환은 황백의 볶음을, 《만병회춘》 자음강화탕은 **去皮·蜜水炒**, 같은 책 육미지황환 가감은 **酒炒**를 기록합니다. 《방약합편》 자음강화탕 DB에는 **염수초**로 수록되어 있습니다. [자음강화탕의 포제 대조표](../formulas/ziyin-jianghuo-tang.md#source-variant-comparison) · [지백 계열 수록본](../formulas/liuwei-dihuang-wan.md#zhibai-source-variants)
 
-berberine은 황백에도 존재하지만 황백 자체와 같은 시험물이 아닙니다. 황백 원약재, 황백 추출물, berberine 단일 성분, 황백 함유 복합처방의 결과를 서로 대체하지 않습니다.
+berberine은 황백에도 존재하지만 황백 자체와 같은 시험물이 아닙니다. 황백 원약재·추출물·berberine 단일 성분·황백 함유 복합처방의 결과를 시험물별로 구분합니다.
 
 ## 현대 연구를 읽는 법 {#research}
 
@@ -94,4 +94,4 @@ berberine은 황백에도 존재하지만 황백 자체와 같은 시험물이 �
 - [본초 효능·주치 표준](../herbal-integrated/efficacy-indication-standard.md)
 - [본초·방제 안전·복용 주의](../herbal-integrated/safety.md)
 
-> 전통 본초 지식과 현대 연구를 구분한 교육 자료이며 자가복용 지침이 아닙니다.
+> 본초의 전통 효능과 처방 배합을 설명한 자료입니다. 실제 조제·법제와 복용은 의료진의 진료·조제 기준에 따라 정합니다.

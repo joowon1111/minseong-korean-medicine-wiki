@@ -13,7 +13,7 @@ PCOS에서 침 치료는 단순 시행 여부뿐 아니라 경혈 수, 치료빈
 
 ## 순위·치료량의 해석 한계
 
-SUCRA 97.8%는 상대적 순위 지표이며 배란율·임신율이 97.8%라는 뜻이 아닙니다. 치료량 모델의 관계를 개인에게 필요한 확정 횟수로 바꾸지 않습니다. 대상·비교군·비뚤림·간접비교를 확인하고, 배란 결과를 생아출산으로 환산하지 않습니다. [Cochrane와 다른 결과의 비교](polycystic-ovary-syndrome.md), [월경·배란 확인](../../womens-health/reproductive-physiology.md#ovulation-confirmation)을 함께 읽습니다.
+SUCRA 97.8%는 분석에 포함된 치료들 사이에서 해당 치료가 얼마나 높은 순위에 놓이는지를 나타냅니다. 실제 배란율·임신율·생아출산율은 각각의 연구에서 해당 결과를 보고한 환자 수와 분모로 확인합니다. 치료 횟수와 배란의 관계를 해석할 때는 대상자 특성과 비교군, 비뚤림 위험, 간접비교의 한계를 함께 살핍니다. [Cochrane와 다른 결과의 비교](polycystic-ovary-syndrome.md), [월경·배란 확인](../../womens-health/reproductive-physiology.md#ovulation-confirmation)을 함께 읽습니다.
 
 ## 한의학 지식망
 `배란장애 → 월경주기·난포·배란 → 변증·배혈 → 치료빈도·유침시간·총 치료기간 → 배란율 재평가`
