@@ -13,7 +13,8 @@ const base = process.env.GUIDE_BASE_URL || 'http://127.0.0.1:8766';
       const searchRequests = [];
       page.on('request', request => {
         const path = new URL(request.url()).pathname;
-        if (['/search/search_index.json', '/assets/korean-search-index.json', '/assets/korean-search-index.json.gz', '/assets/korean-search-index-catalog.json'].includes(path)) searchRequests.push(path);
+        if (path === '/search/search_index.json' || path.startsWith('/assets/korean-search/') ||
+            path.startsWith('/assets/korean-search-index') || path === '/assets/korean-search-version.json') searchRequests.push(path);
       });
       await page.goto(base + '/', { waitUntil: 'networkidle' });
       assert.deepEqual(searchRequests, [], 'Reading the homepage must not fetch either full-text search index');
@@ -47,10 +48,18 @@ const base = process.env.GUIDE_BASE_URL || 'http://127.0.0.1:8766';
       if (!(await search.isVisible())) await page.locator('label[for="__search"]').first().click();
       await search.fill('Korean Medicine');
       await page.locator('a[href="/korean-medicine-guide/"]').filter({ hasText: 'Korean Medicine Guide' }).first().waitFor({ state: 'visible' });
-      assert.equal(searchRequests.filter(path => path === '/search/search_index.json').length, 1, 'Native fallback search must load once on search intent');
       await page.waitForFunction(() => document.getElementById('ms-ksearch-panel')?.getAttribute('aria-busy') === 'false');
-      assert.equal(searchRequests.filter(path => path === '/assets/korean-search-index-catalog.json').length, 1);
-      assert.equal(searchRequests.filter(path => path === '/assets/korean-search-index.json.gz').length, 1);
+      const nativeCount = () => searchRequests.filter(path => path === '/search/search_index.json').length;
+      assert.equal(nativeCount(), 0, 'Successful English search must not load the secondary index');
+      assert(!searchRequests.some(path => path.startsWith('/assets/korean-search-index')));
+      for (const kind of ['catalog', 'core']) {
+        assert.equal(searchRequests.filter(path => path.startsWith('/assets/korean-search/' + kind + '-') &&
+          path.endsWith('.json.gz')).length, 1);
+      }
+      const fallback = page.waitForRequest('**/search/search_index.json');
+      await search.fill('zzzznomatch991127qzx');
+      await fallback;
+      assert.equal(nativeCount(), 1, 'Empty results must activate native search once');
       await page.goto(base + '/conditions/insomnia/?h=' + encodeURIComponent('수면'));
       await page.locator('article mark').first().waitFor({state:'attached'});
       assert.equal(searchRequests.filter(path => path === '/search/search_index.json').length, 2, 'Explicit highlight links must still load the native index');

@@ -1,5 +1,6 @@
 """Verify deployed full-text, compressed and preview indexes against public source."""
 import argparse
+from hashlib import sha256
 import gzip
 import json
 import re
@@ -45,6 +46,31 @@ def audit(folder):
         if not anchors:
             raise ValueError("No rendered passage anchors")
         print(f"Verified {anchors} search passage anchors")
+    manifest_path = folder / 'korean-search-version.json'
+    if manifest_path.exists():
+        manifest = json.loads(manifest_path.read_text())
+        def read_asset(ref):
+            if not re.fullmatch(r'(core|catalog|passages)-[a-f0-9]{64}\.json', ref['file']):
+                raise ValueError('Invalid search asset path')
+            path = folder / 'korean-search' / ref['file']
+            payload = path.read_bytes()
+            digest = sha256(payload).hexdigest()
+            if ref['sha256'] != digest or not path.name.endswith('-' + digest + '.json'):
+                raise ValueError('Search asset content hash mismatch')
+            if gzip.decompress(path.with_suffix('.json.gz').read_bytes()) != payload:
+                raise ValueError('Compressed search asset mismatch')
+            return json.loads(payload)
+        if manifest['version'] != 1 or read_asset(manifest['catalog']) != catalog:
+            raise ValueError('Search manifest/catalog mismatch')
+        reconstructed = []
+        for doc in read_asset(manifest['core']):
+            ref = doc.pop('locations', None)
+            if ref:
+                doc.update(read_asset(ref))
+            reconstructed.append(doc)
+        if reconstructed != rows:
+            raise ValueError('Split search index changes prose, ranking metadata or locations')
+        print('Verified hashed prose, catalog and all on-demand passage assets')
     return len(rows), sum(len(text) > 5000 for text in expected.values())
 
 

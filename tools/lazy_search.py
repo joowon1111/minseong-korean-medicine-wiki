@@ -1,4 +1,4 @@
-"""Defer Material's full-text index until search opens or a highlight is requested.
+"""Defer Material's full-text index until fallback or a highlight is requested.
 
 The Korean panel already loads its own index on a query. Material 9.7.0 also
 eagerly loads the much larger fallback index on every HTTP page. Retain that
@@ -27,9 +27,13 @@ _bundle = None
 def defer_index(source, theme_version):
     if theme_version != SUPPORTED_VERSION or source.count(INDEX_REQUEST) != 1:
         raise PluginError("Review lazy_search.py against the installed Material search implementation")
-    # Reuse the theme's checkbox observable and first-activation gate. Sharing
-    # the result avoids duplicate requests by the search and highlight readers.
-    gated = ('L($(Boolean(new URL(location.href).searchParams.get("h"))),Je("search"))'
+    # The Korean panel already searches the complete prose. Load the secondary
+    # theme index only when that panel needs fallback, or for shared highlights.
+    # RxJS merge accepts a Promise; resolve once and share the fetched index.
+    gated = ('L($(Boolean(new URL(location.href).searchParams.get("h"))),'
+             'new Promise(resolve=>window.addEventListener("ms-search-fallback",'
+             '()=>resolve(true),{once:true})),'
+             'Je("search").pipe(g(()=>!window.__msKsearchReady)))'
              '.pipe(Re(Boolean),b(()=>' + INDEX_REQUEST + '),Z(1))')
     source = source.replace(INDEX_REQUEST, gated)
     # Scope the guard to Material's automatic TOC writes. A deliberate link
