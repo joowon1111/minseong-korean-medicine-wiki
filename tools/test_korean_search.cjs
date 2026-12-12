@@ -847,3 +847,16 @@ test('blocked workers use complete JSON and matching snippets preserve escaped m
   assert.match(b.panel.innerHTML, /&lt;태그&gt;/);
   assert.doesNotMatch(b.panel.innerHTML, /<태그>/);
 });
+
+test('title keeps its URL and adds at most two distinct matching body sections', async () => {
+  const text = '오령산 오령산 오령산 오 령 산 오령산';
+  const row = {title: '오령산', url: '/formula/', text, sections: ['원문','연구','감별'],
+    passages: [[4,7,0,'aaaaaaaaaaaa'],[8,11,0,'bbbbbbbbbbbb'],
+      [12,17,1,'cccccccccccc'],[18,21,2,'dddddddddddd']]};
+  const w = searchWorker(async () => ({ok:true, json:async()=>[row]}));
+  await w.send(1,'오령산');
+  const doc = w.messages[0].results[0].doc;
+  assert.equal(doc.url, '/formula/');
+  assert.deepEqual(Array.from(doc.more, item => item.url),
+    ['/formula/#ms-p-aaaaaaaaaaaa','/formula/#ms-p-cccccccccccc']);
+});

@@ -56,6 +56,13 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       }
       await input.fill('오령산');
       await page.waitForFunction(() => document.querySelector('#ms-ksearch-panel .ms-ksearch-item')?.getAttribute('href') === '/formulas/wuling-san/' && document.getElementById('ms-ksearch-panel').getAttribute('aria-busy') === 'false');
+      const sections = panel.locator('.ms-ksearch-section[href^="/formulas/wuling-san/#ms-p-"]');
+      assert.equal(await sections.count(), 2);
+      assert.notEqual(await sections.first().innerText(), await sections.last().innerText());
+      await input.press('ArrowDown');
+      await page.keyboard.press('ArrowDown');
+      assert(await sections.first().evaluate(link => link === document.activeElement));
+      await page.keyboard.press('ArrowUp');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false);
       await page.screenshot({path: `archive-browser-results/fulltext-search-${width}.png`});
       await input.press('Escape');

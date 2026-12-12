@@ -118,3 +118,23 @@
   outline: 2px solid var(--md-accent-fg-color);
   outline-offset: -3px;
 }
+
+.ms-ksearch-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .5rem;
+  padding: 0 .9rem .35rem;
+}
+.ms-ksearch-sections .ms-ksearch-section {
+  display: block;
+  padding: .3rem .15rem;
+  font-size: .65rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  color: var(--md-typeset-a-color);
+}
+.ms-ksearch-section:is(:focus-visible, :hover) {
+  text-decoration: underline;
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
