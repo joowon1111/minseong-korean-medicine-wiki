@@ -6,6 +6,7 @@ from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote
+from search_assets import write_search_assets
 
 rows = {}
 
@@ -102,3 +103,4 @@ def on_post_build(config):
     payload = json.dumps(list(rows.values()), ensure_ascii=False, separators=(",", ":")).encode()
     path.write_bytes(payload)
     path.with_suffix(".json.gz").write_bytes(gzip.compress(payload, mtime=0))
+    write_search_assets(path.parent, list(rows.values()))

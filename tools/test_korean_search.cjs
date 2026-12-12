@@ -428,6 +428,7 @@ test('overlapping queries share the download and only the latest query renders',
   const b = browser(() => new Promise((resolve) => { finish = resolve; }));
   const first = b.enter('불면');
   const latest = b.enter('비염');
+  await new Promise(resolve => setImmediate(resolve));
   assert.equal(b.requests.length, 1);
   finish({ ok: true, json: async () => rows });
   await Promise.all([first, latest]);
@@ -469,6 +470,7 @@ test('escape cancels a pending render', async () => {
   const b = browser(() => new Promise((resolve) => { finish = resolve; }));
   const pending = b.enter('불면');
   b.escape();
+  await new Promise(resolve => setImmediate(resolve));
   finish({ ok: true, json: async () => rows });
   await pending;
   assert.equal(b.panel.hidden, true);
@@ -683,6 +685,7 @@ test('search exposes its results and announces loading, count and cleared state'
   assert.match(b.attributes['aria-controls'], /ms-ksearch-panel/);
   assert.equal(status.textContent, '검색 자료를 불러오는 중입니다.');
   assert.equal(b.panel.attributes['aria-busy'], 'true');
+  await new Promise(resolve => setImmediate(resolve));
   finish({ok: true, json: async () => rows});
   await pending;
   assert.match(status.textContent, /불면 검색 결과 2개/);
@@ -811,6 +814,7 @@ test('worker returns only the latest queued query after a shared download', asyn
   const w = searchWorker(() => new Promise(resolve => {finish = resolve;}));
   const first = w.send(1, '불면');
   const latest = w.send(2, '비염');
+  await new Promise(resolve => setImmediate(resolve));
   finish({ok: true, json: async () => rows});
   await Promise.all([first, latest]);
   assert.equal(w.messages.find(m => m.id === 1).results.length, 0);
@@ -859,4 +863,77 @@ test('title keeps its URL and adds at most two distinct matching body sections',
   assert.equal(doc.url, '/formula/');
   assert.deepEqual(Array.from(doc.more, item => item.url),
     ['/formula/#ms-p-aaaaaaaaaaaa','/formula/#ms-p-cccccccccccc']);
+});
+
+function hashedFixture({blockedCache = false, brokenGzip = false, missingPassages = false} = {}) {
+  const {createHash, webcrypto} = require('node:crypto');
+  const files = new Map(), stored = new Map(), requests = [];
+  const asset = (kind, value) => {
+    const body = JSON.stringify(value), sha256 = createHash('sha256').update(body).digest('hex');
+    const file = `${kind}-${sha256}.json`;
+    files.set('/assets/korean-search/' + file, body);
+    return {file, sha256};
+  };
+  const locations = asset('passages', {passages: [[0, 8, 0, '123456abcdef']], sections: ['연구']});
+  const full = [{title: '문서', url: '/long/', text: '42584167 후반 문단', snippet: '앞쪽', boost: 8,
+    passages: [[0, 8, 0, '123456abcdef']], sections: ['연구']}];
+  const {passages, sections, ...prose} = full[0];
+  const core = asset('core', [{...prose, locations}]);
+  const manifest = {version: 1, core, catalog: asset('catalog', [{...prose, text: undefined}])};
+  return {stored, requests, manifest, files,
+    globals: {crypto: webcrypto, TextEncoder, Response, DecompressionStream,
+      caches: {open: async () => {
+        if (blockedCache) throw new Error('cache blocked');
+        return {match: async key => stored.get(key)?.clone(), delete: async key => stored.delete(key),
+          put: async (key, value) => stored.set(key, value), keys: async () => [...stored.keys()]};
+      }}},
+    fetch: async url => {
+      requests.push(url);
+      if (url.endsWith('-manifest.json')) return new Response(JSON.stringify(manifest));
+      if (url.startsWith('/assets/korean-search-index.json')) return url.endsWith('.gz') ?
+        new Response(require('node:zlib').gzipSync(JSON.stringify(full))) : new Response(JSON.stringify(full));
+      if (missingPassages && url.includes('passages-')) return new Response('', {status: 404});
+      const body = files.get(url.replace(/\.gz$/, ''));
+      if (body === undefined) return new Response('', {status: 404});
+      return new Response(url.endsWith('.gz') ?
+        brokenGzip ? 'broken' : require('node:zlib').gzipSync(body) : body);
+    }};
+}
+
+test('hashed prose and on-demand passages reuse verified browser cache across workers', async () => {
+  const f = hashedFixture();
+  const first = searchWorker(f.fetch, f.globals);
+  await first.send(1, '42584167');
+  assert.equal(first.messages[0].results[0].doc.url, '/long/#ms-p-123456abcdef');
+  assert.equal(f.requests.filter(url => url.endsWith('.gz')).length, 2);
+  const second = searchWorker(f.fetch, f.globals);
+  await second.send(2, '42584167');
+  assert.deepEqual(JSON.parse(JSON.stringify(first.messages[0].results)), JSON.parse(JSON.stringify(second.messages[0].results)));
+  assert.equal(f.requests.filter(url => url.endsWith('.gz')).length, 2, 'No body/locations retransmission on another page');
+  assert.equal(f.requests.filter(url => url.endsWith('-manifest.json')).length, 2, 'Revalidate current generation');
+});
+
+test('bad cached bytes are evicted and fetched again; a changed hash uses fresh prose', async () => {
+  const f = hashedFixture();
+  const first = searchWorker(f.fetch, f.globals);
+  await first.send(1, '42584167');
+  const key = '/assets/korean-search/' + f.manifest.core.file;
+  f.stored.set(key, new Response('corrupt'));
+  await searchWorker(f.fetch, f.globals).send(2, '42584167');
+  assert.equal(f.requests.filter(url => url.includes('/core-')).length, 2);
+  const body = JSON.parse(f.files.get(key)); body[0].title = '바뀐 문서';
+  const text = JSON.stringify(body), sha256 = require('node:crypto').createHash('sha256').update(text).digest('hex');
+  f.manifest.core = {file: `core-${sha256}.json`, sha256};
+  f.files.set('/assets/korean-search/' + f.manifest.core.file, text);
+  const changed = searchWorker(f.fetch, f.globals);
+  await changed.send(3, '42584167');
+  assert.equal(changed.messages[0].results[0].doc.title, '바뀐 문서');
+});
+
+test('cache denial, gzip failure and missing location assets preserve passage results', async () => {
+  for (const options of [{blockedCache: true}, {brokenGzip: true}, {missingPassages: true}]) {
+    const f = hashedFixture(options), w = searchWorker(f.fetch, f.globals);
+    await w.send(1, '42584167');
+    assert.equal(w.messages[0].results[0].doc.url, '/long/#ms-p-123456abcdef');
+  }
 });

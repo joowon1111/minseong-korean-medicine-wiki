@@ -15,7 +15,7 @@ extra_javascript:
   - assets/archive-tools/search-core.js?v=20261009-03
   - assets/archive-tools/ai-client.js?v=20261009-03
   - assets/archive-tools/tools.js?v=20261013-full-formulas
-  - assets/korean-search-185.js?v=20261212-navigation
+  - assets/korean-search-185.js?v=20261212-cache
   - assets/donguisusebowon/reader.js
   - assets/donguibogam/bootstrap.js
   - assets/acupoint-atlas/explorer.js

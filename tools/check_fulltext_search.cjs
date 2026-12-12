@@ -11,12 +11,13 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
   try {
     for (const width of [390, 1440]) {
       const page = await browser.newPage({viewport: {width, height: 900}});
-      const requests = [], errors = [];
-      page.on('request', r => {if (r.url().includes('korean-search-index')) requests.push(r.url());});
+      const requests = [], errors = [], nativeRequests = [];
+      page.on('request', r => {if (/korean-search(?:-index|-manifest|\/)/.test(r.url())) requests.push(r.url());});
+      page.on('request', r => {if (r.url().endsWith('/search/search_index.json')) nativeRequests.push(r.url());});
       page.on('pageerror', e => errors.push(e.message));
       let release;
       const gate = new Promise(resolve => {release = resolve;});
-      await page.route('**/korean-search-index.json.gz', async route => {await gate; await route.continue();});
+      await page.route('**/korean-search/core-*.json.gz', async route => {await gate; await route.continue();});
       await page.goto(base + '/conditions/insomnia/', {waitUntil: 'networkidle'});
       assert.equal(requests.length, 0, 'Reading an article must not fetch the search data');
       const toggle = page.locator('header [data-archive-toggle="__search"]');
@@ -67,8 +68,8 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       await page.screenshot({path: `archive-browser-results/fulltext-search-${width}.png`});
       await input.press('Escape');
       assert(await panel.isHidden());
-      assert.equal(requests.filter(url => url.includes('catalog.json')).length, 1);
-      assert.equal(requests.filter(url => url.endsWith('.json.gz')).length, 1);
+      assert.equal(requests.filter(url => /catalog-.*\.json\.gz$/.test(url)).length, 1);
+      assert.equal(requests.filter(url => /core-.*\.json\.gz$/.test(url)).length, 1);
       await input.fill('오령산');
       await sections.first().waitFor();
       const expected = await sections.first().evaluate(link => link.href);
@@ -125,6 +126,7 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       assert.equal(await nav.count(), 0);
       assert.equal(await page.locator('mark[data-ms-hit]').count(), 0);
       assert.deepEqual(errors, []);
+      assert.equal(nativeRequests.length, 0, "Successful full-text results must not download the secondary index");
       await page.close();
     }
     for (const blockedWorker of [false, true]) {
@@ -141,7 +143,7 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
           }
         };
       });
-      else await page.route('**/korean-search-index.json.gz', route => route.fulfill({status: 503, body: 'unavailable'}));
+      else await page.route('**/korean-search/*.json.gz', route => route.fulfill({status: 503, body: 'unavailable'}));
       await page.goto(base + '/', {waitUntil: 'networkidle'});
       const input = page.locator('.md-search__input');
       const toggle = page.locator('header [data-archive-toggle="__search"]');
@@ -155,6 +157,45 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       await page.locator(':target mark[data-ms-hit]').waitFor();
       assert.equal(await page.locator(':target mark[data-ms-hit]').innerText(), '42584167');
       assert.equal(await page.locator('.ms-passage-nav').count(), 0);
+      await page.close();
+    }
+    // Same browser cache survives a document navigation. Only the tiny current
+    // manifest is revalidated; prose and identical result locations stay local.
+    const cached = await browser.newPage({viewport: {width: 390, height: 900}});
+    const assets = [];
+    cached.on('request', r => {if (/korean-search\/.*\.json/.test(r.url())) assets.push(r.url());});
+    const query = async () => {
+      const input = cached.locator('.md-search__input');
+      if (!await input.isVisible()) await cached.locator('header [data-archive-toggle="__search"]').click();
+      await input.fill('42584167');
+      await cached.waitForFunction(() => document.getElementById('ms-ksearch-panel')?.getAttribute('aria-busy') === 'false');
+      return cached.locator('.ms-ksearch-item').first().getAttribute('href');
+    };
+    await cached.goto(base + '/conditions/insomnia/');
+    const firstResult = await query(), transferred = assets.length;
+    assert(transferred > 0);
+    await cached.goto(base + '/conditions/rhinitis/');
+    assert.equal(await query(), firstResult);
+    assert.equal(assets.length, transferred, 'Do not retransmit unchanged assets after navigation');
+    await cached.close();
+
+    for (const trigger of ['no-match', 'script-failure', 'shared-highlight']) {
+      const page = await browser.newPage();
+      let native = 0;
+      page.on('request', r => {if (r.url().endsWith('/search/search_index.json')) native++;});
+      if (trigger === 'script-failure')
+        await page.route('**/korean-search-185.js*', route => route.abort());
+      await page.goto(base + '/' + (trigger === 'shared-highlight' ? '?h=42584167' : ''), {waitUntil: 'networkidle'});
+      if (trigger !== 'shared-highlight') {
+        assert.equal(native, 0);
+        const input = page.locator('.md-search__input');
+        const toggle = page.locator('header [data-archive-toggle="__search"]');
+        if (await toggle.isVisible()) await toggle.click();
+        await input.fill('zzzznomatch991127qzx');
+      }
+      console.log("Checking native fallback: " + trigger);
+      await page.waitForFunction(() => performance.getEntriesByType('resource').some(r => r.name.endsWith('/search/search_index.json')));
+      assert.equal(native, 1, trigger + ' retains the native search fallback');
       await page.close();
     }
     console.log('PASS: 390/1440px full-text worker, lazy loading, late passages, shared fragments, TOC tracking, focus, compression fallback and dedicated-worker startup fallback');

@@ -12,7 +12,7 @@
   let catalogLoading = null;
   let indexLoadFailed = false;
   const fetchOptions = () => ({cache: "no-cache", ...(typeof AbortSignal !== "undefined" &&
-    typeof AbortSignal.timeout === "function" ? {signal: AbortSignal.timeout(20000)} : {})});
+    typeof AbortSignal.timeout === "function" ? {signal: AbortSignal.timeout(60000)} : {})});
 
   // No index or worker is created while simply reading an article.
   function fullSearch(raw) {
@@ -46,9 +46,81 @@
     }
   }
 
+  let manifestLoading = null;
+  const assetJobs = new Map();
+  const ASSET_ROOT = "/assets/korean-search/";
+  function validAsset(ref) {
+    return ref && /^(core|catalog|passages)-[a-f0-9]{64}\.json$/.test(ref.file) &&
+      ref.file.endsWith("-" + ref.sha256 + ".json");
+  }
+
+  function loadManifest() {
+    if (typeof crypto === "undefined" || !crypto.subtle) return Promise.resolve(null);
+    if (!manifestLoading) manifestLoading = fetch("/assets/korean-search-manifest.json", fetchOptions())
+      .then(r => { if (!r.ok) throw new Error("manifest unavailable"); return r.json(); })
+      .then(data => {
+        if (data.version !== 1 || !validAsset(data.core) || !validAsset(data.catalog))
+          throw new Error("invalid search manifest");
+        return data;
+      }).catch(() => { manifestLoading = null; return null; });
+    return manifestLoading;
+  }
+
+  async function readJSON(url, compressed = false, immutable = false) {
+    const response = await fetch(url, {...fetchOptions(), ...(immutable ? {cache: "force-cache"} : {})});
+    if (!response.ok) throw new Error(`search asset ${response.status}`);
+    if (compressed) {
+      if (!response.body) throw new Error("compressed index unavailable");
+      return new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).text();
+    }
+    return response.text();
+  }
+
+  function loadAsset(ref) {
+    if (!validAsset(ref)) return Promise.reject(new Error("invalid search asset"));
+    if (assetJobs.has(ref.file)) return assetJobs.get(ref.file);
+    const job = (async () => {
+      const url = ASSET_ROOT + ref.file;
+      let cache;
+      // Cache only public immutable assets. Search phrases never become keys.
+      try { cache = await caches.open(ref.file.startsWith("passages-") ?
+        "ms-ksearch-passages-v1" : "ms-ksearch-prose-v1"); } catch {}
+      const verify = async text => {
+        const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+        const hash = Array.from(new Uint8Array(digest), x => x.toString(16).padStart(2, "0")).join("");
+        if (hash !== ref.sha256) throw new Error("search asset hash mismatch");
+        return JSON.parse(text);
+      };
+      try {
+        const hit = await cache?.match(url);
+        if (hit) return await verify(await hit.text());
+      } catch { try { await cache?.delete(url); } catch {} }
+      let text;
+      if (typeof DecompressionStream !== "undefined") {
+        try { text = await readJSON(url + ".gz", true, true); await verify(text); }
+        catch { text = undefined; }
+      }
+      if (text === undefined) text = await readJSON(url, false, true);
+      const data = await verify(text);
+      // A blocked/full cache must never prevent successful network search.
+      try {
+        await cache?.put(url, new Response(text, {headers: {"Content-Type": "application/json"}}));
+        const keys = await cache?.keys();
+        const limit = ref.file.startsWith("passages-") ? 128 : 4;
+        if (keys) await Promise.all(keys.slice(0, Math.max(0, keys.length - limit)).map(key => cache.delete(key)));
+      } catch {}
+      return data;
+    })();
+    assetJobs.set(ref.file, job);
+    job.catch(() => assetJobs.delete(ref.file));
+    return job;
+  }
+
   function loadCatalog() {
-    if (!catalogLoading) catalogLoading = fetch("/assets/korean-search-index-catalog.json", fetchOptions())
-      .then(r => { if (!r.ok) throw new Error("catalog unavailable"); return r.json(); })
+    if (!catalogLoading) catalogLoading = loadManifest()
+      .then(manifest => manifest ? loadAsset(manifest.catalog) :
+        fetch("/assets/korean-search-index-catalog.json", fetchOptions())
+          .then(r => { if (!r.ok) throw new Error("catalog unavailable"); return r.json(); }))
       .then(data => {
         if (!Array.isArray(data)) throw new Error("invalid catalog");
         return data.filter(validDoc).map(prepareDoc);
@@ -57,16 +129,45 @@
   }
 
   async function fetchFullIndex() {
-    if (workerContext && typeof DecompressionStream !== "undefined") {
+    const manifest = await loadManifest();
+    if (manifest) {
+      try { return await loadAsset(manifest.core); }
+      catch { /* Retain the complete legacy index during interrupted deployments. */ }
+    }
+    return fetchLegacyIndex();
+  }
+
+  async function fetchLegacyIndex() {
+    if (typeof DecompressionStream !== "undefined") {
       try {
-        const response = await fetch(INDEX_URL + ".gz", fetchOptions());
-        if (!response.ok || !response.body) throw new Error("compressed index unavailable");
-        return await new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).json();
+        return JSON.parse(await readJSON(INDEX_URL + ".gz", true));
       } catch (error) { /* Retry the ordinary JSON on older/static hosts. */ }
     }
     const response = await fetch(INDEX_URL, fetchOptions());
     if (!response.ok) throw new Error(`index ${response.status}`);
     return response.json();
+  }
+
+  let locationFallback = null;
+  async function searchResults(data, raw) {
+    const ranked = search(data, raw);
+    await Promise.all(ranked.map(async ({doc}) => {
+      if (!doc.locations || doc.passages) return;
+      let locations;
+      try { locations = await loadAsset(doc.locations); }
+      catch {
+        if (!locationFallback) locationFallback = fetchLegacyIndex().catch(error => {
+          locationFallback = null; throw error;
+        });
+        locations = (await locationFallback).find(row => row.url === doc.url && row.text === doc.text);
+        if (!locations) throw new Error("search locations unavailable");
+      }
+      if (!Array.isArray(locations.passages) || !Array.isArray(locations.sections))
+        throw new Error("invalid search locations");
+      doc.passages = locations.passages;
+      doc.sections = locations.sections;
+    }));
+    return ranked.map(({doc}) => ({doc: matchSnippet(doc, raw)}));
   }
   let docs = null;
   let loading = null;
@@ -312,8 +413,8 @@
       try {
         const dataRows = await loadIndex();
         if (latest !== data.id) { self.postMessage({id: data.id, results: []}); return; }
-        const results = search(dataRows, data.raw).map(({doc}) => ({doc: matchSnippet(doc, data.raw)}));
-        self.postMessage({id: data.id, results});
+        const results = await searchResults(dataRows, data.raw);
+        self.postMessage({id: data.id, results: latest === data.id ? results : []});
       } catch (error) { self.postMessage({id: data.id, error: "full index unavailable"}); }
     };
     return;
@@ -362,6 +463,8 @@
 
     document.documentElement.classList.add("ms-ksearch-active");
     panel.hidden = false;
+    if ((failed || (!partial && !results.length)) && typeof CustomEvent !== "undefined")
+      window.dispatchEvent(new CustomEvent("ms-search-fallback"));
 
     const originalLink = `<a href="/classics/donguibogam/original/?q=${encodeURIComponent(raw.slice(0, 200))}#reader">동의보감 원문에서 별도로 찾기</a>`;
 
@@ -452,7 +555,11 @@
       }
       const data = await loadIndex();
       if (current !== seq) return;
-      render(panel, raw, search(data, raw).map(({doc}) => ({doc: matchSnippet(doc, raw)})), false, indexLoadFailed);
+      let results;
+      try { results = await searchResults(data, raw); }
+      catch { indexLoadFailed = true; results = []; }
+      if (current !== seq) return;
+      render(panel, raw, results, false, indexLoadFailed);
     };
 
     input.addEventListener("input", run);
@@ -485,6 +592,7 @@
       document.documentElement.classList.remove("ms-ksearch-active");
     };
 
+    if (typeof window !== "undefined") window.__msKsearchReady = true;
     return true;
   }
 
