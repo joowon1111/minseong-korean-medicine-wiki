@@ -1,6 +1,6 @@
 ---
 title: 영계출감탕(苓桂朮甘湯)
-search_primary_queries: [영계출감탕 상대 용량비]
+search_primary_queries: [영계출감탕 상대 용량비, 영계출감탕 상한론, 상한론 영계출감탕, 영계출감탕 금궤요략, 금궤요략 영계출감탕]
 tags: [방제학, 일반방제, 핵심처방]
 status: 검토완료
 last_reviewed: 2026-09-16
