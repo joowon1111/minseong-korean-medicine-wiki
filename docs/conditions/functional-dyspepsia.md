@@ -29,6 +29,7 @@ last_reviewed: 2026-09-06
 | 식후불편·조기포만 중심 | 정상 식사량도 부담스러운가, 몇 숟갈 뒤 멈추는가, 식후 얼마나 지속되는가 | 식후불편증후군(PDS) 양상, [식욕저하](poor-appetite-adult.md) |
 | 명치통증·작열 중심 | 공복·식후 모두 생기는가, 가슴쓰림·신물이 주증상인가 | 명치통증증후군(EPS) 양상, [위염·속쓰림](gastritis-symptoms.md)·[역류](gerd.md) |
 | 두 유형이 함께 있음 | 더부룩함과 통증 중 무엇이 식사·활동을 더 방해하는가 | 겹치는 증상을 따로 기록하고 치료 목표를 정함 |
+| 잦은 트림이 중심 | 공기만 연달아 나오는가, 신물이나 음식이 올라오는가 | [위내 트림·위상부 트림과 반추 감별](belching.md#belching-differential) |
 | 복통과 변비·설사가 중심 | 배변 뒤 통증이 달라지는가, 변 형태·횟수가 변하는가 | [IBS](ibs.md) 등 배변 관련 질환 |
 
 간담·췌장·소장과 위의 역할 차이는 [소화기관별 지도](../pillar/digestion-spleen-stomach.md#digestive-organ-map)에서 확인할 수 있습니다. PDS·EPS는 임상 증상 유형이며 비위기허·기체 등 한의학 변증과 일대일 대응하지 않습니다. 진료에서 두 체계의 정보를 함께 활용합니다. [NIDDK 정의·검사](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/diagnosis)
