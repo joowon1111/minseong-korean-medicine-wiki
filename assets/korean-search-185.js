@@ -489,7 +489,9 @@
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeSearch();
+    if (e.key !== "Escape" || e.isComposing) return;
+    if (dismissPassages && !document.documentElement.classList.contains("ms-ksearch-active")) dismissPassages();
+    closeSearch();
   });
 
   // Keep the search phrase out of URLs and server logs. The fragment also
@@ -505,19 +507,76 @@
     if (link.href === location.href) showPassage();
   });
 
+  let dismissPassages = null;
+  let passageHash = "";
+
+  function clearHighlight() {
+    document.querySelectorAll("mark[data-ms-hit]").forEach(mark => {
+      const parent = mark.parentNode;
+      mark.replaceWith(mark.textContent);
+      parent.normalize();
+    });
+  }
+
   function showPassage() {
-    document.querySelectorAll("mark[data-ms-hit]").forEach(mark => mark.replaceWith(mark.textContent));
+    dismissPassages?.(false);
+    clearHighlight();
     if (!/^#ms-p-[a-f0-9]{12}$/.test(location.hash)) return;
     const target = document.getElementById(location.hash.slice(1));
     if (!target) return;
-    let hit;
+    let query;
     try {
       const [url, term] = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
       if (url === location.href && term) {
-        hit = locate(target.textContent, [term]);
+        query = term;
         sessionStorage.removeItem(storageKey);
       }
     } catch {}
+    const hit = query && locate(target.textContent, [query]);
+    highlightPassage(target, hit, true);
+    if (!hit) return;
+
+    // Only use verified, rendered anchors. Count paragraphs, not occurrences.
+    const matches = [...document.querySelectorAll('[id^="ms-p-"]')].filter(el =>
+      /^ms-p-[a-f0-9]{12}$/.test(el.id) && !el.closest('[hidden], [aria-hidden="true"]') &&
+      compact(el.textContent).includes(query));
+    let current = matches.indexOf(target);
+    if (current < 0 || matches.length < 2) return;
+
+    const bar = document.createElement("nav");
+    bar.className = "ms-passage-nav";
+    bar.setAttribute("aria-label", "본문 일치 문단 이동");
+    bar.innerHTML = `<span role="status" aria-live="polite" aria-atomic="true"></span>
+      <button type="button" aria-label="이전 일치 문단">↑ 이전</button>
+      <button type="button" aria-label="다음 일치 문단">다음 ↓</button>
+      <button type="button" aria-label="문단 이동 닫기">닫기</button>`;
+    const [prev, next, close] = bar.querySelectorAll("button");
+    const update = () => {
+      bar.firstElementChild.textContent = `일치 문단 ${current + 1} / ${matches.length}`;
+    };
+    const move = delta => {
+      current = (current + delta + matches.length) % matches.length;
+      const el = matches[current];
+      clearHighlight();
+      passageHash = "#" + el.id;
+      location.replace(passageHash);
+      highlightPassage(el, locate(el.textContent, [query]), false);
+      update();
+    };
+    dismissPassages = (restore = true) => {
+      if (restore && bar.contains(document.activeElement)) matches[current].focus({preventScroll: true});
+      bar.remove();
+      clearHighlight();
+      dismissPassages = null;
+    };
+    prev.onclick = () => move(-1);
+    next.onclick = () => move(1);
+    close.onclick = () => dismissPassages();
+    document.body.appendChild(bar);
+    update();
+  }
+
+  function highlightPassage(target, hit, focus) {
     const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT);
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -537,12 +596,15 @@
     for (let el = target.parentElement; el; el = el.parentElement)
       if (el.tagName === "DETAILS") el.open = true;
     if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
-    target.focus({preventScroll: true});
+    if (focus) target.focus({preventScroll: true});
     (target.querySelector("mark[data-ms-hit]") || target).scrollIntoView({block: "center"});
   }
 
   if (typeof location !== "undefined") {
-    window.addEventListener("hashchange", showPassage);
+    window.addEventListener("hashchange", () => {
+      if (passageHash !== location.hash) showPassage();
+      passageHash = "";
+    });
     if (document.readyState === "complete") showPassage();
     else window.addEventListener("load", showPassage, {once: true});
   }

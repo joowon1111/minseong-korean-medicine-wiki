@@ -138,3 +138,39 @@
   outline: 2px solid currentColor;
   outline-offset: 1px;
 }
+
+.ms-passage-nav {
+  position: fixed;
+  z-index: 5;
+  bottom: calc(.7rem + env(safe-area-inset-bottom, 0px));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: .2rem .35rem;
+  gap: .15rem;
+  border-radius: .65rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: 0 2px 18px #0003;
+  font-size: .68rem;
+}
+.ms-passage-nav span { padding: 0 .35rem; font-variant-numeric: tabular-nums; }
+.ms-passage-nav button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 .4rem;
+  border-radius: .4rem;
+  cursor: pointer;
+  color: var(--md-typeset-a-color);
+}
+.ms-passage-nav button:is(:hover, :focus-visible) {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.ms-ksearch-active .ms-passage-nav,
+body:has(#__search:checked, #__drawer:checked) .ms-passage-nav { display: none; }
