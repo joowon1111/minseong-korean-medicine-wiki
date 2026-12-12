@@ -73,19 +73,19 @@
         "end_exclusive": true,
         "matches": [
           {
-            "end": 886,
+            "end": 910,
             "line_end": 30,
             "line_start": 30,
             "prefix": "病第二十二」. [해당 문헌 확인](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n**원문 발췌**\n\n> ",
-            "start": 851,
+            "start": 875,
             "suffix": "\n\n**해석·주치와 배합:** 목에 무언가 걸린 느낌과 기울·담습의 결합을 다룹니다. 반하·후박의 강역·이기에 복령의 삼습, 생강·소엽의 화중을"
           }
         ],
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/banxia-houpo-tang.md",
-        "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
-        "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+        "source_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084",
+        "text_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/banxia-houpo-tang/#source-dose-original"
     },
@@ -345,19 +345,19 @@
         "end_exclusive": true,
         "matches": [
           {
-            "end": 1660,
+            "end": 1706,
             "line_end": 45,
             "line_start": 45,
             "prefix": "*원문 발췌**\n\n《상한론》 67조 처방문:\n\n> 茯苓（四兩）　桂枝（三兩，去皮）　白朮　甘草（炙，各二兩）\n\n《금궤요략》 12.16 처방문:\n\n> ",
-            "start": 1636,
+            "start": 1682,
             "suffix": "\n\n**해석·주치와 배합:** 심하의 담음과 상충·어지럼을 다루는 배합입니다. 복령·백출의 수습 조절에 계지의 온통과 감초의 조화를 두며, 반하"
           }
         ],
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/linggui-zhugan-tang.md",
-        "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-        "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+        "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+        "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/linggui-zhugan-tang/#source-dose-original"
     },
@@ -417,19 +417,19 @@
         "end_exclusive": true,
         "matches": [
           {
-            "end": 1613,
+            "end": 1659,
             "line_end": 41,
             "line_start": 41,
             "prefix": "문](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n**원문 발췌**\n\n《상한론》 67조 처방문:\n\n> ",
-            "start": 1584,
+            "start": 1630,
             "suffix": "\n\n《금궤요략》 12.16 처방문:\n\n> 茯苓（四兩）　桂枝　白朮（各三兩）　甘草（二兩）\n\n**해석·주치와 배합:** 심하의 담음과 상충·어지럼을 "
           }
         ],
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/linggui-zhugan-tang.md",
-        "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-        "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+        "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+        "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/linggui-zhugan-tang/#source-dose-original"
     },

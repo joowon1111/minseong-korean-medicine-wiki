@@ -33135,19 +33135,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1522,
+              "end": 1546,
               "line_end": 41,
               "line_start": 41,
               "prefix": "을 조절 |\n| [복령](../herbs/poria.md) · 茯苓 | 4량 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |\n",
-              "start": 1443,
+              "start": 1467,
               "suffix": "\n| [자소엽](../herbs/perilla-leaf.md) · 乾蘇葉 | 2량 | 별도 포제 표기 없음 | 산한·행기로 표와 중초의 기체를 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
-          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+          "source_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084",
+          "text_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084"
         }
       },
       "rdf:object": {
@@ -33180,19 +33180,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1369,
+              "end": 1393,
               "line_end": 39,
               "line_start": 39,
               "prefix": "\n| [반하](../herbs/pinellia.md) · 半夏 | 1승 | 별도 포제 표기 없음 | 화담·강역으로 담습과 오심을 함께 다룸 |\n",
-              "start": 1285,
+              "start": 1309,
               "suffix": "\n| [복령](../herbs/poria.md) · 茯苓 | 4량 | 별도 포제 표기 없음 | 건비·삼습으로 수습의 정체를 조절 |\n| [생강]"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
-          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+          "source_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084",
+          "text_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084"
         }
       },
       "rdf:object": {
@@ -33225,19 +33225,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1609,
+              "end": 1633,
               "line_end": 42,
               "line_start": 42,
               "prefix": "| [생강](../herbs/fresh-ginger.md) · 生薑 | 5량 | 별도 포제 표기 없음 | 위기를 조화하고 오심·상역을 조절 |\n",
-              "start": 1523,
+              "start": 1547,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
-          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+          "source_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084",
+          "text_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084"
         }
       },
       "rdf:object": {
@@ -33270,19 +33270,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1284,
+              "end": 1308,
               "line_end": 38,
               "line_start": 38,
               "prefix": "일괄 환산하지 않습니다.\n\n| 구성 본초·원문 약명 | 수록량 | 원문 포제의 뜻 | 배합에서의 본초 역할 |\n|---|---|---|---|\n",
-              "start": 1206,
+              "start": 1230,
               "suffix": "\n| [후박](../herbs/magnolia-bark.md) · 厚朴 | 3량 | 별도 포제 표기 없음 | 행기·조습·제만으로 흉복부 그득함을"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
-          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+          "source_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084",
+          "text_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084"
         }
       },
       "rdf:object": {
@@ -33315,19 +33315,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1442,
+              "end": 1466,
               "line_end": 40,
               "line_start": 40,
               "prefix": "](../herbs/magnolia-bark.md) · 厚朴 | 3량 | 별도 포제 표기 없음 | 행기·조습·제만으로 흉복부 그득함을 조절 |\n",
-              "start": 1370,
+              "start": 1394,
               "suffix": "\n| [생강](../herbs/fresh-ginger.md) · 生薑 | 5량 | 별도 포제 표기 없음 | 위기를 조화하고 오심·상역을 조절 |"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/banxia-houpo-tang.md",
-          "source_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba",
-          "text_sha256": "8dc1211f2d0a784228ee80794159dde7f0bf3b2e201979585ef072bfd4b549ba"
+          "source_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084",
+          "text_sha256": "b88f03544d08bc9bbec2840c99c2207251cf3f4ecb146359ae86087e02e64084"
         }
       },
       "rdf:object": {
@@ -75483,19 +75483,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2257,
+              "end": 2303,
               "line_end": 55,
               "line_start": 55,
               "prefix": "namon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | 온통하여 상충·수음을 다루는 축 |\n",
-              "start": 2167,
+              "start": 2213,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | 2량 / 2량 | 상한론은 炙 표기, 금궤 해당 목록에는 별도 포제 표기 없음"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75528,19 +75528,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2166,
+              "end": 2212,
               "line_end": 54,
               "line_start": 54,
               "prefix": "-|---|\n| [복령](../herbs/poria.md) · 茯苓 | 4량 / 4량 | 복신·복령피와 구별 | 건비·삼습으로 수음을 조절 |\n",
-              "start": 2068,
+              "start": 2114,
               "suffix": "\n| [백출](../herbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75573,19 +75573,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2357,
+              "end": 2403,
               "line_end": 56,
               "line_start": 56,
               "prefix": "erbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습하여 운화를 도움 |\n",
-              "start": 2258,
+              "start": 2304,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75618,19 +75618,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2067,
+              "end": 2113,
               "line_end": 53,
               "line_start": 53,
               "prefix": "다.\n\n| 구성 본초·원문 약명 | 상한론 / 금궤요략 수록량 | 포제·규격을 읽을 점 | 배합에서의 역할 |\n|---|---|---|---|\n",
-              "start": 1995,
+              "start": 2041,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75663,19 +75663,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3084,
+              "end": 3130,
               "line_end": 73,
               "line_start": 73,
               "prefix": "\n",
-              "start": 2958,
+              "start": 3004,
               "suffix": "\n\n| 출전의 주치 | 원문을 풀어 읽기 | 비교할 때 남길 조건 |\n|---|---|---|\n| [상한론 67조](../classics/sha"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75708,19 +75708,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2257,
+              "end": 2303,
               "line_end": 55,
               "line_start": 55,
               "prefix": "namon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | 온통하여 상충·수음을 다루는 축 |\n",
-              "start": 2167,
+              "start": 2213,
               "suffix": "\n| [감초](../herbs/licorice.md) · 甘草 | 2량 / 2량 | 상한론은 炙 표기, 금궤 해당 목록에는 별도 포제 표기 없음"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75753,19 +75753,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2166,
+              "end": 2212,
               "line_end": 54,
               "line_start": 54,
               "prefix": "-|---|\n| [복령](../herbs/poria.md) · 茯苓 | 4량 / 4량 | 복신·복령피와 구별 | 건비·삼습으로 수음을 조절 |\n",
-              "start": 2068,
+              "start": 2114,
               "suffix": "\n| [백출](../herbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75798,19 +75798,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2357,
+              "end": 2403,
               "line_end": 56,
               "line_start": 56,
               "prefix": "erbs/atractylodes.md) · 白朮 | **2량 / 3량** | 창출과 구분하고 실제 포제품 기록 | 건비조습하여 운화를 도움 |\n",
-              "start": 2258,
+              "start": 2304,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75843,19 +75843,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2067,
+              "end": 2113,
               "line_end": 53,
               "line_start": 53,
               "prefix": "다.\n\n| 구성 본초·원문 약명 | 상한론 / 금궤요략 수록량 | 포제·규격을 읽을 점 | 배합에서의 역할 |\n|---|---|---|---|\n",
-              "start": 1995,
+              "start": 2041,
               "suffix": "\n| [계지](../herbs/cinnamon-twig.md) · 桂枝 | 3량 / 3량 | 상한론은 거피 표기. 현대 계지와 육계는 구분 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75888,19 +75888,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3084,
+              "end": 3130,
               "line_end": 73,
               "line_start": 73,
               "prefix": "\n",
-              "start": 2958,
+              "start": 3004,
               "suffix": "\n\n| 출전의 주치 | 원문을 풀어 읽기 | 비교할 때 남길 조건 |\n|---|---|---|\n| [상한론 67조](../classics/sha"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -75933,19 +75933,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 1660,
+              "end": 1706,
               "line_end": 45,
               "line_start": 45,
               "prefix": "\n**원문 발췌**\n\n《상한론》 67조 처방문:\n\n> 茯苓（四兩）　桂枝（三兩，去皮）　白朮　甘草（炙，各二兩）\n\n《금궤요략》 12.16 처방문:\n\n",
-              "start": 1634,
+              "start": 1680,
               "suffix": "\n\n**해석·주치와 배합:** 심하의 담음과 상충·어지럼을 다루는 배합입니다. 복령·백출의 수습 조절에 계지의 온통과 감초의 조화를 두며, 반하"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
@@ -82008,19 +82008,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 442,
+              "end": 488,
               "line_end": 16,
               "line_start": 16,
               "prefix": "| 항목 | 내용 |\n|---|---|\n",
-              "start": 420,
+              "start": 466,
               "suffix": "\n| 핵심 병증 | 중양부족·담음상역 |\n| 주요 구성 골격 | 복령·계지·백출·감초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/linggui-zhugan-tang.md",
-          "source_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a",
-          "text_sha256": "18bb38d8c3dfd9fc3342954cf7d06d673e07925239a3cee21029787890e6ec6a"
+          "source_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78",
+          "text_sha256": "46c2b9fe4fe1b1b2481888f6cac22101b4795574752440519cad14361b1f4f78"
         }
       },
       "rdf:object": {
