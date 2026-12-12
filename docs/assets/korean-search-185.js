@@ -265,6 +265,20 @@
       result.section = doc.sections[block[2]];
       result.term = term;
     }
+    // Keep the canonical title link. Offer distinct, verified body sections
+    // only for the literal query, never an inferred synonym or partial token.
+    if (doc.passages && term === compact(raw)) {
+      const seen = new Set([result.section, doc.title]);
+      result.more = [];
+      for (const [a, b, index, key] of doc.passages) {
+        const label = doc.sections[index];
+        if (!label || seen.has(label) || !/^[a-f0-9]{12}$/.test(key)) continue;
+        if (!compact(source.slice(a, b)).includes(term)) continue;
+        seen.add(label);
+        result.more.push({label, url: doc.url + "#ms-p-" + key, term});
+        if (result.more.length === 2) break;
+      }
+    }
     const start = Math.max(0, from - 28);
     const end = Math.min(source.length, start + 260);
     result.snippet = (start ? "…" : "") + source.slice(start, end) + (end < source.length ? "…" : "");
@@ -373,7 +387,12 @@
         <span class="ms-ksearch-title">${escapeHtml(doc.title)}</span>
         ${doc.section ? "<small>" + escapeHtml(doc.section) + "</small>" : ""}
         <span class="ms-ksearch-snippet">${excerpt(doc)}</span>
-      </a>`).join("");
+      </a>
+      ${doc.more?.length ? `<div class="ms-ksearch-sections">
+        ${doc.more.map(hit => `<a class="ms-ksearch-section" href="${escapeHtml(hit.url)}"
+          data-term="${escapeHtml(hit.term)}" aria-label="${escapeHtml(doc.title)} 본문 · ${escapeHtml(hit.label)}">
+          <span aria-hidden="true">↳</span> ${escapeHtml(hit.label)}</a>`).join("")}
+      </div>` : ""}`).join("");
 
     setPanelHtml(panel, `
       <div class="ms-ksearch-head">
@@ -477,7 +496,7 @@
   // works on its own when shared, or when session storage is disabled.
   const storageKey = "ms-search-passage";
   document.addEventListener("click", event => {
-    const link = event.target.closest?.(".ms-ksearch-item[data-term]");
+    const link = event.target.closest?.(".ms-ksearch-item[data-term], .ms-ksearch-section[data-term]");
     if (!link?.dataset.term) return;
     try { sessionStorage.setItem(storageKey, JSON.stringify([link.href, link.dataset.term])); } catch {}
     closeSearch();
