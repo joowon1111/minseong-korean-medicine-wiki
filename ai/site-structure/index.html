@@ -100,7 +100,7 @@
 <meta name="archive:document-id" content="MSA-9561CC9BC7568575">
 <meta name="archive:text-sha256" content="bc402d58d326ad522bcdc2234cafe80b1955dfa7db8f2f24552a7c5a4a71bc77">
 <meta name="archive:source-sha256" content="4028d817b40cef530a34dadc41e32abe9a615656b7b89bf1cbefcaaab90eb02b">
-<meta name="archive:commit" content="78b2504a87842ef0581f69c18ea52ed640ed8035">
+<meta name="archive:commit" content="ca0907f7f559a0ea6382a43c1700558a063c6a3a">
 </head>
   
   
@@ -5904,1030 +5904,1030 @@
 
 
 <nav class="archive-breadcrumbs" aria-label="현재 문서 위치"><a href="https://wiki.minseong.co.kr/">홈</a> <span aria-hidden="true">›</span> <span aria-current="page">AI·검색엔진용 사이트 구조</span></nav><div class="archive-reading-tools"><nav aria-label="본문 빠른 이동"><a href="#contextual-knowledge-design">근거·출처 확인</a></nav></div><h1 id="ai">AI·검색엔진용 사이트 구조<a class="headerlink" href="#ai" title="Permanent link">&para;</a></h1>
-<p>민성 한의학 아카이브는 개별 문서를 나열하는 방식보다 <strong>환자의 자연어 질문에서 출발해 전문 한의학 지식과 현대 임상근거까지 이어지는 계층형·관계형 구조</strong>를 사용합니다.</p>
+<p id="ms-p-fbac92dfb763">민성 한의학 아카이브는 개별 문서를 나열하는 방식보다 <strong>환자의 자연어 질문에서 출발해 전문 한의학 지식과 현대 임상근거까지 이어지는 계층형·관계형 구조</strong>를 사용합니다.</p>
 <h2 id="machine-quickstart">AI·검색도구 빠른 시작<a class="headerlink" href="#machine-quickstart" title="Permanent link">&para;</a></h2>
-<p>민성 한의학 아카이브(Minseong Korean Medicine Archive)는 민성한의원이 운영하는 공개 한의학 지식 아카이브입니다. <strong>본문을 찾을 때는 페이지 색인, 개념 사이의 관계를 물을 때는 온톨로지, 답변의 출처를 제시할 때는 대표 HTML의 해당 절</strong>을 사용합니다.</p>
+<p id="ms-p-a00d16b49873">민성 한의학 아카이브(Minseong Korean Medicine Archive)는 민성한의원이 운영하는 공개 한의학 지식 아카이브입니다. <strong>본문을 찾을 때는 페이지 색인, 개념 사이의 관계를 물을 때는 온톨로지, 답변의 출처를 제시할 때는 대표 HTML의 해당 절</strong>을 사용합니다.</p>
 <table>
 <thead>
 <tr>
-<th>하려는 일</th>
-<th>먼저 읽을 자료</th>
-<th>다음에 확인할 항목</th>
+<th id="ms-p-24f758236f3f">하려는 일</th>
+<th id="ms-p-853c1c51473c">먼저 읽을 자료</th>
+<th id="ms-p-d4637413819a">다음에 확인할 항목</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>사이트의 주제와 대표 자료 파악</td>
-<td><a href="../../llms.txt">llms.txt</a> · <a href="../../ai-index/">핵심 색인</a></td>
-<td>질문에 맞는 임상·본초·방제·경혈·사상의학 허브</td>
+<td id="ms-p-27649352c89e">사이트의 주제와 대표 자료 파악</td>
+<td id="ms-p-2948fc0dc17c"><a href="../../llms.txt">llms.txt</a> · <a href="../../ai-index/">핵심 색인</a></td>
+<td id="ms-p-9350d4db0343">질문에 맞는 임상·본초·방제·경혈·사상의학 허브</td>
 </tr>
 <tr>
-<td>특정 문서의 본문 읽기</td>
-<td><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">페이지 색인</a></td>
-<td><code>pages</code>에서 <code>title</code>·<code>url</code> 확인 → 해당 <code>document</code>의 본문 JSON</td>
+<td id="ms-p-2198547bc935">특정 문서의 본문 읽기</td>
+<td id="ms-p-c02702ee52e2"><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">페이지 색인</a></td>
+<td id="ms-p-ed9214a6398a"><code>pages</code>에서 <code>title</code>·<code>url</code> 확인 → 해당 <code>document</code>의 본문 JSON</td>
 </tr>
 <tr>
-<td>소제목 단위로 답과 출전 찾기</td>
-<td>선택한 문서 JSON의 <code>sections</code></td>
-<td>절의 <code>text</code>·<code>links</code>와 인용할 HTML 앵커 <code>url</code></td>
+<td id="ms-p-878a984c5ec1">소제목 단위로 답과 출전 찾기</td>
+<td id="ms-p-2b7a2a50b74d">선택한 문서 JSON의 <code>sections</code></td>
+<td id="ms-p-20090ee86a86">절의 <code>text</code>·<code>links</code>와 인용할 HTML 앵커 <code>url</code></td>
 </tr>
 <tr>
-<td>처방의 구성·경혈 소속 등 관계 확인</td>
-<td><a href="../../assets/ai/ontology.jsonld">온톨로지 JSON-LD</a></td>
-<td>개념 ID → 관계 진술 → 본문 출처·적용 조건</td>
+<td id="ms-p-e5cab47d4420">처방의 구성·경혈 소속 등 관계 확인</td>
+<td id="ms-p-879022d04e45"><a href="../../assets/ai/ontology.jsonld">온톨로지 JSON-LD</a></td>
+<td id="ms-p-7fdc39d205e4">개념 ID → 관계 진술 → 본문 출처·적용 조건</td>
 </tr>
 <tr>
-<td>관련 문서로 탐색 범위 확장</td>
-<td><a href="../../assets/ai/knowledge-graph.json">문서 지식 그래프</a></td>
-<td>문서 분류·별칭·내부 탐색 연결</td>
+<td id="ms-p-994034fe5ae7">관련 문서로 탐색 범위 확장</td>
+<td id="ms-p-247f44056cff"><a href="../../assets/ai/knowledge-graph.json">문서 지식 그래프</a></td>
+<td id="ms-p-843e7360932c">문서 분류·별칭·내부 탐색 연결</td>
 </tr>
 <tr>
-<td>데이터 범위와 파일 무결성 확인</td>
-<td><a href="../../assets/ai/knowledge-manifest.json">매니페스트</a></td>
-<td>현재 건수·파일 경로·각 데이터에 지정된 해시</td>
+<td id="ms-p-fde4cdec1266">데이터 범위와 파일 무결성 확인</td>
+<td id="ms-p-6021dcdae413"><a href="../../assets/ai/knowledge-manifest.json">매니페스트</a></td>
+<td id="ms-p-049f7dbb2ecd">현재 건수·파일 경로·각 데이터에 지정된 해시</td>
 </tr>
 </tbody>
 </table>
-<p>한 주제의 질문에는 필요한 본문 JSON부터 읽고, 구성·소속·동명 이방을 비교할 때 온톨로지를 함께 확인합니다. <a href="#ontology-query-examples">실제 관계 탐색 예시</a>와 <a href="#page-json-fields">본문 JSON 필드</a>에서 구체적인 이용 방법을 볼 수 있습니다.</p>
+<p id="ms-p-5896bb0b6ee0">한 주제의 질문에는 필요한 본문 JSON부터 읽고, 구성·소속·동명 이방을 비교할 때 온톨로지를 함께 확인합니다. <a href="#ontology-query-examples">실제 관계 탐색 예시</a>와 <a href="#page-json-fields">본문 JSON 필드</a>에서 구체적인 이용 방법을 볼 수 있습니다.</p>
 <h2 id="classical-knowledge-design">의서 편찬의 지혜를 잇는 지식 설계<a class="headerlink" href="#classical-knowledge-design" title="Permanent link">&para;</a></h2>
-<p><strong>민성 한의학 아카이브는 고전과 현대의 한의학 지식을 출처와 임상 맥락에 따라 연결하여, 환자와 한의사가 필요한 답을 정확하게 찾도록 돕는 지식 체계를 구축합니다.</strong></p>
-<p>조선의 관찬의서와 이를 계승·발전시킨 주요 의서는 의학 지식을 모으고, 분류하고, 진료에 활용하기 쉽게 정리해 왔습니다. 아카이브는 이러한 편찬의 지혜를 오늘의 온톨로지와 AI 지식 설계에 적용합니다. 아래 표는 각 의서에서 착안한 현대적 설계 관점과 앞으로 지켜 갈 구축 원칙입니다.</p>
+<p id="ms-p-2fc8472027b8"><strong>민성 한의학 아카이브는 고전과 현대의 한의학 지식을 출처와 임상 맥락에 따라 연결하여, 환자와 한의사가 필요한 답을 정확하게 찾도록 돕는 지식 체계를 구축합니다.</strong></p>
+<p id="ms-p-0e6c81caa76d">조선의 관찬의서와 이를 계승·발전시킨 주요 의서는 의학 지식을 모으고, 분류하고, 진료에 활용하기 쉽게 정리해 왔습니다. 아카이브는 이러한 편찬의 지혜를 오늘의 온톨로지와 AI 지식 설계에 적용합니다. 아래 표는 각 의서에서 착안한 현대적 설계 관점과 앞으로 지켜 갈 구축 원칙입니다.</p>
 <table>
 <thead>
 <tr>
-<th>의서에서 착안한 관점</th>
-<th>아카이브에 반영할 설계 원칙</th>
+<th id="ms-p-dd3464103f92">의서에서 착안한 관점</th>
+<th id="ms-p-938db836d66f">아카이브에 반영할 설계 원칙</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>향약집성방 — 지역 지식의 표준화</td>
-<td>본초·병증의 한글명·한자명·이명·현대 검색어를 연결하고, 원래 명칭과 출처를 보존합니다.</td>
+<td id="ms-p-a47042d9c2fb">향약집성방 — 지역 지식의 표준화</td>
+<td id="ms-p-a2c9c8a711e3">본초·병증의 한글명·한자명·이명·현대 검색어를 연결하고, 원래 명칭과 출처를 보존합니다.</td>
 </tr>
 <tr>
-<td>의방유취 — 지식의 집대성</td>
-<td>고전별 설명을 출전과 함께 연결하고, 같은 개념의 공통점과 차이를 탐색할 수 있도록 구성합니다.</td>
+<td id="ms-p-a6d0476fbeb7">의방유취 — 지식의 집대성</td>
+<td id="ms-p-cf5a8c68b570">고전별 설명을 출전과 함께 연결하고, 같은 개념의 공통점과 차이를 탐색할 수 있도록 구성합니다.</td>
 </tr>
 <tr>
-<td>동의보감 — 인간·임상 중심의 재편</td>
-<td>환자의 질문에서 증상·변증·치법·처방·본초·경혈로 이어지는 탐색 경로를 마련합니다.</td>
+<td id="ms-p-d2bdd269df96">동의보감 — 인간·임상 중심의 재편</td>
+<td id="ms-p-40023025609a">환자의 질문에서 증상·변증·치법·처방·본초·경혈로 이어지는 탐색 경로를 마련합니다.</td>
 </tr>
 <tr>
-<td>침구경험방 — 중재 지식의 체계화</td>
-<td>경혈 위치·취혈·수기·적용 맥락을 구분해 연결하고, 각 설명의 근거를 표시합니다.</td>
+<td id="ms-p-7c3364088c62">침구경험방 — 중재 지식의 체계화</td>
+<td id="ms-p-fb9322b7ce92">경혈 위치·취혈·수기·적용 맥락을 구분해 연결하고, 각 설명의 근거를 표시합니다.</td>
 </tr>
 <tr>
-<td>제중신편·방약합편 — 실용적 압축</td>
-<td>상세 문서 위에 핵심 비교표와 짧은 진료·학습 안내를 제공하여 필요한 설명부터 찾게 합니다.</td>
+<td id="ms-p-b764a3d4a3e2">제중신편·방약합편 — 실용적 압축</td>
+<td id="ms-p-94944b9f887e">상세 문서 위에 핵심 비교표와 짧은 진료·학습 안내를 제공하여 필요한 설명부터 찾게 합니다.</td>
 </tr>
 <tr>
-<td>동의수세보원 — 개인의 차이 반영</td>
-<td>체질·소증·현증·병증·처방의 관계를 세분화하여 처방 선택의 맥락을 설명합니다.</td>
+<td id="ms-p-ee7bb7d6eaba">동의수세보원 — 개인의 차이 반영</td>
+<td id="ms-p-2eaa70d760c0">체질·소증·현증·병증·처방의 관계를 세분화하여 처방 선택의 맥락을 설명합니다.</td>
 </tr>
 </tbody>
 </table>
-<p>의서의 편찬과 전승은 <a href="../../history/classics-flow/">한국 의서의 흐름</a>에서, 원문과 편목은 <a href="../../classics-reader/">고전 원문·해석</a>에서 확인할 수 있습니다. 향약의 수집·분류와 조선 전기 의서 편찬의 배경은 <a href="https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&amp;levelId=kc_r300775">국사편찬위원회 우리역사넷</a>을 참고합니다.</p>
+<p id="ms-p-500b5caaa029">의서의 편찬과 전승은 <a href="../../history/classics-flow/">한국 의서의 흐름</a>에서, 원문과 편목은 <a href="../../classics-reader/">고전 원문·해석</a>에서 확인할 수 있습니다. 향약의 수집·분류와 조선 전기 의서 편찬의 배경은 <a href="https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&amp;levelId=kc_r300775">국사편찬위원회 우리역사넷</a>을 참고합니다.</p>
 <h3 id="contextual-knowledge-design">출처와 적용 조건까지 연결합니다<a class="headerlink" href="#contextual-knowledge-design" title="Permanent link">&para;</a></h3>
-<p>처방과 본초의 구성 관계에는 <strong>원방·가감방·수록본·약량·포제·제법</strong>을 함께 기록합니다. 병증과 처방의 관계에는 동반 증상과 변증 조건을 담고, 사상의학은 체질별 소증·현재 병증·치료 경과의 맥락을 유지합니다. 고전의 기록, 아카이브의 해설, 현대 연구, 의료기관의 진료 안내는 각각의 출처와 자료 성격을 표시해 연결합니다.</p>
-<p>구축 성과는 개념·관계 수와 함께 <strong>실제 질문에 맞는 설명과 근거를 얼마나 정확하게 찾을 수 있는가</strong>로 살핍니다. ‘인삼이 들어간 처방은 무엇인가’, ‘같은 산조인탕의 구성은 왜 다른가’, ‘평소 소화 상태와 현재 불면을 어떻게 함께 살피는가’처럼 구체적인 질문에서 출발해 출처·조건·답변의 일치 여부를 확인합니다. 현재 제공하는 데이터와 이용 방법은 아래 <a href="#ontology-retrieval">온톨로지 탐색 안내</a>와 <a href="#ontology-query-examples">실제 관계 탐색 예시</a>에서 확인할 수 있습니다.</p>
+<p id="ms-p-da28119d320e">처방과 본초의 구성 관계에는 <strong>원방·가감방·수록본·약량·포제·제법</strong>을 함께 기록합니다. 병증과 처방의 관계에는 동반 증상과 변증 조건을 담고, 사상의학은 체질별 소증·현재 병증·치료 경과의 맥락을 유지합니다. 고전의 기록, 아카이브의 해설, 현대 연구, 의료기관의 진료 안내는 각각의 출처와 자료 성격을 표시해 연결합니다.</p>
+<p id="ms-p-71c057e28052">구축 성과는 개념·관계 수와 함께 <strong>실제 질문에 맞는 설명과 근거를 얼마나 정확하게 찾을 수 있는가</strong>로 살핍니다. ‘인삼이 들어간 처방은 무엇인가’, ‘같은 산조인탕의 구성은 왜 다른가’, ‘평소 소화 상태와 현재 불면을 어떻게 함께 살피는가’처럼 구체적인 질문에서 출발해 출처·조건·답변의 일치 여부를 확인합니다. 현재 제공하는 데이터와 이용 방법은 아래 <a href="#ontology-retrieval">온톨로지 탐색 안내</a>와 <a href="#ontology-query-examples">실제 관계 탐색 예시</a>에서 확인할 수 있습니다.</p>
 <h2 id="featured-resources">아카이브 대표 자료와 역할<a class="headerlink" href="#featured-resources" title="Permanent link">&para;</a></h2>
-<p>아래 자료는 아카이브가 중점적으로 연결하는 출발점입니다. 질문에 맞는 본문과 출처를 확인해 이용합니다.</p>
+<p id="ms-p-601f9c56084c">아래 자료는 아카이브가 중점적으로 연결하는 출발점입니다. 질문에 맞는 본문과 출처를 확인해 이용합니다.</p>
 <table>
 <thead>
 <tr>
-<th>자료</th>
-<th>제공하는 내용과 다음 경로</th>
+<th id="ms-p-c052b27ea42f">자료</th>
+<th id="ms-p-05c8c4bab0a9">제공하는 내용과 다음 경로</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="../../acupoint-network/standard-atlas/">361경혈 임상 아틀라스</a> · <a href="../../acupoint-network/3d-map/">3D 경혈 지도</a></td>
-<td>표준 경혈 검색과 부위별 비교, 입체 위치 관계에서 혈자리 상세·해부학·고전 기록으로 연결. 3D 모형의 표시는 위치 학습을 위한 근사치입니다.</td>
+<td id="ms-p-f321cda52ed3"><a href="../../acupoint-network/standard-atlas/">361경혈 임상 아틀라스</a> · <a href="../../acupoint-network/3d-map/">3D 경혈 지도</a></td>
+<td id="ms-p-5b2367036be8">표준 경혈 검색과 부위별 비교, 입체 위치 관계에서 혈자리 상세·해부학·고전 기록으로 연결. 3D 모형의 표시는 위치 학습을 위한 근사치입니다.</td>
 </tr>
 <tr>
-<td><a href="../../classical-stories/">민성의담</a></td>
-<td>고전과 실록의 인물·사건, 본초·처방·돌봄을 원출전과 함께 읽는 자체 해설 연재</td>
+<td id="ms-p-183038024714"><a href="../../classical-stories/">민성의담</a></td>
+<td id="ms-p-a5d8c134a9ee">고전과 실록의 인물·사건, 본초·처방·돌봄을 원출전과 함께 읽는 자체 해설 연재</td>
 </tr>
 <tr>
-<td><a href="../../classics-reader/">고전 원문·해석</a> · <a href="../../classics/donguibogam/#jiprye">동의보감 집례</a></td>
-<td>원문·판본·자체 풀이를 확인하고 병증·처방 및 현대 자료로 이어 읽는 경로</td>
+<td id="ms-p-7ad05c647161"><a href="../../classics-reader/">고전 원문·해석</a> · <a href="../../classics/donguibogam/#jiprye">동의보감 집례</a></td>
+<td id="ms-p-60aa92bd014b">원문·판본·자체 풀이를 확인하고 병증·처방 및 현대 자료로 이어 읽는 경로</td>
 </tr>
 <tr>
-<td><a href="../../sasang-integrated/">사상의학 통합 안내</a> · <a href="../../sasang-explorer/">탐색기</a></td>
-<td>평소 소증과 현재 병증을 비교하고 체질병증·원전·처방을 탐색</td>
+<td id="ms-p-c161be57511c"><a href="../../sasang-integrated/">사상의학 통합 안내</a> · <a href="../../sasang-explorer/">탐색기</a></td>
+<td id="ms-p-02eeeb501421">평소 소증과 현재 병증을 비교하고 체질병증·원전·처방을 탐색</td>
 </tr>
 <tr>
-<td><a href="../../herbal-integrated/general-formulary/#core-formulas-100">핵심 처방 100선</a> · <a href="../../herbal-integrated/">본초·방제</a></td>
-<td>처방의 출전·구성과 약재의 배합을 확인하고 관련 문서를 비교</td>
+<td id="ms-p-1f5a0f953dd8"><a href="../../herbal-integrated/general-formulary/#core-formulas-100">핵심 처방 100선</a> · <a href="../../herbal-integrated/">본초·방제</a></td>
+<td id="ms-p-b21ac95007d9">처방의 출전·구성과 약재의 배합을 확인하고 관련 문서를 비교</td>
 </tr>
 <tr>
-<td><a href="../../portal/evidence/">연구·근거 안내</a></td>
-<td>진료지침·임상연구의 대상·중재·비교군·결과·안전성과 원출처를 확인</td>
+<td id="ms-p-9b62c38e9b92"><a href="../../portal/evidence/">연구·근거 안내</a></td>
+<td id="ms-p-81a78b859061">진료지침·임상연구의 대상·중재·비교군·결과·안전성과 원출처를 확인</td>
 </tr>
 <tr>
-<td><a href="../../conditions/">증상·질환</a></td>
-<td>불면·소화불량·비염·통증 등에서 평가·한의학적 접근·근거로 연결</td>
+<td id="ms-p-760a7c74ce95"><a href="../../conditions/">증상·질환</a></td>
+<td id="ms-p-fd5583339431">불면·소화불량·비염·통증 등에서 평가·한의학적 접근·근거로 연결</td>
 </tr>
 <tr>
-<td><a href="../../daily-korean-medicine/">오늘의 한의학</a> · <a href="../../daily-korean-medicine/solar-terms/#stories">24절기 이야기</a></td>
-<td>날짜별 학습 카드와 절기의 풍속·음식·본초·고전 이야기, 연도별 절입 시각 계산</td>
+<td id="ms-p-fcd3a41be899"><a href="../../daily-korean-medicine/">오늘의 한의학</a> · <a href="../../daily-korean-medicine/solar-terms/#stories">24절기 이야기</a></td>
+<td id="ms-p-824800484cad">날짜별 학습 카드와 절기의 풍속·음식·본초·고전 이야기, 연도별 절입 시각 계산</td>
 </tr>
 </tbody>
 </table>
-<p>각 자료의 역할에 맞춰 고전 기록·자체 풀이·현대 임상연구를 구분하고, 본문의 원출처와 적용 범위를 확인합니다.</p>
+<p id="ms-p-d6cf4522fb0c">각 자료의 역할에 맞춰 고전 기록·자체 풀이·현대 임상연구를 구분하고, 본문의 원출처와 적용 범위를 확인합니다.</p>
 <h2 id="_1">핵심 탐색 흐름<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
-<p><code>자연어 질문 → 증상·질환 → 위험신호·감별 → 한의학적 변증 → 본초·방제·침구치료 → 현대 임상근거 → PMID·DOI</code></p>
-<p>모든 문서를 이 순서대로 읽을 필요는 없습니다. 증상·처방·경혈·연구 중 알고 있는 정보에서 시작해 관련 문서로 이동합니다. R-code 등 분류 코드는 필요한 문서의 보조 정보이며, 코드나 내부 링크의 연결만으로 진단·처방의 적합성을 확정하지 않습니다.</p>
+<p id="ms-p-eaf72120b1e8"><code>자연어 질문 → 증상·질환 → 위험신호·감별 → 한의학적 변증 → 본초·방제·침구치료 → 현대 임상근거 → PMID·DOI</code></p>
+<p id="ms-p-bd7caf065569">모든 문서를 이 순서대로 읽을 필요는 없습니다. 증상·처방·경혈·연구 중 알고 있는 정보에서 시작해 관련 문서로 이동합니다. R-code 등 분류 코드는 필요한 문서의 보조 정보이며, 코드나 내부 링크의 연결만으로 진단·처방의 적합성을 확정하지 않습니다.</p>
 <h3 id="choose-entry">질문에 따라 시작점을 고릅니다<a class="headerlink" href="#choose-entry" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
-<th>지금 찾는 것</th>
-<th>먼저 읽을 자료</th>
-<th>이어서 확인할 내용</th>
+<th id="ms-p-9e1bb1ff9b09">지금 찾는 것</th>
+<th id="ms-p-f9545923e891">먼저 읽을 자료</th>
+<th id="ms-p-67465a704216">이어서 확인할 내용</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>증상은 알지만 진단명은 모름</td>
-<td><a href="../../symptom-integrated/">증상으로 찾기</a></td>
-<td>관련 질환·감별·위험신호</td>
+<td id="ms-p-defd398616d3">증상은 알지만 진단명은 모름</td>
+<td id="ms-p-11a9abe46e46"><a href="../../symptom-integrated/">증상으로 찾기</a></td>
+<td id="ms-p-3cdc72a663dd">관련 질환·감별·위험신호</td>
 </tr>
 <tr>
-<td>특정 질환의 치료 연구</td>
-<td><a href="../../authority/conditions/">질환별 근거 안내</a></td>
-<td>질환 본문의 연구 절 또는 고유한 근거 자료에서 대상·중재·비교군·결과 확인</td>
+<td id="ms-p-461cbcddc678">특정 질환의 치료 연구</td>
+<td id="ms-p-a2fb5a8f3fde"><a href="../../authority/conditions/">질환별 근거 안내</a></td>
+<td id="ms-p-9414bf51c377">질환 본문의 연구 절 또는 고유한 근거 자료에서 대상·중재·비교군·결과 확인</td>
 </tr>
 <tr>
-<td>같은 이름의 처방이 서로 다른 이유</td>
-<td><a href="../../herbal-integrated/general-formulary/">처방 출전·구성</a></td>
-<td>수록본·약량·제형·가감과 비교 문서</td>
+<td id="ms-p-ce39f00d458a">같은 이름의 처방이 서로 다른 이유</td>
+<td id="ms-p-78f24e48be14"><a href="../../herbal-integrated/general-formulary/">처방 출전·구성</a></td>
+<td id="ms-p-205a6128a2bd">수록본·약량·제형·가감과 비교 문서</td>
 </tr>
 <tr>
-<td>비슷한 약재·처방의 차이</td>
-<td><a href="../../herbal-integrated/herb-comparisons/#interactive-comparison">본초 비교</a> · <a href="../../herbal-integrated/formula-structure/#interactive-comparison">처방 비교</a></td>
-<td>약용 부위·배합·출전·약량과 유사 처방의 감별</td>
+<td id="ms-p-304c7edbfb5d">비슷한 약재·처방의 차이</td>
+<td id="ms-p-c8be7cd22e4c"><a href="../../herbal-integrated/herb-comparisons/#interactive-comparison">본초 비교</a> · <a href="../../herbal-integrated/formula-structure/#interactive-comparison">처방 비교</a></td>
+<td id="ms-p-5e124eff519d">약용 부위·배합·출전·약량과 유사 처방의 감별</td>
 </tr>
 <tr>
-<td>경혈의 위치와 혈자리별 상세 정보</td>
-<td><a href="../../acupoint-network/3d-map/">3D 경혈 지도</a> · <a href="../../acupoint-network/standard-atlas/">361경혈 임상 아틀라스</a></td>
-<td>입체 위치·경락 → 혈명·표준 위치·해부학·상세 문서</td>
+<td id="ms-p-6535341126ae">경혈의 위치와 혈자리별 상세 정보</td>
+<td id="ms-p-b2866b3be33d"><a href="../../acupoint-network/3d-map/">3D 경혈 지도</a> · <a href="../../acupoint-network/standard-atlas/">361경혈 임상 아틀라스</a></td>
+<td id="ms-p-a78378b563b6">입체 위치·경락 → 혈명·표준 위치·해부학·상세 문서</td>
 </tr>
 <tr>
-<td>고전의 한 구절과 해석</td>
-<td><a href="../../classics-reader/">고전 원문·해석</a></td>
-<td>서명·편목·조문·판본과 전후 문맥</td>
+<td id="ms-p-41f64ab1d1f4">고전의 한 구절과 해석</td>
+<td id="ms-p-11958b5e78e4"><a href="../../classics-reader/">고전 원문·해석</a></td>
+<td id="ms-p-3c54b8777a7c">서명·편목·조문·판본과 전후 문맥</td>
 </tr>
 <tr>
-<td>사람과 사건으로 고전을 읽기</td>
-<td><a href="../../classical-stories/">민성의담</a></td>
-<td>왕실 진료·돌봄·본초와 처방 이야기에서 실제 기록과 관련 문서 확인</td>
+<td id="ms-p-d024727c6bb4">사람과 사건으로 고전을 읽기</td>
+<td id="ms-p-2e14adc33ecd"><a href="../../classical-stories/">민성의담</a></td>
+<td id="ms-p-6e6b6ce731d4">왕실 진료·돌봄·본초와 처방 이야기에서 실제 기록과 관련 문서 확인</td>
 </tr>
 <tr>
-<td>매일 읽고 복습하기</td>
-<td><a href="../../daily-korean-medicine/">오늘의 한의학</a> · <a href="../../learning/">학습실</a></td>
-<td>날짜별 카드·생활 실천·원문 풀이와 과목별 복습</td>
+<td id="ms-p-d71bb7abe2ab">매일 읽고 복습하기</td>
+<td id="ms-p-6ba59b1dba3e"><a href="../../daily-korean-medicine/">오늘의 한의학</a> · <a href="../../learning/">학습실</a></td>
+<td id="ms-p-d94a70321d56">날짜별 카드·생활 실천·원문 풀이와 과목별 복습</td>
 </tr>
 <tr>
-<td>24절기 이야기와 절입 시각</td>
-<td><a href="../../daily-korean-medicine/solar-terms/#stories">24절기 이야기</a> · <a href="../../daily-korean-medicine/solar-terms/#solar-calculator">절입 시각 계산</a></td>
-<td>풍속·음식·본초·고전의 맥락과 연도별 한국 표준시</td>
+<td id="ms-p-3cf050dd7a2d">24절기 이야기와 절입 시각</td>
+<td id="ms-p-efb028a770ba"><a href="../../daily-korean-medicine/solar-terms/#stories">24절기 이야기</a> · <a href="../../daily-korean-medicine/solar-terms/#solar-calculator">절입 시각 계산</a></td>
+<td id="ms-p-0215b55e2410">풍속·음식·본초·고전의 맥락과 연도별 한국 표준시</td>
 </tr>
 <tr>
-<td>아카이브 전체 탐색</td>
-<td><a href="../../portal/maps/">전체 둘러보기</a></td>
-<td>주제별 허브·고전·학습 도구·안내</td>
+<td id="ms-p-6f70405da799">아카이브 전체 탐색</td>
+<td id="ms-p-a9969b0a3cd9"><a href="../../portal/maps/">전체 둘러보기</a></td>
+<td id="ms-p-125048b17aff">주제별 허브·고전·학습 도구·안내</td>
 </tr>
 <tr>
-<td>한 문서를 도구에서 읽기</td>
-<td><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">페이지 색인</a></td>
-<td>대표 주소와 페이지별 JSON</td>
+<td id="ms-p-5ce440bc241a">한 문서를 도구에서 읽기</td>
+<td id="ms-p-7e35cc352304"><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">페이지 색인</a></td>
+<td id="ms-p-fd79bd77aaed">대표 주소와 페이지별 JSON</td>
 </tr>
 </tbody>
 </table>
-<p>예를 들어 ‘허리가 아플 때 침 연구’를 찾으면 <a href="../../conditions/low-back-pain/">요통 문서</a>에서 증상의 범위를 확인하고, <a href="../../conditions/low-back-pain/#back-research">같은 문서의 요통 연구 절</a>에서 해당 연구의 대상과 치료 조건을 읽습니다. 질환 설명과 연구 절을 함께 읽고, 탐색 링크의 연결과 개별 연구의 결론은 구분해 정리합니다.</p>
+<p id="ms-p-e3f20b785fca">예를 들어 ‘허리가 아플 때 침 연구’를 찾으면 <a href="../../conditions/low-back-pain/">요통 문서</a>에서 증상의 범위를 확인하고, <a href="../../conditions/low-back-pain/#back-research">같은 문서의 요통 연구 절</a>에서 해당 연구의 대상과 치료 조건을 읽습니다. 질환 설명과 연구 절을 함께 읽고, 탐색 링크의 연결과 개별 연구의 결론은 구분해 정리합니다.</p>
 <h2 id="1">1. 환자 언어와 증상<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../../symptom-integrated/">증상으로 찾기</a></li>
-<li><a href="../../conditions/">증상·질환</a></li>
-<li><a href="../../symptom-herbal-guide/">증상 기반 한약 탐색</a></li>
-<li><a href="../../answer-guides/">질문형 답변 가이드</a></li>
+<li id="ms-p-5c340a858b08"><a href="../../symptom-integrated/">증상으로 찾기</a></li>
+<li id="ms-p-78c8b9533f66"><a href="../../conditions/">증상·질환</a></li>
+<li id="ms-p-09cca44e1b67"><a href="../../symptom-herbal-guide/">증상 기반 한약 탐색</a></li>
+<li id="ms-p-1a12d44ae101"><a href="../../answer-guides/">질문형 답변 가이드</a></li>
 </ul>
-<p>질환명을 모르는 사용자도 “속이 더부룩해요”, “잠이 안 와요”, “허리가 오래 아파요”, “기침이 계속돼요” 같은 표현에서 시작하도록 설계합니다. 증상 안내에서 <a href="../../ai-index/#clinical-hubs">진료 분야별 핵심 허브</a>와 대표 질환 본문으로 이어지며, 통합된 짧은 안내의 기존 주소는 해당 본문이나 관련 절로 연결합니다. 예를 들어 무릎의 동작별 통증은 <a href="../../conditions/knee-pain/">무릎통증</a>에서 평가·치료·경과와 함께 읽습니다.</p>
+<p id="ms-p-b6c20b33a4c6">질환명을 모르는 사용자도 “속이 더부룩해요”, “잠이 안 와요”, “허리가 오래 아파요”, “기침이 계속돼요” 같은 표현에서 시작하도록 설계합니다. 증상 안내에서 <a href="../../ai-index/#clinical-hubs">진료 분야별 핵심 허브</a>와 대표 질환 본문으로 이어지며, 통합된 짧은 안내의 기존 주소는 해당 본문이나 관련 절로 연결합니다. 예를 들어 무릎의 동작별 통증은 <a href="../../conditions/knee-pain/">무릎통증</a>에서 평가·치료·경과와 함께 읽습니다.</p>
 <h2 id="2">2. 질환과 현대 임상근거<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../../portal/evidence/">연구·근거 통합 안내</a></li>
-<li><a href="../../authority/">출처·근거 카드 허브</a></li>
-<li><a href="../../authority/conditions/">질환별 현대 근거 카드</a></li>
-<li><a href="../../evidence-guide/">근거 가이드</a></li>
-<li><a href="../../research/references/">참고문헌 데이터베이스</a></li>
+<li id="ms-p-0dc92e48ce81"><a href="../../portal/evidence/">연구·근거 통합 안내</a></li>
+<li id="ms-p-13f1bd23b3b6"><a href="../../authority/">출처·근거 카드 허브</a></li>
+<li id="ms-p-e1818effc00e"><a href="../../authority/conditions/">질환별 현대 근거 카드</a></li>
+<li id="ms-p-e167db7e256f"><a href="../../evidence-guide/">근거 가이드</a></li>
+<li id="ms-p-6c4f672d0de7"><a href="../../research/references/">참고문헌 데이터베이스</a></li>
 </ul>
-<p><strong>질환의 평가·변증·치료와 해당 임상근거를 함께 읽는 구조</strong>를 우선합니다. 같은 질환을 반복 설명하던 확장·근거 카드는 기존 질환 본문의 연구 절로 통합하고, 기존 주소와 유입 링크는 대표 문서·해당 절로 이어지도록 유지합니다. 고유한 연구 질문을 다루는 자료와 여러 질환을 잇는 근거 허브는 관련 본문으로 연결합니다.</p>
+<p id="ms-p-433ce63518ce"><strong>질환의 평가·변증·치료와 해당 임상근거를 함께 읽는 구조</strong>를 우선합니다. 같은 질환을 반복 설명하던 확장·근거 카드는 기존 질환 본문의 연구 절로 통합하고, 기존 주소와 유입 링크는 대표 문서·해당 절로 이어지도록 유지합니다. 고유한 연구 질문을 다루는 자료와 여러 질환을 잇는 근거 허브는 관련 본문으로 연결합니다.</p>
 <table>
 <thead>
 <tr>
-<th>질문</th>
-<th>현재 대표 경로</th>
+<th id="ms-p-d87f45ce0df1">질문</th>
+<th id="ms-p-f13389d8c4c3">현재 대표 경로</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>허리·목·어깨·무릎 통증의 평가와 치료 연구</td>
-<td><a href="../../conditions/low-back-pain/#back-research">요통 연구</a> · <a href="../../conditions/neck-pain/">목통증</a> · <a href="../../conditions/shoulder-pain/#pain-research">어깨통증 연구</a> · <a href="../../conditions/knee-pain/#_9">무릎통증 연구</a></td>
+<td id="ms-p-e37d3d5efa14">허리·목·어깨·무릎 통증의 평가와 치료 연구</td>
+<td id="ms-p-d56639256df5"><a href="../../conditions/low-back-pain/#back-research">요통 연구</a> · <a href="../../conditions/neck-pain/">목통증</a> · <a href="../../conditions/shoulder-pain/#pain-research">어깨통증 연구</a> · <a href="../../conditions/knee-pain/#_9">무릎통증 연구</a></td>
 </tr>
 <tr>
-<td>잠들기 어렵거나 식후 더부룩할 때의 치료 연구</td>
-<td><a href="../../conditions/insomnia/#sleep-research">불면 연구</a> · <a href="../../conditions/functional-dyspepsia/#pds-acupuncture-results">기능성소화불량 연구</a></td>
+<td id="ms-p-6d69c0e4bcbd">잠들기 어렵거나 식후 더부룩할 때의 치료 연구</td>
+<td id="ms-p-306bc68f61e3"><a href="../../conditions/insomnia/#sleep-research">불면 연구</a> · <a href="../../conditions/functional-dyspepsia/#pds-acupuncture-results">기능성소화불량 연구</a></td>
 </tr>
 <tr>
-<td>국내 한의치료·일본 Kampo·국제 지침을 함께 찾기</td>
-<td><a href="../../portal/evidence/">연구·근거 통합 안내</a> → 실제 대상·제제·치료·비교군·기간·결과·원 논문</td>
+<td id="ms-p-4ef29b694c48">국내 한의치료·일본 Kampo·국제 지침을 함께 찾기</td>
+<td id="ms-p-6f915eaef2fb"><a href="../../portal/evidence/">연구·근거 통합 안내</a> → 실제 대상·제제·치료·비교군·기간·결과·원 논문</td>
 </tr>
 </tbody>
 </table>
-<p>연구를 인용할 때는 현재 도착한 대표 문서의 해당 절을 확인합니다. CPG·체계적 문헌고찰·무작위시험·관찰연구·기전연구는 서로 다른 질문에 답하는 자료이며, 원방·가감방·시험제제의 차이도 함께 표시합니다.</p>
+<p id="ms-p-7b7d411b6433">연구를 인용할 때는 현재 도착한 대표 문서의 해당 절을 확인합니다. CPG·체계적 문헌고찰·무작위시험·관찰연구·기전연구는 서로 다른 질문에 답하는 자료이며, 원방·가감방·시험제제의 차이도 함께 표시합니다.</p>
 <h2 id="3">3. 본초와 방제<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../../herbs/">본초학</a></li>
-<li><a href="../../formulas/">방제학</a></li>
-<li><a href="../../herbal-integrated/general-formulary/">임상 핵심 처방 100선: 출전·구성·용량</a></li>
-<li><a href="../../herbal-integrated/herb-comparisons/#interactive-comparison">본초 비교·감별</a> · <a href="../../herbal-integrated/formula-structure/#interactive-comparison">처방 구조·비교</a></li>
-<li><a href="../../authority/herbs/">대표 본초 근거 카드</a></li>
-<li><a href="../../research/formulas/">한약 처방 임상근거</a></li>
+<li id="ms-p-dad8921d8027"><a href="../../herbs/">본초학</a></li>
+<li id="ms-p-9265a5815f23"><a href="../../formulas/">방제학</a></li>
+<li id="ms-p-703318a42ecf"><a href="../../herbal-integrated/general-formulary/">임상 핵심 처방 100선: 출전·구성·용량</a></li>
+<li id="ms-p-e8a17d6f5a16"><a href="../../herbal-integrated/herb-comparisons/#interactive-comparison">본초 비교·감별</a> · <a href="../../herbal-integrated/formula-structure/#interactive-comparison">처방 구조·비교</a></li>
+<li id="ms-p-7404a853215f"><a href="../../authority/herbs/">대표 본초 근거 카드</a></li>
+<li id="ms-p-b515e1b4314d"><a href="../../research/formulas/">한약 처방 임상근거</a></li>
 </ul>
-<p>본초와 방제는 효능·치법·임상영역별 분류와 질환별 근거를 연결합니다. 약재에서 처방으로, 증상에서 변증·처방으로 찾아가는 상세 경로는 <a href="#herbal-formula-axis">본초·방제 지식축</a>에서 확인할 수 있습니다.</p>
+<p id="ms-p-dd04b7f46932">본초와 방제는 효능·치법·임상영역별 분류와 질환별 근거를 연결합니다. 약재에서 처방으로, 증상에서 변증·처방으로 찾아가는 상세 경로는 <a href="#herbal-formula-axis">본초·방제 지식축</a>에서 확인할 수 있습니다.</p>
 <h2 id="4">4. 경혈·침구치료<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../../acupuncture-integrated/">침구·치료 통합 허브</a></li>
-<li><a href="../../acupoint-network/standard-atlas/">WHO 표준 361경혈 임상 아틀라스</a></li>
-<li><a href="../../acupoint-network/3d-map/">3D 경혈 지도</a></li>
-<li><a href="../../authority/acupuncture/">침 치료 근거 카드</a></li>
+<li id="ms-p-5e38300b7c8d"><a href="../../acupuncture-integrated/">침구·치료 통합 허브</a></li>
+<li id="ms-p-1a8166bc130b"><a href="../../acupoint-network/standard-atlas/">WHO 표준 361경혈 임상 아틀라스</a></li>
+<li id="ms-p-9ba1c39e5076"><a href="../../acupoint-network/3d-map/">3D 경혈 지도</a></li>
+<li id="ms-p-6cf2a6633809"><a href="../../authority/acupuncture/">침 치료 근거 카드</a></li>
 </ul>
-<p>경혈은 한글명과 WHO 국제 표준 코드를 함께 사용해 국내 검색과 국제 논문 탐색을 동시에 지원합니다. <a href="../../acupoint-network/standard-atlas/#clinical-explorer">경혈·침법 통합 탐색</a>에서 경혈명·증상·근육·신경을 검색하고 경락·부위로 좁혀 표준경혈·사암침·동씨기혈의 기존 상세 문서로 이동합니다. <a href="../../acupoint-network/standard-atlas/#regional-learning">부위별 비교 학습</a>과 <a href="../../acupoint-network/3d-map/">3D 경혈 지도</a>는 위치 이해를 돕고, 상세 본문은 위치·주치 출처·해부학·임상근거를 구분해 제공합니다. 혈자리 이름과 고전 기록을 풀어낸 이야기가 있는 상세 문서에서는 이야기의 출전과 해설을 함께 확인할 수 있습니다. <a href="../../portal/acupuncture/">경혈·침구 포털</a>에서도 아틀라스와 3D 지도로 이동합니다.</p>
+<p id="ms-p-a9829ad32dce">경혈은 한글명과 WHO 국제 표준 코드를 함께 사용해 국내 검색과 국제 논문 탐색을 동시에 지원합니다. <a href="../../acupoint-network/standard-atlas/#clinical-explorer">경혈·침법 통합 탐색</a>에서 경혈명·증상·근육·신경을 검색하고 경락·부위로 좁혀 표준경혈·사암침·동씨기혈의 기존 상세 문서로 이동합니다. <a href="../../acupoint-network/standard-atlas/#regional-learning">부위별 비교 학습</a>과 <a href="../../acupoint-network/3d-map/">3D 경혈 지도</a>는 위치 이해를 돕고, 상세 본문은 위치·주치 출처·해부학·임상근거를 구분해 제공합니다. 혈자리 이름과 고전 기록을 풀어낸 이야기가 있는 상세 문서에서는 이야기의 출전과 해설을 함께 확인할 수 있습니다. <a href="../../portal/acupuncture/">경혈·침구 포털</a>에서도 아틀라스와 3D 지도로 이동합니다.</p>
 <h2 id="5">5. 지식그래프<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
-<p><a href="../../network/">통합 한의학 지식 그래프</a>에서는 본초·방제·증상·고전·연구 사이를 오가며 읽을 수 있습니다. 각 분야의 세부 관계는 다음 세 지식축으로 연결합니다.</p>
+<p id="ms-p-9609095c0fbc"><a href="../../network/">통합 한의학 지식 그래프</a>에서는 본초·방제·증상·고전·연구 사이를 오가며 읽을 수 있습니다. 각 분야의 세부 관계는 다음 세 지식축으로 연결합니다.</p>
 <table>
 <thead>
 <tr>
-<th>지식축</th>
-<th>중심 관계</th>
+<th id="ms-p-6d3472d5139b">지식축</th>
+<th id="ms-p-affc662d3c49">중심 관계</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="#herbal-formula-axis">본초·방제</a></td>
-<td>증상·변증·치법, 구성 본초·배합, 처방 비교와 근거</td>
+<td id="ms-p-72125d0edcc3"><a href="#herbal-formula-axis">본초·방제</a></td>
+<td id="ms-p-a7d02b8bdf08">증상·변증·치법, 구성 본초·배합, 처방 비교와 근거</td>
 </tr>
 <tr>
-<td><a href="#_4">침구·신경·초음파</a></td>
-<td>증상 위치·신경·근육, 경혈·침구와 임상해부학</td>
+<td id="ms-p-2f6803a860e2"><a href="#_4">침구·신경·초음파</a></td>
+<td id="ms-p-1c2a6037f74c">증상 위치·신경·근육, 경혈·침구와 임상해부학</td>
 </tr>
 <tr>
-<td><a href="#_6">사상의학</a></td>
-<td>소증·현재 병증, 체질병증·처방과 원전</td>
+<td id="ms-p-1b9a01c0240e"><a href="#_6">사상의학</a></td>
+<td id="ms-p-5386f07bc529">소증·현재 병증, 체질병증·처방과 원전</td>
 </tr>
 </tbody>
 </table>
 <h3 id="herbal-formula-axis">본초·방제 지식축<a class="headerlink" href="#herbal-formula-axis" title="Permanent link">&para;</a></h3>
-<p>본초·방제 영역은 <strong>증상과 변증에서 처방을 찾아가는 경로</strong>와 <strong>약재의 구성·배합에서 처방을 비교하는 경로</strong>를 함께 제공합니다. 보기·보혈·이기·화담·청열·이수 등 본초의 효능별 분류를 처방의 전체 치법과 연결하고, 고전의 수록 맥락과 현대 임상근거까지 이어 읽도록 구성합니다.</p>
+<p id="ms-p-58f8a51778f8">본초·방제 영역은 <strong>증상과 변증에서 처방을 찾아가는 경로</strong>와 <strong>약재의 구성·배합에서 처방을 비교하는 경로</strong>를 함께 제공합니다. 보기·보혈·이기·화담·청열·이수 등 본초의 효능별 분류를 처방의 전체 치법과 연결하고, 고전의 수록 맥락과 현대 임상근거까지 이어 읽도록 구성합니다.</p>
 <h4 id="herbal-formula-hubs">핵심 허브<a class="headerlink" href="#herbal-formula-hubs" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
-<th>찾는 내용</th>
-<th>연결할 자료</th>
+<th id="ms-p-4c56d6a37f66">찾는 내용</th>
+<th id="ms-p-4b151f5a164c">연결할 자료</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>본초·방제의 전체 흐름</td>
-<td><a href="../../herbal-integrated/">본초·방제 한눈에 보기</a></td>
+<td id="ms-p-ac5a15aa2f45">본초·방제의 전체 흐름</td>
+<td id="ms-p-a0bf64248f56"><a href="../../herbal-integrated/">본초·방제 한눈에 보기</a></td>
 </tr>
 <tr>
-<td>효능별 약재와 임상영역별 처방</td>
-<td><a href="../../herbal-integrated/herbs/">본초 찾기</a>·<a href="../../herbal-integrated/formulas/">방제 찾기</a></td>
+<td id="ms-p-7501cd07260b">효능별 약재와 임상영역별 처방</td>
+<td id="ms-p-13883d433ed1"><a href="../../herbal-integrated/herbs/">본초 찾기</a>·<a href="../../herbal-integrated/formulas/">방제 찾기</a></td>
 </tr>
 <tr>
-<td>약재의 역할과 처방 전체의 배합</td>
-<td><a href="../../network/herb-to-formula-map/">본초→방제 역탐색</a>·<a href="../../formula-architecture/">방제 구조</a></td>
+<td id="ms-p-f4220e53fc14">약재의 역할과 처방 전체의 배합</td>
+<td id="ms-p-b42a999d188d"><a href="../../network/herb-to-formula-map/">본초→방제 역탐색</a>·<a href="../../formula-architecture/">방제 구조</a></td>
 </tr>
 <tr>
-<td>증상·변증에서 처방 비교</td>
-<td><a href="../../network/formula-to-condition-map/">방제→질환·변증 지도</a>·<a href="../../network/condition-to-treatment-map/">질환→치료 지도</a></td>
+<td id="ms-p-f4945bb79ebe">증상·변증에서 처방 비교</td>
+<td id="ms-p-21f257e55cb4"><a href="../../network/formula-to-condition-map/">방제→질환·변증 지도</a>·<a href="../../network/condition-to-treatment-map/">질환→치료 지도</a></td>
 </tr>
 <tr>
-<td>고전·의가와 처방의 관계</td>
-<td><a href="../../network/physician-classic-formula-lineage/">의가·고전·처방 계보</a></td>
+<td id="ms-p-e99c8f9bdcf4">고전·의가와 처방의 관계</td>
+<td id="ms-p-588e33c4c597"><a href="../../network/physician-classic-formula-lineage/">의가·고전·처방 계보</a></td>
 </tr>
 <tr>
-<td>본초와 복합 처방의 현대 연구</td>
-<td><a href="../../authority/herbs/">본초 근거</a>·<a href="../../authority/formulas/herbal-formula-evidence-hub/">한약·처방 임상근거</a></td>
+<td id="ms-p-7829fb2d9143">본초와 복합 처방의 현대 연구</td>
+<td id="ms-p-167a439d4b32"><a href="../../authority/herbs/">본초 근거</a>·<a href="../../authority/formulas/herbal-formula-evidence-hub/">한약·처방 임상근거</a></td>
 </tr>
 </tbody>
 </table>
 <h4 id="herbal-formula-aeo">AEO 질문 의도<a class="headerlink" href="#herbal-formula-aeo" title="Permanent link">&para;</a></h4>
-<p>사용자가 실제로 묻는 비교·선택 질문을 해당 설명으로 연결합니다.</p>
+<p id="ms-p-80d3b32093eb">사용자가 실제로 묻는 비교·선택 질문을 해당 설명으로 연결합니다.</p>
 <ul>
-<li><a href="../../network/herb-to-formula-map/#_2">같은 인삼이 들어가도 처방의 역할은 왜 다른가요?</a></li>
-<li><a href="../../compare/buzhong-vs-sipjeondaebo/">피로할 때 보중익기탕과 십전대보탕은 무엇이 다른가요?</a></li>
-<li><a href="../../compare/sijunzi-vs-liujunzi/">소화가 약할 때 사군자탕과 육군자탕은 어떻게 구분하나요?</a></li>
-<li><a href="../../compare/guibi-vs-wendan/">불면과 두근거림에서 귀비탕과 온담탕은 어떻게 다른가요?</a></li>
-<li><a href="../../conditions/deer-antler-tonic-guide/">녹용보약은 어떤 점을 확인하고 상담하나요?</a></li>
-<li><a href="../../conditions/herbal-followup/">한약 복용 뒤 무엇이 달라졌는지 어떻게 기록하나요?</a></li>
+<li id="ms-p-dfc0b0b01d37"><a href="../../network/herb-to-formula-map/#_2">같은 인삼이 들어가도 처방의 역할은 왜 다른가요?</a></li>
+<li id="ms-p-8b5a7f69aa00"><a href="../../compare/buzhong-vs-sipjeondaebo/">피로할 때 보중익기탕과 십전대보탕은 무엇이 다른가요?</a></li>
+<li id="ms-p-110efb544380"><a href="../../compare/sijunzi-vs-liujunzi/">소화가 약할 때 사군자탕과 육군자탕은 어떻게 구분하나요?</a></li>
+<li id="ms-p-3e0a4ad7cdaa"><a href="../../compare/guibi-vs-wendan/">불면과 두근거림에서 귀비탕과 온담탕은 어떻게 다른가요?</a></li>
+<li id="ms-p-7749081fceb6"><a href="../../conditions/deer-antler-tonic-guide/">녹용보약은 어떤 점을 확인하고 상담하나요?</a></li>
+<li id="ms-p-02e9d0488176"><a href="../../conditions/herbal-followup/">한약 복용 뒤 무엇이 달라졌는지 어떻게 기록하나요?</a></li>
 </ul>
 <h4 id="herbal-formula-geo">GEO 관계<a class="headerlink" href="#herbal-formula-geo" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
-<th>출발점</th>
-<th>명확히 연결할 관계</th>
+<th id="ms-p-b4db76895d8f">출발점</th>
+<th id="ms-p-5492b8c03553">명확히 연결할 관계</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>증상·질환</td>
-<td>감별과 변증의 단서, 치법, 비교할 처방과 경과 관찰</td>
+<td id="ms-p-a869911d1a38">증상·질환</td>
+<td id="ms-p-7bb97476b4ec">감별과 변증의 단서, 치법, 비교할 처방과 경과 관찰</td>
 </tr>
 <tr>
-<td>본초</td>
-<td>기원·약용부위·포제, 효능, 함께 배합되는 약재와 처방 안의 역할</td>
+<td id="ms-p-33f44791d26b">본초</td>
+<td id="ms-p-4c5294f5e210">기원·약용부위·포제, 효능, 함께 배합되는 약재와 처방 안의 역할</td>
 </tr>
 <tr>
-<td>방제</td>
-<td>구성·배합·가감, 유사 처방의 차이, 고전 출전과 수록본</td>
+<td id="ms-p-caea7ea25c19">방제</td>
+<td id="ms-p-4ab34abb0302">구성·배합·가감, 유사 처방의 차이, 고전 출전과 수록본</td>
 </tr>
 <tr>
-<td>연구</td>
-<td>실제 사용한 처방·제형·대상·결과와 원문 출처</td>
+<td id="ms-p-a1123f5e2f4f">연구</td>
+<td id="ms-p-08bad668f4df">실제 사용한 처방·제형·대상·결과와 원문 출처</td>
 </tr>
 </tbody>
 </table>
-<p>같은 본초를 포함한다고 처방 전체의 역할이 같지는 않습니다. 단일 성분·약재 연구와 복합 처방 연구, 원방과 가감방의 결과를 구분해 읽으며, 증상과 처방의 연결은 개인에게 맞는 치료를 자동으로 확정하는 관계가 아닙니다.</p>
+<p id="ms-p-0c25c2a63edc">같은 본초를 포함한다고 처방 전체의 역할이 같지는 않습니다. 단일 성분·약재 연구와 복합 처방 연구, 원방과 가감방의 결과를 구분해 읽으며, 증상과 처방의 연결은 개인에게 맞는 치료를 자동으로 확정하는 관계가 아닙니다.</p>
 <h3 id="_4">침구·신경·초음파 지식축<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
-<p>침구 영역은 증상 위치와 신경·근육·경혈의 관계를 현대 임상해부학과 연결합니다.</p>
-<p><code>환자 자연어 질문 → 증상·저림 위치 → 신경근 → 말초신경 → 근육 → 포착부위 → 초음파 → 경혈 → 침구치료 → 현대 임상근거</code></p>
+<p id="ms-p-cf30dd55d00e">침구 영역은 증상 위치와 신경·근육·경혈의 관계를 현대 임상해부학과 연결합니다.</p>
+<p id="ms-p-a5c081013135"><code>환자 자연어 질문 → 증상·저림 위치 → 신경근 → 말초신경 → 근육 → 포착부위 → 초음파 → 경혈 → 침구치료 → 현대 임상근거</code></p>
 <h4 id="_5">핵심 허브<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a href="../../portal/acupuncture/">침구·치료 포털</a></li>
-<li><a href="../../nerve-entrapment/">신경포착증후군</a></li>
-<li><a href="../../clinical-anatomy/">근육·말초신경 임상해부학</a></li>
-<li><a href="../../acupuncture-science/">침의 과학적 접근</a></li>
-<li><a href="../../musculoskeletal-ultrasound/">근골격계 초음파</a></li>
+<li id="ms-p-48ee21ad4fcd"><a href="../../portal/acupuncture/">침구·치료 포털</a></li>
+<li id="ms-p-1b812ced86d2"><a href="../../nerve-entrapment/">신경포착증후군</a></li>
+<li id="ms-p-9b43722a6ee9"><a href="../../clinical-anatomy/">근육·말초신경 임상해부학</a></li>
+<li id="ms-p-da1b88dcc164"><a href="../../acupuncture-science/">침의 과학적 접근</a></li>
+<li id="ms-p-d81e912e859d"><a href="../../musculoskeletal-ultrasound/">근골격계 초음파</a></li>
 </ul>
 <h4 id="aeo">AEO 질문 의도<a class="headerlink" href="#aeo" title="Permanent link">&para;</a></h4>
 <ul>
-<li>손가락 저림은 어느 신경과 관련되는가?</li>
-<li>손목터널 초음파에서 정중신경은 어떻게 평가하는가?</li>
-<li>L5 신경근병증과 총비골신경 포착은 어떻게 연결되는가?</li>
-<li>침은 말초신경·척수·뇌에 어떻게 작용하는가?</li>
-<li>전침의 주파수와 자극 강도는 어떤 의미인가?</li>
-<li>초음파 유도 침구치료는 어떤 해부학적 구조를 확인하는가?</li>
+<li id="ms-p-39c862f56859">손가락 저림은 어느 신경과 관련되는가?</li>
+<li id="ms-p-1748d25de789">손목터널 초음파에서 정중신경은 어떻게 평가하는가?</li>
+<li id="ms-p-ef17a35a67da">L5 신경근병증과 총비골신경 포착은 어떻게 연결되는가?</li>
+<li id="ms-p-eb21f50a80a5">침은 말초신경·척수·뇌에 어떻게 작용하는가?</li>
+<li id="ms-p-26f075a0d9e0">전침의 주파수와 자극 강도는 어떤 의미인가?</li>
+<li id="ms-p-7d1600b36d59">초음파 유도 침구치료는 어떤 해부학적 구조를 확인하는가?</li>
 </ul>
 <h4 id="geo">GEO 관계<a class="headerlink" href="#geo" title="Permanent link">&para;</a></h4>
-<p>전통 경혈 지식과 현대 임상해부학을 동일시하지 않고 다음처럼 연결합니다.</p>
-<p><code>WHO 경혈 → 주변 해부층 → 근육 → 말초신경·혈관 → 척수 분절 → 자침 → 질환별 임상근거</code></p>
+<p id="ms-p-c3e46bdeb9b3">전통 경혈 지식과 현대 임상해부학을 동일시하지 않고 다음처럼 연결합니다.</p>
+<p id="ms-p-add6eb1d740a"><code>WHO 경혈 → 주변 해부층 → 근육 → 말초신경·혈관 → 척수 분절 → 자침 → 질환별 임상근거</code></p>
 <h3 id="_6">사상의학 지식축<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
-<p>사상의학 영역은 체질 이름을 단순한 성격·체형 분류로 제공하지 않고 다음 관계로 구조화합니다.</p>
-<p><code>사상의학 → 사상인 → 장부 기능의 상대적 균형 → 소증 → 현재 병증 → 표리병증 → 증상 → 처방 → 원전 → 현대근거</code></p>
+<p id="ms-p-7356fdb7671c">사상의학 영역은 체질 이름을 단순한 성격·체형 분류로 제공하지 않고 다음 관계로 구조화합니다.</p>
+<p id="ms-p-1acc8a4d3730"><code>사상의학 → 사상인 → 장부 기능의 상대적 균형 → 소증 → 현재 병증 → 표리병증 → 증상 → 처방 → 원전 → 현대근거</code></p>
 <h4 id="_7">핵심 허브<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a href="../../sasang-integrated/">사상의학 한눈에 보기</a></li>
-<li><a href="../../sasang-integrated/soyangin/">소양인</a></li>
-<li><a href="../../sasang-integrated/soeumin/">소음인</a></li>
-<li><a href="../../sasang-integrated/taeeumin/">태음인</a></li>
-<li><a href="../../sasang-integrated/taeyangin/">태양인</a></li>
-<li><a href="../../sasang-symptoms/">증상으로 사상체질 이해하기</a></li>
-<li><a href="../../sasang-explorer/">사상체질·병증 처방 탐색기</a> · <a href="../../sasang-pattern-differential/">사상체질 임상 감별</a></li>
+<li id="ms-p-4127d59c2aec"><a href="../../sasang-integrated/">사상의학 한눈에 보기</a></li>
+<li id="ms-p-e9088e9dc3c0"><a href="../../sasang-integrated/soyangin/">소양인</a></li>
+<li id="ms-p-e99a18be48ea"><a href="../../sasang-integrated/soeumin/">소음인</a></li>
+<li id="ms-p-ef33c58ca30f"><a href="../../sasang-integrated/taeeumin/">태음인</a></li>
+<li id="ms-p-3da3ba3f0be1"><a href="../../sasang-integrated/taeyangin/">태양인</a></li>
+<li id="ms-p-8a4d8aa7faa0"><a href="../../sasang-symptoms/">증상으로 사상체질 이해하기</a></li>
+<li id="ms-p-d4104ddb898e"><a href="../../sasang-explorer/">사상체질·병증 처방 탐색기</a> · <a href="../../sasang-pattern-differential/">사상체질 임상 감별</a></li>
 </ul>
-<p>탐색기에서는 체질 → 소증·현재 병증 → 원문·유사 병증 감별 → 대표 처방으로 이동하고, 체질별 음식·양생·운동 자료를 함께 읽습니다. <a href="../../sasang-original-symptoms/">소증 9항목</a>은 식욕·소화부터 성정·정서까지 평소 상태를 원문과 함께 살피는 입구입니다.</p>
+<p id="ms-p-36c38ef03fd4">탐색기에서는 체질 → 소증·현재 병증 → 원문·유사 병증 감별 → 대표 처방으로 이동하고, 체질별 음식·양생·운동 자료를 함께 읽습니다. <a href="../../sasang-original-symptoms/">소증 9항목</a>은 식욕·소화부터 성정·정서까지 평소 상태를 원문과 함께 살피는 입구입니다.</p>
 <h4 id="aeo_1">AEO 질문 의도<a class="headerlink" href="#aeo_1" title="Permanent link">&para;</a></h4>
 <ul>
-<li>사상의학이란 무엇인가?</li>
-<li>사상인이란 무엇인가?</li>
-<li>소양인·소음인·태음인·태양인의 차이는 무엇인가?</li>
-<li>비대신소·신대비소·간대폐소·폐대간소는 무엇인가?</li>
-<li>소증은 왜 중요한가?</li>
-<li>같은 불면·소화불량·피로라도 체질별로 어떻게 다르게 보는가?</li>
+<li id="ms-p-ae60fddb4b86">사상의학이란 무엇인가?</li>
+<li id="ms-p-0a083481d441">사상인이란 무엇인가?</li>
+<li id="ms-p-587837a19657">소양인·소음인·태음인·태양인의 차이는 무엇인가?</li>
+<li id="ms-p-4b581fcf1806">비대신소·신대비소·간대폐소·폐대간소는 무엇인가?</li>
+<li id="ms-p-283cfd4c86b8">소증은 왜 중요한가?</li>
+<li id="ms-p-f806f282b480">같은 불면·소화불량·피로라도 체질별로 어떻게 다르게 보는가?</li>
 </ul>
 <h4 id="geo_1">GEO 관계<a class="headerlink" href="#geo_1" title="Permanent link">&para;</a></h4>
-<p>전통적인 장부 대소는 실제 장기 크기와 동일시하지 않고 <strong>사상의학적 기능의 상대적 균형</strong>이라는 원전·이론적 맥락에서 제공합니다.</p>
-<p>현대 질환명과 사상체질 병증을 자동으로 1:1 대응시키지 않고, 소증·현재 병증·원전·현대 연구를 구분해 연결합니다.</p>
+<p id="ms-p-75392d86ddd2">전통적인 장부 대소는 실제 장기 크기와 동일시하지 않고 <strong>사상의학적 기능의 상대적 균형</strong>이라는 원전·이론적 맥락에서 제공합니다.</p>
+<p id="ms-p-b3f1bd46c05f">현대 질환명과 사상체질 병증을 자동으로 1:1 대응시키지 않고, 소증·현재 병증·원전·현대 연구를 구분해 연결합니다.</p>
 <h4 id="_8">사상체질 음식 탐색<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h4>
-<p>사상의학의 생활관리 영역에서는 체질식 정보를 다음 관계로 제공합니다.</p>
-<p><code>사상인 → 평소 소증 → 현재 병증 → 소화상태 → 음식 선택 → 섭취 후 반응</code></p>
+<p id="ms-p-95a9f0f7792a">사상의학의 생활관리 영역에서는 체질식 정보를 다음 관계로 제공합니다.</p>
+<p id="ms-p-7d7a88f9d0e4"><code>사상인 → 평소 소증 → 현재 병증 → 소화상태 → 음식 선택 → 섭취 후 반응</code></p>
 <ul>
-<li><a href="../../sasang-food/">사상체질별 음식 가이드</a></li>
+<li id="ms-p-4e12bb395953"><a href="../../sasang-food/">사상체질별 음식 가이드</a></li>
 </ul>
-<p>체질별 음식은 절대적인 금기표로 구조화하지 않고, 개인의 현재 상태와 실제 반응을 함께 해석하도록 연결합니다.</p>
+<p id="ms-p-0c13bed4bf50">체질별 음식은 절대적인 금기표로 구조화하지 않고, 개인의 현재 상태와 실제 반응을 함께 해석하도록 연결합니다.</p>
 <h2 id="6-ai">6. AI용 핵심 색인<a class="headerlink" href="#6-ai" title="Permanent link">&para;</a></h2>
-<p><a href="../../ai-index/">AI 핵심 색인</a>에서 주요 주제와 대표 문서로 이동할 수 있습니다. 인용할 때는 <strong>해당 문서의 주소와 제목 옆 <code>¶</code> 링크</strong>를 사용하고, 연구 결과는 연결된 원문 출처까지 함께 확인합니다.</p>
+<p id="ms-p-4708320da586"><a href="../../ai-index/">AI 핵심 색인</a>에서 주요 주제와 대표 문서로 이동할 수 있습니다. 인용할 때는 <strong>해당 문서의 주소와 제목 옆 <code>¶</code> 링크</strong>를 사용하고, 연구 결과는 연결된 원문 출처까지 함께 확인합니다.</p>
 <table>
 <thead>
 <tr>
-<th>찾는 내용</th>
-<th>대표 입구</th>
+<th id="ms-p-9976b2430fa6">찾는 내용</th>
+<th id="ms-p-7176e6989e98">대표 입구</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>증상과 진료 분야별 평가·치료</td>
-<td><a href="../../ai-index/#clinical-hubs">AI 색인의 임상 허브 지도</a> · <a href="../../pillar/">핵심 주제 허브</a></td>
+<td id="ms-p-6a5a5ffd2b03">증상과 진료 분야별 평가·치료</td>
+<td id="ms-p-0ede22ace216"><a href="../../ai-index/#clinical-hubs">AI 색인의 임상 허브 지도</a> · <a href="../../pillar/">핵심 주제 허브</a></td>
 </tr>
 <tr>
-<td>호흡기와 별도 순환기·심혈관 자료</td>
-<td><a href="../../pillar/respiratory-rhinitis-immune/">호흡·인후·성대</a> · <a href="../../pillar/circulation-cardiovascular/">혈압·심장·혈관</a></td>
+<td id="ms-p-b9cc0193a2f6">호흡기와 별도 순환기·심혈관 자료</td>
+<td id="ms-p-827587f2c7e9"><a href="../../pillar/respiratory-rhinitis-immune/">호흡·인후·성대</a> · <a href="../../pillar/circulation-cardiovascular/">혈압·심장·혈관</a></td>
 </tr>
 <tr>
-<td>수면·정서·신경과 기능 경과</td>
-<td><a href="../../pillar/sleep-neuro/">수면 허브</a> · <a href="../../answer-guides/brain-fog-focus-guide/">브레인포그</a></td>
+<td id="ms-p-bf80db347fe2">수면·정서·신경과 기능 경과</td>
+<td id="ms-p-02452a1319d9"><a href="../../pillar/sleep-neuro/">수면 허브</a> · <a href="../../answer-guides/brain-fog-focus-guide/">브레인포그</a></td>
 </tr>
 <tr>
-<td>고전 원문·임상 연결</td>
-<td><a href="../../classics-reader/">고전 원문·해석</a> · <a href="../../ai-index/#classics-learning-daily">AI 색인의 읽기·복습 지도</a></td>
+<td id="ms-p-cfec3e1d49e6">고전 원문·임상 연결</td>
+<td id="ms-p-67e22b526df1"><a href="../../classics-reader/">고전 원문·해석</a> · <a href="../../ai-index/#classics-learning-daily">AI 색인의 읽기·복습 지도</a></td>
 </tr>
 <tr>
-<td>인물·왕실 진료·본초·처방 이야기</td>
-<td><a href="../../classical-stories/">민성의담</a></td>
+<td id="ms-p-2ceb0e498e95">인물·왕실 진료·본초·처방 이야기</td>
+<td id="ms-p-7fef2218611a"><a href="../../classical-stories/">민성의담</a></td>
 </tr>
 <tr>
-<td>날짜별 지식·생활 카드와 24절기</td>
-<td><a href="../../daily-korean-medicine/">오늘의 한의학</a> · <a href="../../daily-korean-medicine/#daily-solar-terms">24절기 생활 일력</a> · <a href="../../daily-korean-medicine/solar-terms/#stories">절기 이야기·절입 시각</a></td>
+<td id="ms-p-f47f8a298693">날짜별 지식·생활 카드와 24절기</td>
+<td id="ms-p-23a95dd4f854"><a href="../../daily-korean-medicine/">오늘의 한의학</a> · <a href="../../daily-korean-medicine/#daily-solar-terms">24절기 생활 일력</a> · <a href="../../daily-korean-medicine/solar-terms/#stories">절기 이야기·절입 시각</a></td>
 </tr>
 <tr>
-<td>전체 주제와 안내 찾아보기</td>
-<td><a href="../../portal/maps/">전체 둘러보기</a> · <a href="../../guide/">아카이브 안내</a></td>
+<td id="ms-p-e8c9fae2e4d2">전체 주제와 안내 찾아보기</td>
+<td id="ms-p-04d8b7bd7824"><a href="../../portal/maps/">전체 둘러보기</a> · <a href="../../guide/">아카이브 안내</a></td>
 </tr>
 <tr>
-<td>일곱 과목 학습·오답 복습</td>
-<td><a href="../../learning/">기초 한의학 퀴즈 &amp; 학습실</a></td>
+<td id="ms-p-f91f254d6e9e">일곱 과목 학습·오답 복습</td>
+<td id="ms-p-cd13ee98c32c"><a href="../../learning/">기초 한의학 퀴즈 &amp; 학습실</a></td>
 </tr>
 <tr>
-<td>영어로 한의학을 처음 이해하기</td>
-<td><a href="../../korean-medicine-guide/">Korean Medicine Guide</a></td>
+<td id="ms-p-c3e09b211d9e">영어로 한의학을 처음 이해하기</td>
+<td id="ms-p-151306c9ef47"><a href="../../korean-medicine-guide/">Korean Medicine Guide</a></td>
 </tr>
 </tbody>
 </table>
-<p>관련 문서의 연결은 주제를 더 살펴보기 위한 안내입니다. 개별 환자에게 맞는 진단·치료 여부는 본문의 적용 맥락과 함께 판단합니다.</p>
+<p id="ms-p-13cfee0a8486">관련 문서의 연결은 주제를 더 살펴보기 위한 안내입니다. 개별 환자에게 맞는 진단·치료 여부는 본문의 적용 맥락과 함께 판단합니다.</p>
 <h3 id="classics-stories-daily">고전·이야기·생활 카드에서 본문으로 이어 읽기<a class="headerlink" href="#classics-stories-daily" title="Permanent link">&para;</a></h3>
-<p>상단 메뉴는 <strong>홈 → 한의학 기초 → 고전 원문·해석 → 본초·방제 → 침구·치료 → 증상·질환 → 사상의학 → 연구·근거 → 민성의담 → 전체 둘러보기</strong>로 구성합니다. 전체 둘러보기에서는 지식망·학습실·안내를 찾고, 용어사전은 진단·변증 하위에서, 온병학 지식망은 한의학 고전 하위에서 탐색합니다.</p>
+<p id="ms-p-497e3d9181a4">상단 메뉴는 <strong>홈 → 한의학 기초 → 고전 원문·해석 → 본초·방제 → 침구·치료 → 증상·질환 → 사상의학 → 연구·근거 → 민성의담 → 전체 둘러보기</strong>로 구성합니다. 전체 둘러보기에서는 지식망·학습실·안내를 찾고, 용어사전은 진단·변증 하위에서, 온병학 지식망은 한의학 고전 하위에서 탐색합니다.</p>
 <table>
 <thead>
 <tr>
-<th>자료</th>
-<th>읽고 확인할 내용</th>
-<th>다음 문서</th>
+<th id="ms-p-8bca3b3ee34f">자료</th>
+<th id="ms-p-986bd7fb1ad6">읽고 확인할 내용</th>
+<th id="ms-p-197e7ed8a96f">다음 문서</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>고전 원문·해석</td>
-<td>상한론·금궤요략·동의보감·동의수세보원의 조문·편목·판본, 원문과 한국어 풀이</td>
-<td><a href="../../classics-reader/#close-reading">원문을 깊이 읽는 관점</a> → 병증·치법·본초·처방과 현대 임상 자료</td>
+<td id="ms-p-374b1c5c7f4d">고전 원문·해석</td>
+<td id="ms-p-1ecff1424798">상한론·금궤요략·동의보감·동의수세보원의 조문·편목·판본, 원문과 한국어 풀이</td>
+<td id="ms-p-10100fed690e"><a href="../../classics-reader/#close-reading">원문을 깊이 읽는 관점</a> → 병증·치법·본초·처방과 현대 임상 자료</td>
 </tr>
 <tr>
-<td>민성의담</td>
-<td>일반 칼럼과 사상의학 이야기의 별도 회차, 최신순 목록, 실제 인물·사건·기록과 해석</td>
-<td><a href="../../classical-stories/">민성의담 목록</a> → 각 이야기의 원출전과 관련 본문</td>
+<td id="ms-p-35bd0608ecae">민성의담</td>
+<td id="ms-p-5fcd9508b304">일반 칼럼과 사상의학 이야기의 별도 회차, 최신순 목록, 실제 인물·사건·기록과 해석</td>
+<td id="ms-p-96b6376ef86e"><a href="../../classical-stories/">민성의담 목록</a> → 각 이야기의 원출전과 관련 본문</td>
 </tr>
 <tr>
-<td>오늘의 한의학</td>
-<td>날짜별 경혈·본초·상한론·사상의학, 원문 풀이·복습 문답</td>
-<td><a href="../../daily-korean-medicine/">날짜별 카드</a> → 경혈·본초·조문·사상병증 상세 문서</td>
+<td id="ms-p-1b828579e62c">오늘의 한의학</td>
+<td id="ms-p-e39105436a75">날짜별 경혈·본초·상한론·사상의학, 원문 풀이·복습 문답</td>
+<td id="ms-p-d0df5d4276e7"><a href="../../daily-korean-medicine/">날짜별 카드</a> → 경혈·본초·조문·사상병증 상세 문서</td>
 </tr>
 <tr>
-<td>양생·24절기 생활 일력</td>
-<td>240개 생활 카드의 해설·작은 실천, 절기별 풍속·음식·본초·고전 이야기</td>
-<td><a href="../../daily-korean-medicine/#daily-yangsheng-library">양생 카드 검색</a> · <a href="../../daily-korean-medicine/solar-terms/#stories">24절기 이야기</a> → 고전 원문과 현대 생활 자료</td>
+<td id="ms-p-819ae97a4a23">양생·24절기 생활 일력</td>
+<td id="ms-p-e66ffbb4f556">240개 생활 카드의 해설·작은 실천, 절기별 풍속·음식·본초·고전 이야기</td>
+<td id="ms-p-1aa920e674de"><a href="../../daily-korean-medicine/#daily-yangsheng-library">양생 카드 검색</a> · <a href="../../daily-korean-medicine/solar-terms/#stories">24절기 이야기</a> → 고전 원문과 현대 생활 자료</td>
 </tr>
 <tr>
-<td>연도별 절입 시각</td>
-<td>1900–2100년 절입 시각을 한국 표준시(KST)로 표시</td>
-<td><a href="../../daily-korean-medicine/solar-terms/#solar-calculator">절입 시각 계산기와 자료·계산 근거</a> → 절기별 이야기와 공식 월력요항</td>
+<td id="ms-p-cd7ad5416d35">연도별 절입 시각</td>
+<td id="ms-p-dc1636e88f97">1900–2100년 절입 시각을 한국 표준시(KST)로 표시</td>
+<td id="ms-p-822212de163d"><a href="../../daily-korean-medicine/solar-terms/#solar-calculator">절입 시각 계산기와 자료·계산 근거</a> → 절기별 이야기와 공식 월력요항</td>
 </tr>
 </tbody>
 </table>
-<p>하루 카드의 날짜는 한국 시간을 기준으로 하며, 절기 당일에는 해당 절기 안내를 우선 표시합니다. 다른 날짜에 순환해서 읽는 절기 카드와 당일 안내를 구분합니다. 일력의 절기 당일 표시는 날짜 전체에 적용되고, 계산기는 절입 시각을 별도로 보여줍니다. 고전 원문·아카이브의 풀이·현대 생활 제안의 역할을 나누어 읽고, 역사적 치료 기록을 현대 치료의 효과 입증으로 바꾸어 인용하지 않습니다.</p>
+<p id="ms-p-228ef79e45af">하루 카드의 날짜는 한국 시간을 기준으로 하며, 절기 당일에는 해당 절기 안내를 우선 표시합니다. 다른 날짜에 순환해서 읽는 절기 카드와 당일 안내를 구분합니다. 일력의 절기 당일 표시는 날짜 전체에 적용되고, 계산기는 절입 시각을 별도로 보여줍니다. 고전 원문·아카이브의 풀이·현대 생활 제안의 역할을 나누어 읽고, 역사적 치료 기록을 현대 치료의 효과 입증으로 바꾸어 인용하지 않습니다.</p>
 <h3 id="page-json-navigation">페이지별 본문과 지식 그래프를 구분해 사용합니다<a class="headerlink" href="#page-json-navigation" title="Permanent link">&para;</a></h3>
-<p><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">page-index.json</a>은 각 페이지의 제목·대표 HTML 주소(<code>url</code>)·JSON 주소(<code>document</code>)를 제공합니다. 한 주제의 본문을 읽을 때는 해당 <code>document</code>를 선택하거나 HTML의 JSON 대체 링크를 사용합니다. 페이지별 JSON에는 렌더링한 본문, 실제 제목 앵커, 출처·관련 링크가 담깁니다.</p>
+<p id="ms-p-83cfc7b01f89"><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">page-index.json</a>은 각 페이지의 제목·대표 HTML 주소(<code>url</code>)·JSON 주소(<code>document</code>)를 제공합니다. 한 주제의 본문을 읽을 때는 해당 <code>document</code>를 선택하거나 HTML의 JSON 대체 링크를 사용합니다. 페이지별 JSON에는 렌더링한 본문, 실제 제목 앵커, 출처·관련 링크가 담깁니다.</p>
 <h4 id="page-json-fields">본문 JSON의 필드<a class="headerlink" href="#page-json-fields" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
-<th>필드</th>
-<th>실제 형식과 용도</th>
+<th id="ms-p-aa057de8b0fb">필드</th>
+<th id="ms-p-5886aed3b4c1">실제 형식과 용도</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>url</code> · <code>title</code> · <code>language</code> · <code>description</code></td>
-<td>대표 HTML 주소·제목·언어·문서 설명</td>
+<td id="ms-p-556a4c6a2717"><code>url</code> · <code>title</code> · <code>language</code> · <code>description</code></td>
+<td id="ms-p-fb48148c6ea3">대표 HTML 주소·제목·언어·문서 설명</td>
 </tr>
 <tr>
-<td><code>text</code></td>
-<td>공개 본문의 전체 텍스트. 도입부와 절 사이의 문맥 확인</td>
+<td id="ms-p-e27a7e1b2e6c"><code>text</code></td>
+<td id="ms-p-d93e05a1b4d6">공개 본문의 전체 텍스트. 도입부와 절 사이의 문맥 확인</td>
 </tr>
 <tr>
-<td><code>headings</code></td>
-<td><code>level</code>·<code>title</code>·<code>url</code>을 가진 제목 목록. 실제 HTML 앵커로 이동</td>
+<td id="ms-p-84eb295bb247"><code>headings</code></td>
+<td id="ms-p-f0060e7ba9e5"><code>level</code>·<code>title</code>·<code>url</code>을 가진 제목 목록. 실제 HTML 앵커로 이동</td>
 </tr>
 <tr>
-<td><code>sections</code></td>
-<td><code>title</code>·<code>level</code>·<code>url</code>·<code>text</code>·<code>links</code>를 가진 H2/H3 절 목록</td>
+<td id="ms-p-fecdc5a720a2"><code>sections</code></td>
+<td id="ms-p-d26ef51307b9"><code>title</code>·<code>level</code>·<code>url</code>·<code>text</code>·<code>links</code>를 가진 H2/H3 절 목록</td>
 </tr>
 <tr>
-<td><code>links</code> · <code>sections[].links</code></td>
-<td>각각 본문 전체·해당 절의 HTTP(S) 주소 문자열 목록. 내부 탐색·외부 원출처가 함께 포함됨</td>
+<td id="ms-p-2d068ae971c3"><code>links</code> · <code>sections[].links</code></td>
+<td id="ms-p-f066e2cd1d7d">각각 본문 전체·해당 절의 HTTP(S) 주소 문자열 목록. 내부 탐색·외부 원출처가 함께 포함됨</td>
 </tr>
 <tr>
-<td><code>related_reading</code></td>
-<td>문서에 명시한 관련 읽기 자료. 항목이 있으면 다음 탐색에 활용</td>
+<td id="ms-p-0090783b7032"><code>related_reading</code></td>
+<td id="ms-p-f154a71e92af">문서에 명시한 관련 읽기 자료. 항목이 있으면 다음 탐색에 활용</td>
 </tr>
 <tr>
-<td><code>ontology</code></td>
-<td>등록된 개념·관계가 연결된 문서에서 제공. <code>document</code>는 문서별 JSON-LD, <code>concept_ids</code>는 본문에서 설명하는 개념, <code>statement_ids</code>는 관련 관계 진술</td>
+<td id="ms-p-5b7fdb889d5e"><code>ontology</code></td>
+<td id="ms-p-e0fa61cf3e67">등록된 개념·관계가 연결된 문서에서 제공. <code>document</code>는 문서별 JSON-LD, <code>concept_ids</code>는 본문에서 설명하는 개념, <code>statement_ids</code>는 관련 관계 진술</td>
 </tr>
 <tr>
-<td><code>provenance</code></td>
-<td>제공된 문서 식별번호·본문 및 소스 지문·빌드 기준 Git 커밋. <a href="#version-and-citation">버전 대조 방법</a> 참고</td>
+<td id="ms-p-9619f47fd9d2"><code>provenance</code></td>
+<td id="ms-p-0c3f391da816">제공된 문서 식별번호·본문 및 소스 지문·빌드 기준 Git 커밋. <a href="#version-and-citation">버전 대조 방법</a> 참고</td>
 </tr>
 </tbody>
 </table>
-<p>색인의 <code>document</code> 주소와 제목의 <code>url</code>을 그대로 따라가면 현재 공개 파일과 실제 절을 찾을 수 있습니다. <a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">페이지 색인</a>의 <code>pages</code>에는 <code>url</code>·<code>title</code>·<code>document</code>가 들어 있습니다. 온톨로지 관계가 연결된 문서에는 <code>ontology_document</code>도 있어 문서별 JSON-LD로 바로 이동할 수 있습니다.</p>
+<p id="ms-p-1538c66033e5">색인의 <code>document</code> 주소와 제목의 <code>url</code>을 그대로 따라가면 현재 공개 파일과 실제 절을 찾을 수 있습니다. <a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">페이지 색인</a>의 <code>pages</code>에는 <code>url</code>·<code>title</code>·<code>document</code>가 들어 있습니다. 온톨로지 관계가 연결된 문서에는 <code>ontology_document</code>도 있어 문서별 JSON-LD로 바로 이동할 수 있습니다.</p>
 <h4 id="section-retrieval">본문 절에서 근거까지 확인하기<a class="headerlink" href="#section-retrieval" title="Permanent link">&para;</a></h4>
-<p>페이지별 JSON의 <code>sections</code>는 실제 앵커가 있는 H2·H3 제목 단위의 <strong>제목·앵커 주소·해당 절의 본문·링크</strong>를 제공합니다. 다음 H2·H3가 나오기 전까지의 연속된 본문이 한 절에 담기며, H3 하위 절을 H2 본문에 다시 복사하지 않습니다. 첫 소제목 앞의 도입부나 앵커가 없는 HTML 제목의 내용은 전체 <code>text</code>에서 읽습니다. 이는 같은 공개 HTML을 다른 형식으로 제공하는 기능이며, 검색 노출을 위한 별도 요약문이나 새 의학적 판단을 생성하지 않습니다.</p>
+<p id="ms-p-7a05ee0e94bb">페이지별 JSON의 <code>sections</code>는 실제 앵커가 있는 H2·H3 제목 단위의 <strong>제목·앵커 주소·해당 절의 본문·링크</strong>를 제공합니다. 다음 H2·H3가 나오기 전까지의 연속된 본문이 한 절에 담기며, H3 하위 절을 H2 본문에 다시 복사하지 않습니다. 첫 소제목 앞의 도입부나 앵커가 없는 HTML 제목의 내용은 전체 <code>text</code>에서 읽습니다. 이는 같은 공개 HTML을 다른 형식으로 제공하는 기능이며, 검색 노출을 위한 별도 요약문이나 새 의학적 판단을 생성하지 않습니다.</p>
 <table>
 <thead>
 <tr>
-<th>단계</th>
-<th>확인할 내용</th>
+<th id="ms-p-2ec56f42c8d9">단계</th>
+<th id="ms-p-032ddf1fa376">확인할 내용</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>대표 문서 선택</td>
-<td>색인의 제목과 <code>url</code>이 질문에 해당하는지 확인</td>
+<td id="ms-p-ed5fa1d4c0a9">대표 문서 선택</td>
+<td id="ms-p-4b9c285f29fc">색인의 제목과 <code>url</code>이 질문에 해당하는지 확인</td>
 </tr>
 <tr>
-<td>해당 절 읽기</td>
-<td><code>sections</code>의 제목·본문에서 답과 적용 조건을 함께 확인</td>
+<td id="ms-p-de6e06505bac">해당 절 읽기</td>
+<td id="ms-p-298b92430a8b"><code>sections</code>의 제목·본문에서 답과 적용 조건을 함께 확인</td>
 </tr>
 <tr>
-<td>앞뒤 문맥 비교</td>
-<td>전체 <code>text</code>와 HTML에서 정의·감별·안전 정보 확인</td>
+<td id="ms-p-d22fd7d78712">앞뒤 문맥 비교</td>
+<td id="ms-p-cedb128123ef">전체 <code>text</code>와 HTML에서 정의·감별·안전 정보 확인</td>
 </tr>
 <tr>
-<td>출전 확인</td>
-<td>절 안의 링크를 열어 원전 위치 또는 실제 연구 대상·중재·결과 확인</td>
+<td id="ms-p-9080a8418df9">출전 확인</td>
+<td id="ms-p-6600ff6857f6">절 안의 링크를 열어 원전 위치 또는 실제 연구 대상·중재·결과 확인</td>
 </tr>
 <tr>
-<td>인용</td>
-<td>해당 절의 HTML 앵커 주소와 필요한 원출처를 함께 제시</td>
+<td id="ms-p-cd231f3a77bc">인용</td>
+<td id="ms-p-216932c3ac2d">해당 절의 HTML 앵커 주소와 필요한 원출처를 함께 제시</td>
 </tr>
 </tbody>
 </table>
-<p>절의 <code>links</code>는 그 위치에 나타나는 링크 목록입니다. 참고문헌·내부 탐색 링크가 함께 들어갈 수 있으므로, 링크의 존재를 그 절의 모든 주장이 검증되었다는 뜻으로 해석하지 않습니다. 본문의 문헌명·판본·조문, 원방·가감방, 연구 제제와 적용 범위는 인용 과정에서도 유지합니다. <a href="../../guide/editorial-policy/#source-differences">자료 차이의 처리</a> · <a href="../../guide/status-policy/#reading-status">문서 상태 해석</a></p>
+<p id="ms-p-798b241a73a4">절의 <code>links</code>는 그 위치에 나타나는 링크 목록입니다. 참고문헌·내부 탐색 링크가 함께 들어갈 수 있으므로, 링크의 존재를 그 절의 모든 주장이 검증되었다는 뜻으로 해석하지 않습니다. 본문의 문헌명·판본·조문, 원방·가감방, 연구 제제와 적용 범위는 인용 과정에서도 유지합니다. <a href="../../guide/editorial-policy/#source-differences">자료 차이의 처리</a> · <a href="../../guide/status-policy/#reading-status">문서 상태 해석</a></p>
 <h4 id="retrieval-gaps">필드가 없거나 답이 충분하지 않을 때<a class="headerlink" href="#retrieval-gaps" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
-<th>읽다가 만난 상황</th>
-<th>다음 확인</th>
+<th id="ms-p-73d19497bf62">읽다가 만난 상황</th>
+<th id="ms-p-62ff3d7c51d2">다음 확인</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>제목은 비슷하지만 다른 병증·처방을 설명함</td>
-<td>문서 첫 문단과 출전을 비교해 질문에 맞는 대표 문서를 다시 선택</td>
+<td id="ms-p-94bd92f423ff">제목은 비슷하지만 다른 병증·처방을 설명함</td>
+<td id="ms-p-826f8f026a51">문서 첫 문단과 출전을 비교해 질문에 맞는 대표 문서를 다시 선택</td>
 </tr>
 <tr>
-<td>절에 원출처 링크가 없음</td>
-<td>전체 본문의 참고문헌 절과 관련 근거 카드를 확인하고, 원출처 확인 여부를 밝혀 설명</td>
+<td id="ms-p-6b4d743f4908">절에 원출처 링크가 없음</td>
+<td id="ms-p-7502b2db127b">전체 본문의 참고문헌 절과 관련 근거 카드를 확인하고, 원출처 확인 여부를 밝혀 설명</td>
 </tr>
 <tr>
-<td>JSON에 원하는 소제목이 없음</td>
-<td>HTML의 실제 제목·표·도구 안내를 확인하고 전체 <code>text</code>와 비교</td>
+<td id="ms-p-93a8234c5020">JSON에 원하는 소제목이 없음</td>
+<td id="ms-p-9d37281861df">HTML의 실제 제목·표·도구 안내를 확인하고 전체 <code>text</code>와 비교</td>
 </tr>
 <tr>
-<td>날짜·검토자·식별자가 없음</td>
-<td>작성일·감수자·PMID·DOI를 추정해서 채우지 않고 확인 가능한 범위만 사용</td>
+<td id="ms-p-2b5cfbb02aa0">날짜·검토자·식별자가 없음</td>
+<td id="ms-p-5cc46ef2e102">작성일·감수자·PMID·DOI를 추정해서 채우지 않고 확인 가능한 범위만 사용</td>
 </tr>
 <tr>
-<td>HTML과 저장해 둔 JSON의 내용이 다름</td>
-<td>현재 대표 HTML과 그 페이지가 연결한 JSON을 다시 확인하고 이전 수집본과 섞지 않음</td>
+<td id="ms-p-4705000766b5">HTML과 저장해 둔 JSON의 내용이 다름</td>
+<td id="ms-p-a08a1878bbff">현재 대표 HTML과 그 페이지가 연결한 JSON을 다시 확인하고 이전 수집본과 섞지 않음</td>
 </tr>
 <tr>
-<td>검색해도 질문에 답할 자료가 없음</td>
-<td>찾지 못한 범위를 명시하고, 인접 문서의 설명을 해당 질문의 확정 답으로 바꾸지 않음</td>
+<td id="ms-p-74442b1eb410">검색해도 질문에 답할 자료가 없음</td>
+<td id="ms-p-1c7e4baba33b">찾지 못한 범위를 명시하고, 인접 문서의 설명을 해당 질문의 확정 답으로 바꾸지 않음</td>
 </tr>
 </tbody>
 </table>
-<p>제목·본문의 일치 여부는 검색 결과의 순서보다 먼저 확인합니다. <a href="../../guide/citation-policy/#source-access">출처 확인 범위</a>와 <a href="../../guide/citation-policy/#outcome-interpretation">결과 수치 해석</a>을 함께 적용하면 요약 과정에서 근거의 범위를 유지할 수 있습니다. 페이지별 JSON은 공개 본문의 읽기 자료이며, 검색 질의를 실행하는 API나 진단·처방을 반환하는 서비스로 제공하는 것은 아닙니다.</p>
-<p><a href="https://wiki.minseong.co.kr/assets/ai/knowledge-graph.json">지식 그래프</a>는 문서 개체·동의어·분류·내부 연결을 탐색하는 자료이고, <a href="https://wiki.minseong.co.kr/assets/ai/knowledge-manifest.json">매니페스트</a>는 해당 빌드의 문서·관계 수와 무결성을 확인하는 자료입니다. 개별 주장을 인용할 때는 JSON 주소보다 원문 HTML의 해당 절과 연구 출처를 표시합니다. <a href="../../ai-index/#_17">데이터별 안내</a> · <a href="https://wiki.minseong.co.kr/llms.txt">llms.txt</a></p>
+<p id="ms-p-34fae1fd6500">제목·본문의 일치 여부는 검색 결과의 순서보다 먼저 확인합니다. <a href="../../guide/citation-policy/#source-access">출처 확인 범위</a>와 <a href="../../guide/citation-policy/#outcome-interpretation">결과 수치 해석</a>을 함께 적용하면 요약 과정에서 근거의 범위를 유지할 수 있습니다. 페이지별 JSON은 공개 본문의 읽기 자료이며, 검색 질의를 실행하는 API나 진단·처방을 반환하는 서비스로 제공하는 것은 아닙니다.</p>
+<p id="ms-p-11099fae2a44"><a href="https://wiki.minseong.co.kr/assets/ai/knowledge-graph.json">지식 그래프</a>는 문서 개체·동의어·분류·내부 연결을 탐색하는 자료이고, <a href="https://wiki.minseong.co.kr/assets/ai/knowledge-manifest.json">매니페스트</a>는 해당 빌드의 문서·관계 수와 무결성을 확인하는 자료입니다. 개별 주장을 인용할 때는 JSON 주소보다 원문 HTML의 해당 절과 연구 출처를 표시합니다. <a href="../../ai-index/#_17">데이터별 안내</a> · <a href="https://wiki.minseong.co.kr/llms.txt">llms.txt</a></p>
 <h3 id="ontology-retrieval">한의학 온톨로지에서 관계 확인하기<a class="headerlink" href="#ontology-retrieval" title="Permanent link">&para;</a></h3>
-<p><a href="../../assets/ai/ontology.jsonld">온톨로지 JSON-LD</a>는 기존 본문에서 선별한 <strong>본초·처방 수록형·변증·치법·경혈·경맥·고전 조문·사상체질·전통 생리·소증 평가 영역·병증 분류 범주</strong>를 개념으로 구분합니다. 문서 링크를 모은 <code>knowledge-graph.json</code>과 함께 사용하되, 출전별 구성이나 소속 관계를 묻는 질문은 <a href="../../network/#ontology-data">관계 정의</a>와 연결된 본문을 확인합니다.</p>
+<p id="ms-p-49aa62da81b0"><a href="../../assets/ai/ontology.jsonld">온톨로지 JSON-LD</a>는 기존 본문에서 선별한 <strong>본초·처방 수록형·변증·치법·경혈·경맥·고전 조문·사상체질·전통 생리·소증 평가 영역·병증 분류 범주</strong>를 개념으로 구분합니다. 문서 링크를 모은 <code>knowledge-graph.json</code>과 함께 사용하되, 출전별 구성이나 소속 관계를 묻는 질문은 <a href="../../network/#ontology-data">관계 정의</a>와 연결된 본문을 확인합니다.</p>
 <table>
 <thead>
 <tr>
-<th>항목</th>
-<th>확인 방법</th>
+<th id="ms-p-434feeb684f5">항목</th>
+<th id="ms-p-c893bd1e697d">확인 방법</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>개념 식별자 <code>@id</code></td>
-<td><code>ontology.jsonld#</code> 뒤의 고유 이름으로 개념을 구별. 문서 주소와 개념 식별자는 역할을 나눔</td>
+<td id="ms-p-547bc4be923b">개념 식별자 <code>@id</code></td>
+<td id="ms-p-a69b991f6e62"><code>ontology.jsonld#</code> 뒤의 고유 이름으로 개념을 구별. 문서 주소와 개념 식별자는 역할을 나눔</td>
 </tr>
 <tr>
-<td><code>skos:prefLabel</code> · <code>skos:altLabel</code></td>
-<td>대표 이름과 별칭으로 후보 검색. 같은 별칭이 여러 수록형에 있을 수 있으므로 출전을 비교</td>
+<td id="ms-p-d3b16a65745b"><code>skos:prefLabel</code> · <code>skos:altLabel</code></td>
+<td id="ms-p-a7a7d127c186">대표 이름과 별칭으로 후보 검색. 같은 별칭이 여러 수록형에 있을 수 있으므로 출전을 비교</td>
 </tr>
 <tr>
-<td><code>@type</code> · <code>foaf:page</code></td>
-<td>개념의 종류와 내용을 확인할 대표 본문·해당 절</td>
+<td id="ms-p-fd271dc1eae0"><code>@type</code> · <code>foaf:page</code></td>
+<td id="ms-p-09e1d7ccf7c4">개념의 종류와 내용을 확인할 대표 본문·해당 절</td>
 </tr>
 <tr>
-<td><code>rdf:Statement</code></td>
-<td><code>rdf:subject</code>·<code>rdf:predicate</code>·<code>rdf:object</code>를 한 관계로 읽음</td>
+<td id="ms-p-eeb9982ecf67"><code>rdf:Statement</code></td>
+<td id="ms-p-be5ec9556fd9"><code>rdf:subject</code>·<code>rdf:predicate</code>·<code>rdf:object</code>를 한 관계로 읽음</td>
 </tr>
 <tr>
-<td><code>dcterms:source</code> · <code>skos:scopeNote</code></td>
-<td>관계를 확인한 본문과 수록본·법제·동반 증후 등의 조건</td>
+<td id="ms-p-5d4851fd9d37"><code>dcterms:source</code> · <code>skos:scopeNote</code></td>
+<td id="ms-p-c8462c9c602a">관계를 확인한 본문과 수록본·법제·동반 증후 등의 조건</td>
 </tr>
 <tr>
-<td><code>dcterms:description</code></td>
-<td>해당 출처 절에서 그대로 가져온 근거 문장·표 행. 발췌와 앞뒤 문맥을 함께 확인</td>
+<td id="ms-p-57fe94f158bc"><code>dcterms:description</code></td>
+<td id="ms-p-c91f3126f402">해당 출처 절에서 그대로 가져온 근거 문장·표 행. 발췌와 앞뒤 문맥을 함께 확인</td>
 </tr>
 <tr>
-<td><code>km:sourceLocator</code></td>
-<td>발췌가 있는 아카이브 Markdown의 파일 해시·글자 위치·행 번호. 같은 절에서 반복되면 모든 일치 위치를 보존</td>
+<td id="ms-p-9a176306504b"><code>km:sourceLocator</code></td>
+<td id="ms-p-d664b4a0409e">발췌가 있는 아카이브 Markdown의 파일 해시·글자 위치·행 번호. 같은 절에서 반복되면 모든 일치 위치를 보존</td>
 </tr>
 <tr>
-<td><code>km:sourceLayer</code> · <code>km:formulationStatus</code></td>
-<td>개념의 출전 층위와 명칭 언급(<code>name-only</code>)·구성 확인(<code>documented-composition</code>) 상태. 속성이 있는 개념에서 확인</td>
+<td id="ms-p-12d6a6ef84c3"><code>km:sourceLayer</code> · <code>km:formulationStatus</code></td>
+<td id="ms-p-988491b97c57">개념의 출전 층위와 명칭 언급(<code>name-only</code>)·구성 확인(<code>documented-composition</code>) 상태. 속성이 있는 개념에서 확인</td>
 </tr>
 <tr>
-<td><code>km:evidenceLayer</code></td>
-<td>관계 진술 자체의 출전 층위. 원전·후대 처방집·현대 지침·편집상 학습 분류를 구별</td>
+<td id="ms-p-14339764156f"><code>km:evidenceLayer</code></td>
+<td id="ms-p-f54c29d4324b">관계 진술 자체의 출전 층위. 원전·후대 처방집·현대 지침·편집상 학습 분류를 구별</td>
 </tr>
 <tr>
-<td>매니페스트의 <code>ontology</code></td>
-<td>현재 제공하는 개념·관계·관계 유형 수와 파일 SHA-256</td>
+<td id="ms-p-5efd5b38e0b5">매니페스트의 <code>ontology</code></td>
+<td id="ms-p-1556a571910c">현재 제공하는 개념·관계·관계 유형 수와 파일 SHA-256</td>
 </tr>
 </tbody>
 </table>
 <h4 id="source-bound-retrieval">근거 발췌의 위치와 버전 확인<a class="headerlink" href="#source-bound-retrieval" title="Permanent link">&para;</a></h4>
-<p>각 관계의 <code>km:sourceLocator</code>는 <strong>출처 파일과 절, 정확히 일치하는 발췌의 시작·끝 위치, 행 번호, 앞뒤 문맥과 SHA-256</strong>을 제공합니다. 좌표는 아카이브의 Markdown을 UTF-8로 읽고 BOM을 제거하며 줄바꿈을 LF로 통일한 텍스트를 기준으로 합니다. <code>start</code>는 0부터 세는 유니코드 코드 포인트 위치이고 <code>end</code>는 발췌 다음 위치입니다. 고전 판본의 면수·원문 DB의 좌표·웹 HTML의 위치는 각 원출처에서 별도로 확인합니다.</p>
-<p>숨김 주석·코드 예제는 위치 탐색에서 제외하고, 같은 절에서 발췌가 반복되면 <code>matches</code>에 각각 남깁니다. 파일 원본의 <code>source_sha256</code>과 좌표 계산용 텍스트의 <code>text_sha256</code>을 함께 대조하여, 수정 전 자료의 위치를 새 문서에 적용하는 오류를 확인합니다.</p>
-<p>자료를 자체 연구 도구에 연결할 때는 공개 JSON-LD 또는 <a href="https://github.com/joowon1111/minseong-korean-medicine-wiki/blob/main/tools/research_tools.py">저장소의 읽기 전용 조회 도구</a>를 사용할 수 있습니다. 조회 도구는 <strong>이름·별칭 검색 → 정확한 개념 ID로 관계 조회 → 해당 진술의 발췌와 전후 문맥 확인</strong>을 지원합니다. 각 결과에 출전별 수록형과 근거·적용 범위를 유지하며, 발췌 조회 시 소스 버전을 다시 검사합니다. 실행 방법은 <a href="https://github.com/joowon1111/minseong-korean-medicine-wiki#읽기-전용-연구-조회">저장소 안내</a>를 참고합니다.</p>
-<p>예를 들어 오령산을 검색해 <code>wuling-shanghan</code>과 <code>wuling-jinkui</code>를 각각 선택하고 <code>containsHerb</code>를 조회하면, 두 수록형의 구성 기록과 약량 발췌를 비교할 수 있습니다. 약량의 원문 표기·역사적 단위·제법은 해당 출처의 설명을 함께 사용합니다. 같은 조성에 대한 문헌 기록과 현대 임상연구의 결과도 각각의 근거 범위를 유지합니다.</p>
+<p id="ms-p-905b126fa586">각 관계의 <code>km:sourceLocator</code>는 <strong>출처 파일과 절, 정확히 일치하는 발췌의 시작·끝 위치, 행 번호, 앞뒤 문맥과 SHA-256</strong>을 제공합니다. 좌표는 아카이브의 Markdown을 UTF-8로 읽고 BOM을 제거하며 줄바꿈을 LF로 통일한 텍스트를 기준으로 합니다. <code>start</code>는 0부터 세는 유니코드 코드 포인트 위치이고 <code>end</code>는 발췌 다음 위치입니다. 고전 판본의 면수·원문 DB의 좌표·웹 HTML의 위치는 각 원출처에서 별도로 확인합니다.</p>
+<p id="ms-p-0d43a5959b8a">숨김 주석·코드 예제는 위치 탐색에서 제외하고, 같은 절에서 발췌가 반복되면 <code>matches</code>에 각각 남깁니다. 파일 원본의 <code>source_sha256</code>과 좌표 계산용 텍스트의 <code>text_sha256</code>을 함께 대조하여, 수정 전 자료의 위치를 새 문서에 적용하는 오류를 확인합니다.</p>
+<p id="ms-p-271abc52345f">자료를 자체 연구 도구에 연결할 때는 공개 JSON-LD 또는 <a href="https://github.com/joowon1111/minseong-korean-medicine-wiki/blob/main/tools/research_tools.py">저장소의 읽기 전용 조회 도구</a>를 사용할 수 있습니다. 조회 도구는 <strong>이름·별칭 검색 → 정확한 개념 ID로 관계 조회 → 해당 진술의 발췌와 전후 문맥 확인</strong>을 지원합니다. 각 결과에 출전별 수록형과 근거·적용 범위를 유지하며, 발췌 조회 시 소스 버전을 다시 검사합니다. 실행 방법은 <a href="https://github.com/joowon1111/minseong-korean-medicine-wiki#읽기-전용-연구-조회">저장소 안내</a>를 참고합니다.</p>
+<p id="ms-p-3d066fd9a7ff">예를 들어 오령산을 검색해 <code>wuling-shanghan</code>과 <code>wuling-jinkui</code>를 각각 선택하고 <code>containsHerb</code>를 조회하면, 두 수록형의 구성 기록과 약량 발췌를 비교할 수 있습니다. 약량의 원문 표기·역사적 단위·제법은 해당 출처의 설명을 함께 사용합니다. 같은 조성에 대한 문헌 기록과 현대 임상연구의 결과도 각각의 근거 범위를 유지합니다.</p>
 <h4 id="formula-research-queries">수록형 비교와 약재 조합 조회<a class="headerlink" href="#formula-research-queries" title="Permanent link">&para;</a></h4>
-<p>연구 조회 도구의 <code>compare</code>는 처방 수록형 2–4개를 <strong>본초별 행·수록형별 열</strong>로 비교합니다. 각 칸에는 원문 약명·약량·포제·출처와 적용 범위를 가진 구성 진술을 그대로 제공합니다. <code>pairs</code>는 선택한 본초 2–4개가 함께 구성 관계에 등록된 처방 수록형을 찾습니다. 두 기능 모두 반환하는 근거 발췌의 버전과 위치를 재검사합니다.</p>
+<p id="ms-p-992d6e380253">연구 조회 도구의 <code>compare</code>는 처방 수록형 2–4개를 <strong>본초별 행·수록형별 열</strong>로 비교합니다. 각 칸에는 원문 약명·약량·포제·출처와 적용 범위를 가진 구성 진술을 그대로 제공합니다. <code>pairs</code>는 선택한 본초 2–4개가 함께 구성 관계에 등록된 처방 수록형을 찾습니다. 두 기능 모두 반환하는 근거 발췌의 버전과 위치를 재검사합니다.</p>
 <table>
 <thead>
 <tr>
-<th>연구 질문</th>
-<th>조회 명령의 인자</th>
-<th>함께 확인할 내용</th>
+<th id="ms-p-519d5ad67c2c">연구 질문</th>
+<th id="ms-p-4109105a51f6">조회 명령의 인자</th>
+<th id="ms-p-05dd7772e694">함께 확인할 내용</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>오령산의 두 출전은 약량을 어떻게 적었는가?</td>
-<td><code>compare wuling-shanghan wuling-jinkui</code></td>
-<td><a href="../../formulas/wuling-san/#source-dose-original">상한론의 銖·兩 표기와 금궤요략의 兩·分 표기</a>, 산제의 제조 배합과 매회 복용법</td>
+<td id="ms-p-529f2fa105dc">오령산의 두 출전은 약량을 어떻게 적었는가?</td>
+<td id="ms-p-b113e979a3c1"><code>compare wuling-shanghan wuling-jinkui</code></td>
+<td id="ms-p-f0e4069397f4"><a href="../../formulas/wuling-san/#source-dose-original">상한론의 銖·兩 표기와 금궤요략의 兩·分 표기</a>, 산제의 제조 배합과 매회 복용법</td>
 </tr>
 <tr>
-<td>소건중탕의 감초·대조 수량은 출전별로 같은가?</td>
-<td><code>compare xiaojianzhong-shanghan xiaojianzhong-jinkui</code></td>
-<td><a href="../../formulas/xiaojianzhong-tang/#source-dose-original">감초 2량·3량, 대조 20매·12매</a>와 교이의 별도 용화법</td>
+<td id="ms-p-81c70b916e12">소건중탕의 감초·대조 수량은 출전별로 같은가?</td>
+<td id="ms-p-960848f33788"><code>compare xiaojianzhong-shanghan xiaojianzhong-jinkui</code></td>
+<td id="ms-p-e096770863aa"><a href="../../formulas/xiaojianzhong-tang/#source-dose-original">감초 2량·3량, 대조 20매·12매</a>와 교이의 별도 용화법</td>
 </tr>
 <tr>
-<td>저령·택사가 함께 기록된 처방은?</td>
-<td><code>pairs polyporus alisma</code></td>
-<td>수록형별 두 약재의 구성 진술과 각 출처 절. 다른 구성 약미는 해당 처방 ID로 이어 조회</td>
+<td id="ms-p-a7fa00042bda">저령·택사가 함께 기록된 처방은?</td>
+<td id="ms-p-38d987d0f073"><code>pairs polyporus alisma</code></td>
+<td id="ms-p-7cd8f3fc4424">수록형별 두 약재의 구성 진술과 각 출처 절. 다른 구성 약미는 해당 처방 ID로 이어 조회</td>
 </tr>
 </tbody>
 </table>
-<p>비교 범위는 <strong>현재 구조화한 구성 관계</strong>입니다. 빈칸은 자료에 미등록된 칸으로 표시하고 해당 수록본의 실제 구성은 원문에서 확인합니다. 생강·대추 등 전탕 추가재료는 각 진술의 조건에 구분되어 있으며, 약재 조합 조회에서도 이 조건을 함께 사용합니다. 약량은 출전의 중량·부피·개수 표기를 보존합니다. 구성 기록의 교집합과 전체 원문 코퍼스의 출현 빈도·특이도, 문헌의 군신 해설과 현대 임상연구는 각각의 자료 범위에 따라 비교합니다.</p>
+<p id="ms-p-98f3aaeca4d7">비교 범위는 <strong>현재 구조화한 구성 관계</strong>입니다. 빈칸은 자료에 미등록된 칸으로 표시하고 해당 수록본의 실제 구성은 원문에서 확인합니다. 생강·대추 등 전탕 추가재료는 각 진술의 조건에 구분되어 있으며, 약재 조합 조회에서도 이 조건을 함께 사용합니다. 약량은 출전의 중량·부피·개수 표기를 보존합니다. 구성 기록의 교집합과 전체 원문 코퍼스의 출현 빈도·특이도, 문헌의 군신 해설과 현대 임상연구는 각각의 자료 범위에 따라 비교합니다.</p>
 <h4 id="verified-dose-ratios">단위가 확인된 수록형의 상대 용량비<a class="headerlink" href="#verified-dose-ratios" title="Permanent link">&para;</a></h4>
-<p>연구 조회의 <code>ratios</code>는 정확한 처방 수록형 ID 1–4개를 받아 <strong>같은 원문 단위끼리의 최소 정수비와 분수 비중</strong>을 계산합니다. <a href="../../assets/ai/formula-dose-profiles.json">검증한 원문 약량 자료</a>는 출전·원문 조제 배합·약명·수량 구절과 소스 위치·해시를 제공합니다. 계산에는 원문의 재료 구절과 기존 구성 진술의 수록량이 일치하는 자료를 사용합니다.</p>
+<p id="ms-p-4feda318abdc">연구 조회의 <code>ratios</code>는 정확한 처방 수록형 ID 1–4개를 받아 <strong>같은 원문 단위끼리의 최소 정수비와 분수 비중</strong>을 계산합니다. <a href="../../assets/ai/formula-dose-profiles.json">검증한 원문 약량 자료</a>는 출전·원문 조제 배합·약명·수량 구절과 소스 위치·해시를 제공합니다. 계산에는 원문의 재료 구절과 기존 구성 진술의 수록량이 일치하는 자료를 사용합니다.</p>
 <table>
 <thead>
 <tr>
-<th>비교할 내용</th>
-<th>조회 명령의 인자</th>
-<th>계산 범위</th>
+<th id="ms-p-d8fef31e5a30">비교할 내용</th>
+<th id="ms-p-87ee8b5ab9e6">조회 명령의 인자</th>
+<th id="ms-p-4742b78b4caa">계산 범위</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>계지탕과 소건중탕의 작약 비중</td>
-<td><code>ratios guizhi-shanghan xiaojianzhong-shanghan</code></td>
-<td>각 수록형에서 兩으로 적힌 약재 묶음의 정수비·분수 비중</td>
+<td id="ms-p-5e04790d978f">계지탕과 소건중탕의 작약 비중</td>
+<td id="ms-p-71a45c6d9fdc"><code>ratios guizhi-shanghan xiaojianzhong-shanghan</code></td>
+<td id="ms-p-f74beddf0814">각 수록형에서 兩으로 적힌 약재 묶음의 정수비·분수 비중</td>
 </tr>
 <tr>
-<td>소건중탕의 두 수록형</td>
-<td><code>ratios xiaojianzhong-shanghan xiaojianzhong-jinkui</code></td>
-<td>감초량 차이와 兩 묶음의 분모, 별도로 보존한 대조 枚·교이 升</td>
+<td id="ms-p-fdaff77e6b5a">소건중탕의 두 수록형</td>
+<td id="ms-p-028ddb362fed"><code>ratios xiaojianzhong-shanghan xiaojianzhong-jinkui</code></td>
+<td id="ms-p-8831b5d1d01c">감초량 차이와 兩 묶음의 분모, 별도로 보존한 대조 枚·교이 升</td>
 </tr>
 <tr>
-<td>작약감초탕의 各四兩</td>
-<td><code>ratios shaoyao-gancao-shanghan</code></td>
-<td>작약·감초 각각 4兩의 1:1 배합</td>
+<td id="ms-p-415359bdd1df">작약감초탕의 各四兩</td>
+<td id="ms-p-618d4705f36f"><code>ratios shaoyao-gancao-shanghan</code></td>
+<td id="ms-p-c348370b1d6d">작약·감초 각각 4兩의 1:1 배합</td>
 </tr>
 <tr>
-<td>오령산의 상한론·금궤 도량형</td>
-<td><code>ratios wuling-shanghan wuling-jinkui</code></td>
-<td>원문 銖·兩·分과 《경방예석》 대조에 따른 5:3:3:3:2. <a href="../../formulas/wuling-san/#wuling-metrology">원문·환산 근거</a></td>
+<td id="ms-p-e8f30a757dbc">오령산의 상한론·금궤 도량형</td>
+<td id="ms-p-ac2895080a37"><code>ratios wuling-shanghan wuling-jinkui</code></td>
+<td id="ms-p-5d73dbcb7ed2">원문 銖·兩·分과 《경방예석》 대조에 따른 5:3:3:3:2. <a href="../../formulas/wuling-san/#wuling-metrology">원문·환산 근거</a></td>
 </tr>
 <tr>
-<td>영계출감탕의 백출량 차이</td>
-<td><code>ratios linggui-shanghan linggui-jinkui</code></td>
-<td>백출 2兩·3兩과 분모 11兩·12兩의 차이. <a href="../../formulas/linggui-zhugan-tang/#relative-dose-ratios">비교표</a></td>
+<td id="ms-p-8a620b6ed49c">영계출감탕의 백출량 차이</td>
+<td id="ms-p-851cc58b83fd"><code>ratios linggui-shanghan linggui-jinkui</code></td>
+<td id="ms-p-ec0a6e607d8a">백출 2兩·3兩과 분모 11兩·12兩의 차이. <a href="../../formulas/linggui-zhugan-tang/#relative-dose-ratios">비교표</a></td>
 </tr>
 <tr>
-<td>계지탕과 갈근탕의 배합 변화</td>
-<td><code>ratios guizhi-shanghan gegen-shanghan</code></td>
-<td>공통 본초의 원문 약량과 각 兩 묶음의 비중. <a href="../../formulas/gegen-tang/#relative-dose-ratios">갈근탕</a></td>
+<td id="ms-p-c4eded2d40c1">계지탕과 갈근탕의 배합 변화</td>
+<td id="ms-p-4d05dac55acf"><code>ratios guizhi-shanghan gegen-shanghan</code></td>
+<td id="ms-p-a0bc7ca0ec63">공통 본초의 원문 약량과 각 兩 묶음의 비중. <a href="../../formulas/gegen-tang/#relative-dose-ratios">갈근탕</a></td>
 </tr>
 <tr>
-<td>반하후박탕의 중량·부피 구분</td>
-<td><code>ratios banxia-houpo-jinkui</code></td>
-<td>후박·복령·생강·건소엽의 3:4:5:2와 별도로 보존한 반하 1升. <a href="../../formulas/banxia-houpo-tang/#relative-dose-ratios">비교표</a></td>
+<td id="ms-p-57e94932f5b6">반하후박탕의 중량·부피 구분</td>
+<td id="ms-p-68a99d1750e9"><code>ratios banxia-houpo-jinkui</code></td>
+<td id="ms-p-bbc7a5ec714f">후박·복령·생강·건소엽의 3:4:5:2와 별도로 보존한 반하 1升. <a href="../../formulas/banxia-houpo-tang/#relative-dose-ratios">비교표</a></td>
 </tr>
 </tbody>
 </table>
-<p>오령산 두 수록형은 검토된 후대 주석에 따른 도량형 환산을 지원합니다. <code>profile.metrology_evidence</code>는 주석 원문·출전·위치·해시, <code>unit_relations</code>는 적용 관계를 제공하며, 각 약재의 <code>original_amount</code>는 원문 수량입니다. 정규화 결과의 <code>unit</code>은 銖이고 <code>normalization_rule_id</code>로 규칙을 표시합니다. 항목 상태는 <code>verified-source-qualified-metrology-ratios</code>이며, 분모는 해당 수록형에서 이 규칙으로 정규화한 중량의 합입니다. 기본 기능의 원단위 비율과 구별하고 다른 처방의 分에 자동 적용하지 않습니다.</p>
-<p><code>unit_groups</code>는 원문 단위 또는 검토된 도량형 기준과 차원별 묶음이고, <code>ratio_in_member_order</code>는 그 묶음의 약재 순서에 맞춘 정수비입니다. <code>within_unit_fraction</code>의 분모는 <strong>해당 수록형에서 같은 원단위로 적힌 약재량의 합 또는 명시된 도량형 규칙으로 정규화한 합</strong>입니다. <code>comparison_rows</code>는 본초 ID별로 열을 맞추어 수량·단위·비중을 비교합니다. 대조나 교이처럼 해당 단위에 약재가 하나뿐인 항목은 원문 수량을 보존하며 별도의 비중을 붙이지 않습니다.</p>
-<p>계산 결과에는 원문 발췌와 구성 관계, 원본 위치·해시를 함께 제공하고 조회 시 다시 대조합니다. 계산용 약량 자료가 준비되지 않은 수록형은 <code>source-unit-profile-not-curated</code>로 표시하며 기존 <code>compare</code>에서 원문 약량을 확인할 수 있습니다. 銖·分·錢 등의 단위 간 환산은 해당 수록본의 도량형 근거를 확인한 범위에서 별도로 적용해야 합니다. 이 기능의 결과는 원문 조제 배합의 비교이며, 현대 g 용량·복용량·군약·치료효과는 각각의 자료로 확인합니다.</p>
+<p id="ms-p-9c4b6b670171">오령산 두 수록형은 검토된 후대 주석에 따른 도량형 환산을 지원합니다. <code>profile.metrology_evidence</code>는 주석 원문·출전·위치·해시, <code>unit_relations</code>는 적용 관계를 제공하며, 각 약재의 <code>original_amount</code>는 원문 수량입니다. 정규화 결과의 <code>unit</code>은 銖이고 <code>normalization_rule_id</code>로 규칙을 표시합니다. 항목 상태는 <code>verified-source-qualified-metrology-ratios</code>이며, 분모는 해당 수록형에서 이 규칙으로 정규화한 중량의 합입니다. 기본 기능의 원단위 비율과 구별하고 다른 처방의 分에 자동 적용하지 않습니다.</p>
+<p id="ms-p-50f6fdd10a83"><code>unit_groups</code>는 원문 단위 또는 검토된 도량형 기준과 차원별 묶음이고, <code>ratio_in_member_order</code>는 그 묶음의 약재 순서에 맞춘 정수비입니다. <code>within_unit_fraction</code>의 분모는 <strong>해당 수록형에서 같은 원단위로 적힌 약재량의 합 또는 명시된 도량형 규칙으로 정규화한 합</strong>입니다. <code>comparison_rows</code>는 본초 ID별로 열을 맞추어 수량·단위·비중을 비교합니다. 대조나 교이처럼 해당 단위에 약재가 하나뿐인 항목은 원문 수량을 보존하며 별도의 비중을 붙이지 않습니다.</p>
+<p id="ms-p-b51717974658">계산 결과에는 원문 발췌와 구성 관계, 원본 위치·해시를 함께 제공하고 조회 시 다시 대조합니다. 계산용 약량 자료가 준비되지 않은 수록형은 <code>source-unit-profile-not-curated</code>로 표시하며 기존 <code>compare</code>에서 원문 약량을 확인할 수 있습니다. 銖·分·錢 등의 단위 간 환산은 해당 수록본의 도량형 근거를 확인한 범위에서 별도로 적용해야 합니다. 이 기능의 결과는 원문 조제 배합의 비교이며, 현대 g 용량·복용량·군약·치료효과는 각각의 자료로 확인합니다.</p>
 <h4 id="ontology-name-resolution">이름에서 개념 ID 고르기<a class="headerlink" href="#ontology-name-resolution" title="Permanent link">&para;</a></h4>
-<p>대표 이름과 별칭은 검색 후보를 찾는 단서입니다. 관계를 조회할 때는 <strong>개념의 종류·정의·출전과 원문 약명</strong>을 비교해 대상 ID를 고릅니다. 하나의 문서 주소를 공유하는 개념도 각각의 ID와 구성 관계를 유지합니다.</p>
+<p id="ms-p-f99e56263d43">대표 이름과 별칭은 검색 후보를 찾는 단서입니다. 관계를 조회할 때는 <strong>개념의 종류·정의·출전과 원문 약명</strong>을 비교해 대상 ID를 고릅니다. 하나의 문서 주소를 공유하는 개념도 각각의 ID와 구성 관계를 유지합니다.</p>
 <table>
 <thead>
 <tr>
-<th>입력한 이름·질문</th>
-<th>구분할 개념 ID</th>
-<th>다음 확인</th>
+<th id="ms-p-614504f8766e">입력한 이름·질문</th>
+<th id="ms-p-0b6d38b61540">구분할 개념 ID</th>
+<th id="ms-p-d8e3b2a7aee2">다음 확인</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>복령 계열의 약명이 들어간 처방</td>
-<td><code>poria</code> · <code>white-poria</code> · <code>red-poria</code> · <code>poria-spirit</code></td>
-<td>원하는 약명별로 <code>containsHerb</code>의 대상을 선택하고, 결과에 원문 약명과 해당 ID를 함께 표시. <a href="../../network/#ontology-name-resolution">약명별 비교</a></td>
+<td id="ms-p-207d19316666">복령 계열의 약명이 들어간 처방</td>
+<td id="ms-p-daafc75fc418"><code>poria</code> · <code>white-poria</code> · <code>red-poria</code> · <code>poria-spirit</code></td>
+<td id="ms-p-776879ef5e1c">원하는 약명별로 <code>containsHerb</code>의 대상을 선택하고, 결과에 원문 약명과 해당 ID를 함께 표시. <a href="../../network/#ontology-name-resolution">약명별 비교</a></td>
 </tr>
 <tr>
-<td>생강인가, 건강인가?</td>
-<td><code>fresh-ginger</code> · <code>dried-ginger</code></td>
-<td>각 구성 진술의 <code>skos:scopeNote</code>에서 기본 약미·전탕 추가·가공 조건 확인</td>
+<td id="ms-p-c7efa2e76445">생강인가, 건강인가?</td>
+<td id="ms-p-e053a3c263a3"><code>fresh-ginger</code> · <code>dried-ginger</code></td>
+<td id="ms-p-d047505dd1b7">각 구성 진술의 <code>skos:scopeNote</code>에서 기본 약미·전탕 추가·가공 조건 확인</td>
 </tr>
 <tr>
-<td>반하와 반하곡의 구성 기록</td>
-<td><code>pinellia</code> · <code>pinellia-ferment</code></td>
-<td>반하 문서를 함께 참조하더라도 각각의 ID로 조회하고, 곽향정기산 국방형의 半夏曲 발췌 확인</td>
+<td id="ms-p-8c7603228a42">반하와 반하곡의 구성 기록</td>
+<td id="ms-p-5d43b807a3cf"><code>pinellia</code> · <code>pinellia-ferment</code></td>
+<td id="ms-p-f07c26f13b58">반하 문서를 함께 참조하더라도 각각의 ID로 조회하고, 곽향정기산 국방형의 半夏曲 발췌 확인</td>
 </tr>
 <tr>
-<td>계지·육계·계심의 원문 약명</td>
-<td><code>cinnamon-twig</code> · <code>cinnamon-bark</code> · <code>cinnamon-heart</code></td>
-<td><code>skos:definition</code>과 해당 처방의 근거 발췌에서 명칭·원료·포제 확인</td>
+<td id="ms-p-39ac05c9e2f8">계지·육계·계심의 원문 약명</td>
+<td id="ms-p-3adeb74d0c17"><code>cinnamon-twig</code> · <code>cinnamon-bark</code> · <code>cinnamon-heart</code></td>
+<td id="ms-p-3d2a1723addb"><code>skos:definition</code>과 해당 처방의 근거 발췌에서 명칭·원료·포제 확인</td>
 </tr>
 <tr>
-<td>작약과 백작약의 기록</td>
-<td><code>shaoyao-source-name</code> · <code>white-peony</code></td>
-<td>芍藥과 백작약 명시 여부를 수록형별로 대조</td>
+<td id="ms-p-85ace23c57f5">작약과 백작약의 기록</td>
+<td id="ms-p-ecc8d618830c"><code>shaoyao-source-name</code> · <code>white-peony</code></td>
+<td id="ms-p-6ae4690ef685">芍藥과 백작약 명시 여부를 수록형별로 대조</td>
 </tr>
 <tr>
-<td>산조인탕에 인삼이 들어가는가?</td>
-<td><code>suanzaoren-jinkui</code> · <code>suanzaoren-donguibogam</code></td>
-<td>두 수록형을 선택한 뒤 각각의 <code>containsHerb</code>에서 <code>ginseng</code> 조회. <a href="../../formulas/suanzaoren-tang/#formula-variant-comparison">구성 원문 비교</a></td>
+<td id="ms-p-5696949d86f2">산조인탕에 인삼이 들어가는가?</td>
+<td id="ms-p-998603fed9d9"><code>suanzaoren-jinkui</code> · <code>suanzaoren-donguibogam</code></td>
+<td id="ms-p-f7ed51bf8ee7">두 수록형을 선택한 뒤 각각의 <code>containsHerb</code>에서 <code>ginseng</code> 조회. <a href="../../formulas/suanzaoren-tang/#formula-variant-comparison">구성 원문 비교</a></td>
 </tr>
 </tbody>
 </table>
-<p>구성 탐색의 응답에는 <strong>처방 수록형 ID·본초 ID·원문 약명·관계명·출처 절·적용 조건·근거 발췌</strong>를 함께 보존합니다. 예를 들어 ‘복령 계열 전체’를 비교할 때는 위 네 ID를 각각 조회하고 결과를 약명별로 묶습니다. ‘복신이 들어간 처방’을 물으면 <code>poria-spirit</code>을 대상으로 선택합니다. 등록 범위 밖의 구성은 실제 처방 본문에서 추가로 확인합니다.</p>
+<p id="ms-p-818d6135c0ae">구성 탐색의 응답에는 <strong>처방 수록형 ID·본초 ID·원문 약명·관계명·출처 절·적용 조건·근거 발췌</strong>를 함께 보존합니다. 예를 들어 ‘복령 계열 전체’를 비교할 때는 위 네 ID를 각각 조회하고 결과를 약명별로 묶습니다. ‘복신이 들어간 처방’을 물으면 <code>poria-spirit</code>을 대상으로 선택합니다. 등록 범위 밖의 구성은 실제 처방 본문에서 추가로 확인합니다.</p>
 <h4 id="page-ontology">한 문서에서 관련 관계만 읽기<a class="headerlink" href="#page-ontology" title="Permanent link">&para;</a></h4>
-<p>인삼·사군자탕·산조인탕·족삼리처럼 온톨로지에 등록된 개념을 설명하는 페이지는 본문 JSON의 <code>ontology.document</code>와 HTML의 <code>link rel="describedby" type="application/ld+json"</code>에서 <strong>그 문서와 관련된 관계만 담은 JSON-LD</strong>로 이어집니다. 전체 온톨로지를 받지 않고도 해당 개념의 구성·소속·출처 관계를 확인할 수 있습니다.</p>
-<p><code>concept_ids</code>는 현재 본문에서 직접 설명하는 개념이고, <code>statement_ids</code>는 그 개념을 주체·대상으로 삼거나 현재 본문을 출처로 기록한 관계입니다. 비교 문서처럼 관계의 출처 역할을 하는 페이지에는 <code>concept_ids</code>가 비어 있고 관련 진술만 연결될 수 있습니다. JSON-LD의 <code>@graph</code>에는 관계 양끝의 개념과 관계 정의를 함께 담아 이름과 의미를 확인할 수 있게 했습니다.</p>
-<p>문서별 데이터에서도 <strong>전역 개념 ID와 관계 ID, 출처·조건·근거 발췌</strong>를 유지합니다. 예를 들어 인삼 문서에서 사군자탕·육군자탕·동의보감 산조인탕의 구성 관계를 찾고, 각 진술의 출처 절에서 법제·약미·제법을 비교합니다. 산조인탕 페이지에서는 두 수록형의 식별자를 따로 확인합니다. 인용에는 연결된 대표 HTML의 해당 절을 사용합니다.</p>
+<p id="ms-p-68f454d271a1">인삼·사군자탕·산조인탕·족삼리처럼 온톨로지에 등록된 개념을 설명하는 페이지는 본문 JSON의 <code>ontology.document</code>와 HTML의 <code>link rel="describedby" type="application/ld+json"</code>에서 <strong>그 문서와 관련된 관계만 담은 JSON-LD</strong>로 이어집니다. 전체 온톨로지를 받지 않고도 해당 개념의 구성·소속·출처 관계를 확인할 수 있습니다.</p>
+<p id="ms-p-e75530ac5985"><code>concept_ids</code>는 현재 본문에서 직접 설명하는 개념이고, <code>statement_ids</code>는 그 개념을 주체·대상으로 삼거나 현재 본문을 출처로 기록한 관계입니다. 비교 문서처럼 관계의 출처 역할을 하는 페이지에는 <code>concept_ids</code>가 비어 있고 관련 진술만 연결될 수 있습니다. JSON-LD의 <code>@graph</code>에는 관계 양끝의 개념과 관계 정의를 함께 담아 이름과 의미를 확인할 수 있게 했습니다.</p>
+<p id="ms-p-ef6c47b44024">문서별 데이터에서도 <strong>전역 개념 ID와 관계 ID, 출처·조건·근거 발췌</strong>를 유지합니다. 예를 들어 인삼 문서에서 사군자탕·육군자탕·동의보감 산조인탕의 구성 관계를 찾고, 각 진술의 출처 절에서 법제·약미·제법을 비교합니다. 산조인탕 페이지에서는 두 수록형의 식별자를 따로 확인합니다. 인용에는 연결된 대표 HTML의 해당 절을 사용합니다.</p>
 <h4 id="ontology-query-examples">실제 관계 탐색 예시<a class="headerlink" href="#ontology-query-examples" title="Permanent link">&para;</a></h4>
-<p>사상의학은 아래 <a href="#sasang-ontology-queries">네 체질 전체의 실제 ID·관계 조회 예시</a>에서 소증·표리·순역·병증·처방·본초를 함께 확인합니다.</p>
-<p>아래 ID는 <code>https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#</code> 뒤에 붙는 개념 식별자입니다. JSON-LD의 <code>@context</code>에서 <code>km</code> 접두어가 이 주소를 가리킵니다. 파일을 읽는 도구는 <code>@graph</code> 안의 개념과 관계 진술을 선택해 아래처럼 탐색할 수 있습니다.</p>
+<p id="ms-p-c4762f36ebce">사상의학은 아래 <a href="#sasang-ontology-queries">네 체질 전체의 실제 ID·관계 조회 예시</a>에서 소증·표리·순역·병증·처방·본초를 함께 확인합니다.</p>
+<p id="ms-p-a2c05a1072d7">아래 ID는 <code>https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#</code> 뒤에 붙는 개념 식별자입니다. JSON-LD의 <code>@context</code>에서 <code>km</code> 접두어가 이 주소를 가리킵니다. 파일을 읽는 도구는 <code>@graph</code> 안의 개념과 관계 진술을 선택해 아래처럼 탐색할 수 있습니다.</p>
 <table>
 <thead>
 <tr>
-<th>질문</th>
-<th>데이터에서 선택할 관계</th>
-<th>본문에서 확인할 내용</th>
+<th id="ms-p-98a430a3a0cb">질문</th>
+<th id="ms-p-e682a9e43e71">데이터에서 선택할 관계</th>
+<th id="ms-p-ab9d7ac27300">본문에서 확인할 내용</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>인삼이 들어간 처방은?</td>
-<td><code>rdf:predicate</code>가 <code>km:containsHerb</code>, <code>rdf:object</code>가 <code>ginseng</code>인 진술에서 주체 선택</td>
-<td>현재 구조화한 <code>sijunzi-guofang</code>·<code>liujunzi-yixuexinwu</code>·<code>suanzaoren-donguibogam</code>의 출전·법제·전체 약미. 더 넓은 처방 목록은 <a href="../../network/herb-to-formula-map/#_2">인삼 역탐색</a></td>
+<td id="ms-p-257d23a69676">인삼이 들어간 처방은?</td>
+<td id="ms-p-3ca1bf8760c3"><code>rdf:predicate</code>가 <code>km:containsHerb</code>, <code>rdf:object</code>가 <code>ginseng</code>인 진술에서 주체 선택</td>
+<td id="ms-p-0e4dad86b566">현재 구조화한 <code>sijunzi-guofang</code>·<code>liujunzi-yixuexinwu</code>·<code>suanzaoren-donguibogam</code>의 출전·법제·전체 약미. 더 넓은 처방 목록은 <a href="../../network/herb-to-formula-map/#_2">인삼 역탐색</a></td>
 </tr>
 <tr>
-<td>산조인탕에 인삼이 들어가는가?</td>
-<td><code>suanzaoren-jinkui</code>·<code>suanzaoren-donguibogam</code>을 구별하고 <code>km:sharesNameWith</code> 진술 확인</td>
-<td><a href="../../formulas/suanzaoren-tang/#source-dose-original">금궤요략 5미형</a>과 <a href="../../formulas/suanzaoren-tang/#donguibogam-version">동의보감 몽문 수록형</a>의 약미 대조</td>
+<td id="ms-p-83379d251cee">산조인탕에 인삼이 들어가는가?</td>
+<td id="ms-p-45c015e297ba"><code>suanzaoren-jinkui</code>·<code>suanzaoren-donguibogam</code>을 구별하고 <code>km:sharesNameWith</code> 진술 확인</td>
+<td id="ms-p-df7ddd8bee2d"><a href="../../formulas/suanzaoren-tang/#source-dose-original">금궤요략 5미형</a>과 <a href="../../formulas/suanzaoren-tang/#donguibogam-version">동의보감 몽문 수록형</a>의 약미 대조</td>
 </tr>
 <tr>
-<td>기허·비허담습의 치료 방향은?</td>
-<td><code>qi-deficiency</code> 또는 <code>spleen-qi-deficiency-with-phlegm</code>에서 <code>km:hasTraditionalTreatmentPrinciple</code>의 대상 확인. 육군자탕은 <code>km:hasTraditionalPatternContext</code>로 변증에 연결</td>
-<td><a href="../../pattern-treatment/qi-deficiency/#treatment-principle">기허의 보기·건비</a>, <a href="../../pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care">비허담습의 익기건비·화담</a>과 동반 증후·배합 조건</td>
+<td id="ms-p-654333d610aa">기허·비허담습의 치료 방향은?</td>
+<td id="ms-p-48e828cdcbf7"><code>qi-deficiency</code> 또는 <code>spleen-qi-deficiency-with-phlegm</code>에서 <code>km:hasTraditionalTreatmentPrinciple</code>의 대상 확인. 육군자탕은 <code>km:hasTraditionalPatternContext</code>로 변증에 연결</td>
+<td id="ms-p-5d8541102a98"><a href="../../pattern-treatment/qi-deficiency/#treatment-principle">기허의 보기·건비</a>, <a href="../../pattern-treatment/phlegm-fluid/#spleen-qi-phlegm-care">비허담습의 익기건비·화담</a>과 동반 증후·배합 조건</td>
 </tr>
 <tr>
-<td>혈허·기혈양허의 치법과 처방 맥락은?</td>
-<td><code>blood-deficiency</code>·<code>qi-blood-deficiency</code>에서 <code>km:hasTraditionalTreatmentPrinciple</code>을 조회하고, 해당 변증을 대상으로 하는 <code>km:hasTraditionalPatternContext</code>의 주체를 확인</td>
-<td><a href="../../pattern-treatment/blood-deficiency/#treatment-principle">보혈·기혈쌍보</a>, 사물탕 국방형·팔진탕 만병회춘형·십전대보탕 국방형의 출처·구성 및 냉감·소화 조건. 혈허의 증상 조합과 빈혈 검사 진단을 구분</td>
+<td id="ms-p-fecbf5bc824c">혈허·기혈양허의 치법과 처방 맥락은?</td>
+<td id="ms-p-642ee550e48c"><code>blood-deficiency</code>·<code>qi-blood-deficiency</code>에서 <code>km:hasTraditionalTreatmentPrinciple</code>을 조회하고, 해당 변증을 대상으로 하는 <code>km:hasTraditionalPatternContext</code>의 주체를 확인</td>
+<td id="ms-p-eb550b2f0c85"><a href="../../pattern-treatment/blood-deficiency/#treatment-principle">보혈·기혈쌍보</a>, 사물탕 국방형·팔진탕 만병회춘형·십전대보탕 국방형의 출처·구성 및 냉감·소화 조건. 혈허의 증상 조합과 빈혈 검사 진단을 구분</td>
 </tr>
 <tr>
-<td>불면·소화불편에서 귀비탕과 온담탕의 변증·치법은?</td>
-<td><code>guibi-jisheng</code>·<code>guibi-donguibogam</code> → <code>heart-spleen-deficiency</code> → <code>tonify-qi-nourish-blood-calm-spirit</code>, <code>wendan-sanyin</code> → <code>gallbladder-stomach-disharmony</code> → <code>regulate-qi-transform-phlegm-harmonize-stomach</code>를 두 종류의 관계로 각각 조회</td>
-<td><a href="../../pattern-treatment/heart-spleen-deficiency/#treatment-principle">심비양허의 보기양혈·안신</a>과 <a href="../../pattern-treatment/phlegm-fluid/#phlegm-stomach-care">담위불화의 이기화담·화위이담</a>. 귀비탕 8미·10미와 전탕 추가, 삼인방 권9 허번 온담탕 6미·생강 대조의 제법, 후대 해설의 적용 조건 확인</td>
+<td id="ms-p-b16334a9d90c">불면·소화불편에서 귀비탕과 온담탕의 변증·치법은?</td>
+<td id="ms-p-5b2544024dbf"><code>guibi-jisheng</code>·<code>guibi-donguibogam</code> → <code>heart-spleen-deficiency</code> → <code>tonify-qi-nourish-blood-calm-spirit</code>, <code>wendan-sanyin</code> → <code>gallbladder-stomach-disharmony</code> → <code>regulate-qi-transform-phlegm-harmonize-stomach</code>를 두 종류의 관계로 각각 조회</td>
+<td id="ms-p-e9ea8aed6448"><a href="../../pattern-treatment/heart-spleen-deficiency/#treatment-principle">심비양허의 보기양혈·안신</a>과 <a href="../../pattern-treatment/phlegm-fluid/#phlegm-stomach-care">담위불화의 이기화담·화위이담</a>. 귀비탕 8미·10미와 전탕 추가, 삼인방 권9 허번 온담탕 6미·생강 대조의 제법, 후대 해설의 적용 조건 확인</td>
 </tr>
 <tr>
-<td>반하후박탕·육군자탕·온담탕은 어떤 맥락으로 구분하나요?</td>
-<td>각 수록형의 <code>hasTraditionalPatternContext</code>를 조회한 뒤 해당 변증의 <code>hasTraditionalTreatmentPrinciple</code>을 선택. <code>banxia-houpo-jinkui</code> → <code>phlegm-qi-binding</code> → <code>move-qi-dissipate-binding-transform-phlegm</code>, <code>liujunzi-yixuexinwu</code> → <code>spleen-qi-deficiency-with-phlegm</code>, <code>wendan-sanyin</code> → <code>gallbladder-stomach-disharmony</code>의 경로를 각각 유지</td>
-<td><a href="../../pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care">세 변증의 갈림점</a>에서 목 이물감·긴장, 비위허약, 오심·수면불편의 중심을 비교. 각 관계의 출처·조건과 원문 약명·약량을 확인하고 공통 본초와 개별 처방의 맥락을 함께 보존</td>
+<td id="ms-p-d6bf64153b77">반하후박탕·육군자탕·온담탕은 어떤 맥락으로 구분하나요?</td>
+<td id="ms-p-a1bdca3e9c48">각 수록형의 <code>hasTraditionalPatternContext</code>를 조회한 뒤 해당 변증의 <code>hasTraditionalTreatmentPrinciple</code>을 선택. <code>banxia-houpo-jinkui</code> → <code>phlegm-qi-binding</code> → <code>move-qi-dissipate-binding-transform-phlegm</code>, <code>liujunzi-yixuexinwu</code> → <code>spleen-qi-deficiency-with-phlegm</code>, <code>wendan-sanyin</code> → <code>gallbladder-stomach-disharmony</code>의 경로를 각각 유지</td>
+<td id="ms-p-880f3abf0bb4"><a href="../../pattern-treatment/phlegm-fluid/#phlegm-qi-binding-care">세 변증의 갈림점</a>에서 목 이물감·긴장, 비위허약, 오심·수면불편의 중심을 비교. 각 관계의 출처·조건과 원문 약명·약량을 확인하고 공통 본초와 개별 처방의 맥락을 함께 보존</td>
 </tr>
 <tr>
-<td>피로·식욕저하에서 사군자탕·보중익기탕·십전대보탕을 어떻게 구분하나요?</td>
-<td><code>sijunzi-guofang</code> → <code>qi-deficiency</code> → <code>tonify-qi</code>, <code>buzhong-piwei</code> → <code>sinking-middle-qi</code> → <code>tonify-qi-raise-yang</code>, <code>shiquan-guofang</code> → <code>qi-blood-deficiency</code> → <code>tonify-qi-and-blood</code>의 두 관계를 각각 조회</td>
-<td><a href="../../compare/buzhong-vs-sipjeondaebo/#three-tonic-contexts">세 보익 처방의 선택 맥락</a>과 각 진술의 출처·조건 확인. 비위론의 원문 승양 설명과 현대 변증 해설, 원문 약량과 전탕 재료를 구분</td>
+<td id="ms-p-9e202e429c85">피로·식욕저하에서 사군자탕·보중익기탕·십전대보탕을 어떻게 구분하나요?</td>
+<td id="ms-p-229c47ea7383"><code>sijunzi-guofang</code> → <code>qi-deficiency</code> → <code>tonify-qi</code>, <code>buzhong-piwei</code> → <code>sinking-middle-qi</code> → <code>tonify-qi-raise-yang</code>, <code>shiquan-guofang</code> → <code>qi-blood-deficiency</code> → <code>tonify-qi-and-blood</code>의 두 관계를 각각 조회</td>
+<td id="ms-p-1c6e1d6e23cf"><a href="../../compare/buzhong-vs-sipjeondaebo/#three-tonic-contexts">세 보익 처방의 선택 맥락</a>과 각 진술의 출처·조건 확인. 비위론의 원문 승양 설명과 현대 변증 해설, 원문 약량과 전탕 재료를 구분</td>
 </tr>
 <tr>
-<td>족삼리는 어느 경맥에 속하는가?</td>
-<td>주체 <code>st36</code>, 관계 <code>km:belongsToMeridian</code>인 진술에서 대상 <code>stomach-meridian</code> 확인</td>
-<td><a href="../../meridian-network/stomach-meridian/#_3">족양명위경의 소속 경혈표</a>와 <a href="../../acupuncture/points/st36-zusanli/">족삼리의 위치·해부학</a></td>
+<td id="ms-p-4f95ece8f175">족삼리는 어느 경맥에 속하는가?</td>
+<td id="ms-p-95656a4866fa">주체 <code>st36</code>, 관계 <code>km:belongsToMeridian</code>인 진술에서 대상 <code>stomach-meridian</code> 확인</td>
+<td id="ms-p-43caa10b4f74"><a href="../../meridian-network/stomach-meridian/#_3">족양명위경의 소속 경혈표</a>와 <a href="../../acupuncture/points/st36-zusanli/">족삼리의 위치·해부학</a></td>
 </tr>
 <tr>
-<td>황기가 들어간 처방은?</td>
-<td>관계 <code>km:containsHerb</code>, 대상 <code>astragalus</code>인 진술의 주체를 조회</td>
-<td>보중익기탕·당귀보혈탕·십전대보탕·쌍화탕·귀비탕의 수록형과 각 포제·약량</td>
+<td id="ms-p-f0eeb3195e2a">황기가 들어간 처방은?</td>
+<td id="ms-p-eada5b472a9f">관계 <code>km:containsHerb</code>, 대상 <code>astragalus</code>인 진술의 주체를 조회</td>
+<td id="ms-p-a9dd2590420b">보중익기탕·당귀보혈탕·십전대보탕·쌍화탕·귀비탕의 수록형과 각 포제·약량</td>
 </tr>
 <tr>
-<td>귀비탕에는 당귀·원지가 들어가는가?</td>
-<td><code>guibi-jisheng</code>과 <code>guibi-donguibogam</code>을 각각 선택</td>
-<td>제생방 기본 8미와 동의보감의 당귀·원지 포함 10미·생강 대추 추가형</td>
+<td id="ms-p-176e9ebd3e19">귀비탕에는 당귀·원지가 들어가는가?</td>
+<td id="ms-p-6946adcd8e4d"><code>guibi-jisheng</code>과 <code>guibi-donguibogam</code>을 각각 선택</td>
+<td id="ms-p-fec2ccd52cf2">제생방 기본 8미와 동의보감의 당귀·원지 포함 10미·생강 대추 추가형</td>
 </tr>
 <tr>
-<td>경옥고의 복령량은 같은가?</td>
-<td><code>gyeongok-hongshi</code>·<code>gyeongok-donguibogam-ipmun</code>·<code>gyeongok-donguibogam-wisaeng</code>을 구분</td>
-<td>복령 49량·48량과 위생방 별기 24량 및 전체 제조 비율</td>
+<td id="ms-p-27f26edf248d">경옥고의 복령량은 같은가?</td>
+<td id="ms-p-7ff4541ab0ac"><code>gyeongok-hongshi</code>·<code>gyeongok-donguibogam-ipmun</code>·<code>gyeongok-donguibogam-wisaeng</code>을 구분</td>
+<td id="ms-p-bf6570b3c885">복령 49량·48량과 위생방 별기 24량 및 전체 제조 비율</td>
 </tr>
 <tr>
-<td>같은 이름의 처방은 무엇을 비교할까요?</td>
-<td>명시된 <code>km:sharesNameWith</code>의 두 대상을 선택한 뒤 각 수록형의 <code>km:containsHerb</code>를 개념 ID로 비교</td>
-<td>공통·한쪽에만 등록된 본초와 각 진술의 원문 약명·약량·포제·제법. <a href="../../network/#ontology-formula-variants">수록형 비교 보기</a></td>
+<td id="ms-p-168e81acc74b">같은 이름의 처방은 무엇을 비교할까요?</td>
+<td id="ms-p-f39cab769282">명시된 <code>km:sharesNameWith</code>의 두 대상을 선택한 뒤 각 수록형의 <code>km:containsHerb</code>를 개념 ID로 비교</td>
+<td id="ms-p-ac84f993a4d0">공통·한쪽에만 등록된 본초와 각 진술의 원문 약명·약량·포제·제법. <a href="../../network/#ontology-formula-variants">수록형 비교 보기</a></td>
 </tr>
 <tr>
-<td>소건중탕의 두 수록형은 어떻게 다른가?</td>
-<td><code>xiaojianzhong-shanghan</code>·<code>xiaojianzhong-jinkui</code>를 따로 조회</td>
-<td>감초 2량·대조 20매와 감초 3량·대조 12매, 교이의 용화 제법</td>
+<td id="ms-p-36f351cde7d6">소건중탕의 두 수록형은 어떻게 다른가?</td>
+<td id="ms-p-56b2e2dcdb87"><code>xiaojianzhong-shanghan</code>·<code>xiaojianzhong-jinkui</code>를 따로 조회</td>
+<td id="ms-p-7ece8d9852d0">감초 2량·대조 20매와 감초 3량·대조 12매, 교이의 용화 제법</td>
 </tr>
 <tr>
-<td>상한론 100조의 처방과 구성은?</td>
-<td>주체 <code>shanghan-100</code>, 관계 <code>km:recordsFormula</code>인 진술을 고른 뒤 각 대상의 <code>km:containsHerb</code>를 조회</td>
-<td>먼저 소건중탕, 불차 시 소시호탕이라는 조문의 순서·조건과 각 구성표. <a href="../../network/#ontology-classical-formulas">조문→처방→본초</a></td>
+<td id="ms-p-ddc8e823ebdc">상한론 100조의 처방과 구성은?</td>
+<td id="ms-p-cd92c449940f">주체 <code>shanghan-100</code>, 관계 <code>km:recordsFormula</code>인 진술을 고른 뒤 각 대상의 <code>km:containsHerb</code>를 조회</td>
+<td id="ms-p-aeba4556416a">먼저 소건중탕, 불차 시 소시호탕이라는 조문의 순서·조건과 각 구성표. <a href="../../network/#ontology-classical-formulas">조문→처방→본초</a></td>
 </tr>
 <tr>
-<td>심포경의 전체 경혈은?</td>
-<td>관계 <code>km:belongsToMeridian</code>, 대상 <code>pericardium-meridian</code>인 모든 진술의 주체를 선택하고 <code>skos:notation</code>의 번호순으로 정렬</td>
-<td>PC1–PC9의 9혈과 각 진술의 출처·근거 발췌. <a href="../../network/#ontology-meridian-members">경맥별 전체 소속 경혈</a></td>
+<td id="ms-p-1410af7722f7">심포경의 전체 경혈은?</td>
+<td id="ms-p-599db9fc7609">관계 <code>km:belongsToMeridian</code>, 대상 <code>pericardium-meridian</code>인 모든 진술의 주체를 선택하고 <code>skos:notation</code>의 번호순으로 정렬</td>
+<td id="ms-p-d959c556704e">PC1–PC9의 9혈과 각 진술의 출처·근거 발췌. <a href="../../network/#ontology-meridian-members">경맥별 전체 소속 경혈</a></td>
 </tr>
 <tr>
-<td>비경·임맥·독맥의 전체 경혈은?</td>
-<td>대상을 각각 <code>spleen-meridian</code>·<code>conception-vessel</code>·<code>governing-vessel</code>로 선택</td>
-<td>SP1–SP21의 21혈, CV1–CV24의 24혈, GV1–GV28의 28혈</td>
+<td id="ms-p-86e66dc28083">비경·임맥·독맥의 전체 경혈은?</td>
+<td id="ms-p-31102a703843">대상을 각각 <code>spleen-meridian</code>·<code>conception-vessel</code>·<code>governing-vessel</code>로 선택</td>
+<td id="ms-p-43eb1cb49c12">SP1–SP21의 21혈, CV1–CV24의 24혈, GV1–GV28의 28혈</td>
 </tr>
 </tbody>
 </table>
-<p>각 결과는 <code>dcterms:source</code>·<code>skos:scopeNote</code>·<code>dcterms:description</code>의 출처·조건·근거 발췌와 함께 읽고, 해당 개념의 <code>foaf:page</code>로 본문에 돌아갑니다. 산조인탕은 금궤요략 5미형과 동의보감 몽문의 7미·생강 추가 구성을 각각 연결했습니다. 동의보감형의 적복령·계심도 별도의 개념과 출처를 확인할 수 있습니다. <strong>수록되지 않은 관계는 아직 구조화하지 않은 정보</strong>로 처리하고 실제 포함 여부는 해당 원문에서 확인합니다.</p>
-<p>관계는 조건과 출처를 보존하는 RDF 재구체화 방식으로 제공하므로, 도구는 <code>rdf:Statement</code>의 주체·관계·대상·출처·조건과 근거 발췌를 함께 읽습니다. 근거 발췌가 인용한 절에서 사라지거나 숨김 주석·코드 예제에만 남으면 빌드를 중단하여 출처를 다시 확인하도록 합니다. 별칭의 일치, 공통 본초, 경맥 소속을 서로 같은 개념이나 동일한 치료효과라는 관계로 확장하지 않습니다. 약량·제형·연구 제제가 필요한 질문은 대표 본문과 실제 연구까지 확인합니다. <a href="https://www.w3.org/TR/skos-reference/">SKOS 표준</a> · <a href="https://www.w3.org/TR/rdf11-mt/#reification">RDF 관계 진술 표현</a></p>
+<p id="ms-p-0bc0e65d072b">각 결과는 <code>dcterms:source</code>·<code>skos:scopeNote</code>·<code>dcterms:description</code>의 출처·조건·근거 발췌와 함께 읽고, 해당 개념의 <code>foaf:page</code>로 본문에 돌아갑니다. 산조인탕은 금궤요략 5미형과 동의보감 몽문의 7미·생강 추가 구성을 각각 연결했습니다. 동의보감형의 적복령·계심도 별도의 개념과 출처를 확인할 수 있습니다. <strong>수록되지 않은 관계는 아직 구조화하지 않은 정보</strong>로 처리하고 실제 포함 여부는 해당 원문에서 확인합니다.</p>
+<p id="ms-p-e8e96dec52cd">관계는 조건과 출처를 보존하는 RDF 재구체화 방식으로 제공하므로, 도구는 <code>rdf:Statement</code>의 주체·관계·대상·출처·조건과 근거 발췌를 함께 읽습니다. 근거 발췌가 인용한 절에서 사라지거나 숨김 주석·코드 예제에만 남으면 빌드를 중단하여 출처를 다시 확인하도록 합니다. 별칭의 일치, 공통 본초, 경맥 소속을 서로 같은 개념이나 동일한 치료효과라는 관계로 확장하지 않습니다. 약량·제형·연구 제제가 필요한 질문은 대표 본문과 실제 연구까지 확인합니다. <a href="https://www.w3.org/TR/skos-reference/">SKOS 표준</a> · <a href="https://www.w3.org/TR/rdf11-mt/#reification">RDF 관계 진술 표현</a></p>
 <h4 id="sasang-ontology-queries">사상의학: 체질·소증·병증·처방을 조회하기<a class="headerlink" href="#sasang-ontology-queries" title="Permanent link">&para;</a></h4>
-<p>네 체질은 각각 <code>sasang-soeumin</code>(소음인), <code>sasang-soyangin</code>(소양인), <code>sasang-taeeumin</code>(태음인), <code>sasang-taeyangin</code>(태양인)입니다. 각 체질의 <code>hasTraditionalPhysiology</code> 대상은 같은 ID 뒤에 <code>-physiology</code>를 붙인 전통 생리 개념입니다. <code>considersOrdinarySymptom</code>의 대상은 다음 아홉 영역이며, 평소와 현재 상태는 연결된 본문에서 비교합니다.</p>
+<p id="ms-p-7ef62b70a975">네 체질은 각각 <code>sasang-soeumin</code>(소음인), <code>sasang-soyangin</code>(소양인), <code>sasang-taeeumin</code>(태음인), <code>sasang-taeyangin</code>(태양인)입니다. 각 체질의 <code>hasTraditionalPhysiology</code> 대상은 같은 ID 뒤에 <code>-physiology</code>를 붙인 전통 생리 개념입니다. <code>considersOrdinarySymptom</code>의 대상은 다음 아홉 영역이며, 평소와 현재 상태는 연결된 본문에서 비교합니다.</p>
 <table>
 <thead>
 <tr>
-<th>평가 영역</th>
-<th>개념 ID</th>
+<th id="ms-p-941158a37809">평가 영역</th>
+<th id="ms-p-b15f0db822d2">개념 ID</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>소화·대변·소변</td>
-<td><code>sasang-assessment-digestion</code> · <code>sasang-assessment-stool</code> · <code>sasang-assessment-urination</code></td>
+<td id="ms-p-c85d4228c702">소화·대변·소변</td>
+<td id="ms-p-a881ec36963b"><code>sasang-assessment-digestion</code> · <code>sasang-assessment-stool</code> · <code>sasang-assessment-urination</code></td>
 </tr>
 <tr>
-<td>발한·수면·한열</td>
-<td><code>sasang-assessment-sweating</code> · <code>sasang-assessment-sleep</code> · <code>sasang-assessment-cold-heat</code></td>
+<td id="ms-p-11c6782a31ed">발한·수면·한열</td>
+<td id="ms-p-a59971698ca2"><code>sasang-assessment-sweating</code> · <code>sasang-assessment-sleep</code> · <code>sasang-assessment-cold-heat</code></td>
 </tr>
 <tr>
-<td>갈증·피로·정서</td>
-<td><code>sasang-assessment-thirst</code> · <code>sasang-assessment-fatigue</code> · <code>sasang-assessment-emotion</code></td>
+<td id="ms-p-583470b1d98a">갈증·피로·정서</td>
+<td id="ms-p-11c533f573d4"><code>sasang-assessment-thirst</code> · <code>sasang-assessment-fatigue</code> · <code>sasang-assessment-emotion</code></td>
 </tr>
 </tbody>
 </table>
-<p>소증과 현증을 비교하려면 <code>Pattern → hasSasangAssessmentContext → SasangAssessmentDomain</code> 진술을 조회합니다. 각 진술의 <code>km:sasangAssessment</code>는 출처와 조건을 함께 담은 JSON 값(<code>@type: @json</code>)입니다. 일반 변증의 <code>hasSymptomContext</code>와 각각 조회하며, 체질·병증 개념 ID를 먼저 확인합니다. <a href="../../assets/archive-tools/sasang-assessment-contexts.json">사상의학 평가 문맥 데이터</a>는 기존 탐색기와 같은 자료를 제공합니다.</p>
+<p id="ms-p-8bbf7c2a5ad6">소증과 현증을 비교하려면 <code>Pattern → hasSasangAssessmentContext → SasangAssessmentDomain</code> 진술을 조회합니다. 각 진술의 <code>km:sasangAssessment</code>는 출처와 조건을 함께 담은 JSON 값(<code>@type: @json</code>)입니다. 일반 변증의 <code>hasSymptomContext</code>와 각각 조회하며, 체질·병증 개념 ID를 먼저 확인합니다. <a href="../../assets/archive-tools/sasang-assessment-contexts.json">사상의학 평가 문맥 데이터</a>는 기존 탐색기와 같은 자료를 제공합니다.</p>
 <table>
 <thead>
 <tr>
-<th>평가 문맥 필드</th>
-<th>함께 확인할 내용</th>
+<th id="ms-p-2f2d6be48a83">평가 문맥 필드</th>
+<th id="ms-p-7b19f645b23a">함께 확인할 내용</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>constitution</code> · <code>learning_groups</code></td>
-<td>체질 ID와 편집상 학습 병증군 ID. 학습군의 <code>learningGroupOfConstitution</code> 출처를 별도로 확인</td>
+<td id="ms-p-c98f097ae97f"><code>constitution</code> · <code>learning_groups</code></td>
+<td id="ms-p-c17964acb664">체질 ID와 편집상 학습 병증군 ID. 학습군의 <code>learningGroupOfConstitution</code> 출처를 별도로 확인</td>
 </tr>
 <tr>
-<td><code>ordinary</code> · <code>current</code></td>
-<td>평소 평가 영역·기준선과 발병 후 현증의 표지어·시간 경과. 각각의 <code>source</code>·<code>quote</code>·<code>note</code>를 유지</td>
+<td id="ms-p-f49383600a61"><code>ordinary</code> · <code>current</code></td>
+<td id="ms-p-238b961ef2ec">평소 평가 영역·기준선과 발병 후 현증의 표지어·시간 경과. 각각의 <code>source</code>·<code>quote</code>·<code>note</code>를 유지</td>
 </tr>
 <tr>
-<td><code>location_statement</code> · <code>course_statement</code></td>
-<td>표리·순역의 기존 진술 ID. <code>statement-</code> 접두어를 붙여 원래 주체·출처·근거 층위를 조회</td>
+<td id="ms-p-3f21154cf18b"><code>location_statement</code> · <code>course_statement</code></td>
+<td id="ms-p-17bae592512f">표리·순역의 기존 진술 ID. <code>statement-</code> 접두어를 붙여 원래 주체·출처·근거 층위를 조회</td>
 </tr>
 <tr>
-<td><code>severity</code> · <code>differential</code></td>
-<td>출처의 단계·중증도 표현과 같은 체질 안에서 비교할 병증·감별 조건</td>
+<td id="ms-p-fb79cf5f1eb3"><code>severity</code> · <code>differential</code></td>
+<td id="ms-p-8d9fc9365b68">출처의 단계·중증도 표현과 같은 체질 안에서 비교할 병증·감별 조건</td>
 </tr>
 <tr>
-<td><code>reassessment</code> · <code>inference_policy</code></td>
-<td>기준선과 경과를 다시 확인할 근거, 문서 조회 범위인 <code>context-only</code> 정책</td>
+<td id="ms-p-da126cba2ccb"><code>reassessment</code> · <code>inference_policy</code></td>
+<td id="ms-p-803b41deb3b1">기준선과 경과를 다시 확인할 근거, 문서 조회 범위인 <code>context-only</code> 정책</td>
 </tr>
 </tbody>
 </table>
-<p>예를 들어 소음인의 갈증·설사 질문은 <code>sasang-soeumin-taeeumbyeong</code>과 <code>sasang-soeumin-soeumbyeong</code>의 평가 문맥에서 구중 상태·전신 증후를 비교합니다. 소양인의 두 망음 분기, 태음인의 발한·배설·건조, 태양인의 보행과 연하·섭취도 각각 해당 병증 ID로 조회합니다. 결과에는 평소 소증·현증·감별 근거를 함께 제시하며 체질 판정이나 복용 처방을 자동 산출하지 않습니다.</p>
-<p>체질을 대상으로 하는 <code>patternOfConstitution</code>에서 병증을 고르고, 세부 단계의 <code>isSubpatternOf</code>를 상위로 따라갑니다. 표리는 <code>hasSasangLocation</code>의 <code>sasang-category-exterior</code>·<code>sasang-category-interior</code>, 순역은 <code>hasSasangCourse</code>의 <code>sasang-category-sun</code>·<code>sasang-category-yeok</code>로 확인합니다. 분류 진술은 상위 병증에 있을 수 있으므로 각 단계의 직접 진술과 상위 분류를 구별해 기록합니다. 이 계층은 병증 분류이며, 시간상 악화·회복은 본문의 경과 설명에서 확인합니다.</p>
-<p>네 체질의 표리·순역 분류는 다음 병론과 병증에서 시작합니다. 표리 관계는 병론에, 순역 관계는 아래 병증에 기록되어 있습니다. 각 체질의 세부 단계 전체는 해당 병증을 상위로 하는 <code>isSubpatternOf</code>와 <code>patternOfConstitution</code>에서 찾습니다.</p>
+<p id="ms-p-2cb39ff5857e">예를 들어 소음인의 갈증·설사 질문은 <code>sasang-soeumin-taeeumbyeong</code>과 <code>sasang-soeumin-soeumbyeong</code>의 평가 문맥에서 구중 상태·전신 증후를 비교합니다. 소양인의 두 망음 분기, 태음인의 발한·배설·건조, 태양인의 보행과 연하·섭취도 각각 해당 병증 ID로 조회합니다. 결과에는 평소 소증·현증·감별 근거를 함께 제시하며 체질 판정이나 복용 처방을 자동 산출하지 않습니다.</p>
+<p id="ms-p-e4517f21622e">체질을 대상으로 하는 <code>patternOfConstitution</code>에서 병증을 고르고, 세부 단계의 <code>isSubpatternOf</code>를 상위로 따라갑니다. 표리는 <code>hasSasangLocation</code>의 <code>sasang-category-exterior</code>·<code>sasang-category-interior</code>, 순역은 <code>hasSasangCourse</code>의 <code>sasang-category-sun</code>·<code>sasang-category-yeok</code>로 확인합니다. 분류 진술은 상위 병증에 있을 수 있으므로 각 단계의 직접 진술과 상위 분류를 구별해 기록합니다. 이 계층은 병증 분류이며, 시간상 악화·회복은 본문의 경과 설명에서 확인합니다.</p>
+<p id="ms-p-8d78913c483d">네 체질의 표리·순역 분류는 다음 병론과 병증에서 시작합니다. 표리 관계는 병론에, 순역 관계는 아래 병증에 기록되어 있습니다. 각 체질의 세부 단계 전체는 해당 병증을 상위로 하는 <code>isSubpatternOf</code>와 <code>patternOfConstitution</code>에서 찾습니다.</p>
+<table>
+<thead>
+<tr>
+<th id="ms-p-e1f12da9ce22">체질</th>
+<th id="ms-p-8339e1a6c091">표병 병론: 순증 · 역증</th>
+<th id="ms-p-0c8e3460953b">리병 병론: 순증 · 역증</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="ms-p-65f00e8107b4">소음인</td>
+<td id="ms-p-3fa452dbbfce"><code>sasang-soeumin-sin-suyeol</code>: 울광병 <code>sasang-soeumin-ulgwang</code> · 망양병 <code>sasang-soeumin-mangyang</code></td>
+<td id="ms-p-2ac7f360cadc"><code>sasang-soeumin-wi-suhan</code>: 태음병 <code>sasang-soeumin-taeeumbyeong</code> · 소음병 <code>sasang-soeumin-soeumbyeong</code></td>
+</tr>
+<tr>
+<td id="ms-p-47a3b155cbc3">소양인</td>
+<td id="ms-p-f3ac13687ee1"><code>sasang-soyangin-bi-suhan</code>: 소양상풍병 <code>sasang-soyangin-soyang-sangpung</code> · 망음병 <code>sasang-soyangin-mangeum</code></td>
+<td id="ms-p-23fa016f39ca"><code>sasang-soyangin-wi-suyeol</code>: 흉격열병 <code>sasang-soyangin-hyung-gyeok-yeol</code> · 음허오열병 <code>sasang-soyangin-eumheo-oyeol</code></td>
+</tr>
+<tr>
+<td id="ms-p-8773f827d6a9">태음인</td>
+<td id="ms-p-7cd556f9c14e"><code>sasang-taeeumin-wiwan-suhan</code>: 위완한병 <code>sasang-taeeumin-wiwan-han</code> · 위완한폐조병 <code>sasang-taeeumin-wiwan-han-pyejo</code></td>
+<td id="ms-p-4f91d8885e32"><code>sasang-taeeumin-gan-suyeol</code>: 간열병 <code>sasang-taeeumin-gan-yeol</code> · 간열폐조병 <code>sasang-taeeumin-gan-yeol-pyejo</code></td>
+</tr>
+<tr>
+<td id="ms-p-b2c00a64e668">태양인</td>
+<td id="ms-p-db936232647c"><code>sasang-taeyangin-oegam-yocheok</code>: 요척병순증 <code>sasang-taeyangin-yocheok-sun</code> · 해역병 <code>sasang-taeyangin-haeyeok</code></td>
+<td id="ms-p-52fadbfdee28"><code>sasang-taeyangin-naechok-sojang</code>: 소장병순증 <code>sasang-taeyangin-sojang-sun</code> · 열격병 <code>sasang-taeyangin-yeolgeok</code></td>
+</tr>
+</tbody>
+</table>
+<p id="ms-p-65e1ec32c0ec">아래는 전체 체질 자료에서 하나의 경로를 골라 구성 본초까지 대조하는 예입니다. 전체 조회 코드는 이 예에 한정하지 않고 해당 체질의 모든 수록형과 병증을 함께 추출합니다.</p>
 <table>
 <thead>
 <tr>
 <th>체질</th>
-<th>표병 병론: 순증 · 역증</th>
-<th>리병 병론: 순증 · 역증</th>
+<th id="ms-p-841316439765">실제 병증 계층: 세부 단계 → 상위 병증 → 병론</th>
+<th id="ms-p-41fa1f53978a">해당 단계의 지침 처방 수록형 → 구성 본초 조회 예</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>소음인</td>
-<td><code>sasang-soeumin-sin-suyeol</code>: 울광병 <code>sasang-soeumin-ulgwang</code> · 망양병 <code>sasang-soeumin-mangyang</code></td>
-<td><code>sasang-soeumin-wi-suhan</code>: 태음병 <code>sasang-soeumin-taeeumbyeong</code> · 소음병 <code>sasang-soeumin-soeumbyeong</code></td>
+<td id="ms-p-cd81e38acedc"><code>sasang-soeumin-mangyang-middle</code> → <code>sasang-soeumin-mangyang</code> → <code>sasang-soeumin-sin-suyeol</code></td>
+<td id="ms-p-659d740cf761"><code>sasang-soeumin-soeum-bojungikgi-cpg</code> → <code>agastache</code>·<code>perilla-leaf</code>. <a href="../../sasang-clinical-detail/soeumin-sin-suyeol/#mangyang-middle">망양 중증(中證)</a></td>
 </tr>
 <tr>
 <td>소양인</td>
-<td><code>sasang-soyangin-bi-suhan</code>: 소양상풍병 <code>sasang-soyangin-soyang-sangpung</code> · 망음병 <code>sasang-soyangin-mangeum</code></td>
-<td><code>sasang-soyangin-wi-suyeol</code>: 흉격열병 <code>sasang-soyangin-hyung-gyeok-yeol</code> · 음허오열병 <code>sasang-soyangin-eumheo-oyeol</code></td>
+<td id="ms-p-2f43dacaa55a"><code>sasang-soyangin-soyang-sangpung-early</code> → <code>sasang-soyangin-soyang-sangpung</code> → <code>sasang-soyangin-bi-suhan</code></td>
+<td id="ms-p-0b09e7e8fac1"><code>sasang-soyangin-hyeongbangpaedok-san-cpg</code> → <code>notopterygium</code>·<code>angelica-pubescens</code>. <a href="../../sasang-clinical-detail/soyangin-bi-suhan/#soyang-sangpung-early">소양상풍 초증</a></td>
 </tr>
 <tr>
 <td>태음인</td>
-<td><code>sasang-taeeumin-wiwan-suhan</code>: 위완한병 <code>sasang-taeeumin-wiwan-han</code> · 위완한폐조병 <code>sasang-taeeumin-wiwan-han-pyejo</code></td>
-<td><code>sasang-taeeumin-gan-suyeol</code>: 간열병 <code>sasang-taeeumin-gan-yeol</code> · 간열폐조병 <code>sasang-taeeumin-gan-yeol-pyejo</code></td>
+<td id="ms-p-485b8fe63c15"><code>sasang-taeeumin-johan</code> → <code>sasang-taeeumin-wiwan-han-pyejo</code> → <code>sasang-taeeumin-wiwan-suhan</code></td>
+<td id="ms-p-3e790be4ec32"><code>taeeumjowi-cpg-2022-eight</code> → <code>dried-chestnut</code>·<code>coix</code>. <a href="../../sasang-clinical-detail/taeeumin-wiwan-suhan/#johan">조한병증</a></td>
 </tr>
 <tr>
 <td>태양인</td>
-<td><code>sasang-taeyangin-oegam-yocheok</code>: 요척병순증 <code>sasang-taeyangin-yocheok-sun</code> · 해역병 <code>sasang-taeyangin-haeyeok</code></td>
-<td><code>sasang-taeyangin-naechok-sojang</code>: 소장병순증 <code>sasang-taeyangin-sojang-sun</code> · 열격병 <code>sasang-taeyangin-yeolgeok</code></td>
+<td id="ms-p-209001e0a0db"><code>sasang-taeyangin-haeyeok-reverse</code> → <code>sasang-taeyangin-haeyeok</code> → <code>sasang-taeyangin-oegam-yocheok</code></td>
+<td id="ms-p-1ccf06090912"><code>sasang-taeyangin-ogapi-jangcheok-tang-cpg</code> → <code>pine-node</code>·<code>chaenomeles-fruit</code>. <a href="../../sasang-clinical-detail/taeyangin-oegam-yocheok/#haeyeok-reverse">요척병 역증</a></td>
 </tr>
 </tbody>
 </table>
-<p>아래는 전체 체질 자료에서 하나의 경로를 골라 구성 본초까지 대조하는 예입니다. 전체 조회 코드는 이 예에 한정하지 않고 해당 체질의 모든 수록형과 병증을 함께 추출합니다.</p>
-<table>
-<thead>
-<tr>
-<th>체질</th>
-<th>실제 병증 계층: 세부 단계 → 상위 병증 → 병론</th>
-<th>해당 단계의 지침 처방 수록형 → 구성 본초 조회 예</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>소음인</td>
-<td><code>sasang-soeumin-mangyang-middle</code> → <code>sasang-soeumin-mangyang</code> → <code>sasang-soeumin-sin-suyeol</code></td>
-<td><code>sasang-soeumin-soeum-bojungikgi-cpg</code> → <code>agastache</code>·<code>perilla-leaf</code>. <a href="../../sasang-clinical-detail/soeumin-sin-suyeol/#mangyang-middle">망양 중증(中證)</a></td>
-</tr>
-<tr>
-<td>소양인</td>
-<td><code>sasang-soyangin-soyang-sangpung-early</code> → <code>sasang-soyangin-soyang-sangpung</code> → <code>sasang-soyangin-bi-suhan</code></td>
-<td><code>sasang-soyangin-hyeongbangpaedok-san-cpg</code> → <code>notopterygium</code>·<code>angelica-pubescens</code>. <a href="../../sasang-clinical-detail/soyangin-bi-suhan/#soyang-sangpung-early">소양상풍 초증</a></td>
-</tr>
-<tr>
-<td>태음인</td>
-<td><code>sasang-taeeumin-johan</code> → <code>sasang-taeeumin-wiwan-han-pyejo</code> → <code>sasang-taeeumin-wiwan-suhan</code></td>
-<td><code>taeeumjowi-cpg-2022-eight</code> → <code>dried-chestnut</code>·<code>coix</code>. <a href="../../sasang-clinical-detail/taeeumin-wiwan-suhan/#johan">조한병증</a></td>
-</tr>
-<tr>
-<td>태양인</td>
-<td><code>sasang-taeyangin-haeyeok-reverse</code> → <code>sasang-taeyangin-haeyeok</code> → <code>sasang-taeyangin-oegam-yocheok</code></td>
-<td><code>sasang-taeyangin-ogapi-jangcheok-tang-cpg</code> → <code>pine-node</code>·<code>chaenomeles-fruit</code>. <a href="../../sasang-clinical-detail/taeyangin-oegam-yocheok/#haeyeok-reverse">요척병 역증</a></td>
-</tr>
-</tbody>
-</table>
-<p>표의 첫 열에서 마지막 열까지 하나의 관계로 연결되는 것은 아닙니다. 병증에서 처방을 찾을 때는 <strong>그 병증을 대상으로 하는</strong> <code>hasTraditionalPatternContext</code>의 주체를 선택하고, 그 처방의 <code>formulaOfConstitution</code> 대상과 <code>km:sourceLayer</code>를 확인한 다음 <code>containsHerb</code>를 읽습니다. <code>learningGroupOfConstitution</code>은 <code>SasangLearningGroup</code>의 학습 분류이며, 지침의 <code>Pattern</code>과 각각 조회합니다. <code>hasHistoricalFormulaContext</code>는 지침이 참조한 역사적 제제 기록을 찾는 별도 관계입니다. <a href="../../network/#ontology-data">전체 관계 정의</a> · <a href="../../sasang-formula-library/guideline-pattern-index/">지침 병증·처방 색인</a></p>
-<p>원전 <code>classical-text</code>, 후대 처방집 <code>later-formulary</code>, 현대 지침 <code>clinical-guideline</code>, 편집상 분류 <code>editorial-classification</code>을 개념과 진술에서 각각 확인합니다. <code>recordsFormula</code>로 연결된 원전 명칭을 확인한 뒤에도 구성은 <strong>같은 수록형 ID</strong>의 <code>containsHerb</code>에서 찾습니다. 예를 들어 <code>sasang-sinchuk-13-29</code> → <code>taeeumjowi-sinchuk-mention</code>은 신축본의 명칭 언급이며 <code>name-only</code>입니다. <code>taeeumjowi-cpg-2022-eight</code>는 현대 지침 8미형, <code>taeeumjowi-sasangsinpyeon-nine</code>는 후대 DB 9미형으로 천문동(<code>asparagus-root</code>) 포함 여부와 약량을 각각 비교합니다. 지침의 적용 조건도 해당 지침 수록형에 보존합니다.</p>
-<p>다음 Python 코드는 전체 <code>ontology.jsonld</code>를 로컬 파일로 읽어 <strong>네 체질에 속한 병증·처방 수록형·학습 병증군 전체</strong>를 체질별로 추출합니다. 한 병증이나 대표 처방만 골라내지 않고, 처방 연결이 없는 병증 단계도 포함합니다. 소증·생리, 상위 병증의 표리·순역, 구성 본초와 원전 명칭 기록을 같은 체질 자료에서 확인할 수 있습니다. 축약 접두어로 기록된 관계명과 전체 URI로 기록된 개념 ID를 구별합니다.</p>
+<p id="ms-p-edfc16ac84a8">표의 첫 열에서 마지막 열까지 하나의 관계로 연결되는 것은 아닙니다. 병증에서 처방을 찾을 때는 <strong>그 병증을 대상으로 하는</strong> <code>hasTraditionalPatternContext</code>의 주체를 선택하고, 그 처방의 <code>formulaOfConstitution</code> 대상과 <code>km:sourceLayer</code>를 확인한 다음 <code>containsHerb</code>를 읽습니다. <code>learningGroupOfConstitution</code>은 <code>SasangLearningGroup</code>의 학습 분류이며, 지침의 <code>Pattern</code>과 각각 조회합니다. <code>hasHistoricalFormulaContext</code>는 지침이 참조한 역사적 제제 기록을 찾는 별도 관계입니다. <a href="../../network/#ontology-data">전체 관계 정의</a> · <a href="../../sasang-formula-library/guideline-pattern-index/">지침 병증·처방 색인</a></p>
+<p id="ms-p-9ea85591592f">원전 <code>classical-text</code>, 후대 처방집 <code>later-formulary</code>, 현대 지침 <code>clinical-guideline</code>, 편집상 분류 <code>editorial-classification</code>을 개념과 진술에서 각각 확인합니다. <code>recordsFormula</code>로 연결된 원전 명칭을 확인한 뒤에도 구성은 <strong>같은 수록형 ID</strong>의 <code>containsHerb</code>에서 찾습니다. 예를 들어 <code>sasang-sinchuk-13-29</code> → <code>taeeumjowi-sinchuk-mention</code>은 신축본의 명칭 언급이며 <code>name-only</code>입니다. <code>taeeumjowi-cpg-2022-eight</code>는 현대 지침 8미형, <code>taeeumjowi-sasangsinpyeon-nine</code>는 후대 DB 9미형으로 천문동(<code>asparagus-root</code>) 포함 여부와 약량을 각각 비교합니다. 지침의 적용 조건도 해당 지침 수록형에 보존합니다.</p>
+<p id="ms-p-8eef701ca1e6">다음 Python 코드는 전체 <code>ontology.jsonld</code>를 로컬 파일로 읽어 <strong>네 체질에 속한 병증·처방 수록형·학습 병증군 전체</strong>를 체질별로 추출합니다. 한 병증이나 대표 처방만 골라내지 않고, 처방 연결이 없는 병증 단계도 포함합니다. 소증·생리, 상위 병증의 표리·순역, 구성 본초와 원전 명칭 기록을 같은 체질 자료에서 확인할 수 있습니다. 축약 접두어로 기록된 관계명과 전체 URI로 기록된 개념 ID를 구별합니다.</p>
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 
@@ -7011,54 +7011,54 @@
           <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"soeumin"</span><span class="p">,</span> <span class="s2">"soyangin"</span><span class="p">,</span> <span class="s2">"taeeumin"</span><span class="p">,</span> <span class="s2">"taeyangin"</span><span class="p">)}</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">ensure_ascii</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">))</span>
 </code></pre></div>
-<p><code>result["sasang-soeumin"]</code>·<code>result["sasang-soyangin"]</code>·<code>result["sasang-taeeumin"]</code>·<code>result["sasang-taeyangin"]</code>은 각각 독립된 JSON-LD 자료입니다. 출력은 원래의 개념 ID·관계 ID와 <code>km:sourceLayer</code>·<code>km:formulationStatus</code>, 진술의 <code>dcterms:source</code>·<code>skos:scopeNote</code>·<code>dcterms:description</code>·<code>km:evidenceLayer</code>를 그대로 유지합니다. <code>select</code>로 선택한 개별 진술도 출처 HTML 앵커와 함께 인용할 수 있습니다.</p>
-<p><code>classification</code>은 상위 병증에 기록된 분류 진술을 원래 주체 그대로 모읍니다. 처방의 병증 맥락은 해당 수록형에 직접 등록된 진술을 사용합니다. 동명·구조 비교 관계는 상대 수록형의 개념을 함께 제공하며, 그 상대의 구성은 해당 ID로 별도 조회합니다. 학습 병증군은 <code>learningGroupOfConstitution</code>으로 구분해 보존합니다.</p>
+<p id="ms-p-e5e778cf9f4a"><code>result["sasang-soeumin"]</code>·<code>result["sasang-soyangin"]</code>·<code>result["sasang-taeeumin"]</code>·<code>result["sasang-taeyangin"]</code>은 각각 독립된 JSON-LD 자료입니다. 출력은 원래의 개념 ID·관계 ID와 <code>km:sourceLayer</code>·<code>km:formulationStatus</code>, 진술의 <code>dcterms:source</code>·<code>skos:scopeNote</code>·<code>dcterms:description</code>·<code>km:evidenceLayer</code>를 그대로 유지합니다. <code>select</code>로 선택한 개별 진술도 출처 HTML 앵커와 함께 인용할 수 있습니다.</p>
+<p id="ms-p-97b7d14101ba"><code>classification</code>은 상위 병증에 기록된 분류 진술을 원래 주체 그대로 모읍니다. 처방의 병증 맥락은 해당 수록형에 직접 등록된 진술을 사용합니다. 동명·구조 비교 관계는 상대 수록형의 개념을 함께 제공하며, 그 상대의 구성은 해당 ID로 별도 조회합니다. 학습 병증군은 <code>learningGroupOfConstitution</code>으로 구분해 보존합니다.</p>
 <table>
 <thead>
 <tr>
-<th>혼동하기 쉬운 질문</th>
-<th>선택할 ID·관계와 확인할 내용</th>
+<th id="ms-p-9e3910ac28ec">혼동하기 쉬운 질문</th>
+<th id="ms-p-d694074688c3">선택할 ID·관계와 확인할 내용</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>소음인 보중익기탕과 일반 보중익기탕은 같은 구성인가?</td>
-<td><code>sasang-soeumin-soeum-bojungikgi-cpg</code>와 <code>buzhong-piwei</code>의 <code>containsHerb</code>를 각각 비교합니다. 소음인 지침형은 기본 8미에 곽향(<code>agastache</code>)·소엽(<code>perilla-leaf</code>)을 포함하고 생강·대추 추가를 따로 기록합니다. 비위론형의 승마(<code>cimicifuga</code>)·시호(<code>bupleurum</code>)와 구성·병증을 구별합니다.</td>
+<td id="ms-p-4b8eba5c02c0">소음인 보중익기탕과 일반 보중익기탕은 같은 구성인가?</td>
+<td id="ms-p-c9e293e9958e"><code>sasang-soeumin-soeum-bojungikgi-cpg</code>와 <code>buzhong-piwei</code>의 <code>containsHerb</code>를 각각 비교합니다. 소음인 지침형은 기본 8미에 곽향(<code>agastache</code>)·소엽(<code>perilla-leaf</code>)을 포함하고 생강·대추 추가를 따로 기록합니다. 비위론형의 승마(<code>cimicifuga</code>)·시호(<code>bupleurum</code>)와 구성·병증을 구별합니다.</td>
 </tr>
 <tr>
-<td>태음인의 두근거림에 조위승청탕과 청심연자탕은 어떻게 연결되는가?</td>
-<td><code>jowiseungcheong-cpg-2022-twelve</code> → <code>sasang-taeeumin-johan-progressed</code>, <code>sasang-taeeumin-cheongsimyeonja-tang-cpg</code> → <code>sasang-taeeumin-joyeol-progressed</code>의 <code>hasTraditionalPatternContext</code>를 각각 조회합니다. 상위 표한·리열 분류와 소증·동반 증후를 비교합니다.</td>
+<td id="ms-p-bec293f5229b">태음인의 두근거림에 조위승청탕과 청심연자탕은 어떻게 연결되는가?</td>
+<td id="ms-p-98956b37174d"><code>jowiseungcheong-cpg-2022-twelve</code> → <code>sasang-taeeumin-johan-progressed</code>, <code>sasang-taeeumin-cheongsimyeonja-tang-cpg</code> → <code>sasang-taeeumin-joyeol-progressed</code>의 <code>hasTraditionalPatternContext</code>를 각각 조회합니다. 상위 표한·리열 분류와 소증·동반 증후를 비교합니다.</td>
 </tr>
 <tr>
-<td>태양인 경증과 역증의 처방 기록은 어떻게 다른가?</td>
-<td><code>sasang-taeyangin-ogapi-jangcheok-tang-cpg-2015-mention</code> → <code>sasang-taeyangin-yocheok-mild</code>, <code>sasang-taeyangin-mihudeung-sikjang-tang-cpg-2015-mention</code> → <code>sasang-taeyangin-sojang-mild</code>는 2015년 명칭 언급입니다. 2022년 R3에서는 <code>sasang-taeyangin-ogapi-jangcheok-tang-cpg</code> → <code>sasang-taeyangin-haeyeok-reverse</code>, <code>sasang-taeyangin-mihudeung-sikjang-tang-cpg</code> → <code>sasang-taeyangin-yeolgeok-reverse</code>를 각각 조회합니다. 모두 <code>hasTraditionalPatternContext</code>이며, 구성은 <code>documented-composition</code>인 2022년 수록형의 진술에서 확인합니다. R3 순증 항목에는 별도 처방 항목이 없다는 본문 설명도 함께 확인합니다.</td>
+<td id="ms-p-12861e811654">태양인 경증과 역증의 처방 기록은 어떻게 다른가?</td>
+<td id="ms-p-e6967165b484"><code>sasang-taeyangin-ogapi-jangcheok-tang-cpg-2015-mention</code> → <code>sasang-taeyangin-yocheok-mild</code>, <code>sasang-taeyangin-mihudeung-sikjang-tang-cpg-2015-mention</code> → <code>sasang-taeyangin-sojang-mild</code>는 2015년 명칭 언급입니다. 2022년 R3에서는 <code>sasang-taeyangin-ogapi-jangcheok-tang-cpg</code> → <code>sasang-taeyangin-haeyeok-reverse</code>, <code>sasang-taeyangin-mihudeung-sikjang-tang-cpg</code> → <code>sasang-taeyangin-yeolgeok-reverse</code>를 각각 조회합니다. 모두 <code>hasTraditionalPatternContext</code>이며, 구성은 <code>documented-composition</code>인 2022년 수록형의 진술에서 확인합니다. R3 순증 항목에는 별도 처방 항목이 없다는 본문 설명도 함께 확인합니다.</td>
 </tr>
 <tr>
-<td>지침의 파두단 등 문헌 기록도 일반 처방 맥락인가?</td>
-<td><code>sasang-soeumin-padu-dan-cpg</code>의 <code>hasHistoricalFormulaContext</code>와 <code>name-only</code> 상태를 확인합니다. 명칭 기록의 구성은 같은 이름의 다른 제제에서 가져오지 않습니다.</td>
+<td id="ms-p-037ae0ac5fbe">지침의 파두단 등 문헌 기록도 일반 처방 맥락인가?</td>
+<td id="ms-p-3b6dfae0805a"><code>sasang-soeumin-padu-dan-cpg</code>의 <code>hasHistoricalFormulaContext</code>와 <code>name-only</code> 상태를 확인합니다. 명칭 기록의 구성은 같은 이름의 다른 제제에서 가져오지 않습니다.</td>
 </tr>
 </tbody>
 </table>
-<p>소증 평가 영역이나 체질 소속만으로 처방을 정하지 않고, 병증·단계·출전과 실제 구성 진술을 함께 확인합니다. 치법은 해당 병증에 <code>hasTraditionalTreatmentPrinciple</code>이 명시된 경우에 조회하고, 관계가 없으면 본문에서 확인할 범위로 남깁니다. 같은 처방명·공통 약재·학습 분류에서 일반 변증의 치법을 자동으로 이어 붙이지 않습니다.</p>
+<p id="ms-p-27345b4f91ec">소증 평가 영역이나 체질 소속만으로 처방을 정하지 않고, 병증·단계·출전과 실제 구성 진술을 함께 확인합니다. 치법은 해당 병증에 <code>hasTraditionalTreatmentPrinciple</code>이 명시된 경우에 조회하고, 관계가 없으면 본문에서 확인할 범위로 남깁니다. 같은 처방명·공통 약재·학습 분류에서 일반 변증의 치법을 자동으로 이어 붙이지 않습니다.</p>
 <h2 id="_2">문서 주소와 출처<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <ul>
-<li>문서의 대표 주소와 제목 링크로 내용을 공유할 수 있습니다.</li>
-<li>질환 페이지는 환자 증상·감별·변증·치료·경과와 통합된 임상근거를 설명합니다.</li>
-<li>통합 전 주소로 들어왔으면 최종 도착한 대표 문서의 제목·해당 절을 확인해 인용합니다.</li>
-<li>고유한 근거 페이지와 근거 허브에서는 연구 요약·대상·치료 조건·원출처를 확인합니다.</li>
-<li>고전·민성의담은 서명·편목·판본 또는 날짜가 확인되는 기록을, 하루 카드는 해당 날짜·카드의 공유 링크와 연결 출처를 함께 확인합니다.</li>
-<li>참고문헌 DB는 PMID·DOI 추적의 기준 허브로 사용합니다.</li>
-<li>전통적 활용과 현대 임상근거를 구분합니다.</li>
+<li id="ms-p-54ee7340ed7c">문서의 대표 주소와 제목 링크로 내용을 공유할 수 있습니다.</li>
+<li id="ms-p-8ac13fd90be8">질환 페이지는 환자 증상·감별·변증·치료·경과와 통합된 임상근거를 설명합니다.</li>
+<li id="ms-p-f0729b3f318f">통합 전 주소로 들어왔으면 최종 도착한 대표 문서의 제목·해당 절을 확인해 인용합니다.</li>
+<li id="ms-p-36bbdf73d878">고유한 근거 페이지와 근거 허브에서는 연구 요약·대상·치료 조건·원출처를 확인합니다.</li>
+<li id="ms-p-54f767879ea0">고전·민성의담은 서명·편목·판본 또는 날짜가 확인되는 기록을, 하루 카드는 해당 날짜·카드의 공유 링크와 연결 출처를 함께 확인합니다.</li>
+<li id="ms-p-52f805cae6e2">참고문헌 DB는 PMID·DOI 추적의 기준 허브로 사용합니다.</li>
+<li id="ms-p-45d18deb968d">전통적 활용과 현대 임상근거를 구분합니다.</li>
 </ul>
 <h3 id="version-and-citation">문서 버전과 인용 정보 대조<a class="headerlink" href="#version-and-citation" title="Permanent link">&para;</a></h3>
-<p>페이지별 JSON에 <code>provenance</code>가 있으면 <code>document_id</code>로 같은 대표 주소의 문서를 식별하고, <code>text_sha256</code>·<code>source_sha256</code>로 본문과 소스의 버전을 대조합니다. <code>commit</code>은 해당 공개 자료를 만든 빌드의 기준 Git 커밋입니다. 이를 이용해 수집해 둔 자료와 현재 본문을 비교하며, 의학적 검토 시점과 검토자는 문서에 별도로 명시된 정보를 확인합니다.</p>
-<p>온톨로지 파일의 SHA-256은 매니페스트의 <code>ontology.sha256</code>과 비교합니다. 문서 탐색 그래프는 같은 파일의 <code>content_sha256</code>을 사용합니다. 각 해시는 대상으로 지정된 파일에 적용하며, 페이지 본문 지문과 구별합니다. <a href="../../guide/content-use/#provenance">문서·도표 출처 기록</a></p>
-<p>인용에는 문서 제목과 대표 HTML의 해당 절을 표시하고, 연구 결과를 설명할 때는 원논문의 PMID·DOI와 실제 대상·제제·비교군·기간을 함께 남깁니다. 예를 들어 사군자탕의 국방 구성을 설명할 때에는 <a href="../../formulas/sijunzi-tang/#source-dose-original">사군자탕의 출전 원문·약량 절</a>을 출처로 연결합니다. 개념 ID와 JSON 주소는 도구의 검색·대조에 사용합니다.</p>
+<p id="ms-p-13647829aae5">페이지별 JSON에 <code>provenance</code>가 있으면 <code>document_id</code>로 같은 대표 주소의 문서를 식별하고, <code>text_sha256</code>·<code>source_sha256</code>로 본문과 소스의 버전을 대조합니다. <code>commit</code>은 해당 공개 자료를 만든 빌드의 기준 Git 커밋입니다. 이를 이용해 수집해 둔 자료와 현재 본문을 비교하며, 의학적 검토 시점과 검토자는 문서에 별도로 명시된 정보를 확인합니다.</p>
+<p id="ms-p-4a6dc6537414">온톨로지 파일의 SHA-256은 매니페스트의 <code>ontology.sha256</code>과 비교합니다. 문서 탐색 그래프는 같은 파일의 <code>content_sha256</code>을 사용합니다. 각 해시는 대상으로 지정된 파일에 적용하며, 페이지 본문 지문과 구별합니다. <a href="../../guide/content-use/#provenance">문서·도표 출처 기록</a></p>
+<p id="ms-p-bd9798998b94">인용에는 문서 제목과 대표 HTML의 해당 절을 표시하고, 연구 결과를 설명할 때는 원논문의 PMID·DOI와 실제 대상·제제·비교군·기간을 함께 남깁니다. 예를 들어 사군자탕의 국방 구성을 설명할 때에는 <a href="../../formulas/sijunzi-tang/#source-dose-original">사군자탕의 출전 원문·약량 절</a>을 출처로 연결합니다. 개념 ID와 JSON 주소는 도구의 검색·대조에 사용합니다.</p>
 <p><span id="robotstxt"></span></p>
 <h3 id="crawler-discovery">검색·수집 도구가 찾는 공개 경로<a class="headerlink" href="#crawler-discovery" title="Permanent link">&para;</a></h3>
-<p><a href="../../robots.txt">robots.txt</a>는 공개 경로의 수집 설정과 <a href="https://wiki.minseong.co.kr/sitemap.xml">sitemap.xml</a> 주소를 제공합니다. <a href="../../llms.txt">llms.txt</a>는 주제별 대표 자료와 기계 판독용 파일의 역할을 안내하며, 본문 HTML의 JSON 대체 링크와 온톨로지 설명 링크를 통해 실제 자료로 이어집니다. 출처 표기와 자료 활용 범위는 <a href="../../guide/content-use/">콘텐츠 이용 안내</a>에서 확인할 수 있습니다.</p>
+<p id="ms-p-e789efe14b1f"><a href="../../robots.txt">robots.txt</a>는 공개 경로의 수집 설정과 <a href="https://wiki.minseong.co.kr/sitemap.xml">sitemap.xml</a> 주소를 제공합니다. <a href="../../llms.txt">llms.txt</a>는 주제별 대표 자료와 기계 판독용 파일의 역할을 안내하며, 본문 HTML의 JSON 대체 링크와 온톨로지 설명 링크를 통해 실제 자료로 이어집니다. 출처 표기와 자료 활용 범위는 <a href="../../guide/content-use/">콘텐츠 이용 안내</a>에서 확인할 수 있습니다.</p>
 <h2 id="_3">최종 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="bc402d58d326" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
+<p id="ms-p-539f56a31194"><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="bc402d58d326" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
 
 
 
@@ -7158,7 +7158,7 @@
       
         <script src="../../assets/article-sharing.js?v=20261014"></script>
       
-        <script src="../../assets/korean-search-185.js?v=20261211-fulltext"></script>
+        <script src="../../assets/korean-search-185.js?v=20261212-passages"></script>
       
     
   
