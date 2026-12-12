@@ -39,6 +39,7 @@ last_reviewed: 2026-09-06
 ## 임상 변증 감별 {#_7}
 비슷한 증상에서 **어느 변증에 더 무게를 둘지** 비교합니다.
 
+- [기허·혈허·음허·양허의 관찰 항목과 평가 연구](qi-blood-fluid-patterns.md#four-deficiency-assessment)
 - [기허·혈허·기혈양허](differentials/qi-vs-blood-vs-qi-blood.md)
 - [담음·식적](differentials/phlegm-vs-food-stagnation.md)
 - [어혈·한습성 통증](differentials/blood-stasis-vs-cold-damp-pain.md)

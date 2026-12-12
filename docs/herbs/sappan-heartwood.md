@@ -28,3 +28,7 @@ tags: [본초학, 소목, 처방구성, 원문해석]
 심재와 다른 목재의 혼입을 구별합니다. 타박·염좌의 구조적 손상 여부, 임신·출혈 경향과 항응고제 병용을 전체 처방에서 확인합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -37,6 +37,10 @@ description: 행인의 지해평천·윤장통변과 마황탕·마행감석탕 
 
 → [행인·상백피·길경·전호 비교](../herbal-integrated/herb-comparisons.md#cough-wheezing-herbs)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전성과 연구를 읽는 법
 
 행인에는 amygdalin 같은 cyanogenic glycoside가 있어 기원·가공·용량 관리가 중요합니다. 식품으로 판매되는 생 살구씨를 한약의 규격·법제·처방과 같은 것으로 보거나 임의로 다량 섭취해서는 안 됩니다. 두통·어지럼·구토·호흡곤란·청색증·의식저하가 의심되면 즉시 응급 평가가 필요합니다.

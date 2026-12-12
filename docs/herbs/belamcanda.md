@@ -28,3 +28,7 @@ tags: [본초학, 사간, 처방구성, 원문해석]
 이름이 비슷한 식물과 기원을 구별하고 포제·실제 함량을 확인합니다. 고전의 해독은 인후·열성 증후 등을 다루는 전통적인 배합 역할로 설명합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

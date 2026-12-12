@@ -5,7 +5,9 @@ status: 검토완료
 last_reviewed: 2026-10-02
 description: 태음인 표한병 vs 리열병 — 민성 한의학 아카이브의 관련 전문 지식과 연결되는 문서입니다.
 ---
-# 태음인 표한병 vs 리열병
+<span id="vs"></span>
+
+# 태음인 표한병 vs 리열병 {#sasang-assessment-differential}
 태음인은 **위완수한표한병**과 **간수열리열병**을 큰 축으로 구분합니다.
 
 | 감별 | 표한 방향 | 리열 방향 |

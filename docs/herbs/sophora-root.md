@@ -28,3 +28,7 @@ tags: [본초학, 고삼, 처방구성, 원문해석]
 비위허약·음혈부족인지 습열이 뚜렷한지 구분합니다. 고삼 추출물을 이용한 외용 제품과 탕약의 투여 경로·함량을 같게 비교하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

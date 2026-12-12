@@ -89,3 +89,7 @@ last_reviewed: 2026-09-16
 2024년 [*Ligusticum chuanxiong* 성분·약리·독성 고찰](https://pubmed.ncbi.nlm.nih.gov/39180449/)은 중국 천궁 원료의 연구를 정리합니다. 국내에서 사용하는 천궁과 비교할 때는 앞의 기원종·성분 차이를 함께 확인합니다. **추가 연구 식별자:** PMID 40235541.
 
 > 본초의 전통 효능과 처방 배합을 설명한 자료입니다. 실제 조제·법제와 복용은 의료진의 진료·조제 기준에 따라 정합니다.
+
+## 출전별 처방 구성에서 찾아보기 {#ontology-formula-memberships}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

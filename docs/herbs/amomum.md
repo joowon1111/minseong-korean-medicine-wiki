@@ -27,6 +27,11 @@ description: 사인의 화습행기·온비 역할을 향사평위산·정전가
 > 본초의 전통 효능과 처방 배합을 설명한 자료입니다. 실제 조제·법제와 복용은 의료진의 진료·조제 기준에 따라 정합니다.
 
 <!-- MINSEONG_ONE_SHOT_FIX_V2 -->
+
+## 수록형별 처방 구성에서 찾아보기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 관련 핵심 문서
 
 - [본초 찾기](../herbal-integrated/herbs.md)

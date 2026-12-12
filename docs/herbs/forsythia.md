@@ -139,3 +139,7 @@ description: 연교의 청열해독·소종산결·소산풍열 효능과 주치
 - [본초·방제 안전·복용 주의](../herbal-integrated/safety.md)
 
 > 본초의 전통 효능과 처방 배합을 설명한 자료입니다. 실제 조제·법제와 복용은 의료진의 진료·조제 기준에 따라 정합니다.
+
+## 수록형별 처방 구성에서 찾아보기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

@@ -6,7 +6,9 @@ tags: [사상의학, 태양인, 해역, 열격, 오가피장척탕, 미후등식
 status: 검토완료
 last_reviewed: '2026-09-21'
 ---
-# 태양인
+<span id="_1"></span>
+
+# 태양인 {#constitution-profile}
 
 [태양인 한약처방 2종의 1첩 용량과 감별](../sasang-formula-cards/comparison-map.md#taeyangin-two-formulas)에서 해역과 열격에 연결되는 주요 처방을 비교할 수 있습니다.
 
@@ -26,17 +28,17 @@ last_reviewed: '2026-09-21'
 
 「확충론」에서는 사람들이 서로 속이는 일을 넓게 살피는 작용과 자신이 업신여김을 당했을 때의 반응을 나란히 놓습니다. 다른 사람 사이의 문제를 바라보는 일과 그것이 나에게 직접 닥쳤을 때 느끼는 감정은 다를 수 있습니다. [태양인 확충론 원문과 풀이](../classics/donguisusebowon/original.md#hwakchung-taeyang)
 
-### 사람을 잇고 방향을 정할 때
+### 사람을 잇고 방향을 정할 때 {#_2}
 
 여러 사람이 새로운 일을 준비한다고 가정해 보겠습니다. 누군가는 먼저 필요한 사람을 떠올리고, 서로 모르던 사람을 소개하며, 무엇을 향해 갈지 이야기할 수 있습니다. 그러는 동안 처음부터 곁에서 일을 맡아 온 사람이 어떤 부담을 느끼는지는 놓칠 수도 있습니다. 새로운 만남을 여는 일과 가까운 사람의 말을 듣는 일은 서로를 보완합니다. 이 장면은 원전을 쉽게 읽기 위해 만든 가상의 예시입니다.
 
-### 급박한 마음을 살필 때
+### 급박한 마음을 살필 때 {#_3}
 
 원전은 태양인에게 **급박지심(急迫之心)**이 있다고 표현합니다. 일이 빨리 풀리지 않아 마음이 다급할 때를 떠올려 볼 수 있지만, 급하다는 말 하나로 개인의 체질이나 건강을 판단할 수는 없습니다. 시간이 촉박한 날에도 식사를 편하게 할 수 있는지, 잠은 어떤지, 휴식 후 회복되는지를 자신의 평소 상태와 비교해 보는 편이 도움이 됩니다. [항심 원문과 해설](../sasang-original-symptoms/emotion.md)
 
 **이어 읽기:** [성정·항심 네 체질 비교](../sasang-original-symptoms/emotion.md) · [민성의담: 같은 일을 앞에 둔 네 사람](../classical-stories/sasang/four-minds.md)
 
-## 한눈에 보기
+## 한눈에 보기 {#_4}
 
 | 구분 | 핵심 내용 |
 |---|---|
@@ -65,9 +67,9 @@ last_reviewed: '2026-09-21'
 
 → [소증 9영역 문진](../sasang-original-symptoms/index.md) · [초진 기록지](../sasang-followup/initial-assessment.md)
 
-## 병증 구조: 해역과 열격·반위
+## 병증 구조: 해역과 열격·반위 {#_5}
 
-### 외감요척병·해역
+### 외감요척병·해역 {#_6}
 
 [외감요척병 상세](../sasang-clinical-detail/taeyangin-oegam-yocheok.md) · [요척병순증](../sasang-clinical-detail/taeyangin-oegam-yocheok.md#yocheok-sun) · [해역병](../sasang-clinical-detail/taeyangin-oegam-yocheok.md#haeyeok)
 
@@ -85,7 +87,7 @@ last_reviewed: '2026-09-21'
 
 대표 처방인 [오가피장척탕](../sasang-formula-cards/ogapi-jangcheok-tang.md)은 체질과 외감요척병·해역의 구조, 실제 하지 기능을 함께 확인해 선택합니다.
 
-### 내촉소장병·열격과 반위
+### 내촉소장병·열격과 반위 {#_7}
 
 [내촉소장병 상세](../sasang-clinical-detail/taeyangin-naechok-sojang.md) · [소장병순증](../sasang-clinical-detail/taeyangin-naechok-sojang.md#sojang-sun) · [열격병](../sasang-clinical-detail/taeyangin-naechok-sojang.md#yeolgeok)
 
@@ -101,9 +103,11 @@ last_reviewed: '2026-09-21'
 
 대표 처방인 [미후등식장탕](../sasang-formula-cards/mihudeung-sikjang-tang.md)은 태양인 내촉소장병·열격의 구조를 확인한 뒤 활용합니다. 연하평가·내시경·영상검사 등으로 확인한 현대 의학적 원인과 영양·수분 계획을 함께 통합합니다.
 
+이제마는 자신이 열격을 여섯에서 일곱 해 앓고 침과 거품을 토하기를 수십 년 했다고 직접 적었습니다. 다만 그 대목에는 실제 복용 처방과 완치 시점이 없습니다. [사상의학 이야기 11](../classical-stories/sasang/yi-jema-own-yeolgeok-record.md)은 이 자전적 병력, 해역과 열격의 경중 판단, 뒤이어 제시된 미후등식장탕 원방을 구별해 읽습니다.
+
 → [해역과 열격 비교](../sasang-pattern-differential/taeyangin-haeyeok-vs-yeolgeok.md) · [태양인 처방 배합망](../sasang-formula-combination-network/taeyangin-network.md) · [태양인 병증 중증도](../sasang-severity/taeyangin.md)
 
-## 다른 체질·증상과 감별하는 핵심
+## 다른 체질·증상과 감별하는 핵심 {#_8}
 
 | 겹쳐 보이는 모습 | 태양인 병증을 볼 때 더 확인할 점 |
 |---|---|
@@ -136,7 +140,7 @@ last_reviewed: '2026-09-21'
 
 → [체질한약치료](../sasang-treatment/herbal-treatment.md) · [체질침·뜸과 태극침법](../sasang-treatment/acupuncture-moxibustion.md)
 
-## 생활관리와 기능 회복
+## 생활관리와 기능 회복 {#_9}
 
 - 식사는 삼킴 평가 결과에 맞는 질감과 양으로 천천히 진행하고, 식후 기침·목소리 변화를 기록합니다.
 - 급하게 먹기, 한 번에 과식하기와 식후 바로 눕기가 증상에 미치는 영향을 살핍니다.
@@ -148,7 +152,7 @@ last_reviewed: '2026-09-21'
 
 ## 초진·재진 체크리스트 {#follow-up}
 
-### 초진
+### 초진 {#_10}
 
 1. 증상 전의 음식·물 섭취, 체중, 소변과 보행 기능은 어땠는가?
 2. 음식이 걸리는 위치, 고형식·물의 차이, 사레·기침·구토가 있는가?
@@ -156,7 +160,7 @@ last_reviewed: '2026-09-21'
 4. 연하검사·내시경·신경학적 검사와 복용약을 확인했는가?
 5. 치료 목표를 한 끼 섭취량, 체중, 의자 일어나기, 걷는 거리처럼 측정 가능하게 정했는가?
 
-### 재진
+### 재진 {#_11}
 
 | 평가 항목 | 기록 예 |
 |---|---|
@@ -182,15 +186,15 @@ last_reviewed: '2026-09-21'
 
 ## 자주 묻는 질문 {#faq}
 
-### 태양인은 정말 드문가요?
+### 태양인은 정말 드문가요? {#_12}
 
 문헌과 임상에서 다른 체질보다 상대적으로 드물게 다뤄집니다. 그래서 외형이나 성격만으로 쉽게 확정하기보다 반복되는 소증과 병증, 전문가의 종합평가를 확인합니다.
 
-### 하체가 약하면 태양인인가요?
+### 하체가 약하면 태양인인가요? {#_13}
 
 하지 약화에는 뇌·척수·말초신경, 근육·관절과 전신질환 등 다양한 원인이 있습니다. 태양인 해역은 체질 판단 근거와 평소 소증, 현재 병증의 전체 구조 안에서 평가합니다.
 
-### 삼키기 힘들면 미후등식장탕을 바로 쓰나요?
+### 삼키기 힘들면 미후등식장탕을 바로 쓰나요? {#_14}
 
 연하곤란의 위치와 진행 양상, 체중·수분 상태와 원인 검사를 확인하고 태양인 내촉소장병·열격의 구조가 맞는지 판단한 뒤 치료 계획을 세웁니다.
 
@@ -203,3 +207,4 @@ last_reviewed: '2026-09-21'
 - [사상체질 대표처방](formulas.md)
 - [태양인 상세 병증](../sasang-clinical-detail/taeyangin.md)
 - [태양인 병증 진행](../sasang-progression/taeyangin.md)
+

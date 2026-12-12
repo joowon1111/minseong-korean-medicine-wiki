@@ -86,6 +86,9 @@ last_reviewed: 2026-09-18
 
 이 연구는 혈압·혈관 관련 사람 자료이며 강근골·골절 예방이나 임신 중 안태의 임상시험은 아닙니다. [대보원전](../formulas/dabo-wonjeon.md#yuanjian-tonification-differential)의 두충은 구기자·숙지황과 요슬·정혈을 받치는 위치에서, [우귀환](../formulas/yougui-wan.md)에서는 온양·익정 구조에서 비교합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
 ## 안전하게 읽기
 

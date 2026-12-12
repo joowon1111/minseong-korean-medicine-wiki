@@ -12,7 +12,7 @@ description: "반하사심탕의 7가지 약재, 명치 답답함·메스꺼움�
 
 [상한론 구성과 약량](#source-dose-original) · [생강사심탕·감초사심탕과 차이](#shanghan-xiexin-family) · [보험 적용과 제형](#insurance-banha) · [기능성소화불량 임상시험](#banha-dyspepsia-park-trial) · [평위산·이중탕과 차이](#_9) · [복용 시 주의](#_10)
 
-## 한눈에 보기
+## 한눈에 보기 {#_2}
 
 | 항목 | 내용 |
 |---|---|

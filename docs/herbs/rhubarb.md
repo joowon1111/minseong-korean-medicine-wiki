@@ -43,6 +43,10 @@ description: 대황의 사하공적·청열·축어와 승기탕·도핵승기�
 
 → [대황·마자인·육종용 비교](../herbal-integrated/herb-comparisons.md#purgative-herbs)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전성과 연구를 읽는 법
 
 탈수·전해질 이상·설사·복통을 살피며 임신, 노쇠·허약, 원인불명 급성 복통, 장폐색 가능성에서는 특히 신중해야 합니다. anthraquinone 성분이나 추출물 연구를 전통 처방 전체의 효과로 확대하지 않고, 사람 대상 연구에서는 배변 횟수·변 형태·복통·이상반응을 함께 확인합니다.

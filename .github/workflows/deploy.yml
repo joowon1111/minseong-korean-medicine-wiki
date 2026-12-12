@@ -89,8 +89,14 @@ jobs:
       - name: Audit page metadata and AI documents
         run: python tools/audit_page_discovery.py
 
+      - name: Verify complete search indexes
+        run: python tools/audit_fulltext_search.py
+
       - name: Verify document fingerprints and diagram watermarks
         run: python tools/audit_content_provenance.py
+
+      - name: Verify search identity and matching sitemap formats
+        run: python tools/audit_seo.py
 
       - name: Deploy archive AI server
         if: steps.ai.outputs.ready == 'true'

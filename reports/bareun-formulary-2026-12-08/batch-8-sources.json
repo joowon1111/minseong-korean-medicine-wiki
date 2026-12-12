@@ -1,0 +1,37 @@
+{
+  "baseline_main": "285154c39e91c8d8f4932b2021a05c0f0477f62c",
+  "date": "2026-12-09",
+  "catalogue_unchanged": true,
+  "held_entries_preserved": 47,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 160,
+      "source": "雜病源流犀燭 噎塞反胃關格源流 治噎塞反胃方 清熱二陳湯〔翻胃〕",
+      "url": "https://jicheng.tw/tcm/book/雜病源流犀燭/index.html",
+      "verified_passage": "清熱二陳湯　〔翻胃〕半夏　陳皮　赤苓　甘草　人參　白朮　砂仁　竹茹　山梔　麥冬（各一錢）　姜（三片）　棗（二枚）　烏梅（一個）",
+      "target": "docs/formulas/erchen-tang.md#qingre-erchen-shenshi-version",
+      "scope": "Shen's Fanwei version only; 10 main herbs and counted additions separate; Wanbing correspondence remains held"
+    },
+    {
+      "number": 137,
+      "source": "萬病回春 眩暈 清暈化痰湯",
+      "url": "https://www.theqi.com/cmed/oldbook/book117/b117_43.html",
+      "cross_checked_url": "https://jicheng.tw/tcm/book/萬病回春/index.html",
+      "composition": "陳皮、半夏、茯苓各一錢半；甘草三分；川芎、黃芩各八分；白芷、羌活各七分；枳實一錢；南星、防風、細辛各六分",
+      "verified_passage": "氣虛，加人參七分，白朮；有熱，加黃連六分；血虛，加川芎、當歸各一錢。",
+      "method": "上銼一劑。生薑三片，水煎，溫服。以此作丸，亦可。",
+      "target": "docs/conditions/dizziness.md#qingyun-huatan-wanbing-version",
+      "scope": "Wanbing 12-herb base and separate additions; Baizhu added amount absent; base Chuanxiong and modification kept distinct; Yilin Gaicuo correspondence remains held"
+    },
+    {
+      "number": 119,
+      "source": "雜病源流犀燭 腹少腹病源流 治腹少腹病方 木香順氣散〔氣滯〕",
+      "url": "https://jicheng.tw/tcm/book/雜病源流犀燭/index.html",
+      "verified_passage": "木香順氣散　〔氣滯〕　木香　香附　檳榔　青皮　陳皮　厚朴　蒼朮　枳殼　甘草　砂仁",
+      "same_book_variant": "腫脹源流（痞滿）: 丁香、檀香、木香、蔻仁各二兩；藿香、炙甘草各八兩；砂仁四兩；每服二錢",
+      "target": "docs/formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-shenshi-variants",
+      "scope": "10-herb abdominal-pain passage has no individual doses; 7-herb swelling powder manufacturing and per-dose amounts separate; catalogue Tang/San identity remains held"
+    }
+  ]
+}

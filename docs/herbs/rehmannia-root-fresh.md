@@ -70,6 +70,10 @@ last_reviewed: 2026-09-18
 
 [생지황 성분·추출물 상세](fresh-rehmannia.md#constituents)에서는 카탈폴·악테오사이드·당질·다당류와 신선즙·열수 추출·분리 성분의 차이를 비교합니다. [메타분석·무작위·이중맹검 자료](fresh-rehmannia.md#human-evidence)는 지황 중심 복합방·잎 추출물·뿌리를 구분해 정리하며, [병후 진액·회복 관리](fresh-rehmannia.md#convalescence)와도 연결됩니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전하게 읽기 {#_6}
 
 - 원인 불명의 출혈, 흑변·혈변, 토혈, 심한 빈혈 증상은 즉시 원인평가가 필요합니다.

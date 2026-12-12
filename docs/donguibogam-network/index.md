@@ -195,7 +195,7 @@ last_reviewed: 2026-10-07
 
 잡병편 권3 서의 **하서의보기(夏暑宜補氣)**에 수록된 생맥산은 맥문동 2전, 인삼·오미자 각 1전의 구성입니다. 더위라는 계절 이름만으로 적용하기보다 현재의 **피로, 갈증·구건, 발한 뒤 회복저하**가 함께 있는지 살펴 기와 진액을 돕는 구조를 이해합니다. 인삼은 익기, 맥문동은 양음생진, 오미자는 수렴의 역할을 맡습니다.
 
-생맥산은 갈증·땀·기음 소모의 증후와 실제 제형을 함께 살펴 적용합니다. [생맥산의 제형·연구 구분](../formulas/shengmai-san.md#donguibogam-version)과 [피로 원인 감별](../conditions/chronic-fatigue.md#classical-clinical-reading)을 연결하고, 갈증·땀·활동량·회복시간의 변화로 경과를 봅니다. [잡병편 원문](https://ko.wikisource.org/wiki/동의보감/잡병편)
+생맥산은 갈증과 땀, 기음 소모의 양상에 따라 제형을 살펴 적용합니다. 심한 탈수가 의심되면 응급 평가와 수분·전해질 보충이 우선입니다. [생맥산의 제형·연구 구분](../formulas/shengmai-san.md#donguibogam-version)과 [피로 원인 감별](../conditions/chronic-fatigue.md#classical-clinical-reading)을 연결하고, 갈증·땀·활동량·회복시간의 변화로 경과를 봅니다. [잡병편 원문](https://ko.wikisource.org/wiki/동의보감/잡병편)
 
 ### 내상·설사와 부인과 처방으로 내려가기 {#digestive-menstrual-pathway}
 

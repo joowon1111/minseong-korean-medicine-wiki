@@ -28,3 +28,7 @@ tags: [본초학, 자완, 처방구성, 원문해석]
 관동화와 함께 쓰더라도 같은 원료는 아닙니다. 원전에 밀수침·배 등 처리가 있으면 생품·밀자품과 구분해 기록합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

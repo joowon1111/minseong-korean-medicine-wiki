@@ -20,6 +20,9 @@ last_reviewed: 2026-09-06
 | [계지작약지모탕](../formulas/guizhi-shaoyao-zhimu-tang.md) | 풍습·한열·진액의 복합 | 다관절통·부종·쇠약과 마황·부자·지모 배합 |
 | [월비가출탕](../formulas/yuebi-jia-shu-tang.md) | 수습·부종과 청열 | 마황·석고·출의 조합과 실제 관절 염증 평가 |
 | [방기황기탕](../formulas/fangji-huangqi-tang.md) | 기허·자한과 수습 | 무거움·부종에 기력과 발한을 함께 봄 |
+| [이묘산](../formulas/ermiao-san.md#phellodendron-atractylodes-pair) | 습열의 정체 | 황백·창출의 청열조습. 열감·무거움과 식욕·건조·허약을 함께 확인 |
+
+이묘산은 황백·창출의 두 약, 삼묘환은 우슬을 포함한 세 약, 후대 사묘환은 의이인까지 포함한 네 약으로 비교합니다. 《의학정전》 삼묘환의 황백·창출·우슬은 4:6:2의 환제 제조 배합이며, 출전별 분량·포제를 함께 봅니다. [원전·비율·제형 비교](../formulas/ermiao-san.md#two-three-four-miao)
 
 ## 본초 구조
 독활·강활·두충·우슬은 풍습·근골축, 당귀·천궁·작약은 혈분축, 창출·후박은 한습·비위축과 연결됩니다.

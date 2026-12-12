@@ -32,6 +32,7 @@ WHO의 [Global Traditional Medicine Strategy 2025–2034](https://www.who.int/pu
 | 허로·담음·흉비·부인병 등 잡병 | [금궤요략](jinkui-yaolue.md) | [금궤요략 병증별 지식망](../jingui-network/index.md) |
 | 부인·소아·식치·양생을 아우르는 돌봄 | [비급천금요방](beiji-qianjin-yaofang.md) | [손사막과 저술](../physicians/sun-simiao.md) |
 | 음식·과로·비위·원기의 관계 | [비위론](piwei-lun.md) | [이동원의 의학](../physicians/li-dongyuan.md) |
+| 음정의 소모·상화와 처방의 적용 조건 | [격치여론·국방발휘·단계심법](../physicians/zhu-danxi.md#gezhiyulun) | [의서별 특징](../physicians/zhu-danxi.md#jufang-fahui) · [대보음환·월국환·보화환·좌금환](../physicians/zhu-danxi.md#representative-formulas) |
 | 기초부터 진단·본초·각과 임상까지 학습 | [의학입문](uihak-ipmun.md) | [진단·변증](../diagnostics/index.md) |
 | 허실·한열 판단과 명대 처방의 가감 | [고금의감](gogeum-uigam.md) | [연교패독산의 원문](../formulas/lianqiao-baidu-san.md) |
 | 병증별 처방·진찰·약성과 조선 유입 | [만병회춘](manbyeong-hoechun.md) | [자음강화탕 구성 대조](../formulas/ziyin-jianghuo-tang.md) |

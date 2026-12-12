@@ -51,6 +51,8 @@ last_reviewed: '2026-09-22'
 
 이 구성은 [오가피장척탕](../sasang-formula-cards/ogapi-jangcheok-tang.md)의 **외감요척병·해역** 맥락에서 읽습니다. 오가피가 들어간다는 이유로 일반 요통·관절염·신경병증에 곧바로 대응시키지 않습니다.
 
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 해역증에서 확인할 감별
 
 | 확인축 | 문진·평가 |

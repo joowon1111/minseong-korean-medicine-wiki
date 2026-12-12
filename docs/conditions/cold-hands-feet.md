@@ -7,6 +7,7 @@ tags:
 - 손발이 차가워요
 - 레이노현상
 - 말초순환
+keywords: [공진단 수족냉증, 공진단 손발 냉감, 손발 냉증 보약]
 status: 검토완료
 last_reviewed: '2026-08-29'
 ---
@@ -85,8 +86,34 @@ last_reviewed: '2026-08-29'
 - **온경탕 계열**: 하복부 냉감과 월경 이상이 함께 나타나는 경우
 - **계지복령환 계열**: 어혈성 통증·월경 불편과 말초 순환 정체가 함께 보일 때
 - **보양환오탕 계열**: 기허와 저림·운동기능 저하가 겹친 경우
+- **[공진단](../formulas/gongjin-dan.md#cold-hands-postpartum)**: 손발 냉감에 허약·정혈 소모와 활동 뒤 회복 지연이 함께 있을 때 보익·소통의 배합을 검토
 
 처방은 증상명만으로 고르지 않습니다. 빈혈·갑상선·혈관질환을 확인하고, 임신 가능성, 항응고제·혈압약 등 복용약, 간·신장 기능과 체질을 살펴 구성합니다.
+
+### 피로와 손발 냉감이 함께 있을 때 공진단을 고려하나요? {#gongjin-cold-recovery}
+
+손발이 차면서 쉽게 지치고 회복도 더디다면, 냉감과 함께 나타나는 증상에 따라 공진단과 다른 처방의 배합을 비교합니다. 아래는 전통적 변증과 처방 구성을 정리한 표입니다.
+
+| 처방 | 배합의 특징 | 함께 살피는 증상 |
+|---|---|---|
+| **[공진단](../formulas/gongjin-dan.md#cold-hands-postpartum)** | 녹용의 온보·익정혈, 당귀의 양혈, 산수유의 보익·수렴에 사향의 소통을 더함 | 평소 허약하고 손발이 차며, 활동 뒤 피로가 오래 남고 회복이 더딤 |
+| **[당귀사역탕](../formulas/danggui-sini-tang.md#original)** | 당귀·작약으로 혈을 기르고 계지·세신으로 경맥의 한을 풀어 줌 | 혈허·한응 양상으로 손발 끝의 냉감과 통증이 두드러짐 |
+| **[온경탕](../formulas/wenjing-tang.md#warming-and-moistening)** | 오수유·계지·생강의 온경에 양혈·거어와 맥문동·아교의 음혈 보완을 함께 둠 | 하복부 냉감과 월경 변화·통증에 입술 건조나 손바닥 열감이 겹침 |
+| **[팔미지황환](../formulas/bawei-dihuang-wan.md#jinkui-shenqi-version)** | 지황·산약·산수유의 보익에 수습 조절약과 계지·포부자의 온양화기를 배합 | 발·하복부가 차고 허리·무릎이 약하며, 배뇨 변화나 부종이 동반됨 |
+
+《시재백일선방》의 공진단 조문은 궐역, 곧 팔다리가 차가워지는 양상만 보고 음한이 많다고 단정해 조열한 약을 쓰는 일을 경계합니다. 오늘의 처방 감별에서도 냉감의 강도뿐 아니라 평소 체력과 피로, 소화 상태, 건조·열감이 함께 있는지 확인합니다. [공진단 원문과 부인과 수록 기록](../formulas/gongjin-dan.md#gynecologic-origin) · [여성 복용 기록에서 허로 처방으로 이어진 이야기](../classical-stories/gongjindan-four-directions.md#gynecologic-record)
+
+속이 차고 식욕저하·묽은 변이 중심이면 이중탕 계열도 비교합니다. 팔미지황환은 《금궤요략》의 건지황·계지·포부자형과 후대 숙지황·육계형을 구분하며, 부자의 법제·용량·전탕 조건을 확인해 처방합니다.
+
+출산 뒤 손발이 차다면 출혈·빈혈과 오로, 감염 여부, 식사·소화와 수면부터 확인합니다. 빈혈 치료와 산후 진료를 이어가면서 보익이 필요한지, 어혈·통증이나 소화 문제를 함께 다뤄야 하는지에 따라 처방을 정합니다. 수유 중에는 실제 약재·용량과 아기의 월령·건강 상태를 확인합니다. [산후의 출혈·빈혈·수유와 공진단 선택](postpartum-herbal.md#gongjin-postpartum)
+
+### 고전 기록과 수족냉증 임상근거는 어떻게 다른가요? {#cold-formula-evidence}
+
+2021년 수족냉증 한의표준임상진료지침은 당귀사역탕 또는 당귀사역가오수유생강탕(R2-1), 온경탕(R2-2)을 각각 **권고등급 B·근거수준 Low**로 제시합니다. 팔미지황환은 변증에 따라 고려하는 **전문가 합의(GPP/CTB)** 처방에 포함됩니다. 이 등급은 해당 연구와 합의를 바탕으로 한 권고이며, 네 처방의 효과를 직접 비교한 순위는 아닙니다. [지침과 처방별 근거](https://nikom.or.kr/nckm/module/practiceGuide/view.do?guide_idx=155)
+
+공진단의 부인과 수록과 냉감 조문, 이를 분석한 원전학 연구는 전통적 활용과 배합을 설명하는 자료입니다. 공진단의 피로·회복 연구는 시험 대상과 제제, 평가 지표를 따로 확인해야 하며, 그 결과를 수족냉증이나 산후 회복의 효과로 그대로 옮길 수는 없습니다. [공진단 사람 대상 연구](../research/formulas/gongjin-dan.md)
+
+치료 뒤에는 냉감 지속시간, 보온 뒤 따뜻해지는 데 걸리는 시간, 통증·색 변화와 일상 활동량을 같은 기준으로 비교합니다. 손가락이 하얗거나 파랗게 변하는 발작, 한쪽만 심한 냉감, 손끝 상처가 있다면 위의 레이노현상·혈관질환 평가도 함께 진행합니다. [공진단 상담과 복용 후 평가](gongjin-dan-guide.md#followup)
 
 ## 침·전침·뜸 치료
 
@@ -170,6 +197,9 @@ last_reviewed: '2026-08-29'
 - [경맥→증상 임상 지도](../acupoint-network/by-condition.md)
 
 ## 근거와 참고자료
+
+- 사상체질의학회. [수족냉증 한의표준임상진료지침](https://nikom.or.kr/nckm/module/practiceGuide/view.do?guide_idx=155). 2021. 냉증의 원인·동반질환 평가와 처방별 근거를 확인하는 자료.
+- 임석현 외. [拱辰丹 方義에 대한 고찰 — 《동의보감》의 내용을 중심으로](https://journal.kci.go.kr/jkmc/archive/articlePdf?artiId=ART002648084). 2020. 공진단의 손발 냉감 조문과 보익·소통 배합을 해설한 원전학 연구.
 
 - Zhou F, et al. The use of acupuncture in patients with Raynaud's syndrome: a systematic review and meta-analysis of randomized controlled trials. *Acupunct Med*. 2023. PMID [35608095](https://pubmed.ncbi.nlm.nih.gov/35608095/).
 - Zhang J, et al. Effectiveness of Chinese herbal medicine for primary Raynaud's phenomenon: a systematic review and meta-analysis. *J Tradit Chin Med*. 2020. PMID [32744019](https://pubmed.ncbi.nlm.nih.gov/32744019/).

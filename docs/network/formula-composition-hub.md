@@ -49,7 +49,7 @@ last_reviewed: 2026-09-22
 
 [인삼](../herbs/ginseng.md)은 익기, [맥문동](../herbs/ophiopogon.md)은 양음·생진, [오미자](../herbs/schisandra.md)는 수렴·생진이라는 서로 다른 배합 역할을 가집니다. 기력저하와 갈증·건조·발한을 함께 살피는 구조이지만 세 증상이 있다고 자동으로 생맥산을 정하지 않습니다.
 
-[이동원의 방의](../formulas/shengmai-san.md#dongyuan-original-rationale)와 [동의보감 수록형](../formulas/shengmai-san.md#donguibogam-version)을 대조하면 출전별 용량과 제형의 중요성을 볼 수 있습니다. 경구 탕약·엑스제와 Shengmai 주사제는 투여경로·조성이 다른 중재이므로 임상결과를 서로 옮겨 쓰지 않습니다. 생맥은 기와 진액의 소모를 함께 살피는 전통적인 치법·배합 표현입니다.
+[이동원의 방의](../formulas/shengmai-san.md#dongyuan-original-rationale)와 [동의보감 수록형](../formulas/shengmai-san.md#donguibogam-version)을 대조하면 출전별 용량과 제형의 중요성을 볼 수 있습니다. 경구 탕약·엑스제와 Shengmai 주사제는 투여경로·조성이 다른 중재이므로 임상결과를 서로 옮겨 쓰지 않습니다. 생맥은 기와 진액의 소모를 함께 살피는 전통적인 치법입니다. 쇼크가 의심되면 즉시 응급처치를 받아야 하며, 부정맥은 종류와 중증도에 따라 치료를 결정합니다.
 
 ## 오령산: 이수·건비와 계지의 자리 {#wuling}
 

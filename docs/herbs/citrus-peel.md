@@ -112,3 +112,7 @@ last_reviewed: 2026-09-18
 - [본초 찾기](../herbal-integrated/herbs.md) · [방제 찾기](../herbal-integrated/formulas.md) · [복용 안전 안내](../herbal-integrated/safety.md)
 
 > 본초의 전통 효능과 처방 배합을 설명한 자료입니다. 실제 조제·법제와 복용은 의료진의 진료·조제 기준에 따라 정합니다.
+
+## 출전별 처방 구성에서 찾아보기 {#ontology-formula-memberships}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

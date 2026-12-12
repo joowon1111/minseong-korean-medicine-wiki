@@ -15,7 +15,7 @@ last_reviewed: 2026-08-29
 | [상한론](../classics/shanghanlun.md) | 육경·맥증과 고방의 연결 |
 | [금궤요략](../classics/jinkui-yaolue.md) | 허로·담음·흉비·수기 등 잡병 임상 |
 | [비급천금요방](../classics/beiji-qianjin-yaofang.md) | 종합 임상·식치·양생·의덕 |
-| [격치여론·단계심법](../physicians/zhu-danxi.md#yang-yin-thesis) | 음정의 소모·상화·담울과 후대의 재해석 |
+| [격치여론·국방발휘·단계심법](../physicians/zhu-danxi.md#gezhiyulun) | 음정·상화의 의론, 관찬 처방의 적용 조건 검토, 병증별 치법·가감 |
 | [비위론](../classics/piwei-lun.md) | 비위·원기·내상·보기승양 |
 | [의학입문](../classics/uihak-ipmun.md) | 기초·진단·본초·각과 임상을 연결한 종합 학습서 |
 | [동의보감](../classics/donguibogam.md) | 조선 한의학 지식의 체계적 집대성 |

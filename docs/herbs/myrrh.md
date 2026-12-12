@@ -28,3 +28,7 @@ tags: [본초학, 몰약, 처방구성, 원문해석]
 수지 기원과 정제·초제 등의 포제를 확인합니다. 임신·출혈 경향·항응고제 복용에서는 전체 활혈약의 배합과 투여기간을 함께 검토합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

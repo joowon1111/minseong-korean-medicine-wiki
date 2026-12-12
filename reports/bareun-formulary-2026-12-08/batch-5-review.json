@@ -1,0 +1,720 @@
+{
+  "baseline_main": "66f228609783e6b2360d4ec5781623941a5b5b78",
+  "date": "2026-12-09",
+  "original_catalogue_unchanged": true,
+  "previously_completed_135_excluded": true,
+  "original_held_entries": 47,
+  "verified_passage_integrations": 10,
+  "reader_documents_changed": 4,
+  "entries": [
+    {
+      "number": 7,
+      "names": [
+        "佛手散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "서문중방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《증치준승》 불수산의 徐文仲 인용을 가리키는 검색 자료를 찾았다. 이번에 연 원문 페이지에서는 해당 문구를 재확인하지 못했다. 서문중방을 徐文仲方으로 확정 교정하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 12,
+      "names": [
+        "黃連湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "장결고방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《증치준승》 유방 제3책 하혈 / 사고본 권24에 黃連湯(潔古), 황련·당귀 각5錢, 자감초2錢半, 매회5錢 수전이 직접 확인된다. 장결고 귀속을 명시하는 후대 수록 근거를 확보했다. 장결고 친저 최초 수록은 별도 미확인이다.",
+      "integrated_verified_passage": "docs/formulas/huanglian-tang-wanbing.md#jiegu-three-herb-version",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 14,
+      "names": [
+        "玉屏風散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "세의득효방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "대만 중의약사 공식 기준방은 출전을 世醫得效方으로 기재한다. 황기15·방풍5·백출5g, 탕제 생강3·대조2g을 별기한다. 이는 현대 공적 표기 확인이며 해당 고전 판본의 권·엽 확인을 대신하지 않는다.",
+      "integrated_verified_passage": "docs/formulas/yupingfeng-san.md#taiwan-standard-formula",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 44,
+      "names": [
+        "犀角地黃湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "제생방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《제생방》 사고전서본 권2에 犀角地黃湯이 실제 수록된다. 서각·생지황·백작약·목단피 등분, 매회4錢. 이전 작업 전사의 미발견을 판본 차이로 재검토할 직접 근거가 생겼다.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#xijiao-dihuang-jisheng",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 50,
+      "names": [
+        "起枕散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "KTKP P0000569·P0004365에 동의보감/의감 계열 기침산 10미형이 있다. 醫林改錯 전사에서는 정확한 표제를 찾지 못했다. 원래 목차 출전은 보존하고 다른 전승으로 구별한다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 51,
+      "names": [
+        "加味調中益氣湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "이동원방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《의학정전》 두통문이 加味調中益氣湯(東垣)을 명시한다. 기본11미, 목향 포함·황백 제외 별방 및 당귀 가미를 구분한다. 심씨12미형과 실제 약미·약량 차이가 있다.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#jiawei-tiaozhong-yiqi",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 57,
+      "names": [
+        "艾附煖宮丸"
+      ],
+      "catalogue_source_labels_preserved": [
+        "심씨존생서방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "심씨 계통 전사에서 정확한 표제 미발견. 《고금의감》·《만병회춘》 동명형 및 현대의 심씨 귀속 표기는 찾았으나 심씨 해당면 직접 확인이 남았다. 暖·煖은 검색 변형으로만 처리했다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 66,
+      "names": [
+        "桃仁四物湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "중의사전"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "中醫辭典 판·편자·항목 미특정. 桃仁四物湯과 桃紅四物湯을 같은 처방으로 채우지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 72,
+      "names": [
+        "蔘蘇飲"
+      ],
+      "catalogue_source_labels_preserved": [
+        "역간방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《국방》의 參蘇飲 주석에 易簡方不用木香只十味가 확인된다. 易簡方 귀속·국방형과 목향 유무 차이는 설명 가능하다. 역간방 원철자와 왕석 원저 해당면은 남았다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 73,
+      "names": [
+        "神授太乙散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의방유취방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "검색 결과가 의방유취 권62·권55·웹장제목 권58로 엇갈린다. 열린 웹장 본문은 권55로 시작하며 검색 표제도 재현되지 않았다. 권편·원인용서 확정 보류.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 80,
+      "names": [
+        "蠲葱散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "태평혜민화제국방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "蠲葱·蠲蔥의 국방 표제 미확인. 蟠蔥散과의 오식 가능성을 검색했으나 동일성 근거가 없어 교정하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 84,
+      "names": [
+        "消腫飲子"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "의림개착 정확한 표제 미발견. 다른 의서의 부종방이나 유사 처방명으로 대체하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 92,
+      "names": [
+        "清熱瀉濕湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "정전"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "심씨 《잡병원류서촉》에 정확한 청열사습탕 표제와 13미형은 확인. 《의학정전》 전사에는 미발견. 현대 족관절 지침의 치자 포함/제외 구성 차이도 있어 정전형 확정은 보류.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 106,
+      "names": [
+        "瓊玉膏"
+      ],
+      "catalogue_source_labels_preserved": [
+        "주단계방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《의학정전》 해수문에 瓊玉膏(丹溪)가 확인된다. 6재료형 바로 뒤에 臞仙의 침향·호박 추가 발언이 있다. 丹溪 표제와 臞仙 가미 주석을 분리하고 주단계 창방으로 확대하지 않는다.",
+      "integrated_verified_passage": "docs/formulas/gyeongok-go.md#yixue-zhengzhuan-six-ingredient-version",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 107,
+      "names": [
+        "百合固金丸"
+      ],
+      "catalogue_source_labels_preserved": [
+        "조무암방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《의방집해》는 百合固金湯(趙蕺庵)을 수록한다. 목차의 조무암·丸을 이 표기로 자동 교정할 근거는 부족하다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 111,
+      "names": [
+        "黃芪湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "黃芪·黃耆 검색에서 의림개착의 단독 黃耆湯 표제 미확인. 黃耆赤風湯·다른 책의 黃耆湯과 구별한다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 117,
+      "names": [
+        "透膿散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "외과정종방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《외과정종》 공개 전사에서 방가의 芎歸와 약미표4미가 불일치한다. 통용5미형만으로 전사의 川芎 약량을 복원할 수 없다. 영인 해당면 대조 미완료로 유지.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 119,
+      "names": [
+        "木香順氣湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "심씨존생서방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "심씨 전사 木香順氣散과 다른 책의 木香順氣湯을 구별했다. 湯·散 동의어 확정은 목차 본문 구성 확인 뒤로 남긴다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 121,
+      "names": [
+        "五黃散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "심씨존생서방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《잡병원류서촉》 杖瘡의 五黃散 6미·외용·등분이 직접 확인된다. 수록 사실은 설명할 수 있다. 납계 황단이 포함된 역사 자료로만 다루고 현대 상처치료 조제법의 권장 원고는 작성하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 123,
+      "names": [
+        "鈎藤飲"
+      ],
+      "catalogue_source_labels_preserved": [
+        "증치준승"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《증치준승》 유과 냉야제에 釣藤飲, 사고본 권97에 鈎藤飲을 확인했다. 구등·복신·복령·천궁·당귀·목향·감초·백작약8미. 의학정전 만경풍10미형과 다르므로 목차 본문형 선택은 남긴다.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#gouteng-yin-versions",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 125,
+      "names": [
+        "清疝湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "만병회춘"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "만병회춘 清疝湯 정확한 표제 미발견. 清魂·清肝·疝氣 관련 유사명을 합치지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 129,
+      "names": [
+        "大延胡索散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "육과준승방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《증치준승》 사고본 권55에15미형, 권60에9미형을 확인했다. 준승 수록 자체는 확인됐으나 목차가 어느 형을 설명하는지는 남아 있다.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#dayanhusuo-two-versions",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 133,
+      "names": [
+        "清熱調血湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《고금의감》 부인과의 清熱調血湯11미를 직접 확인. 의림개착 표제 대응은 미확인. 동명방 비교자료로만 보관한다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 134,
+      "names": [
+        "必效散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "의림개착 정확한 必效散 표제 미확인. 다른 의서의 여러 必效散은 병증·원료가 달라 선택하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 136,
+      "names": [
+        "和血潤腸湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "이동원방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "KTKP P0003753은 동의보감 내경권4 대변, 東垣 인용의 和血潤腸湯9미를 기록한다. 蘭室秘藏 潤腸湯 역시9미이나 약량이 다르다. 전승 비교 가능, 원저 표제 동일성은 보류.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#hexue-runchang-comparison",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 137,
+      "names": [
+        "清暈化痰湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《만병회춘》의 清暈化痰湯 기본12미 및 심씨 동명형을 확인. 의림개착 귀속은 미확인으로 보존한다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 141,
+      "names": [
+        "升麻黃連湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "동의보감"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "후대 《고금도서집성》151권 寶鑑 인용10미형과 공식 DB 이본을 확보. 만병회춘의 白芷 중복 전사를 보감형에 옮기지 않는다. 동의보감 원본 해당면 확인 전에는 후대 인용형으로만 초안 작성.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 143,
+      "names": [
+        "升麻胃風湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "이동원방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《고금도서집성》151권에 升麻胃風湯(東垣)13미가 확인된다. 蘭室秘藏에서 정확한 표제 미발견. 후대 동원 인용형은 설명 가능하나 동원 원저 판정은 보류.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 145,
+      "names": [
+        "消毒湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "단계심법방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "丹溪心法 정확한 독립 消毒湯 표제는 미확인. 동의보감이 인용하는 처방이라는 검색 기록만으로 消毒飲·消毒散과 합치지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 148,
+      "names": [
+        "清熱解鬱湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《만병회춘》·심씨에 清熱解鬱湯 동명형이 있다. 심씨 안에서도 적응 병증에 따른 복수 구성이 보여 한 가지로 통합하지 않는다. 의림개착형은 보류.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 150,
+      "names": [
+        "清上瘀血湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "심씨존생서방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "심씨 清上瘀血湯 정확한 표제 미발견. 瘀·淤 및 준승 동명 기록의 교감이 남았다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 151,
+      "names": [
+        "下乳天漿飲（사진 판독 재확인 필요）"
+      ],
+      "catalogue_source_labels_preserved": [
+        "양의대전방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《瘍醫大全》 권20 乳少門主方에 下乳天漿飲12미·각1錢·백수전이 직접 확인된다. 양의대전방은 瘍醫大全方에 대응할 가능성이 높다. 기존 婦人大全良方 검색에서 조사 대상을 넓힌 성과다. 책 사진 원글자 확정은 별도다.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#xiaru-tianjiang-yangyi",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 153,
+      "names": [
+        "蔘芎元"
+      ],
+      "catalogue_source_labels_preserved": [
+        "유하간방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "유하간 宣明論方 전사에서 蔘芎元·參芎元 정확한 표제 미발견. 元/丸 변형으로도 특정하지 못했다. 神芎丸·芎枳丸로 바꾸지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 154,
+      "names": [
+        "人蔘黃芪湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "맥결방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "맥결 서명군과 원저 미특정. 기존 동의보감 易老 인용7미형이 이 항목과 같은지는 남았다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 155,
+      "names": [
+        "滋血養筋湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "의림개착 滋血養筋湯 정확한 표제 미발견. 다른 책의 滋血·養筋 계열과 구분한다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 158,
+      "names": [
+        "星香湯",
+        "星香散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "간역방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "후대 고금도서집성에서 星香散과 易簡方 인용을 찾았다. 간역방의 원철자·별서 여부와 湯·散 동명 관계는 원서 본문 대조가 남았다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 159,
+      "names": [
+        "牛黃清心元"
+      ],
+      "catalogue_source_labels_preserved": [
+        "출전 표기 없음"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "목차 출전 공란 유지. 牛黃清心元·丸 및 국방·한국형·현대 제품형은 별도이다. 본문 구성 없이 원방 선택 보류.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 160,
+      "names": [
+        "清熱二陳湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "만병회춘"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "심씨 《잡병원류서촉》의 清熱二陳湯 표제는 확인. 만병회춘에서 미발견이므로 심씨형으로 출전을 채우지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 164,
+      "names": [
+        "退黃散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《만병회춘》 退黃散11미·등초 첨가·변비/목황/허약에 따른 가감 확인. 의림개착 수록형 확인은 남았다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 166,
+      "names": [
+        "調經種玉湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《고금의감》 調經種玉湯(姚少參方)13미 및 만병회춘형 확인. 香附·白芍 등 수록량을 같은 처방명만 보고 합치지 않는다. 의림개착 표기는 유지.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 167,
+      "names": [
+        "歸元湯",
+        "復元湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "강목방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "의학강목 歸元湯·復元湯 정확한 대응 미확인. 復元丹·復元通氣散과 구별해 보류.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 169,
+      "names": [
+        "和痛湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《고금의감》 和痛湯10미형을 확인. 의림개착 동일 표제 미확인으로 별도 수록형만 기록한다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 174,
+      "names": [
+        "茯苓湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "의림개착 단독 茯苓湯 미확인. 다른 책의 다수 복령탕 및 가미복령탕의 병증 설명에 의림개착이 인용된 경우를 출전으로 혼동하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 176,
+      "names": [
+        "滋陰至寶湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "의림개착"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "《만병회춘》 滋陰至寶湯 동명형을 확인했으나 의림개착 대응 미확인. 보류 유지.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 177,
+      "names": [
+        "蔘朮半夏湯"
+      ],
+      "catalogue_source_labels_preserved": [
+        "정전방",
+        "소아방"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "의학정전 권8에 표제 없는 又方·治慢驚風10미형 확인. KTKP P0001497은 동의보감 正傳 인용으로 처방명을 기록하나 인삼·백출·세신량이 다르다. 후대 명명 및 약량 차이를 분리한 비교원고 작성.",
+      "integrated_verified_passage": "docs/formulas/bareun-formulary.md#shenzhu-banxia-naming",
+      "publication_scope": "verified source-specific passage only",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 180,
+      "names": [
+        "延經散"
+      ],
+      "catalogue_source_labels_preserved": [
+        "方與輗方（사진 판독 재확인 필요）",
+        "周方藏方（사진 판독 재확인 필요）"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "延經散·延経散·延经散 및 方輿輗 관련 검색으로 확정 자료를 확보하지 못했다. 方與輗·周方藏 초벌 전사를 확정 이름으로 사용하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    },
+    {
+      "number": 181,
+      "names": [
+        "治肩背拘急方"
+      ],
+      "catalogue_source_labels_preserved": [
+        "中山孺州方（사진 판독 재확인 필요）"
+      ],
+      "catalogue_action": "보류",
+      "additional_finding": "대정제약 공식 자료에서 治肩背拘急方6미와 현대 제품기준을 확인. NDL에서 勿誤薬室方函口訣1878년 판 서지를 확인했다. 中山摂州 후보는 있으나 원본 해당면 미판독으로 목차 中山孺州를 자동 교정하지 않는다.",
+      "integrated_verified_passage": null,
+      "publication_scope": "held; no reader-facing changes",
+      "textbook_source_or_formulation_match": "not fully established",
+      "facsimile_collation_completed": false
+    }
+  ]
+}

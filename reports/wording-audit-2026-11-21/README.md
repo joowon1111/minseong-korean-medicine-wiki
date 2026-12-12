@@ -24,3 +24,19 @@
 - 경혈 임상 테스트 10개·출처 역할 테스트 8개·보충자료 분류 테스트 4개·핵심 처방 12개 테스트 통과.
 - 경혈 생성 문서 375개·태극침·보충자료 7개 생성 문서 일치 검사 통과.
 - 전체 저장소 보안·테스트·빌드·내부 링크·화면 검증은 이 변경의 PR CI에서 실행합니다.
+
+## 2026-12-12 최신 본문과 대조
+
+기존 목록의 수정 대상 902개를 main eba27a5와 대조했다. 문서 893개는 표현을 정리하고, 아래 9개는 이전 수정 대상 문장이 이미 바뀌어 최신 설명을 유지했다. inventory.csv는 11월 원래 점검 내역이다.
+
+- docs/conditions/fracture-recovery.md
+- docs/conditions/orthostatic-dizziness.md
+- docs/formulas/fenxin-qiyin.md
+- docs/herbs/albizia-bark.md
+- docs/herbs/bamboo-shavings.md
+- docs/herbs/categories/calm-spirit.md
+- docs/herbs/cimicifuga.md
+- docs/herbs/fossil-bone.md
+- docs/herbs/perilla-leaf.md
+
+양쪽에서 수정한 파일 208개 중 29개에서 충돌했다. 본문 28개는 최신 설명을 기준으로 남아 있는 문장을 조정했고, 경혈 탐색 데이터는 현재 생성기로 다시 만들었다. 산조인탕·방풍통성산·인동등지골피탕의 지식망 인용 17건은 본문과 일치시켰다. 진술의 ID·출전·대상·관계·범위를 유지했다.

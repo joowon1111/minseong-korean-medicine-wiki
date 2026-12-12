@@ -67,6 +67,10 @@ last_reviewed: '2026-10-07'
 
 묽은변·복부불편 여부와 가공·용량을 확인합니다. 갑자기 심해진 변비, 혈변, 체중감소, 심한 복통·구토는 원인 평가가 우선이며 장기간 자가복용하는 변비약 안내로 읽지 않습니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00283) — 약용 부위·기원·전통 활용 참고

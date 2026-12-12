@@ -29,8 +29,21 @@ A failed or incomplete security check blocks publication; do not silently pass i
 - Read the whole target document before expanding it. Integrate new material into the relevant existing paragraphs, tables, and sections; merge or replace overlapping explanations.
 - Do not accumulate unrelated update blocks, repeated warnings, link lists, or duplicate summaries at the end of a page. Add a section only when it serves a distinct question in the document's reading order.
 - Place related links where readers need the next explanation. Keep the established taxonomy and URLs; verify existing heading anchors when restructuring.
+- When extending the Korean medicine ontology, curate `data/ontology.json` from existing public source passages. Keep stable concept IDs, separate same-name formula variants by source/formulation, define predicate domain/range, and preserve each assertion's explicit source anchor, scope and exact `quote` from that visible source section. Keep the excerpt's language and Markdown as recorded; hidden markup and code examples cannot support a statement. Ordinary document links remain navigation edges. Run the AI knowledge generator and ontology tests; do not infer treatment efficacy or official diagnostic mappings from links or aliases.
+
 - Prefer strengthening existing documents to creating overlapping pages. Preserve the policy against blanket public review dates and do not invent clinical experience, authorship, or credentials.
 - Owner correction (2026-11-02): never automatically interpret the classical character `分` as the modern decimal weight unit `푼` (one tenth of 錢). Preserve `分` and explain it by source, edition, context and historical system: it can be a proportional part or a historical weight (including 四分為一兩 in a specified system), as well as a length, fluid fraction or verb. For ratios such as 各等分 or 丸散 amounts distinguish the manufacturing proportions from the quantity taken at each dose. Keep the original text and label cross-text conversions as interpretations, not the quoted author's own words. Do not assign a gram value or numerical equivalence without establishing its specific historical basis. Use `푼` only where the source's decimal unit is established. For 排膿散, preserve the 金匱 text 枳實十六枚·芍藥六分·桔梗二分, and identify the 8:6:2 ratio as a cross-text interpretation applying the 千金要方 rule 枳實去穰一分準二枚, not as a direct 金匱 quotation. Document variant readings and distinguish total mixture from each dose.
+
+- Owner correction (2026-11-28): do not publish ontology work progress, registration/pending dashboards or internal completion counts on reader-facing pages or public progress-data endpoints. Keep such tracking in work records and PR validation; prioritize adding source-qualified knowledge to existing pages.
+
+## Question-based quality and review workload
+
+- For recurring archive expansion, select a small coherent batch that can be reviewed together. Default to at most four core clinical documents plus necessary hubs, data and tests per batch; an explicit user request for a larger scope takes precedence.
+- Before starting another automated batch on the same topic, inspect open PRs and unresolved review findings. Finish integration and verification of the existing batch first; avoid stacking overlapping PRs. Read-only monitoring can continue.
+- Report which patient or practitioner question is now answerable, its representative page and source, and the remaining gap. Relation counts alone do not establish retrieval quality.
+- For question-oriented discovery changes, verify the actual generated search index and search ranking, including spacing variants. Check that the answer leads to relevant detailed documents and preserves clinical reassessment signals.
+- For ontology changes, also exercise a practitioner question against qualified statements: inspect exact source passage, formulation variant, predicate and scope. Navigation links do not establish efficacy. Automated checks cover retrieval and source integrity; clinical correctness still requires substantive review.
+- Keep review workload and automation notes in PRs, reports or these instructions, outside patient-facing text. Do not alter unrelated schedules as a side effect of content work.
 
 ## Classical and modern clinical knowledge expansion
 
@@ -48,6 +61,8 @@ A failed or incomplete security check blocks publication; do not silently pass i
 - Report the concrete completed tranche and remaining scope. Do not call a reading summary a complete translation or a connected index a completed critical edition.
 
 ## Minseong Uidam editorial voice
+
+- Owner decision (2026-12-12): The SF column series is discontinued. Do not propose, write, revive or publish SF columns in Minseong Uidam or elsewhere in the archive.
 
 - Owner notation preference, corrected 2026-11-02: in Minseong Uidam pair dosage units with source characters. Use 전(錢) consistently for 錢; retain 分 as `分` or `분(分)` when its meaning is not established, and use 푼 only for a verified decimal unit. Do not impose a modern decimal system on earlier texts; distinguish proportional parts, historical weight systems and ordinary non-weight meanings. Do not alter original Chinese quotations. Preserve historical amounts and edition distinctions; do not automatically convert them to modern grams or millilitres.
 - Standing owner direction, reaffirmed on 2026-10-28: make this a warm, story-led series that helps general readers appreciate Korean medicine's care and therapeutic value. Use accessible cultural-history storytelling—people, places, a revealing detail and a clear explanation—without imitating a living author's distinctive prose. This direction applies to future installments and revision of early articles.

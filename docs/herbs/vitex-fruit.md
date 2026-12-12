@@ -44,6 +44,10 @@ last_reviewed: '2026-10-07'
 
 만형자 연구에서는 순비기나무류의 열매에 포함된 flavonoid·정유 등 성분과 전임상 약리가 조사됩니다. 기원종과 사용 부위는 연구마다 확인하며, 서양 체이스트베리 제품의 임상시험이나 만형자 함유 복합처방의 결과와 구분합니다. [만형자의 기원·전통 활용·성분 고찰, PMID 37810114](https://pubmed.ncbi.nlm.nih.gov/37810114/)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00194) — 약용 부위·기원·전통 활용 참고

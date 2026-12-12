@@ -47,3 +47,7 @@ tags: [본초학, 진교, 처방구성, 원문해석]
 기원종과 규격을 확인합니다. 요슬통·관절통의 원인과 풍습비 증후를 함께 기록하고, 단미와 복합처방의 연구를 구분해 확인합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

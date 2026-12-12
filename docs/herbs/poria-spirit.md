@@ -50,6 +50,10 @@ last_reviewed: '2026-10-07'
 
 다당류·트리테르펜 분획과 물·알코올 추출물, 복령·복신의 시험물을 구분해 신장·염증·수면 지표를 확인합니다. [복령의 성분·분획](poria.md#constituent-fractions)과 [보익·안신 배합](../network/tonic-formula-compare.md#tonic-sleep-herbs)을 연결해 원료·전체 처방·평가지표를 함께 확인합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 품질과 안전
 
 기원·약용부위와 가공·보관 상태를 확인합니다. 복신은 심신을 편안하게 하는 전통적인 배합 역할과 수면 관련 연구를 구분해 설명합니다. 수면 문제가 지속되면 수면 시간, 복용약, 호흡·통증·기분 변화를 함께 평가합니다.

@@ -26,7 +26,56 @@
   }
 
   let observer;
+  function updateDisclosures() {
+    document.querySelectorAll("[data-archive-toggle]").forEach(button => {
+      const input = document.getElementById(button.dataset.archiveToggle);
+      const panel = document.getElementById(button.getAttribute("aria-controls"));
+      if (!input || !panel) return;
+      // A desktop sidebar/search can remain visible with its mobile toggle off.
+      const rect = panel.getBoundingClientRect();
+      const rendered = panel.checkVisibility
+        ? panel.checkVisibility({visibilityProperty: true, opacityProperty: true})
+        : rect.width > 0 && getComputedStyle(panel).visibility !== "hidden";
+      const visible = rendered && rect.right > 0 && rect.left < innerWidth
+        && rect.bottom > 0 && rect.top < innerHeight;
+      button.setAttribute("aria-expanded", String(input.checked || visible));
+    });
+  }
+
+  document.addEventListener("change", updateDisclosures);
+  document.addEventListener("transitionend", updateDisclosures);
+  window.addEventListener("resize", updateDisclosures);
+  // The theme also closes panels programmatically (Escape, result selection).
+  document.addEventListener("click", () => requestAnimationFrame(updateDisclosures));
+  document.addEventListener("keydown", event => {
+    const button = event.target.closest?.("[data-archive-toggle]");
+    if (event.key === "Escape") {
+      const inSearch = event.target.closest?.(".md-search");
+      const drawer = document.getElementById("__drawer");
+      const inDrawer = event.target.closest?.(".md-sidebar--primary");
+      if (inDrawer && drawer?.checked) {
+        event.preventDefault();
+        drawer.click();
+      }
+      requestAnimationFrame(() => {
+        const control = inSearch ? "__search" : inDrawer ? "__drawer" : null;
+        const trigger = control && document.querySelector(`header [data-archive-toggle="${control}"]`);
+        if (trigger && !document.getElementById(control)?.checked && trigger.getClientRects().length) trigger.focus();
+        updateDisclosures();
+      });
+      return;
+    }
+    if (!button || !["Enter", " "].includes(event.key) || event.isComposing) return;
+    const input = document.getElementById(button.dataset.archiveToggle);
+    if (!input || event.repeat) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    input.click();
+    requestAnimationFrame(updateDisclosures);
+  }, true);
+
   function init() {
+    updateDisclosures();
     revealAnchor();
     observer?.disconnect();
     const tables = document.querySelectorAll(".md-typeset__scrollwrap");

@@ -20,7 +20,7 @@ description: 평간식풍과 보익의 배합, 유사 처방과의 차이, 진�
 
 | 배합 축 | 주요 본초 | 처방 안에서 읽는 역할 |
 |---|---|---|
-| 평간식풍·지현 | [천마](../herbs/gastrodia.md)·[구등](../herbs/uncaria.md)·석결명 | 간양의 상승과 풍동으로 해석되는 어지럼·두통·이명·흔들림을 다룸 |
+| 평간식풍·지현 | [천마](../herbs/gastrodia.md)·[구등](../herbs/uncaria.md)·[석결명](../herbs/haliotis-shell.md) | 간양의 상승과 풍동으로 해석되는 어지럼·두통·이명·흔들림을 다룸 |
 | 청열 | [치자](../herbs/gardenia.md)·[황금](../herbs/scutellaria.md) | 상열감·번조·얼굴 화끈거림 같은 열성 단서를 조절 |
 | 활혈·인혈하행 | [우슬](../herbs/achyranthes.md)·[익모초](../herbs/leonurus.md) | 상부에 몰린 긴장을 아래로 이끌고 혈행의 회복을 도움 |
 | 보익간신 | [두충](../herbs/eucommia.md)·상기생 | 허약한 바탕과 허리·무릎 약화를 함께 보완 |

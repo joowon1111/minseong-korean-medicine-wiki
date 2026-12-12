@@ -150,7 +150,18 @@ last_reviewed: 2026-09-06
 
 전형적인 담도성 통증은 오른쪽 윗배나 명치에서 시작해 수십 분에서 수시간 이어지고, 일상을 중단할 만큼 아프거나 등·오른쪽 견갑골 아래로 퍼질 수 있습니다. 수초간 스치는 뻐근함, 누르거나 몸을 돌릴 때 재현되는 통증, 배변 뒤 달라지는 통증은 각각 [늑골·복벽과 옆구리](../conditions/flank-pain.md), 위장관 등 다른 원인도 함께 살핍니다. 초음파에서 우연히 보인 용종은 통증의 지속시간·동반 증상과 따로 판단합니다. [Rome V 담도성 통증 기준](https://theromefoundation.org/rome-v-criteria/) · [NIDDK 담석 증상](https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes)
 
-**수시간 가는 심한 윗배 통증, 발열·오한, 황달, 반복 구토**가 있으면 바로 진료받습니다. 담석이 의심되면 복부 초음파와 간담도 혈액검사를 먼저 시행합니다. 초음파에서 총담관결석이 보이지 않아도 담관이 넓거나 관련 혈액검사가 비정상이면 자기공명담췌관조영술(MRCP) 등을 고려합니다. [NICE 담석 평가·치료](https://www.ncbi.nlm.nih.gov/books/NBK327519/)
+**수시간 가는 심한 윗배 통증, 발열·오한, 황달, 반복 구토**가 있으면 바로 진료받습니다. 황달이 새로 생겼다면 [혈중 빌리루빈과 간세포성·담즙정체성 원인](../conditions/liver-health.md#jaundice-assessment)을 구분하고, 발열·오한이나 전신 상태 변화가 있으면 [급성 담관염의 응급 평가](../conditions/liver-health.md#jaundice-urgent)를 연결합니다.
+
+##### 초음파·MRCP·EUS·ERCP는 언제 선택하나요? {#biliary-testing-sequence}
+
+| 검사 | 확인하려는 내용 | 다음 선택의 기준 |
+|---|---|---|
+| 간담도 혈액검사·복부초음파 | 간검사 이상, 담낭결석·담관 확장 등 | 담석이 의심될 때 우선 확인합니다. [AST·ALT·ALP·GGT의 양상별 해석](../conditions/elevated-liver-enzymes.md#liver-test-patterns)을 함께 봅니다. |
+| 자기공명담췌관조영술(MRCP) | 담관·췌관의 구조와 총담관결석 등 | 초음파에서 총담관결석이 안 보여도 담관이 확장됐거나 관련 혈액검사가 비정상이면 고려합니다. |
+| 내시경초음파(EUS) | 내시경을 이용한 담도 주변의 정밀 초음파 평가 | MRCP로 진단이 분명하지 않으면 추가로 고려합니다. |
+| 내시경역행담췌관조영술(ERCP) 등 담관 치료 | 필요한 경우 담관 내 결석 제거·배액 | 결석·폐쇄와 감염 여부, 환자 상태에 따라 치료 방법과 시급성을 정합니다. 모든 검사 이상에 같은 순서로 시행하는 검사는 아닙니다. |
+
+[NICE 담석 진료지침의 검사·치료 권고](https://www.ncbi.nlm.nih.gov/books/NBK327525/) · [NICE CG188](https://www.nice.org.uk/guidance/cg188). 간검사가 비정상인 경우에는 검사 수치와 단위·정상범위·채혈 날짜를 챙깁니다. [간수치 재검과 추가검사](../conditions/elevated-liver-enzymes.md#repeat-and-workup)에서 평가 시점과 준비할 자료를 확인할 수 있습니다.
 
 무증상 담석은 대개 관찰하고, 증상을 일으키는 담낭결석은 복강경 담낭절제술을 논의합니다. 총담관결석은 내시경 등으로 제거할 수 있습니다. 우르소데옥시콜산(UDCA)으로 돌을 녹이는 치료는 수술이 어렵고 작은 콜레스테롤 담석이 있는 경우 등 제한된 조건에서 검토합니다. 담낭용종의 관리 기준은 위의 크기·모양·추적 영상입니다. 식후 통증을 되풀이해서 유발하는 음식이 있다면 종류와 양을 기록하고, 진료까지 그 음식을 조절합니다. [NICE 담석 치료](https://www.ncbi.nlm.nih.gov/books/NBK327519/) · [NIDDK 담석의 비수술 치료](https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment/)
 

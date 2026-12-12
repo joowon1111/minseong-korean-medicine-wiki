@@ -1,0 +1,3308 @@
+[
+  {
+    "number": 1,
+    "names": [
+      "甘草湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/gancao-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 2,
+    "names": [
+      "桔梗湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/jiegeng-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 3,
+    "names": [
+      "芍藥甘草湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/shaoyao-gancao-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 4,
+    "names": [
+      "桔梗枳殼湯"
+    ],
+    "source_labels": [
+      "유증활인서"
+    ],
+    "paths": [
+      "docs/formulas/jiegeng-zhike-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 5,
+    "names": [
+      "六一散"
+    ],
+    "source_labels": [
+      "상한표본",
+      "유하간방"
+    ],
+    "paths": [
+      "docs/formulas/liuyi-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 傷寒標本心法類萃; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 6,
+    "names": [
+      "橘皮湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/chenpi-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 7,
+    "names": [
+      "佛手散"
+    ],
+    "source_labels": [
+      "서문중방"
+    ],
+    "paths": [
+      "docs/formulas/bulsu-san.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차의 ‘서문중방’ 표기에 대한 서지·인명 확인 필요. 기존 普濟本事方 2미형은 유지하되 그 구성을 목차 원방으로 확정하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 8,
+    "names": [
+      "回生散"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/huisheng-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 9,
+    "names": [
+      "桂枝湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/guizhi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 10,
+    "names": [
+      "三白湯"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/sanbai-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 11,
+    "names": [
+      "黃芩丸"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/huangqin-wan.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-幼科; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 12,
+    "names": [
+      "黃連湯"
+    ],
+    "source_labels": [
+      "장결고방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "張潔古方의 구체 수록본 미특정. 확보한 醫壘元戎의 生地黃黃連湯 및 蘭室秘藏의 黃芩黃連湯은 이름이 다른 처방이며, 만병회춘·상한론형으로 대체하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 13,
+    "names": [
+      "雞鳴散"
+    ],
+    "source_labels": [
+      "삼인방"
+    ],
+    "paths": [
+      "docs/formulas/jiming-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 14,
+    "names": [
+      "玉屏風散"
+    ],
+    "source_labels": [
+      "세의득효방"
+    ],
+    "paths": [
+      "docs/formulas/yupingfeng-san.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "직접 확보한 世醫得效方 전사에서 玉屏風散 표제 미발견. 기존 丹溪心法·醫方集解 비율은 보존; 후대 得效 인용과 원전 영상 대조 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 15,
+    "names": [
+      "生脈飲",
+      "生脈散"
+    ],
+    "source_labels": [
+      "醫錄方（사진 세부 판독 재확인 필요）",
+      "내외상변혹론"
+    ],
+    "paths": [
+      "docs/formulas/shengmai-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 16,
+    "names": [
+      "麻黃湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/mahuang-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 17,
+    "names": [
+      "三拗湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/sanao-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 18,
+    "names": [
+      "葛根湯",
+      "桂枝加葛根湯"
+    ],
+    "source_labels": [
+      "금궤요략방",
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/gegen-tang.md",
+      "docs/formulas/guizhi-jia-gegen-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 19,
+    "names": [
+      "吳茱萸湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/wuzhuyu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 20,
+    "names": [
+      "平胃散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/pingwei-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 21,
+    "names": [
+      "小承氣湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/xiaochengqi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 22,
+    "names": [
+      "甘麥大棗湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/gan-mai-da-zao-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 23,
+    "names": [
+      "香蘇散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/xiangsu-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 24,
+    "names": [
+      "二陳湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/erchen-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 25,
+    "names": [
+      "香薷散"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/xiangru-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 26,
+    "names": [
+      "麥門冬湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/maidong-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 27,
+    "names": [
+      "理中湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/lizhong-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 28,
+    "names": [
+      "五苓散"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/wuling-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "금궤 兩·分과 상한론 兩·銖, 산제·매회량 대조",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 29,
+    "names": [
+      "四君子湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/sijunzi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 30,
+    "names": [
+      "四物湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/siwu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 31,
+    "names": [
+      "當歸四逆湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/danggui-sini-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 32,
+    "names": [
+      "導赤散"
+    ],
+    "source_labels": [
+      "전을방"
+    ],
+    "paths": [
+      "docs/formulas/daochi-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 33,
+    "names": [
+      "溫膽湯"
+    ],
+    "source_labels": [
+      "천금방"
+    ],
+    "paths": [
+      "docs/formulas/wendan-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 34,
+    "names": [
+      "四七湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/banxia-houpo-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 35,
+    "names": [
+      "小柴胡湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/xiaochaihu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 36,
+    "names": [
+      "大柴胡湯"
+    ],
+    "source_labels": [
+      "상한론",
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/dachaihu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 37,
+    "names": [
+      "當歸散"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/danggui-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 38,
+    "names": [
+      "六味地黃丸"
+    ],
+    "source_labels": [
+      "전을방"
+    ],
+    "paths": [
+      "docs/formulas/liuwei-dihuang-wan.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 39,
+    "names": [
+      "逍遙散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/xiaoyao-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 40,
+    "names": [
+      "八正散"
+    ],
+    "source_labels": [
+      "위생보감방"
+    ],
+    "paths": [
+      "docs/formulas/bazheng-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 41,
+    "names": [
+      "黃連解毒湯"
+    ],
+    "source_labels": [
+      "외대비요"
+    ],
+    "paths": [
+      "docs/formulas/huanglian-jiedu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 42,
+    "names": [
+      "清胃散"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/qingwei-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 43,
+    "names": [
+      "二香散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/erxiang-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 44,
+    "names": [
+      "犀角地黃湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차 濟生方 표기와 엄씨제생방 직접 대조 전사에서 해당 표제의 대응이 미확인. 다른 책의 서각지황탕을 해당 출전의 원방으로 확정하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 45,
+    "names": [
+      "芎歸膠艾湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/jiaoai-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "review_batch": 2,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 46,
+    "names": [
+      "桂枝茯苓丸"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/guizhi-fuling-wan.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 47,
+    "names": [
+      "升麻葛根湯"
+    ],
+    "source_labels": [
+      "염씨소아방론"
+    ],
+    "paths": [
+      "docs/formulas/shengma-gegen-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 48,
+    "names": [
+      "木防己湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/mufangji-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 49,
+    "names": [
+      "芎辛散"
+    ],
+    "source_labels": [
+      "세의득효방"
+    ],
+    "paths": [
+      "docs/formulas/qiongxin-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 50,
+    "names": [
+      "起枕散"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/qizhen-san.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 확보 전사에서 起枕散 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_13_review": {
+      "action": "확인한 후대 수록형 상세 추가·목차 출전 보류 유지",
+      "note": "동의보감 起枕散 10미와 고금의감 兒枕散의 표제·약량·제법 비교",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
+    }
+  },
+  {
+    "number": 51,
+    "names": [
+      "加味調中益氣湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "이동원 원저 3종에서 정확한 표제 미발견. 심씨의 加味調中益氣湯 12미는 확인했으나 원출전 판정과 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 52,
+    "names": [
+      "潤肺除嗽飲"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/runfei-chusou-yin.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 沈氏尊生書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 53,
+    "names": [
+      "清心補血湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/qingxin-buxue-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 54,
+    "names": [
+      "導痰湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/daotan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3
+  },
+  {
+    "number": 55,
+    "names": [
+      "養臟湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/yangzang-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-類方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 56,
+    "names": [
+      "滋陰寧神湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/ziyin-ningshen-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 57,
+    "names": [
+      "艾附煖宮丸"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "심씨·婦科玉尺에서 정확한 艾附煖宮丸 표제 미발견. 婦科玉尺 艾附丸 3미와 만병회춘 艾附暖宮丸 8미는 각각 다른 수록형으로 보존; 목차형과 동일성 미확인.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 58,
+    "names": [
+      "胃苓湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/weiling-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3
+  },
+  {
+    "number": 59,
+    "names": [
+      "柴苓湯"
+    ],
+    "source_labels": [
+      "심씨존생서방",
+      "세의득효방"
+    ],
+    "paths": [
+      "docs/formulas/chailing-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 60,
+    "names": [
+      "大黃牧丹皮湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/dahuang-mudanpi-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "금궤 大黃牡丹湯 5미·개수·부피·망초 후입과 현대 과루인 기준 구분",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 61,
+    "names": [
+      "天台烏藥散"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/tiantai-wuyao-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 62,
+    "names": [
+      "川芎茶調散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/chuanxiong-chatiao-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 63,
+    "names": [
+      "敗毒散"
+    ],
+    "source_labels": [
+      "유증활인서"
+    ],
+    "paths": [
+      "docs/formulas/baidu-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 類證活人書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 64,
+    "names": [
+      "歸脾湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/guibi-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 65,
+    "names": [
+      "疏經活血湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/shujing-huoxue-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 66,
+    "names": [
+      "桃仁四物湯"
+    ],
+    "source_labels": [
+      "중의사전"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "中醫辭典의 편찬자·판·권·항목을 특정할 수 없어 다른 桃紅四物湯·桃仁四物湯 구성으로 채우지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 67,
+    "names": [
+      "柴梗半夏湯"
+    ],
+    "source_labels": [
+      "동의보감"
+    ],
+    "paths": [
+      "docs/formulas/sigyeong-banha-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "동의보감 흉문 9미·생강 三片과 보험 10종 집계 구분",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 68,
+    "names": [
+      "炙甘草湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/zhigancao-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 69,
+    "names": [
+      "十全大補湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/shi-quan-da-bu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 70,
+    "names": [
+      "仙方活命飲"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/xianfang-huoming-yin.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-瘍醫; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 71,
+    "names": [
+      "滋陰降火湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/ziyin-jianghuo-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "심씨 안의 11미·10미·右聾 별방 및 밀제·염제·작약량 구분",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 72,
+    "names": [
+      "蔘蘇飲"
+    ],
+    "source_labels": [
+      "역간방"
+    ],
+    "paths": [
+      "docs/formulas/renshen-suyin.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차의 ‘역간방’ 표기와 직접 원전의 대응 미확보. 醫壘元戎의 易簡參蘇飲 인용과 기존 국방형은 발견했으나 원저 판독 전 유지.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 73,
+    "names": [
+      "神授太乙散"
+    ],
+    "source_labels": [
+      "의방유취방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "의방유취의 해당 권·원인용서 및 神授太乙散 본문 직접 대조 자료 미확보.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 74,
+    "names": [
+      "十神湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/shishen-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 75,
+    "names": [
+      "芍藥湯"
+    ],
+    "source_labels": [
+      "동의보감",
+      "역로방"
+    ],
+    "paths": [
+      "docs/formulas/shaoyao-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 76,
+    "names": [
+      "托裏消毒飲",
+      "托裏消毒散"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/tuoli-xiaodu-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 醫學入門; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 77,
+    "names": [
+      "清上防風湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/qingshang-fangfeng-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 78,
+    "names": [
+      "清心溫膽湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/qingxin-wendan-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 79,
+    "names": [
+      "荊芥連翹湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/jingjie-lianqiao-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "심씨 13미 七分·감초 五分과 만병회춘 等分·減半 비교",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 80,
+    "names": [
+      "蠲葱散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "국방 전사에서 蠲葱散·蠲蔥散 표제 미발견. 원본 사진·판본의 표제 대조 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 81,
+    "names": [
+      "開結舒筋湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/kaijie-shujin-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 沈氏尊生書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 82,
+    "names": [
+      "洗肝明目湯"
+    ],
+    "source_labels": [
+      "동의보감"
+    ],
+    "paths": [
+      "docs/formulas/xigan-mingmu-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 東醫寶鑑; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 83,
+    "names": [
+      "通經湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/tongjing-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 婦科玉尺; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 84,
+    "names": [
+      "消腫飲子"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 확보 전사에서 消腫飲子 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 85,
+    "names": [
+      "桃仁承氣湯"
+    ],
+    "source_labels": [
+      "상한론"
+    ],
+    "paths": [
+      "docs/formulas/taohe-chengqi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 86,
+    "names": [
+      "不換金正氣散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/buhuanjin-zhengqi-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 87,
+    "names": [
+      "藿香正氣散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/huoxiang-zhengqi-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 88,
+    "names": [
+      "補中益氣湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/buzhong-yiqi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 89,
+    "names": [
+      "烏藥順氣散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/wuyao-shunqi-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 90,
+    "names": [
+      "清暑益氣湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/qingshu-yiqi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 91,
+    "names": [
+      "釣藤散"
+    ],
+    "source_labels": [
+      "본사방"
+    ],
+    "paths": [
+      "docs/formulas/gouteng-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "본사방 鉤藤散의 복령·복신·생강 추가와 일본 제제 구분",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 92,
+    "names": [
+      "清熱瀉濕湯"
+    ],
+    "source_labels": [
+      "정전"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "醫學正傳 전사에서 清熱瀉濕湯 표제 미발견. 다른 清熱勝濕·瀉濕 계열과 합치지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 93,
+    "names": [
+      "龍膽瀉肝湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/longdan-xiegan-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 94,
+    "names": [
+      "蔘朮健脾湯"
+    ],
+    "source_labels": [
+      "동의보감",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/samchul-geonbi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 95,
+    "names": [
+      "雙和湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/ssanghwa-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 96,
+    "names": [
+      "抑肝散"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/yigan-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 97,
+    "names": [
+      "十六味流氣飲"
+    ],
+    "source_labels": [
+      "육과준승방"
+    ],
+    "paths": [
+      "docs/formulas/shiliuwei-liuqi-yin.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-瘍醫; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 98,
+    "names": [
+      "血府逐瘀湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/xuefu-zhuyu-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 99,
+    "names": [
+      "五積散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/wuji-san.md",
+      "docs/formulas/wujisan.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 100,
+    "names": [
+      "防風通聖散"
+    ],
+    "source_labels": [
+      "유하간방"
+    ],
+    "paths": [
+      "docs/formulas/fangfeng-tongsheng-san.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 101,
+    "names": [
+      "小續命湯"
+    ],
+    "source_labels": [
+      "천금방"
+    ],
+    "paths": [
+      "docs/formulas/xuxuming-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 102,
+    "names": [
+      "通氣驅風湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/tongqi-qufeng-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 沈氏尊生書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 103,
+    "names": [
+      "獨活寄生湯"
+    ],
+    "source_labels": [
+      "천금방"
+    ],
+    "paths": [
+      "docs/formulas/duhuo-jisheng-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 104,
+    "names": [
+      "消風散"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/xiaofeng-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 105,
+    "names": [
+      "行血解毒湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/xingxue-jiedu-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 雜病源流犀燭; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 106,
+    "names": [
+      "瓊玉膏"
+    ],
+    "source_labels": [
+      "주단계방"
+    ],
+    "paths": [
+      "docs/formulas/gyeongok-go.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차 朱丹溪方 표기 보존. 기존 洪氏集驗方 경옥고와 후대 확장형은 유지; 단계 원저에서 해당 표제 직접 발견 전 목차 원방 판정 보류.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 107,
+    "names": [
+      "百合固金丸"
+    ],
+    "source_labels": [
+      "조무암방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차의 ‘조무암방’·丸 표기와 醫方集解의 趙蕺庵·百合固金湯의 인명·제형 관계 확인 필요. 탕·환을 한 원방으로 확정하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 108,
+    "names": [
+      "枳朮丸"
+    ],
+    "source_labels": [
+      "장결고방"
+    ],
+    "paths": [
+      "docs/formulas/zhizhu-wan.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 109,
+    "names": [
+      "滌痰湯"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/ditan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3,
+    "source_verification_note": "목차 濟生方 표기 유지. 의방집해 嚴氏 인용과 증치준승 직접 구성 대조; 현존 제생방 대조 전사에서 해당 처방명 미발견."
+  },
+  {
+    "number": 110,
+    "names": [
+      "葛花解醒湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/gehua-jiecheng-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 111,
+    "names": [
+      "黃芪湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 黃芪·黃耆의 글자 변형을 포함해 해당 단독 표제 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 112,
+    "names": [
+      "當歸六黃湯"
+    ],
+    "source_labels": [
+      "유하간방",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/danggui-liuhuang-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 113,
+    "names": [
+      "養心湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/yangxin-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-類方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 114,
+    "names": [
+      "細辛湯"
+    ],
+    "source_labels": [
+      "안과심시요함방"
+    ],
+    "paths": [
+      "docs/formulas/xixin-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 審視瑤函; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 115,
+    "names": [
+      "清上蠲痛湯"
+    ],
+    "source_labels": [
+      "수세보원"
+    ],
+    "paths": [
+      "docs/formulas/qingshang-juantong-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 116,
+    "names": [
+      "桑螵蛸散"
+    ],
+    "source_labels": [
+      "본초연의방"
+    ],
+    "paths": [
+      "docs/formulas/sangpiaoxiao-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 2
+  },
+  {
+    "number": 117,
+    "names": [
+      "透膿散"
+    ],
+    "source_labels": [
+      "외과정종방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "外科正宗의 透膿散 방가는 芎歸를 쓰나 직접 대조 약미표는 川芎 없이 4미로 전사됨. 영인·다른 정본 대조 후 4미·5미 여부 확정.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 118,
+    "names": [
+      "桂枝龍骨牡蠣湯"
+    ],
+    "source_labels": [
+      "금궤요략"
+    ],
+    "paths": [
+      "docs/formulas/guizhi-jia-longgu-muli-tang.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 119,
+    "names": [
+      "木香順氣湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "심씨 계통 木香順氣散은 확인했으나 목차 木香順氣湯과 처방 동일성 미확인. 산·탕 표제만으로 자동 병합하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 120,
+    "names": [
+      "蘇子降氣湯"
+    ],
+    "source_labels": [
+      "태평혜민화제국방"
+    ],
+    "paths": [
+      "docs/formulas/suzi-jiangqi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 121,
+    "names": [
+      "五黃散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "잡병원류서촉 五黃散은 黃丹 등 6미의 외용형으로 확인. 납계 원료와 상처 적용 안전성·현재 규격 검토 없이 현대 치료 안내로 확대하지 않음. 본문 신규 게시 보류.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 122,
+    "names": [
+      "上下分消導氣湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/shangxia-fenxiao-daoqi-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 123,
+    "names": [
+      "鈎藤飲"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "공식 DB P0013162는 醫學正傳 구등음으로 기재. 목차 證治準繩형과의 대응·구체 권편을 원문으로 추가 대조해야 함.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 124,
+    "names": [
+      "寧志化痰湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/ningzhi-huatan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 3
+  },
+  {
+    "number": 125,
+    "names": [
+      "清疝湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "萬病回春 전사에서 清疝湯 표제 미발견. 다른 이름의 산통방과 연결하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 126,
+    "names": [
+      "清臟湯"
+    ],
+    "source_labels": [
+      "만병회춘",
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/qingzang-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 127,
+    "names": [
+      "益氣安神湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/yiqi-anshen-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 沈氏尊生書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 128,
+    "names": [
+      "升麻解毒湯"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/shengma-jiedu-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-幼科; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 129,
+    "names": [
+      "大延胡索散"
+    ],
+    "source_labels": [
+      "육과준승방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차 六科準繩方과 직접 확보한 瘍醫 전사에서 정확한 표제 대응 미확인. 世醫得效方의 동명 기록과 구분해 권편 대조 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 130,
+    "names": [
+      "十味導赤散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/shiwei-daochi-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 沈氏尊生書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 131,
+    "names": [
+      "實腸散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/shichang-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 沈氏尊生書; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 132,
+    "names": [
+      "枳殼散"
+    ],
+    "source_labels": [
+      "유증보제본사방"
+    ],
+    "paths": [
+      "docs/formulas/zhike-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 普濟本事方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 133,
+    "names": [
+      "清熱調血湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 清熱調血湯 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 134,
+    "names": [
+      "必效散"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 必效散 미발견. 다른 책의 유독 원료 포함 동명방으로 대체하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 135,
+    "names": [
+      "全生活血湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/quansheng-huoxue-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 蘭室秘藏; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 136,
+    "names": [
+      "和血潤腸湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "이동원 원저 3종에서 和血潤腸湯 표제 미발견. 다른 윤장·활혈방의 구성으로 채우지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 137,
+    "names": [
+      "清暈化痰湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 清暈化痰湯 미발견. 심씨·회춘형을 해당 원방으로 바꾸지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 138,
+    "names": [
+      "滋陰健脾湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/jaeum-geonbi-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 139,
+    "names": [
+      "眞人化鐵湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/zhenren-huatie-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 140,
+    "names": [
+      "半夏白朮天麻湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/banxia-baizhu-tianma-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 141,
+    "names": [
+      "升麻黃連湯"
+    ],
+    "source_labels": [
+      "동의보감"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "동의보감 해당 판독 자료의 직접 대조 미완료. 만병회춘의 升麻黃連湯에는 白芷 중복 전사가 있어 이를 동의보감 원문으로 자동 확정하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 142,
+    "names": [
+      "犀角升麻湯"
+    ],
+    "source_labels": [
+      "본사방",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/xijiao-shengma-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-類方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 143,
+    "names": [
+      "升麻胃風湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "이동원 원저 3종에서 정확한 표제 미발견. 후대 심씨·입문의 인용형과 원저를 구분해 추가 대조 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 144,
+    "names": [
+      "滋腎明目湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/zishen-mingmu-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 145,
+    "names": [
+      "消毒湯"
+    ],
+    "source_labels": [
+      "단계심법방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "丹溪心法 전사에서 독립 消毒湯의 직접 대응 미확인. 普濟消毒·消毒散 등 접두·접미 유사명과 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 146,
+    "names": [
+      "滋陰地黃湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/ziyin-dihuang-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 147,
+    "names": [
+      "黃連湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/huanglian-tang-wanbing.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 148,
+    "names": [
+      "清熱解鬱湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/qingre-jieyu-tang.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 清熱解鬱湯 미발견. 회춘·심씨의 동명 기록과 출전 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_12_review": {
+      "action": "확인된 수록형의 상세 문서 추가·목차 출전 보류 유지",
+      "note": "만병회춘 권5 위완통 9미형",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
+    }
+  },
+  {
+    "number": 149,
+    "names": [
+      "行氣香蘇散"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/xingqi-xiangsu-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 150,
+    "names": [
+      "清上瘀血湯"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "심씨 계통에서 정확한 清上瘀血湯 표제 미발견. 증치준승 양의의 동명 기록을 목차 원방으로 소급하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 151,
+    "names": [
+      "下乳天漿飲（사진 판독 재확인 필요）"
+    ],
+    "source_labels": [
+      "양의대전방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사진 표제·양의대전 서지 재판독 필요. 확보 婦人大全良方 전사와의 대응 미확인.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 152,
+    "names": [
+      "川芎肉桂湯"
+    ],
+    "source_labels": [
+      "이동원방"
+    ],
+    "paths": [
+      "docs/formulas/chuanxiong-rougui-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 蘭室秘藏; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 153,
+    "names": [
+      "蔘芎元"
+    ],
+    "source_labels": [
+      "유하간방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "유하간 원저의 蔘芎元·參芎元 대응 미발견. 元·丸과 약명 변형은 원문 영상으로 추가 대조.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 154,
+    "names": [
+      "人蔘黃芪湯"
+    ],
+    "source_labels": [
+      "맥결방"
+    ],
+    "paths": [
+      "docs/formulas/renshen-huangqi-tang.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차 脈訣方과 기존 동의보감 易老 인용 7미형은 출전 미일치. 기존 상세형 유지; 목차형의 구체 원전 미확인.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 155,
+    "names": [
+      "滋血養筋湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/zixue-yangjin-tang.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 滋血養筋湯 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_14_review": {
+      "action": "확인한 수록형 상세 추가·목차 출전 보류 유지",
+      "note": "동의보감 滋血養筋湯·고금의감 滋筋養血湯의 16미·약량·포제·강조·조건부 가미 비교",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
+    }
+  },
+  {
+    "number": 156,
+    "names": [
+      "逐瘀湯"
+    ],
+    "source_labels": [
+      "직지방",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/zhuyu-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-類方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 157,
+    "names": [
+      "蔘芪湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/shenqi-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 158,
+    "names": [
+      "星香湯",
+      "星香散"
+    ],
+    "source_labels": [
+      "간역방"
+    ],
+    "paths": [
+      "docs/formulas/xingxiang-tang.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차 ‘간역방’의 원서 서지와 簡易·易簡 표기 관계·직접 원전 미확보. 후대 星香湯·星香散 전승과 원저를 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_12_review": {
+      "action": "확인된 수록형의 상세 문서 추가·목차 출전 보류 유지",
+      "note": "증치요결류방 易簡 인용 2미형·의방고 牛膽南星 표기",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
+    }
+  },
+  {
+    "number": 159,
+    "names": [
+      "牛黃清心元"
+    ],
+    "source_labels": [
+      "출전 표기 없음"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "목차 출전 표기 없음. 국내 우황청심원·국방형·현대 중국 제품을 특정 원방으로 자동 선택하지 않음; 본문 또는 특정 판본 확인 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 160,
+    "names": [
+      "清熱二陳湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "萬病回春 전사에서 정확한 清熱二陳湯 표제 미발견. 심씨 10미형을 목차의 만병회춘형으로 게시하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 161,
+    "names": [
+      "清肺飲"
+    ],
+    "source_labels": [
+      "직지방"
+    ],
+    "paths": [
+      "docs/formulas/qingfei-yin.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 仁齋直指方論; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 162,
+    "names": [
+      "六鬱湯"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/yukwul-tang.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 163,
+    "names": [
+      "黃連地黃湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/huanglian-dihuang-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 164,
+    "names": [
+      "退黃散"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 退黃散 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 165,
+    "names": [
+      "當歸鬚散"
+    ],
+    "source_labels": [
+      "심씨존생서방"
+    ],
+    "paths": [
+      "docs/formulas/danggui-susan.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "기존 심화",
+      "note": "심씨 구성 저술 잡병원류서촉 8미와 의학입문 官桂 포함 9미 비교",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 166,
+    "names": [
+      "調經種玉湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/tiaojing-zhongyu-tang.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 해당 표제 미발견. 기존 만병회춘형은 유지하며 원전 출전을 바꾸지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 167,
+    "names": [
+      "歸元湯",
+      "復元湯"
+    ],
+    "source_labels": [
+      "강목방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "醫學綱目 전사에서 歸元湯·復元湯의 목차 대응 미확인. 다른 復元通氣 계열과 합치지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 168,
+    "names": [
+      "膠艾四物湯"
+    ],
+    "source_labels": [
+      "만병회춘"
+    ],
+    "paths": [
+      "docs/formulas/jiaoai-siwu-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 萬病回春; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 169,
+    "names": [
+      "和痛湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [
+      "docs/formulas/hetong-tang.md"
+    ],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 和痛湯 미발견.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    },
+    "batch_13_review": {
+      "action": "확인한 후대 수록형 상세 추가·목차 출전 보류 유지",
+      "note": "고금의감 澤瀉형과 동의보감 澤蘭형 10미의 약량·포제·제법 비교",
+      "catalogue_source_resolved": false,
+      "facsimile_collation_completed": false
+    }
+  },
+  {
+    "number": 170,
+    "names": [
+      "紫菀湯"
+    ],
+    "source_labels": [
+      "강목방"
+    ],
+    "paths": [
+      "docs/formulas/ziwan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 醫學綱目; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 171,
+    "names": [
+      "安榮散"
+    ],
+    "source_labels": [
+      "득효방",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/anrong-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-類方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 172,
+    "names": [
+      "芎蘇散"
+    ],
+    "source_labels": [
+      "제생방"
+    ],
+    "paths": [
+      "docs/formulas/xiongsu-san.md"
+    ],
+    "state": "출전 비교·원문 구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false
+  },
+  {
+    "number": 173,
+    "names": [
+      "羚羊角湯"
+    ],
+    "source_labels": [
+      "정전방",
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/lingyangjiao-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 證治準繩-類方; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 174,
+    "names": [
+      "茯苓湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 茯苓湯 단독 표제 미발견. 다른 책의 복령탕과 혼합하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 175,
+    "names": [
+      "柴胡抑肝湯"
+    ],
+    "source_labels": [
+      "의학입문"
+    ],
+    "paths": [
+      "docs/formulas/chaihu-yigan-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 醫學入門; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 176,
+    "names": [
+      "滋陰至寶湯"
+    ],
+    "source_labels": [
+      "의림개착"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사용자 확인 醫林改錯 표기 보존; 滋陰至寶湯 미발견. 만병회춘 동명형과 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 177,
+    "names": [
+      "蔘朮半夏湯"
+    ],
+    "source_labels": [
+      "정전방",
+      "소아방"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "醫學正傳·소아 약증 자료에서 蔘朮半夏湯의 정확한 대응 미확인. 參朮·參術 등 표제 이체자와 원문 영상 대조 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 178,
+    "names": [
+      "固眞湯"
+    ],
+    "source_labels": [
+      "강목방"
+    ],
+    "paths": [
+      "docs/formulas/guzhen-tang.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 醫學綱目; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 179,
+    "names": [
+      "當歸飲"
+    ],
+    "source_labels": [
+      "증치준승"
+    ],
+    "paths": [
+      "docs/formulas/danggui-yinzi.md"
+    ],
+    "state": "기존 상세 수록형 검수·유지",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "검수·유지",
+      "note": "기존 문서의 명시된 수록본·약미·약량·이본 구분과 임상 감별을 검수하고 보존. 새 원방 구성으로 덮어쓰거나 보강 수에 합산하지 않음.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 180,
+    "names": [
+      "延經散"
+    ],
+    "source_labels": [
+      "方與輗方（사진 판독 재확인 필요）",
+      "周方藏方（사진 판독 재확인 필요）"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사진의 표제·인명·서명 재판독 대상. 方與輗·周方藏 등 초벌 전사는 미확정으로 보존.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 181,
+    "names": [
+      "治肩背拘急方"
+    ],
+    "source_labels": [
+      "中山孺州方（사진 판독 재확인 필요）"
+    ],
+    "paths": [],
+    "state": "출전·동명방·원료 대조 보류",
+    "catalogue_source_is_verified_origin": false,
+    "batch_4_review": {
+      "action": "보류",
+      "note": "사진의 治肩背拘急方 표제와 中山孺州方 서명·인명 재판독 필요.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  },
+  {
+    "number": 182,
+    "names": [
+      "桑皮散"
+    ],
+    "source_labels": [
+      "직지방"
+    ],
+    "paths": [
+      "docs/formulas/sangpi-san.md"
+    ],
+    "state": "출전 비교·구성·방해·감별 보강",
+    "catalogue_source_is_verified_origin": false,
+    "batch": 4,
+    "batch_4_review": {
+      "action": "신규 보강",
+      "note": "직접 대조 仁齋直指方論; 기본 약미·제법·동명방·현재 평가를 설명. 목차 출전 표기 및 원출전 확정 여부는 구분.",
+      "basis": "공개 전사·공식 DB와 기존 상세 수록형 대조. 영인 전권 교감 또는 책 본문 완역이 아님."
+    }
+  }
+]

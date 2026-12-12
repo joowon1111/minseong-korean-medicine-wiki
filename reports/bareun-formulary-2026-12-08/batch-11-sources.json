@@ -1,0 +1,31 @@
+{
+  "baseline_main": "60676ee0c574ac3781a549bfd7b1ae11a97b2013",
+  "date": "2026-12-09",
+  "catalogue_unchanged": true,
+  "held_entries_preserved": 47,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 141,
+      "source": "東醫寶鑑 外形篇 卷一 面 面熱 升麻黃連湯",
+      "url": "https://ko.wikisource.org/wiki/동의보감/외형편",
+      "official_db": "https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0001841&tempLang=ko",
+      "composition": "升麻乾葛各一錢；白芷七分；白芍藥甘草各五分；黃連酒炒四分；犀角屑川芎荊芥穗薄荷各三分",
+      "preparation": "川芎荊芥穗薄荷 soaked separately in 半盞; other drugs 二盞 to 一盞; add soaked three, decoct to 七分 fluid endpoint",
+      "target": "docs/herbs/cimicifuga.md#shengma-huanglian-bogam-version",
+      "scope": "10-herb public transcription and KTKP match; historical rhinoceros ingredient; no g conversion or textbook/facsimile identity conclusion; Wanbing duplicate Bai Zhi unresolved"
+    },
+    {
+      "number": 143,
+      "source": "東醫寶鑑 外形篇 卷一 面 胃風證 升麻胃風湯 東垣引文",
+      "url": "https://ko.wikisource.org/wiki/동의보감/외형편",
+      "composition": "升麻二錢；白芷一錢二分；甘草一錢半；當歸葛根蒼朮各一錢；麻黃不去節五分；柴胡藁本羌活黃栢草豆埼各三分；蔓荊子二分",
+      "decoction_additions": "薑三片棗二枚",
+      "comparison_source": "欽定古今圖書集成 藝術典 第一百五十一卷 面門 升麻胃風湯〈東垣〉",
+      "comparison_url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第151卷",
+      "comparison_variants": "甘草一錢五分；薑二片棗二枚；治胃毒風腫",
+      "target": "docs/herbs/cimicifuga.md#shengma-weifeng-dongyuan-attribution",
+      "scope": "Same 13 named base ingredients in later transcriptions, dose spellings and ginger counts separately preserved; attribution not proof of first origin; no clinical efficacy claim"
+    }
+  ]
+}

@@ -20,6 +20,16 @@ class PageAssets(unittest.TestCase):
     def test_article_keeps_search_and_reading_aids_without_widget_bundles(self):
         self.assertEqual(self.render("<h1>Article</h1>"), ["assets/reading-layout.js", "assets/korean-search-185.js"])
 
+    def test_symptom_explorer_keeps_its_styles_and_scripts_only_on_widget_pages(self):
+        for html, expected in [("<div data-symptom-explorer></div>", True),
+                               ("<h1>Article</h1>", False),
+                               ("<!-- <div data-symptom-explorer> -->", False)]:
+            needed = page_assets.needed_assets(html, "symptom-herbal-guide/index.md")
+            for asset in ("tools.css", "symptom-core.js", "symptom-explorer.js"):
+                self.assertEqual(needed["assets/archive-tools/" + asset], expected)
+            self.assertFalse(needed["assets/archive-tools/tools.js"])
+            self.assertFalse(needed["assets/archive-tools/ai-client.js"])
+
     def test_comparison_keeps_core_before_ui_without_ai(self):
         scripts = self.render("<div data-archive-compare='formula'></div>")
         self.assertIn("assets/archive-tools/search-core.js?v=1", scripts)

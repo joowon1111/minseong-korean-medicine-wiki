@@ -46,6 +46,7 @@ jobs:
       - run: mkdocs build
       - run: python tools/audit_internal_links.py --site
       - run: python tools/audit_page_discovery.py
+      - run: python tools/audit_fulltext_search.py
       - run: python tools/audit_content_provenance.py
       - run: python tools/audit_seo.py
       - name: Check English guide on mobile and desktop
@@ -61,12 +62,15 @@ jobs:
           fc-cache -f "$HOME/.local/share/fonts"
           python -m http.server 8766 --bind 127.0.0.1 --directory site > "$RUNNER_TEMP/guide-server.log" 2>&1 &
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_english_guide.cjs
+          NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_fulltext_search.cjs
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_archive_tools.cjs
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_archive_ai.cjs
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_daily_reader.cjs
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_acupoint_3d.cjs
+          NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_pain_keyboard.cjs
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_sasang_explorer.cjs
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_sidebar_scroll.cjs
+          NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" node tools/check_agent_readiness.cjs
           # These two checks only read the built site and write distinct screenshots.
           # The runner waits for both and fails if either fails.
           NODE_PATH="$RUNNER_TEMP/guide-browser/node_modules" bash tools/run_parallel_browser_checks.sh

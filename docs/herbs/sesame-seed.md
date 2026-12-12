@@ -28,3 +28,7 @@ tags: [본초학, 흑지마, 처방구성, 원문해석]
 참깨와 마자인(대마 종자)은 다른 약재입니다. 원전의 ‘호마’ 표기와 현대 흑지마 원료를 대조하며, 참깨 알레르기와 당질·지방을 포함한 식이 계획을 확인합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

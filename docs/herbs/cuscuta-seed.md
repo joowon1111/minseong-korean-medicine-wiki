@@ -71,6 +71,10 @@ last_reviewed: '2026-10-07'
 
 토사자는 수태환의 전체 구성과 임신 관련 증후 안에서 배합 역할을 살펴봅니다. 임신 중 출혈·복통이 있으면 원인 평가와 산과 진료를 먼저 연결하고, 실제 사용은 임신 단계·배합·복용약을 확인합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00209) — 약용 부위·기원·전통 활용 참고

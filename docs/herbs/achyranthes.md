@@ -39,11 +39,16 @@ last_reviewed: 2026-09-18
 | 대표 처방 | 함께 보는 배합 | 우슬의 역할 |
 |---|---|---|
 | [독활기생탕](../formulas/duhuo-jisheng-tang.md) | 독활·상기생·두충 + 기혈 보익약 | 오래된 풍한습비에서 요슬부·근골과 하초를 보조 |
-| [소경활혈탕](../formulas/shujing-huoxue-tang.md) | 당귀·백작약·숙지황·천궁·도인 + 거풍습약 | 혈허·어혈과 풍습이 겹친 비증에서 활혈통락 |
+| [자혈양근탕·자근양혈탕](../formulas/zixue-yangjin-tang.md#processing-and-preparation) | 숙지황·작약·당귀·인삼·두충에 황백·지모·창출·의이인 | 하지무력의 양혈·근골 배합; 두 원문 전사의 우슬 酒浸과 수록량 차이를 확인 |
+| [소경활혈탕](../formulas/shujing-huoxue-tang.md) | 당귀·백작약·지황(수록형 확인)·천궁·도인 + 거풍습약 | 혈허·어혈과 풍습이 겹친 비증에서 활혈통락 |
 | [혈부축어탕](../formulas/xuefu-zhuyu-tang.md) | 도인·홍화·당귀·천궁·길경·지각 | 흉중의 기혈을 움직이며 길경의 상행과 우슬의 하행으로 방향을 조절 |
 | [제천전](../formulas/jichuan-jian.md) | 육종용·당귀·승마·지각·택사 | 신허·정혈 부족의 허비에서 하초로 이끌고 승강 구조를 보조 |
 | [좌귀환](../formulas/zuogui-wan.md) | 숙지황·산약·산수유·구기자·토사자·녹각교·구판교 | 정혈을 보하는 구조에서 간신·요슬을 받치며 하초로 귀착 |
 | [천마구등음](../formulas/tianma-gouteng-yin.md) | 천마·구등·석결명·두충·상기생·익모초 | 평간식풍·청열활혈 속에서 혈을 아래로 이끌고 간신을 함께 봄 |
+
+### 우슬·천우슬의 수록형별 구성 출처 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
 ## 두충·속단·골쇄보와 구분
 

@@ -21,6 +21,10 @@ import sys
 import yaml
 from atomic_output import write_bytes
 from acupoint_record_types import supplementary_type
+from sasang_symptom_contexts import build_sasang_assessment_explorer
+from ontology import build_ontology
+from dose_ratios import build_dose_profiles
+from symptom_explorer import build_symptom_explorer
 
 
 DOCS = Path("docs")
@@ -129,6 +133,9 @@ def entity_type(path: Path) -> str:
         kind = supplementary_type(path.stem)
         if kind:
             return kind
+    if (path.parent == DOCS / "meridian-network"
+            and path.stem not in {"index", "extraordinary-vessels"}):
+        return "meridian"
     rules = (
         ("authority/conditions/", "condition_evidence"),
         ("authority/herbs/", "herb_evidence"),
@@ -146,7 +153,7 @@ def entity_type(path: Path) -> str:
         ("acupuncture/meridians/", "meridian"),
         ("sasang-formula", "sasang_formula"),
         ("diagnostics/patterns/", "pattern"),
-        ("pattern-treatment/", "pattern"),
+        ("pattern-treatment/", "treatment_principle_guide"),
         ("answer-guides/", "question_guide"),
         ("classics/", "classical_source"),
         ("guide/", "guide"),
@@ -327,6 +334,8 @@ def relation_name(target_type: str) -> str:
         return "links_to_herb"
     if target_type == "acupoint":
         return "links_to_acupoint"
+    if target_type == "treatment_principle_guide":
+        return "links_to_treatment_principle"
     if target_type == "pattern":
         return "links_to_pattern"
     if target_type in {"research", "evidence_guide"}:
@@ -454,7 +463,13 @@ def main() -> int:
         "relations": relations,
     }
     payload_bytes = json_bytes(payload)
+    ontology, ontology_stats = build_ontology(DOCS, Path("data/ontology.json"))
+    ontology_bytes = json_bytes(ontology, pretty=True)
+    dose_bytes = json_bytes(build_dose_profiles(ontology, DOCS,
+                           Path('data/formula_dose_ratios.json')), pretty=True)
     manifest = {
+        "ontology": {**ontology_stats, "sha256": hashlib.sha256(ontology_bytes).hexdigest()},
+        "dose_profiles": {"schema_version": "1.0", "sha256": hashlib.sha256(dose_bytes).hexdigest()},
         "schema_version": SCHEMA_VERSION,
         "base_url": BASE_URL,
         "language": "ko-KR",
@@ -468,6 +483,8 @@ def main() -> int:
         "content_sha256": hashlib.sha256(payload_bytes).hexdigest(),
         "files": {
             "knowledge_graph": "/assets/ai/knowledge-graph.json",
+            "ontology": "/assets/ai/ontology.jsonld",
+            "dose_profiles": "/assets/ai/formula-dose-profiles.json",
             "schema": "/assets/ai/knowledge-schema.json"
         },
         "code_policy": "explicit_metadata_only",
@@ -475,7 +492,11 @@ def main() -> int:
     }
 
     expected = {
+        DOCS / "assets/archive-tools/sasang-assessment-contexts.json": json_bytes(build_sasang_assessment_explorer(ontology)),
+        DOCS / "assets/archive-tools/symptom-contexts.json": json_bytes(build_symptom_explorer(ontology)),
         OUT_DIR / "knowledge-graph.json": payload_bytes,
+        OUT_DIR / "ontology.jsonld": ontology_bytes,
+        OUT_DIR / "formula-dose-profiles.json": dose_bytes,
         OUT_DIR / "knowledge-manifest.json": json_bytes(manifest, pretty=True),
         OUT_DIR / "knowledge-schema.json": SCHEMA_SOURCE.read_bytes()
     }

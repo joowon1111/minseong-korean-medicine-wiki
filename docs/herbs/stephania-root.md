@@ -31,3 +31,7 @@ tags: [본초학, 방기, 처방구성, 원문해석]
 [NCI의 아리스톨로키아산 자료](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/aristolochic-acids)는 해당 성분의 신장 손상과 요로계 암 위험을 설명합니다. 이는 혼동품 배제와 원료 검증의 근거입니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

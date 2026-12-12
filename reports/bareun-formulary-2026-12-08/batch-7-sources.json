@@ -1,0 +1,41 @@
+{
+  "baseline_main": "a09e5e5ed9aa0162012601ac71eb499a798f7eab",
+  "date": "2026-12-09",
+  "catalogue_unchanged": true,
+  "held_entries_preserved": 47,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 57,
+      "source": "萬病回春 卷六 調經 艾附暖宮丸",
+      "url": "https://theqi.com/cmed/oldbook/book117/b117_b01.html",
+      "cross_checked_url": "https://jicheng.tw/tcm/book/萬病回春/index.html",
+      "composition": "南香附米一斤；北艾葉四兩；當歸、川芎、白芍、熟地黃各一兩；玄胡索子二兩；甘草八錢",
+      "verified_passage": "上為細末，醋糊為丸，如梧桐子大。每服七八十丸",
+      "target": "docs/formulas/bareun-formulary.md#aifu-nuangong-wanbing-version",
+      "scope": "Wanbing 8-herb version only; Gujin 6-herb version separately cited; Shen attribution remains held; not modern per-day dosage"
+    },
+    {
+      "number": 133,
+      "source": "古今醫鑑 卷十一 婦人科 清熱調血湯",
+      "url": "https://www.theqi.com/cmed/oldbook/book300/b300_11_01.html",
+      "cross_checked_url": "https://jicheng.tw/tcm/book/古今醫鑑/index.html",
+      "verified_passage": "治經水將來，腹中陣陣作痛，乍作乍止，氣血俱實。",
+      "composition": "當歸、川芎、白芍藥、生地黃、黃連、香附、桃仁、紅花、玄胡索、牡丹皮、蓬莪朮",
+      "dose_and_modifications": "上一劑，水煎，溫服。有熱，加柴胡、黃芩。Individual quantities absent; no equal-share inference.",
+      "target": "docs/conditions/dysmenorrhea.md#qingre-tiaoxue-menstrual",
+      "scope": "Gujin source passage and interpretation only; Yilin Gaicuo correspondence remains held; no new trial claim"
+    },
+    {
+      "number": 166,
+      "source": "古今醫鑑 卷十一 求嗣 調經種玉湯（姚少參方）",
+      "url": "https://www.theqi.com/cmed/oldbook/book300/b300_11_06.html",
+      "cross_checked_url": "https://jicheng.tw/tcm/book/古今醫鑑/index.html",
+      "composition": "歸身、南芎各四錢；白芍二錢；熟地黃六錢；白茯、陳皮、香附各三錢；吳茱萸四錢；官桂、熟艾各二錢；乾薑、丹皮、玄胡索各三錢",
+      "verified_passage": "上銼四劑，生薑三片，水一碗半，煎一碗",
+      "modern_database": "https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0004001&tempLang=ko",
+      "target": "docs/formulas/tiaojing-zhongyu-tang.md#gujin-yijian-thirteen-herbs",
+      "scope": "Gujin transcription 13 herbs, Wanbing base 10 herbs and database B gram values kept distinct; conditional 加桂薑艾 retained without harmonization; Yilin Gaicuo correspondence remains held"
+    }
+  ]
+}

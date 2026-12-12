@@ -57,6 +57,10 @@ description: 도인의 활혈거어·윤장통변, 계지복령환·당귀수산
 
 - [Persicae Semen 종설, PMID 39073515](https://pubmed.ncbi.nlm.nih.gov/39073515/)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전성과 연구를 읽는 법
 
 임신·임신 가능성, 월경과다·수술 전후, 항응고제·항혈소판제 복용, 출혈성 질환을 확인합니다. 복숭아씨에는 cyanogenic glycoside가 있으므로 식품 씨앗·분리 성분·규격 한약재를 같은 노출로 보지 않으며 자가 다량 섭취하지 않습니다. 혈소판·응고·혈류는 실제 측정한 결과로 확인하고, 활혈거어는 전통적인 병증·배합으로 설명합니다.

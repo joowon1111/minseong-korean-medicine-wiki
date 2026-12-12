@@ -3,7 +3,9 @@ title: 소양인 위수열리열병
 description: 소양인 위수열리열병(胃受熱裏熱病)의 뜻과 흉격열병·음허오열병의 단계별 증후, 감별 단서, 원전과 처방을 살펴봅니다.
 tags: [사상의학, 소양인, 위수열리열병]
 ---
-# 소양인 위수열리열병
+<span id="_1"></span>
+
+# 소양인 위수열리열병 {#sasang-pattern-axis}
 
 소양인의 리열병입니다. 사상의학에서는 위국의 열이 성해진 양상으로 설명합니다. **흉격열병**에서는 상부 열감과 대변·소변의 변화가, **음허오열병**에서는 오후·밤의 열감이나 배뇨·하지의 소모가 감별에 중요합니다.
 
@@ -67,8 +69,9 @@ tags: [사상의학, 소양인, 위수열리열병]
 
 [음허오열병 학회 진료지침](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917067)
 
-## 원전·진료지침과 감별 자료
+## 원전·진료지침과 감별 자료 {#_2}
 
 - [한의표준임상진료지침 핵심 요약집 82쪽부터](https://nikom.or.kr/board/boardFile/download/24/567415/36767.do#page=82)에서 병증별 처방과 적용 조건을 확인합니다. 해당 한약치료 권고는 전문가 합의에 근거합니다.
 - [망음과 흉격열 감별](../sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md)에서 증상이 겹치는 병증의 감별과 경과관찰을 확인합니다.
 - [소양인 병증과 치료 상세](soyangin.md) · [소양인 원전·진료지침 출전](pattern-source-map.md#_2)
+

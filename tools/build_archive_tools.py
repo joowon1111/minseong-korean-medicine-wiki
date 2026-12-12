@@ -141,6 +141,11 @@ def add_classical_recipes(cards):
     """Index missing named recipes only where a clause records its own ingredients."""
     known = {re.split(r'[（( ·—]', c['title'])[0] for c in cards if c['kind']=='formula' and c['source'].startswith('/formulas/')}
     seen = set(known)
+    # Explicit comparison sources keep their stable classical IDs even after
+    # a same-name dedicated formula article is added.
+    groups_path = DOCS/'assets/archive-tools/formula-groups.json'
+    groups = json.loads(groups_path.read_text())['groups'] if groups_path.exists() else []
+    pinned_sources = {source for group in groups for source in group['sources']}
     appendix=DOCS/'formula-architecture/shanghan-family.md'
     if appendix.exists():
         _,body=parse(appendix.read_text(encoding='utf-8-sig'))
@@ -164,7 +169,8 @@ def add_classical_recipes(cards):
                 chunk=body[h.end():headings[i+1].start() if i+1<len(headings) else len(body)]
                 recipes=list(re.finditer(r'(?m)^[ \t]*([\u3400-\u9fff]+(?:湯|丸|散|飲|丹))方(?:[：:][^\n]*|[ \t]*)$',chunk))
                 names=re.findall(r'[가-힣]+(?:탕|환|산|음|단)',h[1])
-                if not recipes or len(names)!=1 or names[0] in seen or names[0] in ('수음','승기탕','청룡탕','음호산'):
+                source=url_for(path)+'#'+h[2]
+                if not recipes or len(names)!=1 or (names[0] in seen and source not in pinned_sources) or names[0] in ('수음','승기탕','청룡탕','음호산'):
                     continue
                 recipe=recipes[0]
                 recipe_text=chunk[recipe.end():recipes[1].start() if len(recipes)>1 else len(chunk)]
@@ -182,6 +188,39 @@ def add_classical_recipes(cards):
                                        {'label':'법제·제형','value':directions[:1400]},
                                        {'label':'안전·관찰','value':'원전에 기록된 역사적 약량·제법입니다. 현대 복용량이나 자가 조제 지침으로 사용하지 않고 원전·현재 제제·금기와 법제를 구분해 확인합니다.'}],
                               'sections':[{'title':'조문·처방 구성·제법 원문','text':plain(chunk)[:3000],'url':source}], 'links':linked_documents(chunk,source)})
+
+
+def add_source_formulations(cards, by_url, formulations):
+    """Pin explicitly curated source sections without borrowing the parent recipe."""
+    for recipe in formulations:
+        source = recipe['source']
+        page, anchor = source.split('#', 1)
+        body, _ = by_url.get(page, ('', []))
+        headings = list(re.finditer(r'^(#{1,6}) .+?\s*$', body, re.M))
+        start = next((i for i, h in enumerate(headings)
+                      if re.search(r'\{#' + re.escape(anchor) + r'\}', h[0])), None)
+        if start is None:
+            raise ValueError(f'Missing formulation source: {source}')
+        heading = headings[start]
+        end = next((h.start() for h in headings[start + 1:]
+                    if len(h[1]) <= len(heading[1])), len(body))
+        chunk = body[heading.end():end].strip()
+        if not chunk:
+            raise ValueError(f'Empty formulation source: {source}')
+        paragraphs = [p for p in chunk.split('\n\n') if p.strip()]
+        table = '\n'.join(line for line in chunk.splitlines() if line.startswith('|'))
+        facts = [{'label': '출전·판본', 'value': plain(paragraphs[0])},
+                 {'label': '구성·약량', 'value': plain(table or paragraphs[0])}]
+        notes = '\n\n'.join(p for p in paragraphs[1:] if not p.startswith('|'))
+        if notes:
+            facts.append({'label': '제법·가감·감별', 'value': plain(notes)})
+        cards.append({'id': recipe['id'], 'title': recipe['title'],
+                      'category': '출전별 수록형', 'system': '일반 방제',
+                      'kind': 'formula', 'source': source,
+                      'aliases': recipe.get('aliases', []), 'peers': [],
+                      'facts': facts,
+                      'sections': [{'title': recipe['title'], 'text': plain(chunk), 'url': source}],
+                      'links': linked_documents(chunk, source)})
 
 
 def expand_catalog(cards, by_url):
@@ -208,7 +247,8 @@ def expand_catalog(cards, by_url):
             by_url[source] = ('# '+m[1]+'\n'+chunk, list(sections(chunk)))
             cards.append({'id':'document-sasang-formula-library-'+path.stem+'--'+m[2],'title':m[1],'category':'사상처방','kind':'formula','facts':[],'source':source,'aliases':[],'peers':[]})
     groups_path = DOCS/'assets/archive-tools/formula-groups.json'
-    groups = json.loads(groups_path.read_text())['groups'] if groups_path.exists() else []
+    config = json.loads(groups_path.read_text()) if groups_path.exists() else {}
+    groups = config.get('groups', [])
     source_categories = {url:g['category'] for g in reversed(groups) for url in g['sources']}
     for row in cards:
         if row['kind'] != 'formula':
@@ -244,6 +284,7 @@ def expand_catalog(cards, by_url):
             if source in source_categories: row['category']=source_categories[source]
             elif row['category']=='그 밖의 본문 자료': row['category']='그 밖의 일반 방제'
         row['aliases'] = list(dict.fromkeys(row.get('aliases',[])+[plain(re.sub(r'\([^)]*\)| · .*| — .*','',row['title']))]))
+    add_source_formulations(cards, by_url, config.get('formulations', []))
     add_classical_recipes(cards)
     by_source = {c['source']:c for c in cards if c['kind']=='formula'}
     resolved=[]

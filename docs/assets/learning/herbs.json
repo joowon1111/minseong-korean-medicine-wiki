@@ -49,7 +49,7 @@
         },
         {
           "label": "배합 예",
-          "value": "독활기생탕 — 독활·상기생·두충 + 기혈 보익약 — 오래된 풍한습비에서 요슬부·근골과 하초를 보조 / 소경활혈탕 — 당귀·백작약·숙지황·천궁·도인 + 거풍습약 — 혈허·어혈과 풍습이 겹친 비증에서 활혈통락"
+          "value": "독활기생탕 — 독활·상기생·두충 + 기혈 보익약 — 오래된 풍한습비에서 요슬부·근골과 하초를 보조 / 자혈양근탕·자근양혈탕 — 숙지황·작약·당귀·인삼·두충에 황백·지모·창출·의이인 — 하지무력의 양혈·근골 배합; 두 원문 전사의 우슬 酒浸과 수록량 차이를 확인"
         }
       ],
       "source": "/herbs/achyranthes/",
@@ -76,6 +76,10 @@
         {
           "label": "전통 효능",
           "value": "회양구역, 보화조양, 산한지통"
+        },
+        {
+          "label": "배합 예",
+          "value": "진무탕 — 복령·백출이 수습을 조절하고 생강이 중초를 덥히며 작약이 완급·조화를 담당. 부자는 온양의 중심 — 냉감·허약에 복통·사지 무거움·배뇨 변화·하리·어지럼 등이 겹치는 수기 병증 / 사역탕 — 건강의 온중산한, 자감초의 보기·조화와 부자의 회양을 결합 — 양기가 쇠하고 한증이 깊어 사지궐냉·맥미 등이 나타나는 고전 병증. 국가중의약연구소의 구성·배합 해설"
         }
       ],
       "source": "/herbs/aconite/",
@@ -926,6 +930,28 @@
       "sourceTitle": "진피(陳皮) 원문"
     },
     {
+      "id": "herb-cnidium-fruit",
+      "title": "사상자(蛇床子)",
+      "category": "보익·수삽",
+      "prompt": "사상자(蛇床子)의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "성미·귀경",
+          "value": "신·고, 온; 신경. 소독(小毒)으로 기록"
+        },
+        {
+          "label": "약용 부위",
+          "value": "작고 향이 있는 성숙 열매"
+        },
+        {
+          "label": "전통 효능",
+          "value": "조습거풍·살충지양·온신조양"
+        }
+      ],
+      "source": "/herbs/cnidium-fruit/",
+      "sourceTitle": "사상자(蛇床子) 원문"
+    },
+    {
       "id": "herb-coix",
       "title": "의이인(薏苡仁)",
       "category": "청열",
@@ -1676,6 +1702,28 @@
       ],
       "source": "/herbs/gypsum/",
       "sourceTitle": "석고(石膏) 원문"
+    },
+    {
+      "id": "herb-haliotis-shell",
+      "title": "석결명(石決明)",
+      "category": "기원·문헌 본초",
+      "prompt": "석결명(石決明)의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "생약명",
+          "value": "Haliotidis Concha"
+        },
+        {
+          "label": "성미",
+          "value": "함, 한"
+        },
+        {
+          "label": "전통 효능",
+          "value": "평간잠양·청간명목"
+        }
+      ],
+      "source": "/herbs/haliotis-shell/",
+      "sourceTitle": "석결명(石決明) 원문"
     },
     {
       "id": "herb-hawthorn",
@@ -2550,6 +2598,32 @@
       "sourceTitle": "원지(遠志) 원문"
     },
     {
+      "id": "herb-polygonum-multiflorum-root",
+      "title": "하수오(何首烏)·적하수오",
+      "category": "보익·수삽",
+      "prompt": "하수오(何首烏)·적하수오의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "생약명",
+          "value": "Polygoni Multiflori Radix"
+        },
+        {
+          "label": "기원·약용 부위",
+          "value": "하수오 Polygonum multiflorum Thunb.의 덩이뿌리"
+        },
+        {
+          "label": "성미·귀경",
+          "value": "고·감·삽, 미온; 간·심·신경"
+        },
+        {
+          "label": "전통 효능",
+          "value": "생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골"
+        }
+      ],
+      "source": "/herbs/polygonum-multiflorum-root/",
+      "sourceTitle": "하수오(何首烏)·적하수오 원문"
+    },
+    {
       "id": "herb-polyporus",
       "title": "저령(猪苓)",
       "category": "이수·거습",
@@ -2998,6 +3072,28 @@
       ],
       "source": "/herbs/thuja-seed/",
       "sourceTitle": "백자인(柏子仁) 원문"
+    },
+    {
+      "id": "herb-tribulus-fruit",
+      "title": "백질려(白蒺藜)",
+      "category": "기원·문헌 본초",
+      "prompt": "백질려(白蒺藜)의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "생약명",
+          "value": "Tribuli Fructus"
+        },
+        {
+          "label": "성미·귀경",
+          "value": "신·고, 미온; 간경. 홍콩침례대 자료에는 소독(小毒) 표기"
+        },
+        {
+          "label": "전통 효능",
+          "value": "평간해울·거풍명목·지양"
+        }
+      ],
+      "source": "/herbs/tribulus-fruit/",
+      "sourceTitle": "백질려(白蒺藜) 원문"
     },
     {
       "id": "herb-trichosanthes-root",
@@ -4816,16 +4912,16 @@
           "source": "/herbs/acanthopanax-bark/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "두충(杜仲)",
           "owner": "두충(杜仲)",
           "ownerId": "herb-eucommia",
           "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         },
         {
           "text": "속단(續斷)",
@@ -5070,6 +5166,12 @@
           "source": "/herbs/achyranthes/"
         },
         {
+          "text": "고·감·삽, 미온; 간·심·신경",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
           "text": "산·삽, 미온; 간·신경",
           "owner": "산수유(山茱萸)",
           "ownerId": "herb-cornus-fructus",
@@ -5080,12 +5182,6 @@
           "owner": "백작약(白芍)",
           "ownerId": "herb-white-peony",
           "source": "/herbs/white-peony/"
-        },
-        {
-          "text": "감, 온 / 간·신경",
-          "owner": "두충(杜仲)",
-          "ownerId": "herb-eucommia",
-          "source": "/herbs/eucommia/"
         }
       ],
       "answer": 0,
@@ -5137,6 +5233,12 @@
       "context": "생약명: Aconiti Lateralis Radix Praeparata",
       "options": [
         {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
+        },
+        {
           "text": "오수유(吳茱萸)",
           "owner": "오수유(吳茱萸)",
           "ownerId": "herb-evodia-fruit",
@@ -5149,19 +5251,13 @@
           "source": "/herbs/cinnamon-bark/"
         },
         {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
-        },
-        {
           "text": "건강(乾薑)",
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
           "source": "/herbs/dried-ginger/"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "부자(附子) — 생약명: Aconiti Lateralis Radix Praeparata",
       "source": "/herbs/aconite/"
     },
@@ -6191,12 +6287,6 @@
       "prompt": "익지인(益智仁)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "보중익기·양혈안신",
-          "owner": "대추·대조(大棗)",
-          "ownerId": "herb-jujube-fruit",
-          "source": "/herbs/jujube-fruit/"
-        },
-        {
           "text": "보비지사·익신삽정·양심안신",
           "owner": "연자육·연자(蓮子肉)",
           "ownerId": "herb-lotus-seed",
@@ -6213,9 +6303,15 @@
           "owner": "오미자(五味子)",
           "ownerId": "herb-schisandra",
           "source": "/herbs/schisandra/"
+        },
+        {
+          "text": "조습거풍·살충지양·온신조양",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "익지인(益智仁) — 전통 효능: 온비지사·온신고정·축뇨",
       "source": "/herbs/alpinia-oxyphylla/"
     },
@@ -6227,6 +6323,12 @@
       "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
       "context": "전통 효능: 온비지사·온신고정·축뇨",
       "options": [
+        {
+          "text": "사상자(蛇床子)",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
         {
           "text": "오미자(五味子)",
           "owner": "오미자(五味子)",
@@ -6240,19 +6342,13 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
-          "text": "대추·대조(大棗)",
-          "owner": "대추·대조(大棗)",
-          "ownerId": "herb-jujube-fruit",
-          "source": "/herbs/jujube-fruit/"
-        },
-        {
           "text": "연자육·연자(蓮子肉)",
           "owner": "연자육·연자(蓮子肉)",
           "ownerId": "herb-lotus-seed",
           "source": "/herbs/lotus-seed/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "익지인(益智仁) — 전통 효능: 온비지사·온신고정·축뇨",
       "source": "/herbs/alpinia-oxyphylla/"
     },
@@ -6808,12 +6904,6 @@
       "prompt": "백지(白芷)의 생약명으로 정리된 것은?",
       "options": [
         {
-          "text": "Magnoliae Flos",
-          "owner": "신이(辛夷)",
-          "ownerId": "herb-magnolia-bud",
-          "source": "/herbs/magnolia-bud/"
-        },
-        {
           "text": "Angelicae Dahuricae Radix",
           "owner": "백지(白芷)",
           "ownerId": "herb-angelica-dahurica",
@@ -6830,9 +6920,15 @@
           "owner": "갈근(葛根)",
           "ownerId": "herb-pueraria",
           "source": "/herbs/pueraria/"
+        },
+        {
+          "text": "Tribuli Fructus",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "백지(白芷) — 생약명: Angelicae Dahuricae Radix",
       "source": "/herbs/angelica-dahurica/"
     },
@@ -6851,6 +6947,12 @@
           "source": "/herbs/angelica-dahurica/"
         },
         {
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
           "text": "갈근(葛根)",
           "owner": "갈근(葛根)",
           "ownerId": "herb-pueraria",
@@ -6861,12 +6963,6 @@
           "owner": "백하수오(白何首烏)",
           "ownerId": "herb-cynanchum-wilfordii",
           "source": "/herbs/cynanchum-wilfordii/"
-        },
-        {
-          "text": "봉밀(蜂蜜)",
-          "owner": "봉밀(蜂蜜)",
-          "ownerId": "herb-honey",
-          "source": "/herbs/honey/"
         }
       ],
       "answer": 0,
@@ -6881,16 +6977,16 @@
       "prompt": "백지(白芷)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "보중·윤조·완급·조화",
-          "owner": "봉밀(蜂蜜)",
-          "ownerId": "herb-honey",
-          "source": "/herbs/honey/"
-        },
-        {
           "text": "거풍산한·통비규",
           "owner": "신이(辛夷)",
           "ownerId": "herb-magnolia-bud",
           "source": "/herbs/magnolia-bud/"
+        },
+        {
+          "text": "평간해울·거풍명목·지양",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         },
         {
           "text": "해기퇴열, 생진지갈, 투진, 승양지사",
@@ -6936,10 +7032,10 @@
           "source": "/herbs/pueraria/"
         },
         {
-          "text": "봉밀(蜂蜜)",
-          "owner": "봉밀(蜂蜜)",
-          "ownerId": "herb-honey",
-          "source": "/herbs/honey/"
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         }
       ],
       "answer": 0,
@@ -6996,6 +7092,12 @@
           "source": "/herbs/pueraria/"
         },
         {
+          "text": "함, 한",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
           "text": "고·신, 미한",
           "owner": "인진·인진호(茵蔯蒿)",
           "ownerId": "herb-artemisia-capillaris",
@@ -7006,15 +7108,9 @@
           "owner": "백지(白芷)",
           "ownerId": "herb-angelica-dahurica",
           "source": "/herbs/angelica-dahurica/"
-        },
-        {
-          "text": "신(辛), 온(溫) 계열",
-          "owner": "사향(麝香)",
-          "ownerId": "herb-moschus",
-          "source": "/herbs/moschus/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "백지(白芷) — 성미: 신, 온",
       "source": "/herbs/angelica-dahurica/"
     },
@@ -7177,12 +7273,6 @@
           "source": "/herbs/cistanche/"
         },
         {
-          "text": "보혈자음(補血滋陰), 익정전수(益精填髓)",
-          "owner": "숙지황(熟地黃)",
-          "ownerId": "herb-prepared-rehmannia",
-          "source": "/herbs/prepared-rehmannia/"
-        },
-        {
           "text": "보혈(補血) · 활혈조경(活血調經) · 지통(止痛) · 윤장통변(潤腸通便)",
           "owner": "당귀(當歸)",
           "ownerId": "herb-angelica",
@@ -7193,9 +7283,15 @@
           "owner": "골쇄보(骨碎補)",
           "ownerId": "herb-drynaria",
           "source": "/herbs/drynaria/"
+        },
+        {
+          "text": "생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "당귀(當歸) — 전통 효능: 보혈(補血) · 활혈조경(活血調經) · 지통(止痛) · 윤장통변(潤腸通便)",
       "source": "/herbs/angelica/"
     },
@@ -7226,10 +7322,10 @@
           "source": "/herbs/angelica/"
         },
         {
-          "text": "숙지황(熟地黃)",
-          "owner": "숙지황(熟地黃)",
-          "ownerId": "herb-prepared-rehmannia",
-          "source": "/herbs/prepared-rehmannia/"
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
       "answer": 2,
@@ -7800,16 +7896,16 @@
           "source": "/herbs/artemisia-capillaris/"
         },
         {
-          "text": "거풍산한·통비규",
-          "owner": "신이(辛夷)",
-          "ownerId": "herb-magnolia-bud",
-          "source": "/herbs/magnolia-bud/"
-        },
-        {
           "text": "보익정혈, 강근골의 방향",
           "owner": "백하수오(白何首烏)",
           "ownerId": "herb-cynanchum-wilfordii",
           "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "평간해울·거풍명목·지양",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         }
       ],
       "answer": 1,
@@ -7825,10 +7921,10 @@
       "context": "전통 효능: 청리습열·이습퇴황",
       "options": [
         {
-          "text": "미후등(獼猴藤)·미후도(獼猴桃)",
-          "owner": "미후등(獼猴藤)·미후도(獼猴桃)",
-          "ownerId": "herb-mihudeung",
-          "source": "/herbs/mihudeung/"
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         },
         {
           "text": "인진·인진호(茵蔯蒿)",
@@ -7934,16 +8030,16 @@
       "prompt": "인진·인진호(茵蔯蒿)의 성미으로 정리된 것은?",
       "options": [
         {
-          "text": "신·고, 미한",
-          "owner": "만형자(蔓荊子)",
-          "ownerId": "herb-vitex-fruit",
-          "source": "/herbs/vitex-fruit/"
-        },
-        {
           "text": "감·신, 량",
           "owner": "갈근(葛根)",
           "ownerId": "herb-pueraria",
           "source": "/herbs/pueraria/"
+        },
+        {
+          "text": "함, 한",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
         },
         {
           "text": "신, 온",
@@ -7976,16 +8072,16 @@
           "source": "/herbs/ophiopogon-extra/"
         },
         {
+          "text": "Polygoni Multiflori Radix",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
           "text": "Astragali Radix",
           "owner": "황기(黃芪)",
           "ownerId": "herb-astragalus",
           "source": "/herbs/astragalus/"
-        },
-        {
-          "text": "Liriope Tuber; 문헌에 Ophiopogonis Radix 등으로도 표기",
-          "owner": "맥문동(麥門冬)",
-          "ownerId": "herb-ophiopogon",
-          "source": "/herbs/ophiopogon/"
         },
         {
           "text": "Paeoniae Radix Alba",
@@ -7994,7 +8090,7 @@
           "source": "/herbs/white-peony/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "황기(黃芪) — 생약명: Astragali Radix",
       "source": "/herbs/astragalus/"
     },
@@ -8007,16 +8103,16 @@
       "context": "생약명: Astragali Radix",
       "options": [
         {
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
           "text": "황기(黃芪)",
           "owner": "황기(黃芪)",
           "ownerId": "herb-astragalus",
           "source": "/herbs/astragalus/"
-        },
-        {
-          "text": "맥문동(麥門冬)",
-          "owner": "맥문동(麥門冬)",
-          "ownerId": "herb-ophiopogon",
-          "source": "/herbs/ophiopogon/"
         },
         {
           "text": "천문동(天門冬)",
@@ -8031,7 +8127,7 @@
           "source": "/herbs/white-peony/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "황기(黃芪) — 생약명: Astragali Radix",
       "source": "/herbs/astragalus/"
     },
@@ -8080,6 +8176,12 @@
       "context": "전통 효능: 보기승양(補氣升陽) · 익위고표(益衛固表) · 이수소종(利水消腫) · 탁독생기(托毒生肌)",
       "options": [
         {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
+        },
+        {
           "text": "육종용(肉蓯蓉)",
           "owner": "육종용(肉蓯蓉)",
           "ownerId": "herb-cistanche",
@@ -8096,15 +8198,9 @@
           "owner": "사삼(沙參·남사삼)",
           "ownerId": "herb-adenophora-root",
           "source": "/herbs/adenophora-root/"
-        },
-        {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "황기(黃芪) — 전통 효능: 보기승양(補氣升陽) · 익위고표(益衛固表) · 이수소종(利水消腫) · 탁독생기(托毒生肌)",
       "source": "/herbs/astragalus/"
     },
@@ -9535,12 +9631,6 @@
       "context": "생약명: Cervi Parvum Cornu",
       "options": [
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "녹용(鹿茸)",
           "owner": "녹용(鹿茸)",
           "ownerId": "herb-cervi-parvum-cornu",
@@ -9557,9 +9647,15 @@
           "owner": "건율(乾栗)",
           "ownerId": "herb-dried-chestnut",
           "source": "/herbs/dried-chestnut/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         }
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "녹용(鹿茸) — 생약명: Cervi Parvum Cornu",
       "source": "/herbs/cervi-parvum-cornu/"
     },
@@ -9577,10 +9673,10 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "거풍습, 보간신, 강근골",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
+          "text": "생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         },
         {
           "text": "보신양·익정혈·윤장통변",
@@ -9620,19 +9716,19 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "오가피(五加皮)",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
-        },
-        {
           "text": "녹용(鹿茸)",
           "owner": "녹용(鹿茸)",
           "ownerId": "herb-cervi-parvum-cornu",
           "source": "/herbs/cervi-parvum-cornu/"
+        },
+        {
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "녹용(鹿茸) — 전통 효능: 보신양·익정혈·강근골·조충임·탁창독",
       "source": "/herbs/cervi-parvum-cornu/"
     },
@@ -9972,6 +10068,12 @@
       "context": "생약명: Cinnamomi Cortex",
       "options": [
         {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
+        },
+        {
           "text": "오수유(吳茱萸)",
           "owner": "오수유(吳茱萸)",
           "ownerId": "herb-evodia-fruit",
@@ -9988,15 +10090,9 @@
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
           "source": "/herbs/dried-ginger/"
-        },
-        {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "육계(肉桂) — 생약명: Cinnamomi Cortex",
       "source": "/herbs/cinnamon-bark/"
     },
@@ -10045,6 +10141,12 @@
       "context": "전통 효능: 보화조양(補火助陽) · 인화귀원(引火歸元) · 산한지통(散寒止痛) · 온경통맥(溫經通脈)",
       "options": [
         {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
+        },
+        {
           "text": "건강(乾薑)",
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
@@ -10057,19 +10159,13 @@
           "source": "/herbs/cinnamon-bark/"
         },
         {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
-        },
-        {
           "text": "오수유(吳茱萸)",
           "owner": "오수유(吳茱萸)",
           "ownerId": "herb-evodia-fruit",
           "source": "/herbs/evodia-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "육계(肉桂) — 전통 효능: 보화조양(補火助陽) · 인화귀원(引火歸元) · 산한지통(散寒止痛) · 온경통맥(溫經通脈)",
       "source": "/herbs/cinnamon-bark/"
     },
@@ -10414,16 +10510,16 @@
           "source": "/herbs/dipsacus/"
         },
         {
-          "text": "당귀(當歸)",
-          "owner": "당귀(當歸)",
-          "ownerId": "herb-angelica",
-          "source": "/herbs/angelica/"
-        },
-        {
           "text": "우슬(牛膝)",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "당귀(當歸)",
+          "owner": "당귀(當歸)",
+          "ownerId": "herb-angelica",
+          "source": "/herbs/angelica/"
         },
         {
           "text": "육종용(肉蓯蓉)",
@@ -10444,10 +10540,10 @@
       "prompt": "육종용(肉蓯蓉)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "보신익정·양간명목·고삽",
-          "owner": "토사자(菟絲子)",
-          "ownerId": "herb-cuscuta-seed",
-          "source": "/herbs/cuscuta-seed/"
+          "text": "생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         },
         {
           "text": "보신양·익정혈·윤장통변",
@@ -10499,10 +10595,10 @@
           "source": "/herbs/angelica/"
         },
         {
-          "text": "토사자(菟絲子)",
-          "owner": "토사자(菟絲子)",
-          "ownerId": "herb-cuscuta-seed",
-          "source": "/herbs/cuscuta-seed/"
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
       "answer": 0,
@@ -11016,6 +11112,151 @@
       "answer": 1,
       "explanation": "진피(陳皮) — 성미·귀경: 고·신, 온 / 비·폐경",
       "source": "/herbs/citrus-peel/"
+    },
+    {
+      "id": "herb-cnidium-fruit-fact-전통 효능",
+      "cardId": "herb-cnidium-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "사상자(蛇床子)의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "거풍습, 보간신, 강근골",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        },
+        {
+          "text": "활혈통경·거어 · 보간신·강근골 · 이수통림 · 인혈하행",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "조습거풍·살충지양·온신조양",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "온비지사·온신고정·축뇨",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "사상자(蛇床子) — 전통 효능: 조습거풍·살충지양·온신조양",
+      "source": "/herbs/cnidium-fruit/"
+    },
+    {
+      "id": "herb-cnidium-fruit-recall-전통 효능",
+      "cardId": "herb-cnidium-fruit",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 조습거풍·살충지양·온신조양",
+      "options": [
+        {
+          "text": "오가피(五加皮)",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        },
+        {
+          "text": "사상자(蛇床子)",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "익지인(益智仁)",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "사상자(蛇床子) — 전통 효능: 조습거풍·살충지양·온신조양",
+      "source": "/herbs/cnidium-fruit/"
+    },
+    {
+      "id": "herb-cnidium-fruit-fact-약용 부위",
+      "cardId": "herb-cnidium-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "사상자(蛇床子)의 약용 부위으로 정리된 것은?",
+      "options": [
+        {
+          "text": "대추나무의 성숙한 열매",
+          "owner": "대추·대조(大棗)",
+          "ownerId": "herb-jujube-fruit",
+          "source": "/herbs/jujube-fruit/"
+        },
+        {
+          "text": "익지의 성숙한 열매; 과피와 종자부의 규격 확인",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "성숙한 열매",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
+        },
+        {
+          "text": "작고 향이 있는 성숙 열매",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "사상자(蛇床子) — 약용 부위: 작고 향이 있는 성숙 열매",
+      "source": "/herbs/cnidium-fruit/"
+    },
+    {
+      "id": "herb-cnidium-fruit-fact-성미·귀경",
+      "cardId": "herb-cnidium-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "사상자(蛇床子)의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "감, 온 / 간·신경",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "산·감, 온; 폐·심·신경을 중심으로 설명",
+          "owner": "오미자(五味子)",
+          "ownerId": "herb-schisandra",
+          "source": "/herbs/schisandra/"
+        },
+        {
+          "text": "신·고, 온; 신경. 소독(小毒)으로 기록",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "고·산, 평 / 간·신경",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "사상자(蛇床子) — 성미·귀경: 신·고, 온; 신경. 소독(小毒)으로 기록",
+      "source": "/herbs/cnidium-fruit/"
     },
     {
       "id": "herb-coix-fact-생약명",
@@ -11679,10 +11920,10 @@
       "prompt": "구기자(枸杞子)의 약용 부위으로 정리된 것은?",
       "options": [
         {
-          "text": "성숙한 열매의 과육, 통상 씨를 제거한 산수유육",
-          "owner": "산수유(山茱萸)",
-          "ownerId": "herb-cornus-fructus",
-          "source": "/herbs/cornus-fructus/"
+          "text": "작고 향이 있는 성숙 열매",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
         },
         {
           "text": "편두의 성숙한 흰 씨",
@@ -11914,10 +12155,10 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "고·산, 미한 / 간·비",
-          "owner": "백작약(白芍)",
-          "ownerId": "herb-white-peony",
-          "source": "/herbs/white-peony/"
+          "text": "고·감·삽, 미온; 간·심·신경",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
       "answer": 0,
@@ -12380,10 +12621,10 @@
           "source": "/herbs/angelica-dahurica/"
         },
         {
-          "text": "Magnoliae Flos",
-          "owner": "신이(辛夷)",
-          "ownerId": "herb-magnolia-bud",
-          "source": "/herbs/magnolia-bud/"
+          "text": "Haliotidis Concha",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
         },
         {
           "text": "Cynanchi Wilfordii Radix",
@@ -12441,16 +12682,16 @@
       "prompt": "백하수오(白何首烏)의 전통 효능으로 정리된 것은?",
       "options": [
         {
-          "text": "청리습열·이습퇴황",
-          "owner": "인진·인진호(茵蔯蒿)",
-          "ownerId": "herb-artemisia-capillaris",
-          "source": "/herbs/artemisia-capillaris/"
+          "text": "평간해울·거풍명목·지양",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         },
         {
-          "text": "해기퇴열, 생진지갈, 투진, 승양지사",
-          "owner": "갈근(葛根)",
-          "ownerId": "herb-pueraria",
-          "source": "/herbs/pueraria/"
+          "text": "평간잠양·청간명목",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
         },
         {
           "text": "보중·윤조·완급·조화",
@@ -12478,16 +12719,16 @@
       "context": "전통 효능: 보익정혈, 강근골의 방향",
       "options": [
         {
-          "text": "인진·인진호(茵蔯蒿)",
-          "owner": "인진·인진호(茵蔯蒿)",
-          "ownerId": "herb-artemisia-capillaris",
-          "source": "/herbs/artemisia-capillaris/"
-        },
-        {
           "text": "봉밀(蜂蜜)",
           "owner": "봉밀(蜂蜜)",
           "ownerId": "herb-honey",
           "source": "/herbs/honey/"
+        },
+        {
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         },
         {
           "text": "미후등(獼猴藤)·미후도(獼猴桃)",
@@ -12514,6 +12755,12 @@
       "prompt": "백하수오(白何首烏)의 성미·귀경으로 정리된 것은?",
       "options": [
         {
+          "text": "신·고, 미온; 간경. 홍콩침례대 자료에는 소독(小毒) 표기",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
           "text": "감, 온·평으로 기록되며 비·위·신과 연결해 설명",
           "owner": "건율(乾栗)",
           "ownerId": "herb-dried-chestnut",
@@ -12530,15 +12777,9 @@
           "owner": "오가피(五加皮)",
           "ownerId": "herb-acanthopanax-bark",
           "source": "/herbs/acanthopanax-bark/"
-        },
-        {
-          "text": "감·고, 한하며 폐·신과 연결해 설명",
-          "owner": "천문동(天門冬)",
-          "ownerId": "herb-ophiopogon-extra",
-          "source": "/herbs/ophiopogon-extra/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "백하수오(白何首烏) — 성미·귀경: 감·고, 미온으로 기록되며 간·신과 연결해 설명",
       "source": "/herbs/cynanchum-wilfordii/"
     },
@@ -13350,16 +13591,16 @@
       "context": "생약명: Dioscoreae Rhizoma",
       "options": [
         {
-          "text": "구기자(枸杞子)",
-          "owner": "구기자(枸杞子)",
-          "ownerId": "herb-cornus-extra",
-          "source": "/herbs/cornus-extra/"
-        },
-        {
           "text": "우슬(牛膝)",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "구기자(枸杞子)",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
         },
         {
           "text": "백편두(白扁豆)",
@@ -13568,16 +13809,16 @@
       "context": "전통 효능: 보간신·강근골 · 속절상 · 지붕루·안태",
       "options": [
         {
-          "text": "속단(續斷)",
-          "owner": "속단(續斷)",
-          "ownerId": "herb-dipsacus",
-          "source": "/herbs/dipsacus/"
-        },
-        {
           "text": "우슬(牛膝)",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "속단(續斷)",
+          "owner": "속단(續斷)",
+          "ownerId": "herb-dipsacus",
+          "source": "/herbs/dipsacus/"
         },
         {
           "text": "오가피(五加皮)",
@@ -13592,7 +13833,7 @@
           "source": "/herbs/eucommia/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "속단(續斷) — 전통 효능: 보간신·강근골 · 속절상 · 지붕루·안태",
       "source": "/herbs/dipsacus/"
     },
@@ -13823,16 +14064,16 @@
       "context": "전통 효능: 온중산한, 회양통맥, 온폐화음",
       "options": [
         {
-          "text": "오수유(吳茱萸)",
-          "owner": "오수유(吳茱萸)",
-          "ownerId": "herb-evodia-fruit",
-          "source": "/herbs/evodia-fruit/"
-        },
-        {
           "text": "부자(附子)",
           "owner": "부자(附子)",
           "ownerId": "herb-aconite",
           "source": "/herbs/aconite/"
+        },
+        {
+          "text": "오수유(吳茱萸)",
+          "owner": "오수유(吳茱萸)",
+          "ownerId": "herb-evodia-fruit",
+          "source": "/herbs/evodia-fruit/"
         },
         {
           "text": "건강(乾薑)",
@@ -14344,16 +14585,16 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "속단(續斷)",
           "owner": "속단(續斷)",
           "ownerId": "herb-dipsacus",
           "source": "/herbs/dipsacus/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         }
       ],
       "answer": 1,
@@ -14380,10 +14621,10 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
-          "text": "성숙한 열매의 과육, 통상 씨를 제거한 산수유육",
-          "owner": "산수유(山茱萸)",
-          "ownerId": "herb-cornus-fructus",
-          "source": "/herbs/cornus-fructus/"
+          "text": "작고 향이 있는 성숙 열매",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
         },
         {
           "text": "씨를 둘러싼 가종피",
@@ -14416,16 +14657,16 @@
           "source": "/herbs/eucommia/"
         },
         {
-          "text": "고·산, 평 / 간·신경",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "감, 평; 비·폐·신경",
           "owner": "산약(山藥)",
           "ownerId": "herb-dioscorea",
           "source": "/herbs/dioscorea/"
+        },
+        {
+          "text": "고·감·삽, 미온; 간·심·신경",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         }
       ],
       "answer": 1,
@@ -14550,12 +14791,6 @@
       "context": "전통 효능: 산한지통·강역지구",
       "options": [
         {
-          "text": "부자(附子)",
-          "owner": "부자(附子)",
-          "ownerId": "herb-aconite",
-          "source": "/herbs/aconite/"
-        },
-        {
           "text": "육계(肉桂)",
           "owner": "육계(肉桂)",
           "ownerId": "herb-cinnamon-bark",
@@ -14572,9 +14807,15 @@
           "owner": "건강(乾薑)",
           "ownerId": "herb-dried-ginger",
           "source": "/herbs/dried-ginger/"
+        },
+        {
+          "text": "부자(附子)",
+          "owner": "부자(附子)",
+          "ownerId": "herb-aconite",
+          "source": "/herbs/aconite/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "오수유(吳茱萸) — 전통 효능: 산한지통·강역지구",
       "source": "/herbs/evodia-fruit/"
     },
@@ -16430,6 +16671,188 @@
       "source": "/herbs/gypsum/"
     },
     {
+      "id": "herb-haliotis-shell-fact-생약명",
+      "cardId": "herb-haliotis-shell",
+      "category": "기원·문헌 본초",
+      "kind": "fact",
+      "prompt": "석결명(石決明)의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Cynanchi Wilfordii Radix",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "Magnoliae Flos",
+          "owner": "신이(辛夷)",
+          "ownerId": "herb-magnolia-bud",
+          "source": "/herbs/magnolia-bud/"
+        },
+        {
+          "text": "Haliotidis Concha",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
+          "text": "Angelicae Dahuricae Radix",
+          "owner": "백지(白芷)",
+          "ownerId": "herb-angelica-dahurica",
+          "source": "/herbs/angelica-dahurica/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "석결명(石決明) — 생약명: Haliotidis Concha",
+      "source": "/herbs/haliotis-shell/"
+    },
+    {
+      "id": "herb-haliotis-shell-recall-생약명",
+      "cardId": "herb-haliotis-shell",
+      "category": "기원·문헌 본초",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Haliotidis Concha",
+      "options": [
+        {
+          "text": "신이(辛夷)",
+          "owner": "신이(辛夷)",
+          "ownerId": "herb-magnolia-bud",
+          "source": "/herbs/magnolia-bud/"
+        },
+        {
+          "text": "백하수오(白何首烏)",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "백지(白芷)",
+          "owner": "백지(白芷)",
+          "ownerId": "herb-angelica-dahurica",
+          "source": "/herbs/angelica-dahurica/"
+        },
+        {
+          "text": "석결명(石決明)",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "석결명(石決明) — 생약명: Haliotidis Concha",
+      "source": "/herbs/haliotis-shell/"
+    },
+    {
+      "id": "herb-haliotis-shell-fact-전통 효능",
+      "cardId": "herb-haliotis-shell",
+      "category": "기원·문헌 본초",
+      "kind": "fact",
+      "prompt": "석결명(石決明)의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "보익정혈, 강근골의 방향",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "평간해울·거풍명목·지양",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
+          "text": "평간잠양·청간명목",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
+          "text": "보중·윤조·완급·조화",
+          "owner": "봉밀(蜂蜜)",
+          "ownerId": "herb-honey",
+          "source": "/herbs/honey/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "석결명(石決明) — 전통 효능: 평간잠양·청간명목",
+      "source": "/herbs/haliotis-shell/"
+    },
+    {
+      "id": "herb-haliotis-shell-recall-전통 효능",
+      "cardId": "herb-haliotis-shell",
+      "category": "기원·문헌 본초",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 평간잠양·청간명목",
+      "options": [
+        {
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
+          "text": "봉밀(蜂蜜)",
+          "owner": "봉밀(蜂蜜)",
+          "ownerId": "herb-honey",
+          "source": "/herbs/honey/"
+        },
+        {
+          "text": "석결명(石決明)",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
+          "text": "백하수오(白何首烏)",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "석결명(石決明) — 전통 효능: 평간잠양·청간명목",
+      "source": "/herbs/haliotis-shell/"
+    },
+    {
+      "id": "herb-haliotis-shell-fact-성미",
+      "cardId": "herb-haliotis-shell",
+      "category": "기원·문헌 본초",
+      "kind": "fact",
+      "prompt": "석결명(石決明)의 성미으로 정리된 것은?",
+      "options": [
+        {
+          "text": "감·신, 량",
+          "owner": "갈근(葛根)",
+          "ownerId": "herb-pueraria",
+          "source": "/herbs/pueraria/"
+        },
+        {
+          "text": "고·신, 미한",
+          "owner": "인진·인진호(茵蔯蒿)",
+          "ownerId": "herb-artemisia-capillaris",
+          "source": "/herbs/artemisia-capillaris/"
+        },
+        {
+          "text": "함, 한",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
+          "text": "신, 온",
+          "owner": "백지(白芷)",
+          "ownerId": "herb-angelica-dahurica",
+          "source": "/herbs/angelica-dahurica/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "석결명(石決明) — 성미: 함, 한",
+      "source": "/herbs/haliotis-shell/"
+    },
+    {
       "id": "herb-hawthorn-fact-생약명",
       "cardId": "herb-hawthorn",
       "category": "화담·이기·소식",
@@ -17347,6 +17770,12 @@
       "prompt": "대추·대조(大棗)의 약용 부위으로 정리된 것은?",
       "options": [
         {
+          "text": "작고 향이 있는 성숙 열매",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
           "text": "성숙한 열매의 과육, 통상 씨를 제거한 산수유육",
           "owner": "산수유(山茱萸)",
           "ownerId": "herb-cornus-fructus",
@@ -17363,15 +17792,9 @@
           "owner": "대추·대조(大棗)",
           "ownerId": "herb-jujube-fruit",
           "source": "/herbs/jujube-fruit/"
-        },
-        {
-          "text": "익지의 성숙한 열매; 과피와 종자부의 규격 확인",
-          "owner": "익지인(益智仁)",
-          "ownerId": "herb-alpinia-oxyphylla",
-          "source": "/herbs/alpinia-oxyphylla/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "대추·대조(大棗) — 약용 부위: 대추나무의 성숙한 열매",
       "source": "/herbs/jujube-fruit/"
     },
@@ -17462,6 +17885,12 @@
           "source": "/herbs/cuscuta-seed/"
         },
         {
+          "text": "사상자(蛇床子)",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
           "text": "연자육·연자(蓮子肉)",
           "owner": "연자육·연자(蓮子肉)",
           "ownerId": "herb-lotus-seed",
@@ -17472,15 +17901,9 @@
           "owner": "백편두(白扁豆)",
           "ownerId": "herb-lablab-seed",
           "source": "/herbs/lablab-seed/"
-        },
-        {
-          "text": "오가피(五加皮)",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "백편두(白扁豆) — 생약명: Lablab Semen Album",
       "source": "/herbs/lablab-seed/"
     },
@@ -18292,6 +18715,12 @@
       "prompt": "용안육(龍眼肉)의 약용 부위으로 정리된 것은?",
       "options": [
         {
+          "text": "작고 향이 있는 성숙 열매",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
           "text": "성숙한 열매의 과육, 통상 씨를 제거한 산수유육",
           "owner": "산수유(山茱萸)",
           "ownerId": "herb-cornus-fructus",
@@ -18302,12 +18731,6 @@
           "owner": "구기자(枸杞子)",
           "ownerId": "herb-cornus-extra",
           "source": "/herbs/cornus-extra/"
-        },
-        {
-          "text": "새삼류의 성숙한 씨; 사용 원료의 기원 확인",
-          "owner": "토사자(菟絲子)",
-          "ownerId": "herb-cuscuta-seed",
-          "source": "/herbs/cuscuta-seed/"
         },
         {
           "text": "씨를 둘러싼 가종피",
@@ -18800,16 +19223,16 @@
       "prompt": "신이(辛夷)의 생약명으로 정리된 것은?",
       "options": [
         {
+          "text": "Tribuli Fructus",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
           "text": "Angelicae Dahuricae Radix",
           "owner": "백지(白芷)",
           "ownerId": "herb-angelica-dahurica",
           "source": "/herbs/angelica-dahurica/"
-        },
-        {
-          "text": "Cynanchi Wilfordii Radix",
-          "owner": "백하수오(白何首烏)",
-          "ownerId": "herb-cynanchum-wilfordii",
-          "source": "/herbs/cynanchum-wilfordii/"
         },
         {
           "text": "Puerariae Radix",
@@ -18873,16 +19296,16 @@
       "prompt": "신이(辛夷)의 전통 효능으로 정리된 것은?",
       "options": [
         {
+          "text": "평간해울·거풍명목·지양",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
           "text": "보중·윤조·완급·조화",
           "owner": "봉밀(蜂蜜)",
           "ownerId": "herb-honey",
           "source": "/herbs/honey/"
-        },
-        {
-          "text": "해기퇴열, 생진지갈, 투진, 승양지사",
-          "owner": "갈근(葛根)",
-          "ownerId": "herb-pueraria",
-          "source": "/herbs/pueraria/"
         },
         {
           "text": "거풍산한·통비규",
@@ -18922,10 +19345,10 @@
           "source": "/herbs/magnolia-bud/"
         },
         {
-          "text": "봉밀(蜂蜜)",
-          "owner": "봉밀(蜂蜜)",
-          "ownerId": "herb-honey",
-          "source": "/herbs/honey/"
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
         },
         {
           "text": "백지(白芷)",
@@ -18988,16 +19411,16 @@
           "source": "/herbs/artemisia-capillaris/"
         },
         {
+          "text": "함, 한",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
           "text": "신, 온",
           "owner": "신이(辛夷)",
           "ownerId": "herb-magnolia-bud",
           "source": "/herbs/magnolia-bud/"
-        },
-        {
-          "text": "신·고, 온",
-          "owner": "목향(木香)",
-          "ownerId": "herb-aucklandia",
-          "source": "/herbs/aucklandia/"
         },
         {
           "text": "감·신, 량",
@@ -19006,7 +19429,7 @@
           "source": "/herbs/pueraria/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "신이(辛夷) — 성미: 신, 온",
       "source": "/herbs/magnolia-bud/"
     },
@@ -20624,16 +21047,16 @@
           "source": "/herbs/astragalus/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "천문동(天門冬)",
           "owner": "천문동(天門冬)",
           "ownerId": "herb-ophiopogon-extra",
           "source": "/herbs/ophiopogon-extra/"
+        },
+        {
+          "text": "우슬(牛膝)",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
         },
         {
           "text": "맥문동(麥門冬)",
@@ -22754,6 +23177,261 @@
       "source": "/herbs/polygala/"
     },
     {
+      "id": "herb-polygonum-multiflorum-root-fact-생약명",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "하수오(何首烏)·적하수오의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Asparagi Tuber 또는 Asparagi Radix로 표기",
+          "owner": "천문동(天門冬)",
+          "ownerId": "herb-ophiopogon-extra",
+          "source": "/herbs/ophiopogon-extra/"
+        },
+        {
+          "text": "Astragali Radix",
+          "owner": "황기(黃芪)",
+          "ownerId": "herb-astragalus",
+          "source": "/herbs/astragalus/"
+        },
+        {
+          "text": "Polygoni Multiflori Radix",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
+          "text": "Paeoniae Radix Alba",
+          "owner": "백작약(白芍)",
+          "ownerId": "herb-white-peony",
+          "source": "/herbs/white-peony/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "하수오(何首烏)·적하수오 — 생약명: Polygoni Multiflori Radix",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
+      "id": "herb-polygonum-multiflorum-root-recall-생약명",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Polygoni Multiflori Radix",
+      "options": [
+        {
+          "text": "천문동(天門冬)",
+          "owner": "천문동(天門冬)",
+          "ownerId": "herb-ophiopogon-extra",
+          "source": "/herbs/ophiopogon-extra/"
+        },
+        {
+          "text": "백작약(白芍)",
+          "owner": "백작약(白芍)",
+          "ownerId": "herb-white-peony",
+          "source": "/herbs/white-peony/"
+        },
+        {
+          "text": "황기(黃芪)",
+          "owner": "황기(黃芪)",
+          "ownerId": "herb-astragalus",
+          "source": "/herbs/astragalus/"
+        },
+        {
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "하수오(何首烏)·적하수오 — 생약명: Polygoni Multiflori Radix",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
+      "id": "herb-polygonum-multiflorum-root-fact-전통 효능",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "하수오(何首烏)·적하수오의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "거풍습, 보간신, 강근골",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        },
+        {
+          "text": "보신양·익정혈·윤장통변",
+          "owner": "육종용(肉蓯蓉)",
+          "ownerId": "herb-cistanche",
+          "source": "/herbs/cistanche/"
+        },
+        {
+          "text": "보간신(補肝腎) · 강근골(強筋骨) · 안태(安胎)",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "하수오(何首烏)·적하수오 — 전통 효능: 생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
+      "id": "herb-polygonum-multiflorum-root-recall-전통 효능",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+      "options": [
+        {
+          "text": "두충(杜仲)",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "육종용(肉蓯蓉)",
+          "owner": "육종용(肉蓯蓉)",
+          "ownerId": "herb-cistanche",
+          "source": "/herbs/cistanche/"
+        },
+        {
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
+          "text": "오가피(五加皮)",
+          "owner": "오가피(五加皮)",
+          "ownerId": "herb-acanthopanax-bark",
+          "source": "/herbs/acanthopanax-bark/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "하수오(何首烏)·적하수오 — 전통 효능: 생품: 해독소옹·윤장통변; 제하수오: 보간신·익정혈·강근골",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
+      "id": "herb-polygonum-multiflorum-root-fact-기원·약용 부위",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "하수오(何首烏)·적하수오의 기원·약용 부위으로 정리된 것은?",
+      "options": [
+        {
+          "text": "지황 Rehmannia glutinosa의 뿌리",
+          "owner": "생지황(生地黃)",
+          "ownerId": "herb-rehmannia-root-fresh",
+          "source": "/herbs/rehmannia-root-fresh/"
+        },
+        {
+          "text": "Salvia miltiorrhiza의 뿌리와 뿌리줄기",
+          "owner": "단삼(丹蔘)",
+          "ownerId": "herb-salvia",
+          "source": "/herbs/salvia/"
+        },
+        {
+          "text": "모란 Paeonia suffruticosa의 뿌리껍질",
+          "owner": "목단피(牡丹皮)",
+          "ownerId": "herb-moutan",
+          "source": "/herbs/moutan/"
+        },
+        {
+          "text": "하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "하수오(何首烏)·적하수오 — 기원·약용 부위: 하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
+      "id": "herb-polygonum-multiflorum-root-recall-기원·약용 부위",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "기원·약용 부위: 하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
+      "options": [
+        {
+          "text": "맥문동(麥門冬)",
+          "owner": "맥문동(麥門冬)",
+          "ownerId": "herb-ophiopogon",
+          "source": "/herbs/ophiopogon/"
+        },
+        {
+          "text": "구기자(枸杞子)",
+          "owner": "구기자(枸杞子)",
+          "ownerId": "herb-cornus-extra",
+          "source": "/herbs/cornus-extra/"
+        },
+        {
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        },
+        {
+          "text": "두충(杜仲)",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "하수오(何首烏)·적하수오 — 기원·약용 부위: 하수오 Polygonum multiflorum Thunb.의 덩이뿌리",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
+      "id": "herb-polygonum-multiflorum-root-fact-성미·귀경",
+      "cardId": "herb-polygonum-multiflorum-root",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "하수오(何首烏)·적하수오의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "산·삽, 미온; 간·신경",
+          "owner": "산수유(山茱萸)",
+          "ownerId": "herb-cornus-fructus",
+          "source": "/herbs/cornus-fructus/"
+        },
+        {
+          "text": "감, 온 / 간·신경",
+          "owner": "두충(杜仲)",
+          "ownerId": "herb-eucommia",
+          "source": "/herbs/eucommia/"
+        },
+        {
+          "text": "고·산, 평 / 간·신경",
+          "owner": "우슬(牛膝)",
+          "ownerId": "herb-achyranthes",
+          "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "고·감·삽, 미온; 간·심·신경",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "하수오(何首烏)·적하수오 — 성미·귀경: 고·감·삽, 미온; 간·심·신경",
+      "source": "/herbs/polygonum-multiflorum-root/"
+    },
+    {
       "id": "herb-polyporus-fact-전통 효능",
       "cardId": "herb-polyporus",
       "category": "이수·거습",
@@ -22992,19 +23670,19 @@
           "source": "/herbs/cynanchum-wilfordii/"
         },
         {
-          "text": "Magnoliae Flos",
-          "owner": "신이(辛夷)",
-          "ownerId": "herb-magnolia-bud",
-          "source": "/herbs/magnolia-bud/"
-        },
-        {
           "text": "Puerariae Radix",
           "owner": "갈근(葛根)",
           "ownerId": "herb-pueraria",
           "source": "/herbs/pueraria/"
+        },
+        {
+          "text": "Haliotidis Concha",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "갈근(葛根) — 생약명: Puerariae Radix",
       "source": "/herbs/pueraria/"
     },
@@ -23065,10 +23743,10 @@
           "source": "/herbs/angelica-dahurica/"
         },
         {
-          "text": "거풍산한·통비규",
-          "owner": "신이(辛夷)",
-          "ownerId": "herb-magnolia-bud",
-          "source": "/herbs/magnolia-bud/"
+          "text": "평간잠양·청간명목",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
         },
         {
           "text": "보중·윤조·완급·조화",
@@ -23090,6 +23768,12 @@
       "context": "전통 효능: 해기퇴열, 생진지갈, 투진, 승양지사",
       "options": [
         {
+          "text": "석결명(石決明)",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
           "text": "백지(白芷)",
           "owner": "백지(白芷)",
           "ownerId": "herb-angelica-dahurica",
@@ -23106,15 +23790,9 @@
           "owner": "갈근(葛根)",
           "ownerId": "herb-pueraria",
           "source": "/herbs/pueraria/"
-        },
-        {
-          "text": "신이(辛夷)",
-          "owner": "신이(辛夷)",
-          "ownerId": "herb-magnolia-bud",
-          "source": "/herbs/magnolia-bud/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "갈근(葛根) — 전통 효능: 해기퇴열, 생진지갈, 투진, 승양지사",
       "source": "/herbs/pueraria/"
     },
@@ -23199,10 +23877,10 @@
       "prompt": "갈근(葛根)의 성미으로 정리된 것은?",
       "options": [
         {
-          "text": "감·신, 대한",
-          "owner": "석고(石膏)",
-          "ownerId": "herb-gypsum",
-          "source": "/herbs/gypsum/"
+          "text": "함, 한",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
         },
         {
           "text": "감·신, 량",
@@ -25234,10 +25912,10 @@
       "prompt": "오미자(五味子)의 약용 부위으로 정리된 것은?",
       "options": [
         {
-          "text": "성숙한 열매의 과육, 통상 씨를 제거한 산수유육",
-          "owner": "산수유(山茱萸)",
-          "ownerId": "herb-cornus-fructus",
-          "source": "/herbs/cornus-fructus/"
+          "text": "작고 향이 있는 성숙 열매",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
         },
         {
           "text": "편두의 성숙한 흰 씨",
@@ -25276,10 +25954,10 @@
           "source": "/herbs/dioscorea/"
         },
         {
-          "text": "감, 온·평으로 기록되며 비·위·신과 연결해 설명",
-          "owner": "건율(乾栗)",
-          "ownerId": "herb-dried-chestnut",
-          "source": "/herbs/dried-chestnut/"
+          "text": "신·고, 온; 신경. 소독(小毒)으로 기록",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
         },
         {
           "text": "감, 온 / 간·신경",
@@ -26095,6 +26773,188 @@
       "answer": 2,
       "explanation": "백자인(柏子仁) — 귀경: 심·신·대장",
       "source": "/herbs/thuja-seed/"
+    },
+    {
+      "id": "herb-tribulus-fruit-fact-생약명",
+      "cardId": "herb-tribulus-fruit",
+      "category": "기원·문헌 본초",
+      "kind": "fact",
+      "prompt": "백질려(白蒺藜)의 생약명으로 정리된 것은?",
+      "options": [
+        {
+          "text": "Tribuli Fructus",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
+          "text": "Cynanchi Wilfordii Radix",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "Haliotidis Concha",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
+          "text": "Puerariae Radix",
+          "owner": "갈근(葛根)",
+          "ownerId": "herb-pueraria",
+          "source": "/herbs/pueraria/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "백질려(白蒺藜) — 생약명: Tribuli Fructus",
+      "source": "/herbs/tribulus-fruit/"
+    },
+    {
+      "id": "herb-tribulus-fruit-recall-생약명",
+      "cardId": "herb-tribulus-fruit",
+      "category": "기원·문헌 본초",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "생약명: Tribuli Fructus",
+      "options": [
+        {
+          "text": "갈근(葛根)",
+          "owner": "갈근(葛根)",
+          "ownerId": "herb-pueraria",
+          "source": "/herbs/pueraria/"
+        },
+        {
+          "text": "백하수오(白何首烏)",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "봉밀(蜂蜜)",
+          "owner": "봉밀(蜂蜜)",
+          "ownerId": "herb-honey",
+          "source": "/herbs/honey/"
+        },
+        {
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "백질려(白蒺藜) — 생약명: Tribuli Fructus",
+      "source": "/herbs/tribulus-fruit/"
+    },
+    {
+      "id": "herb-tribulus-fruit-fact-전통 효능",
+      "cardId": "herb-tribulus-fruit",
+      "category": "기원·문헌 본초",
+      "kind": "fact",
+      "prompt": "백질려(白蒺藜)의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "거풍산한·통비규",
+          "owner": "신이(辛夷)",
+          "ownerId": "herb-magnolia-bud",
+          "source": "/herbs/magnolia-bud/"
+        },
+        {
+          "text": "평간해울·거풍명목·지양",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
+          "text": "거풍·지통·통규",
+          "owner": "백지(白芷)",
+          "ownerId": "herb-angelica-dahurica",
+          "source": "/herbs/angelica-dahurica/"
+        },
+        {
+          "text": "평간잠양·청간명목",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        }
+      ],
+      "answer": 1,
+      "explanation": "백질려(白蒺藜) — 전통 효능: 평간해울·거풍명목·지양",
+      "source": "/herbs/tribulus-fruit/"
+    },
+    {
+      "id": "herb-tribulus-fruit-recall-전통 효능",
+      "cardId": "herb-tribulus-fruit",
+      "category": "기원·문헌 본초",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 평간해울·거풍명목·지양",
+      "options": [
+        {
+          "text": "백질려(白蒺藜)",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
+          "text": "석결명(石決明)",
+          "owner": "석결명(石決明)",
+          "ownerId": "herb-haliotis-shell",
+          "source": "/herbs/haliotis-shell/"
+        },
+        {
+          "text": "신이(辛夷)",
+          "owner": "신이(辛夷)",
+          "ownerId": "herb-magnolia-bud",
+          "source": "/herbs/magnolia-bud/"
+        },
+        {
+          "text": "백지(白芷)",
+          "owner": "백지(白芷)",
+          "ownerId": "herb-angelica-dahurica",
+          "source": "/herbs/angelica-dahurica/"
+        }
+      ],
+      "answer": 0,
+      "explanation": "백질려(白蒺藜) — 전통 효능: 평간해울·거풍명목·지양",
+      "source": "/herbs/tribulus-fruit/"
+    },
+    {
+      "id": "herb-tribulus-fruit-fact-성미·귀경",
+      "cardId": "herb-tribulus-fruit",
+      "category": "기원·문헌 본초",
+      "kind": "fact",
+      "prompt": "백질려(白蒺藜)의 성미·귀경으로 정리된 것은?",
+      "options": [
+        {
+          "text": "감·고, 미온으로 기록되며 간·신과 연결해 설명",
+          "owner": "백하수오(白何首烏)",
+          "ownerId": "herb-cynanchum-wilfordii",
+          "source": "/herbs/cynanchum-wilfordii/"
+        },
+        {
+          "text": "신, 미온; 폐·간경",
+          "owner": "형개(荊芥)",
+          "ownerId": "herb-schizonepeta",
+          "source": "/herbs/schizonepeta/"
+        },
+        {
+          "text": "신·고, 미온; 간경. 홍콩침례대 자료에는 소독(小毒) 표기",
+          "owner": "백질려(白蒺藜)",
+          "ownerId": "herb-tribulus-fruit",
+          "source": "/herbs/tribulus-fruit/"
+        },
+        {
+          "text": "신·고, 미온 / 신·방광경",
+          "owner": "독활(獨活)",
+          "ownerId": "herb-angelica-pubescens",
+          "source": "/herbs/angelica-pubescens/"
+        }
+      ],
+      "answer": 2,
+      "explanation": "백질려(白蒺藜) — 성미·귀경: 신·고, 미온; 간경. 홍콩침례대 자료에는 소독(小毒) 표기",
+      "source": "/herbs/tribulus-fruit/"
     },
     {
       "id": "herb-trichosanthes-root-fact-생약명",
@@ -27128,10 +27988,10 @@
           "source": "/herbs/astragalus/"
         },
         {
-          "text": "Liriope Tuber; 문헌에 Ophiopogonis Radix 등으로도 표기",
-          "owner": "맥문동(麥門冬)",
-          "ownerId": "herb-ophiopogon",
-          "source": "/herbs/ophiopogon/"
+          "text": "Polygoni Multiflori Radix",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         },
         {
           "text": "Paeoniae Radix Alba",
@@ -27159,10 +28019,10 @@
       "context": "생약명: Paeoniae Radix Alba",
       "options": [
         {
-          "text": "맥문동(麥門冬)",
-          "owner": "맥문동(麥門冬)",
-          "ownerId": "herb-ophiopogon",
-          "source": "/herbs/ophiopogon/"
+          "text": "하수오(何首烏)·적하수오",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         },
         {
           "text": "천문동(天門冬)",
@@ -27268,16 +28128,16 @@
       "prompt": "백작약(白芍)의 성미·귀경으로 정리된 것은?",
       "options": [
         {
-          "text": "신·고, 온하며 간·신과 연결해 설명",
-          "owner": "오가피(五加皮)",
-          "ownerId": "herb-acanthopanax-bark",
-          "source": "/herbs/acanthopanax-bark/"
-        },
-        {
           "text": "고·산, 평 / 간·신경",
           "owner": "우슬(牛膝)",
           "ownerId": "herb-achyranthes",
           "source": "/herbs/achyranthes/"
+        },
+        {
+          "text": "고·감·삽, 미온; 간·심·신경",
+          "owner": "하수오(何首烏)·적하수오",
+          "ownerId": "herb-polygonum-multiflorum-root",
+          "source": "/herbs/polygonum-multiflorum-root/"
         },
         {
           "text": "고·산, 미한 / 간·비",

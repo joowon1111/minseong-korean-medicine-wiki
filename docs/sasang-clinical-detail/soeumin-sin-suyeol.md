@@ -3,7 +3,9 @@ title: 소음인 신수열표열병
 description: 소음인 신수열표열병(腎受熱表熱病)의 뜻과 울광병·망양병의 단계별 증후, 감별 단서, 원전과 처방을 살펴봅니다.
 tags: [사상의학, 소음인, 신수열표열병]
 ---
-# 소음인 신수열표열병
+<span id="_1"></span>
+
+# 소음인 신수열표열병 {#sasang-pattern-axis}
 
 소음인의 표열병입니다. 사상의학에서는 신국에서 비롯된 양난지기(몸의 겉을 따뜻하게 하는 작용)가 위로 펴지는 흐름이 막힌 상태로 풉니다. 발열·오한·신체통으로 시작할 수 있고, **땀이 나지 않는 울광병과 저절로 땀이 나는 망양병**을 가르는 데 발한의 시점이 중요합니다. 원전의 ‘신(腎)’은 사상의학의 장국 개념입니다.
 
@@ -67,8 +69,9 @@ tags: [사상의학, 소음인, 신수열표열병]
 
 [망양병 학회 진료지침](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001865457)
 
-## 원전·진료지침과 감별 자료
+## 원전·진료지침과 감별 자료 {#_2}
 
 - [한의표준임상진료지침 핵심 요약집 78쪽부터](https://nikom.or.kr/board/boardFile/download/24/567415/36767.do#page=78)에서 병증별 처방과 적용 조건을 확인합니다. 해당 한약치료 권고는 전문가 합의에 근거합니다.
 - [울광·망양 중간 단계의 감별](../sasang-pattern-differential/soeumin-severity-map.md#soeumin-ulgwang-mangyang-formulas)에서 증상이 겹치는 병증의 감별과 경과관찰을 확인합니다.
 - [소음인 병증과 치료 상세](soeumin.md) · [소음인 원전·진료지침 출전](pattern-source-map.md#_4)
+

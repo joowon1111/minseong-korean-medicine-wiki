@@ -96,6 +96,12 @@ tags: [동의수세보원, 이제마, 사상의학, 사상처방, 신축본]
 
 석판본 PDF 140쪽에서 양독백호탕 뒤에 발반과 변비가 함께 적혀 있습니다. 생지황·석고·지모·방풍은 지황백호탕과 공통이며, 양독백호탕에는 형개·우방자가 들어갑니다. 현대 진료지침에서는 흉격열병우증 가운데 얼굴·머리나 피부의 열성 변화가 두드러질 때 이 방을 함께 고려합니다. 이때 원전의 발반 기록과 지침의 병증 범위를 각각 확인할 수 있습니다. [지황백호탕·양격산화탕과 1첩 배합 비교](../sasang-pattern-differential/soyangin-mangeum-vs-chestheat.md#soyang-chestheat-formulas) · [흉격열병우증 해설](../sasang-clinical-detail/soyangin-wi-suyeol.md#chestheat-progressed) · [흉격열병 학회 진료지침](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001917064)
 
+##### 지침 구성과 출전별 차이 {#yangdok-baekho-tang-guideline-composition}
+
+양독백호탕의 지침 수록량은 석고 5돈 혹 1냥, 생지황 4돈, 지모 2돈, 형개 1돈, 방풍 1돈, 우방자 1돈입니다.
+
+지침형은 6미로 형개·우방자를 포함합니다. 지황백호탕의 독활을 이 구성에 추가하지 않으며, 석고의 5돈과 1냥을 한 값으로 고정하지 않습니다. 위 원전의 발반·변비 기록과 지침의 흉격열병우증 위치를 각각 확인합니다. [한의표준임상진료지침 핵심 요약집 82쪽](https://nikom.or.kr/board/boardFile/download/24/567415/36767.do#page=82)
+
 #### 목통대안탕(木通大安湯) {#moktong-daean-tang}
 
 석판본 PDF 141쪽에는 목통·생지황이 먼저 나오고 적복령·택사 등이 이어집니다. 바로 뒤에 부종이 기록돼 있어 소양인 처방의 부종 문맥을 찾을 수 있습니다. 같은 책에서 태음인의 부종 기록은 [갈근부평탕](#galgeun-bupyeong-tang)과 [건율제조탕](#geonyul-jejo-tang)에서 표리·한열을 나눠 설명합니다. 현대 약재를 확인할 때에는 원전의 목통(木通) 표제와 실제 약재의 기원종을 각각 확인합니다. [부종의 원인과 진료 기준](../conditions/edema-swelling.md)

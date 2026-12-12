@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import gzip
 import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote, urlparse
+
+from atomic_output import write_bytes
 
 
 SITEMAP_NAMESPACE = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -139,7 +142,11 @@ def update_sitemap(config: object) -> tuple[int, int]:
         )
 
     ET.indent(tree, space="  ")
-    tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
+    payload = ET.tostring(root, encoding="utf-8", xml_declaration=True)
+    write_bytes(sitemap_path, payload)
+    # MkDocs compresses its template output before this hook runs. Publish the
+    # corrected document dates in both formats, without a fresh gzip timestamp.
+    write_bytes(site_dir / "sitemap.xml.gz", gzip.compress(payload, mtime=0))
     return updated, len(entries)
 
 

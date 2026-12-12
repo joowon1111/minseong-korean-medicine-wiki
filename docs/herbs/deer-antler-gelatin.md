@@ -48,3 +48,7 @@ tags: [본초학, 녹각교, 처방구성, 원문해석]
 동물 기원과 교질 제조·품질을 확인합니다. 좌귀환에 들어간다는 이유로 녹각교의 온보 성격을 지우지 않고, 녹용 절편으로 같은 중량을 치환하지 않습니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

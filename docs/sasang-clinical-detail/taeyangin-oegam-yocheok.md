@@ -3,7 +3,9 @@ title: 태양인 외감요척병
 description: 태양인 외감요척병(外感腰脊病)의 뜻과 요척병순증·요척병역증(해역병)의 단계별 증후, 감별 단서, 원전과 처방을 살펴봅니다.
 tags: [사상의학, 태양인, 외감요척병]
 ---
-# 태양인 외감요척병
+<span id="_1"></span>
+
+# 태양인 외감요척병 {#sasang-pattern-axis}
 
 태양인의 표병입니다. 요척은 허리·척추를 뜻하며 이 병론에서는 소변의 변화와 함께 **서고 걷는 기능**을 봅니다. 오한·발열·몸살이 드러나는 요척병순증과, 하지 지지와 보행이 어려워지는 역증인 해역병으로 나눕니다.
 
@@ -35,8 +37,9 @@ tags: [사상의학, 태양인, 외감요척병]
 
 [요척병역증(해역병) 학회 진료지침](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001978960)
 
-## 원전·진료지침과 감별 자료
+## 원전·진료지침과 감별 자료 {#_2}
 
 - [한의표준임상진료지침 핵심 요약집 84쪽부터](https://nikom.or.kr/board/boardFile/download/24/567415/36767.do#page=84)에서 병증별 처방과 적용 조건을 확인합니다. 해당 한약치료 권고는 전문가 합의에 근거합니다.
 - [해역과 열격 감별](../sasang-pattern-differential/taeyangin-haeyeok-vs-yeolgeok.md)에서 증상이 겹치는 병증의 감별과 경과관찰을 확인합니다.
 - [태양인 병증과 치료 상세](taeyangin.md) · [태양인 원전·진료지침 출전](pattern-source-map.md#_5)
+

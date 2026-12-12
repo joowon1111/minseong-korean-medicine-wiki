@@ -178,6 +178,12 @@ last_reviewed: 2026-10-02
 
 출전: [병증별 CPG](https://journal.kci.go.kr/JSCIM/archive/articleView?artiId=ART001978957) · [《동의사상신편》 공개기록 P0018579](https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0018579&tempLang=ko). 병증 지침과 후대 조성 기록의 역할을 구분해 읽습니다.
 
+### 지침 구성과 출전별 차이 {#taeeum-bopyewon-guideline-composition}
+
+보폐원탕의 지침 수록량은 맥문동 3돈, 길경 2돈, 오미자 1돈입니다.
+
+지침의 3미를 1돈당 4 g 기준으로 환산하면 24 g입니다. 조한병심증의 기록과 위 후대 DB의 소아설사 주치는 각각의 적용 문맥을 유지합니다. 조리폐원탕에 있는 의이인·황금·마황·나복자를 이 배합에 추가하지 않습니다. [한의표준임상진료지침 핵심 요약집 83쪽](https://nikom.or.kr/board/boardFile/download/24/567415/36767.do#page=83)
+
 ## 녹용대보탕(鹿茸大補湯) {#taeeum-nokyongdaebo}
 
 신축본 간수열리열병론 13-29는 식후 명치가 그득하고 다리에 힘이 없는 문맥에서 녹용대보탕을 언급합니다. 현대 지침은 위완한폐조병의 **조한병심증(음혈모갈한다증)**에서 보폐원탕과 함께 제시합니다. 원전에서 처방명이 나오는 편과 현대 지침의 병증 분류를 각각 확인합니다.

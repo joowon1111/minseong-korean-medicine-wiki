@@ -44,6 +44,10 @@ last_reviewed: '2026-10-07'
 
 열매의 기원·가공·보관과 조제법을 확인합니다. 같은 더부룩함도 냉감·습체와 열감·건조의 방향이 다르므로, 향기로운 약재라는 이유만으로 모든 소화불량에 적용하지 않습니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 출처와 이어 보기
 
 - [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00174) — 기원·약용 부위·전통 활용 참고

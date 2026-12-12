@@ -116,6 +116,10 @@ last_reviewed: 2026-10-23
 - [Dioscoreae Rhizoma and peripheral neuropathy evidence review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4331973/). 전임상 중심의 연구 범위 확인 자료.
 - 대한민국약전 및 대한민국약전외한약(생약)규격집의 기원·가공·품질 규격을 함께 확인합니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 관련 문서
 
 - [보익약 임상 지식망](categories/tonics.md)

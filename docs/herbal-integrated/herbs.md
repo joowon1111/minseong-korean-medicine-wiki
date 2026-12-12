@@ -9,6 +9,8 @@ description: 주요 본초 효능의 공통 정의와 주치·병기에서 대�
 
 본초를 단독 효능으로만 보지 않고 **공통 효능 정의 → 핵심 주치·병기 → 본초군 → 실제 처방에서의 역할**까지 연결합니다.
 
+[백질려·질려자](../herbs/tribulus-fruit.md)는 소풍지양·평간명목, [사상자](../herbs/cnidium-fruit.md)는 조습·살충지양, [석결명](../herbs/haliotis-shell.md)은 평간잠양·청간명목에서 비교합니다. [하수오·적하수오](../herbs/polygonum-multiflorum-root.md)는 생품·포제품과 백하수오의 차이를 함께 확인합니다.
+
 ## 먼저 알아둘 효능과 주치의 뜻 {#efficacy-indication}
 
 - **효능(效能)**은 본초가 전통적인 병증·병기를 어떤 방향으로 다루는지 요약한 개념입니다.

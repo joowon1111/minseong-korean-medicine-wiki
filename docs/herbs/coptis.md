@@ -106,6 +106,10 @@ Chen 등의 *The Lancet Gastroenterology & Hepatology* 2020년 시험은 중국 
 
 연구 용량은 황련 원약재의 일일 g수로 환산하거나 자가복용 기준으로 사용하지 않습니다. 처방·병용약은 의료진과 확인하고 선종 절제 후 내시경 추적을 지속합니다. [PMID 31926918](https://pubmed.ncbi.nlm.nih.gov/31926918/) · [원문·DOI](https://doi.org/10.1016/S2468-1253(19)30409-1) · [연구·근거 안내](../portal/evidence.md#herb-derived-component-studies)
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전하게 읽기
 
 - 비위허한, 식욕저하, 복통·묽은 변 경향에서는 고한한 황련과 다른 청열약의 중복을 살핍니다.

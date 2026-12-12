@@ -16,6 +16,7 @@ last_reviewed: '2026-10-07'
 
 | 찾는 방법 | 추천 출발점 |
 |---|---|
+| 고전 처방의 약명·부위·추가재료를 확인하고 싶어요 | [원문 약명과 구성 출처](formulary-material-names.md) |
 | 약재 이름을 알고 있어요 | 아래의 **대표 본초 바로가기** 또는 좌측 본초학 메뉴 |
 | 피로·불면·소화불량처럼 증상부터 찾고 싶어요 | [증상·치법으로 본초·방제 찾기](../herbal-integrated/by-symptom-treatment.md) |
 | 비슷한 약재의 차이가 궁금해요 | [주요 본초 비교·감별](../herbal-integrated/herb-comparisons.md) |
@@ -68,10 +69,19 @@ last_reviewed: '2026-10-07'
 - [포황](cattail-pollen.md) · [삼칠](notoginseng.md) — 지혈과 혈행 관련 배합, 포제·기원 확인
 - [애엽](mugwort-leaf.md) — 온경지혈·산한지통, 뜸쑥 원료와 구분
 
+### 피부 소양·평간명목
+
+- [백질려·질려자](tribulus-fruit.md) — 소풍지양·평간명목과 당귀음자 배합
+- [사상자](cnidium-fruit.md) — 조습거풍·살충지양, 내복·외용 구분
+- [석결명](haliotis-shell.md) — 전복 껍데기의 평간잠양·청간명목과 천마구등음 배합
+
 ### 보혈·양혈·활혈
+
+- [자연동·산골](pyritum.md) — 골절·타박에 쓰는 광물약의 산어지통·접골속근, 포제와 품질관리
 
 [아교](donkey-hide-gelatin.md) · [몰약](myrrh.md) · [오령지](trogopterus-feces.md) · [소목](sappan-heartwood.md) — 처방 속 약량과 원전 해석
 
+- [하수오·적하수오](polygonum-multiflorum-root.md) — 생품·제하수오의 역할과 백하수오·야교등 감별
 - [당귀](angelica.md) — 보혈하면서 혈행을 돕는 대표 본초
 - [숙지황](prepared-rehmannia.md) — 보혈자음·익정
 - [백작약](white-peony.md) — 양혈렴음·유간지통

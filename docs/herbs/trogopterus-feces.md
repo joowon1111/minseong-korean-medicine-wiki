@@ -28,3 +28,7 @@ tags: [본초학, 오령지, 처방구성, 원문해석]
 동물성 원료의 동정과 위생·오염물 관리를 확인합니다. 원문은 술로 처리하여 모래·돌을 제거한다고 적으며, 출혈 상태와 임신·병용약을 개별 평가합니다.
 
 처방의 적용·병용약·복용기간은 [본초·방제 안전 안내](../herbal-integrated/safety.md)에서 함께 확인합니다.
+
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

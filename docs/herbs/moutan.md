@@ -71,6 +71,10 @@ description: 목단피의 청열량혈·활혈거어·퇴허열 효능과 주치
 
 완성 처방 연구에서는 [계지복령환](../formulas/guizhi-fuling-wan.md)의 전체 구성과 대상 질환, [육미지황환](../formulas/liuwei-dihuang-wan.md)의 보음·사습 구조를 함께 봅니다. 두 처방의 결과는 목단피를 포함한 구성 전체를 기준으로 살펴봅니다.
 
+## 출전별 처방 구성에서 확인하기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
+
 ## 안전하게 읽기
 
 - 임신 가능성, 과다월경·부정출혈, 항응고·항혈소판제 복용에서는 활혈약의 중복과 출혈 위험을 확인합니다.

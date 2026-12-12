@@ -1,0 +1,589 @@
+{
+  "schema_version": "1.0",
+  "profiles": [
+    {
+      "formula_id": "guizhi-shanghan",
+      "edition": "상한론 송본 · 태양병 상편 계지탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/guizhi-tang.md#source-dose-original",
+      "quote": "桂枝（三兩，去皮）　芍藥（三兩）　甘草（二兩，炙）　生薑（三兩，切）　大棗（十二枚，擘）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（三兩）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（二兩，炙）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩，切）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（十二枚，擘）",
+          "amount_text": "十二枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "xiaojianzhong-shanghan",
+      "edition": "상한론 송본 · 태양병 중편 소건중탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/xiaojianzhong-tang.md#source-dose-original",
+      "quote": "桂枝（三兩，去皮）　甘草（二兩，炙）　大棗（二十枚，擘）　芍藥（六兩）　生薑（三兩，切）　膠飴（一升）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（二兩，炙）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（二十枚，擘）",
+          "amount_text": "二十枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（六兩）",
+          "amount_text": "六兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩，切）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "膠飴（一升）",
+          "amount_text": "一升",
+          "herbs": [
+            {
+              "id": "maltose",
+              "original_name": "膠飴"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "xiaojianzhong-jinkui",
+      "edition": "금궤요략방론 · 혈비허로 소건중탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+      "source": "formulas/xiaojianzhong-tang.md#jinkui-dose-original",
+      "quote": "桂枝（三兩，去皮）　甘草（三兩，炙）　大棗（十二枚）　芍藥（六兩）　生薑（三兩）　膠飴（一升）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（三兩，炙）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（十二枚）",
+          "amount_text": "十二枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（六兩）",
+          "amount_text": "六兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "膠飴（一升）",
+          "amount_text": "一升",
+          "herbs": [
+            {
+              "id": "maltose",
+              "original_name": "膠飴"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "shaoyao-gancao-shanghan",
+      "edition": "상한론 송본 · 태양병 상편 작약감초탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/shaoyao-gancao-tang.md#source-dose-original",
+      "quote": "芍藥　甘草（炙，各四兩）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "芍藥　甘草（炙，各四兩）",
+          "amount_text": "四兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            },
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "gegen-shanghan",
+      "edition": "상한론 송본 · 태양병 중편 갈근탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/gegen-tang.md#source-dose-original",
+      "quote": "葛根（四兩）　麻黃（三兩，去節）　桂枝（二兩，去皮）　生薑（三兩，切）　甘草（二兩，炙）　芍藥（二兩）　大棗（十二枚，擘）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "葛根（四兩）",
+          "amount_text": "四兩",
+          "herbs": [
+            {
+              "id": "pueraria",
+              "original_name": "葛根"
+            }
+          ]
+        },
+        {
+          "original_text": "麻黃（三兩，去節）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "ephedra",
+              "original_name": "麻黃"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝（二兩，去皮）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（三兩，切）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（二兩，炙）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        },
+        {
+          "original_text": "芍藥（二兩）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "shaoyao-source-name",
+              "original_name": "芍藥"
+            }
+          ]
+        },
+        {
+          "original_text": "大棗（十二枚，擘）",
+          "amount_text": "十二枚",
+          "herbs": [
+            {
+              "id": "jujube-fruit",
+              "original_name": "大棗"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "linggui-shanghan",
+      "edition": "상한론 송본 · 67조 복령계지백출감초탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "quote": "茯苓（四兩）　桂枝（三兩，去皮）　白朮　甘草（炙，各二兩）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "茯苓（四兩）",
+          "amount_text": "四兩",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝（三兩，去皮）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        },
+        {
+          "original_text": "白朮　甘草（炙，各二兩）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "atractylodes",
+              "original_name": "白朮"
+            },
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "linggui-jinkui",
+      "edition": "금궤요략방론 · 담음해수병 영계출감탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+      "source": "formulas/linggui-zhugan-tang.md#source-dose-original",
+      "quote": "茯苓（四兩）　桂枝　白朮（各三兩）　甘草（二兩）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "茯苓（四兩）",
+          "amount_text": "四兩",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝　白朮（各三兩）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            },
+            {
+              "id": "atractylodes",
+              "original_name": "白朮"
+            }
+          ]
+        },
+        {
+          "original_text": "甘草（二兩）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "licorice",
+              "original_name": "甘草"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "banxia-houpo-jinkui",
+      "edition": "금궤요략방론 · 부인잡병 반하후박탕방",
+      "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+      "source": "formulas/banxia-houpo-tang.md#source-dose-original",
+      "quote": "半夏（一升）　厚朴（三兩）　茯苓（四兩）　生薑（五兩）　乾蘇葉（二兩）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "半夏（一升）",
+          "amount_text": "一升",
+          "herbs": [
+            {
+              "id": "pinellia",
+              "original_name": "半夏"
+            }
+          ]
+        },
+        {
+          "original_text": "厚朴（三兩）",
+          "amount_text": "三兩",
+          "herbs": [
+            {
+              "id": "magnolia-bark",
+              "original_name": "厚朴"
+            }
+          ]
+        },
+        {
+          "original_text": "茯苓（四兩）",
+          "amount_text": "四兩",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "生薑（五兩）",
+          "amount_text": "五兩",
+          "herbs": [
+            {
+              "id": "fresh-ginger",
+              "original_name": "生薑"
+            }
+          ]
+        },
+        {
+          "original_text": "乾蘇葉（二兩）",
+          "amount_text": "二兩",
+          "herbs": [
+            {
+              "id": "perilla-leaf",
+              "original_name": "乾蘇葉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formula_id": "wuling-shanghan",
+      "edition": "상한론 송본 · 태양병 중편 오령산방",
+      "primary_source": "https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html",
+      "source": "formulas/wuling-san.md#source-dose-original",
+      "quote": "豬苓（十八銖，去皮）　澤瀉（一兩六銖）　白朮（十八銖）　茯苓（十八銖）　桂枝（半兩，去皮）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "豬苓（十八銖，去皮）",
+          "amount_text": "十八銖",
+          "herbs": [
+            {
+              "id": "polyporus",
+              "original_name": "豬苓"
+            }
+          ]
+        },
+        {
+          "original_text": "澤瀉（一兩六銖）",
+          "amount_text": "一兩六銖",
+          "herbs": [
+            {
+              "id": "alisma",
+              "original_name": "澤瀉"
+            }
+          ]
+        },
+        {
+          "original_text": "白朮（十八銖）",
+          "amount_text": "十八銖",
+          "herbs": [
+            {
+              "id": "atractylodes",
+              "original_name": "白朮"
+            }
+          ]
+        },
+        {
+          "original_text": "茯苓（十八銖）",
+          "amount_text": "十八銖",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝（半兩，去皮）",
+          "amount_text": "半兩",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        }
+      ],
+      "metrology": {
+        "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+        "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+        "source": "formulas/wuling-san.md#wuling-metrology",
+        "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。"
+      }
+    },
+    {
+      "formula_id": "wuling-jinkui",
+      "edition": "금궤요략방론 · 담음해수병 오령산방",
+      "primary_source": "https://jicheng.tw/tcm/book/金匱要略方論/index.html",
+      "source": "formulas/wuling-san.md#jinkui-version",
+      "quote": "澤瀉（一兩一分）豬苓（三分，去皮）茯苓（三分）白朮（三分）桂枝（二分，去皮）",
+      "basis": "original-ingredient-batch",
+      "quantities": [
+        {
+          "original_text": "澤瀉（一兩一分）",
+          "amount_text": "一兩一分",
+          "herbs": [
+            {
+              "id": "alisma",
+              "original_name": "澤瀉"
+            }
+          ]
+        },
+        {
+          "original_text": "豬苓（三分，去皮）",
+          "amount_text": "三分",
+          "herbs": [
+            {
+              "id": "polyporus",
+              "original_name": "豬苓"
+            }
+          ]
+        },
+        {
+          "original_text": "茯苓（三分）",
+          "amount_text": "三分",
+          "herbs": [
+            {
+              "id": "poria",
+              "original_name": "茯苓"
+            }
+          ]
+        },
+        {
+          "original_text": "白朮（三分）",
+          "amount_text": "三分",
+          "herbs": [
+            {
+              "id": "atractylodes",
+              "original_name": "白朮"
+            }
+          ]
+        },
+        {
+          "original_text": "桂枝（二分，去皮）",
+          "amount_text": "二分",
+          "herbs": [
+            {
+              "id": "cinnamon-twig",
+              "original_name": "桂枝"
+            }
+          ]
+        }
+      ],
+      "metrology": {
+        "rule_id": "wuling-jingfang-lishi-24zhu-4fen",
+        "primary_source": "https://jicheng.tw/tcm/book/經方例釋/index.html",
+        "source": "formulas/wuling-san.md#wuling-metrology",
+        "quote": "考古以二十四銖為一兩，六銖為一分，十八銖適三分，一兩六銖適一兩一分，半兩適二分，文異義同。"
+      }
+    }
+  ]
+}

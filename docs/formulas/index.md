@@ -14,6 +14,7 @@ last_reviewed: '2026-09-21'
 <!-- MINSEONG_ONE_SHOT_FIX_V2 -->
 ## 관련 핵심 문서 {#_2}
 
+- [바른 방제학 · 처방과 출전별 구성](bareun-formulary.md) — 목차의 출전별 약미·제형·감별 비교
 - [방제 찾기](../herbal-integrated/formulas.md)
 - [본초 찾기](../herbal-integrated/herbs.md)
 - [처방 선택 원리](../herbal-integrated/formula-selection-guide.md)
@@ -31,6 +32,7 @@ last_reviewed: '2026-09-21'
 ### 보익·기력·회복 {#_4}
 
 - [육미지황환·육미지황탕](liuwei-dihuang-wan.md) — 팔미에서 육미로 이어진 역사, 삼보삼사와 지황환 계열 비교
+- [대보음환·대보환](dabuyin-wan.md) — 단계심법의 황백 단방·4미형 구별, 2:2:3:3 배합과 귀판·귀교 비교
 - [팔미지황환·팔미지황탕](bawei-dihuang-wan.md) — 신기환의 온양화기 배합과 원방·후대 제제 차이
 - [사군자탕](sijunzi-tang.md) · [육군자탕](liujunzi-tang.md) · [사물탕](siwu-tang.md) · [당귀보혈탕](danggui-buxue-tang.md) · [팔물탕](bazhen-tang.md)
 - [십전대보탕](shi-quan-da-bu-tang.md) · [보중익기탕](buzhong-yiqi-tang.md) · [귀비탕](guibi-tang.md) · [생맥산](shengmai-san.md)
@@ -51,6 +53,7 @@ last_reviewed: '2026-09-21'
 - [수태환](shoutai-wan.md) · [태산반석산](taishan-panshi-san.md) · [온경탕](wenjing-tang.md) · [당귀작약산](danggui-shaoyao-san.md) · [계지복령환](guizhi-fuling-wan.md)
 - [소복축어탕](shaofu-zhuyu-tang.md) · [청경사물탕](qingjing-siwu-tang.md) · [완대탕](wandai-tang.md) · [교애탕](jiaoai-tang.md)
 - [달생산](dalsaeng-san.md) · [불수산](bulsu-san.md) · [단녹용탕](dan-nokyong-tang.md) · [생화탕](saenghwa-tang.md)
+- [기침산](qizhen-san.md) · [화통탕](hetong-tang.md) — 산후 아침통·소산 후 복통의 혈분·행기 배합과 수록본별 차이
 - [임신 준비·난임·임신·산후 통합 허브](../womens-health/fertility-pregnancy-postpartum.md)
 
 ### 감기·호흡기·표증 {#_6}
@@ -65,6 +68,9 @@ last_reviewed: '2026-09-21'
 
 - **한출·오풍과 항배강:** [계지가갈근탕의 약량·복법](guizhi-jia-gegen-tang.md#gegen-ratio-preparation)
 - **무한·전신통과 번조:** 대청룡탕
+
+- [향유산·향유음](xiangru-san.md) · [이향산](erxiang-san.md) — 외감과 습체의 3미·8미 배합
+- [승마갈근탕](shengma-gegen-tang.md) · [십신탕](shishen-tang.md) · [궁신산](qiongxin-san.md) — 해기·외감과 담·성음의 출전별 구성
 
 ### 건중·허로 {#_7}
 
@@ -83,9 +89,19 @@ last_reviewed: '2026-09-21'
 - [좌금환](zuojin-wan.md) — 《의방집해》 황련·오수유 6:1과 포제; 탄산·토산의 전통 증후
 - [선복대자탕](xuanfu-daizhe-tang.md) — 《상한론》 161조의 비경·애기와 강역·보중, 7미의 약량·거재재전법
 
+- [시령탕](chailing-tang.md) · [지출환](zhizhu-wan.md) · [갈화해성탕](gehua-jiecheng-tang.md) — 소양·수습, 비위·식적, 주상 뒤 소화불편의 배합 비교
+
+- [도담탕](daotan-tang.md#daotan-ditan-comparison) · [척담탕](ditan-tang.md) — 제생방 전승과 직접 대조 수록형의 6미·9미, 남성 법제·인삼·창포·죽여 비교
+
+- [성향탕·성향산](xingxiang-tang.md) — 남성·목향의 화담이기와 수록본별 포제·복용 단위
+
 ### 이기·해울 {#_9}
 - [육울탕](yukwul-tang.md) · [월국환](yueju-wan.md) · [시호소간산](chaihu-shugan-san.md) · [반하후박탕](banxia-houpo-tang.md)
 - [분심기음](fenxin-qiyin.md) · [오약순기산](wuyao-shunqi-san.md) — 흉복 비체·수습과 풍사·지체통의 차이를 비교
+
+- [천태오약산](tiantai-wuyao-san.md) — 하복부 기체·한응과 원전 포제의 구분
+
+- [청열해울탕](qingre-jieyu-tang.md) — 만병회춘 위완통 9미와 월국환·좌금환의 배합 비교
 
 ### 윤장·변비 {#_10}
 - [대승기탕](dachengqi-tang.md) · [소승기탕](xiaochengqi-tang.md) — 양명부실에서 구성과 사용 맥락 비교
@@ -98,10 +114,14 @@ last_reviewed: '2026-09-21'
 
 [혈변 평가](../conditions/rectal-bleeding.md) · [치핵의 감별·치료](../conditions/hemorrhoids.md) · [탈항·직장탈출](../conditions/rectal-prolapse.md)에서 실제 원인·배변·구조를 확인한 뒤 처방 문서로 이어갑니다.
 
+[작약탕](shaoyao-tang.md)은 습열 이질에서 작약·당귀의 혈분, 황련·황금의 청열, 목향·빈랑의 이기를 함께 배합합니다.
+
 ### 통증·근골격 {#_11}
 
+- [이묘산·삼묘환·사묘환](ermiao-san.md) — 황백·창출의 청열조습, 우슬·의이인 배합과 출전별 비율·제형 비교
 - [작약감초탕](shaoyao-gancao-tang.md) — 근육경련·쥐
 - [독활기생탕](duhuo-jisheng-tang.md) · [갈근탕](gegen-tang.md) · [계지가갈근탕](guizhi-jia-gegen-tang.md)
+- [자혈양근탕·자근양혈탕](zixue-yangjin-tang.md) — 기혈 허약과 하지무력의 16미; 독활기생탕·소경활혈탕과 배합 비교
 - [여신탕](yeosin-tang.md) — 좌섬·염좌 뒤 국소 요통과 움직임 제한
 - [천궁다조산](chuanxiong-chatiao-san.md) · [청상견통탕](qingshang-juantong-tang.md#headache-formula-layers) — 소풍지통과 청열·자윤의 비중 비교
 - [소경활혈탕](shujing-huoxue-tang.md#source-herbs-and-bi-pattern) · [당귀수산](danggui-susan.md) — 오래된 복합 비증과 타박 뒤 어혈 비교
@@ -114,6 +134,8 @@ last_reviewed: '2026-09-21'
 - [당귀음자](danggui-yinzi.md) — 양혈윤조·소풍, 원방과 일본 제제 및 건조성 소양증 연구
 - [온청음](wenqing-yin.md) — 양혈청열, 원전 온청산과 제제 차이 및 아토피 추가치료 연구
 - [소풍산](xiaofeng-san.md) · [황련해독탕](huanglian-jiedu-tang.md) · [피부 처방 비교](../pillar/skin-hair.md#skin-formula-comparison)
+
+- [청상방풍탕](qingshang-fangfeng-tang.md) — 심씨존생서 12미와 상부 풍열·열독 배합
 
 ### 눈피로·더위 뒤 기음소모 {#_12}
 
@@ -131,12 +153,18 @@ last_reviewed: '2026-09-21'
 
 [잔뇨감](../conditions/residual-urine.md) · [약한 소변줄기](../conditions/weak-urine-stream.md) · [스트레스성 빈뇨](../conditions/urinary-frequency-stress.md)에서 실제 배출과 저장 증상을 나누고 [비뇨기 안내](../pillar/urology-mens-health.md#_6)로 이어갑니다.
 
+[상표초산](sangpiaoxiao-san.md)은 안신·고섭의 8미로, 《본초연의》 복신과 현대 기준방의 복령을 구분해 비교합니다.
+
 ### 과민·긴장과 수면 {#_14}
 
 - [산조인탕](suanzaoren-tang.md#jinkui-preparation) · [온담탕](wendan-tang.md#wendan-name-and-components) · [소요산](xiaoyao-san.md#xiaoyao-distinct-structure) — 허번·담위불화·간울혈허의 배합 비교
 
 - [억간산·억간산가진피반하](yigan-san.md) — 신경과민·불면, 일본 ‘짜증약’의 구성·허가사항과 임상연구
 - [시호가용골모려탕](chaihu-jia-longgu-muli-tang.md) — 흉만·번경·심계·수면 불안정의 복합 증후와 불면·정서 임상연구
+
+- [청심보혈탕](qingxin-buxue-tang.md) · [청심온담탕](qingxin-wendan-tang.md) · [자음녕신탕·자음영신탕](ziyin-ningshen-tang.md) — 심씨존생서의 혈분·담·허약·번조 배합 비교
+
+- [영지화담탕·녕지화담탕](ningzhi-huatan-tang.md) — 심씨존생서의 화담·안신·보익 9미와 경과에 따른 양혈 기록
 
 ### 허로·회복과 소화가 함께 있을 때 {#_15}
 
@@ -151,6 +179,8 @@ last_reviewed: '2026-09-21'
 - [통심락](tongxinluo.md) — 심근경색 사건·뇌졸중 후 기능 연구
 - [진리다](jinlida.md) — 내당능장애의 당뇨병 진행·메트포르민 병용 연구
 - [갈근금련탕](gegen-qinlian-tang.md) — 장위 습열의 처방 구조와 혈당·장내미생물 연구
+
+[소속명탕](xuxuming-tang.md)은 《천금방》의 두 12미 수록형을 비교하고, 현대 뇌졸중의 응급평가·재활과 연결합니다.
 
 ### 처방 구조로 더 깊게 보기 {#_16}
 - [사군자탕 계열](../formula-architecture/sijunzi-family.md) · [사물탕·기혈쌍보 계열](../formula-architecture/siwu-qi-blood-family.md)

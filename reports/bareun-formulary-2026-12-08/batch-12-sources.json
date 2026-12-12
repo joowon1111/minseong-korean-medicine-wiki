@@ -1,0 +1,38 @@
+{
+  "baseline_main": "8aeb827",
+  "date": "2026-12-11",
+  "catalogue_hold_states_preserved": true,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 158,
+      "target": "docs/formulas/xingxiang-tang.md",
+      "sources": [
+        {
+          "title": "秘傳證治要訣及類方·證治要訣類方卷之一·湯類",
+          "url": "https://jicheng.tw/tcm/book/秘傳證治要訣及類方/index.html",
+          "checked_text": "星香湯（易簡） 南星（八錢） 木香（一錢）; 每服四錢。水一盞。姜十片。煎七分。",
+          "scope": "後代易簡引文；本書諸中門另見星香散名稱；原書簡易/易簡及教科書出處未定"
+        },
+        {
+          "title": "醫方考·卷一·中風門第一",
+          "url": "https://jicheng.tw/tcm/book/醫方考/index.html",
+          "checked_text": "牛膽南星（八錢） 木香（一錢）; 體肥痰盛，口不渴",
+          "scope": "藥名與炮製另存；不借前書服法填入本書"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "target": "docs/formulas/qingre-jieyu-tang.md",
+      "sources": [
+        {
+          "title": "萬病回春·卷五·心痛（即胃脘痛）",
+          "url": "https://jicheng.tw/tcm/book/萬病回春/index.html",
+          "checked_text": "梔子（炒黑，二錢） 枳殼（麩炒） 西芎 黃連（炒） 香附（炒。各一錢） 陳皮 乾薑（炒黑。各五分） 蒼朮（米泔浸，七分） 甘草（三分）; 上銼一劑，生薑三片，水煎熱服。",
+          "scope": "萬病回春9味；非醫林改錯原方；不移植服後戒飲食半日為現代病人建議"
+        }
+      ]
+    }
+  ]
+}

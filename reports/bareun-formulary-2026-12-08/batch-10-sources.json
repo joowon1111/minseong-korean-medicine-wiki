@@ -1,0 +1,31 @@
+{
+  "baseline_main": "4f3dd098f37109f8d671431224437bc14b71c5de",
+  "date": "2026-12-09",
+  "catalogue_unchanged": true,
+  "held_entries_preserved": 47,
+  "facsimile_collation_completed": false,
+  "entries": [
+    {
+      "number": 92,
+      "source": "雜病源流犀燭 腿股膝臏踝足病源流 治腿股膝臏踝足病方 清熱瀉濕湯",
+      "url": "https://jicheng.tw/tcm/book/雜病源流犀燭/index.html",
+      "composition": "鹽酒炒黃柏、蒼朮各一錢；紫蘇葉、赤芍、木瓜、澤瀉、木通、防己、檳榔、枳殼、香附、羌活、甘草各七分",
+      "verified_passage": "痛加木香。腫加大腹皮。熱加黃連、大黃。",
+      "target": "docs/formulas/ermiao-san.md#qingre-xieshi-shenshi-version",
+      "scope": "Shen 13-herb source and distinct modifications; no missing added quantities inferred; Zhengzhuan correspondence and modern raw-material identity remain separate"
+    },
+    {
+      "number": 164,
+      "source": "萬病回春 卷二 傷寒 退黃散",
+      "url": "https://www.theqi.com/cmed/oldbook/book117/b117_04.html",
+      "cross_checked_url": "https://jicheng.tw/tcm/book/萬病回春/index.html",
+      "composition": "柴胡、升麻、茵陳、龍膽草、黃連、黃芩、桅子、黃柏、木通、滑石、甘草；individual amounts absent",
+      "verified_passage": "上銼劑，燈草一團，水煎服。大便實加大黃；目睛黃倍龍膽草，虛弱加人參。",
+      "comparison_source": "龔廷賢 壽世保元 卷二 傷寒 茵陳退黃散",
+      "comparison_url": "https://jicheng.tw/tcm/book/壽世保元/index.html",
+      "comparison_doses": "柴胡、升麻、黃連、甘草各八分；茵陳、龍膽草、木通、黃芩各二錢；滑石、梔子各三錢；黃柏一錢五分；大便實加大黃一錢，虛弱加人參三錢",
+      "target": "docs/formulas/injin-ho-tang.md#tuihuang-wanbing-shoushi-comparison",
+      "scope": "Two Gong source records kept distinct, including 桅子/梔子 transcription; comparison doses not backfilled into Wanbing; Yilin Gaicuo and textbook identity remain held; historical external ginger not recommended"
+    }
+  ]
+}

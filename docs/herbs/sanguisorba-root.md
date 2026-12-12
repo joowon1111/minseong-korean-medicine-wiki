@@ -43,3 +43,7 @@ status: 검토완료
 
 - [HKBU 약용식물 자료에서 지유 검색](https://sys01.lib.hkbu.edu.hk/cmed/mmid/index.php?sort=name_pinyin&lang=cht&qry=地楡)
 - [지혈 본초군](categories/blood.md) · [본초 비교·감별](../herbal-integrated/herb-comparisons.md)
+
+## 출전별 구성 처방과 조제 조건 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

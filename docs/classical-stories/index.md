@@ -21,6 +21,12 @@ status: 검토완료
 
 새 글부터 차례로 모았습니다. 제목 앞의 숫자는 연재 회차입니다.
 
+### [31. 하룻밤 식초에 담근 매실 삼백 알 — 오매환의 긴 제법](wumei-wan-vinegar-rice-honey.md) {#wumei-wan-vinegar-rice-honey}
+
+식초에 하룻밤 담근 오매를 쌀과 찌고, 열 약재와 꿀을 이천 번 찧어 환을 빚었습니다. 『상한론』 338조의 장궐·회궐 감별에서 송본의 긴 제법과 판본 차이까지 읽습니다.
+
+**주제** 상한론 338조 · 오매환 · 회궐 · 식초·쌀·꿀 · 환제의 제법
+
 ### [30. 땀이 멎지 않던 사람, 계지탕에 부자를 더하다](sweat-would-not-stop-guizhi-fuzi.md) {#sweat-would-not-stop-guizhi-fuzi}
 
 발한 뒤 땀이 계속 새고 소변이 어려워졌으며 팔다리가 당겼습니다. 『상한론』 20조의 네 증후와 포부자 한 매, 기본 계지탕과 달라진 감초 분량에서 치료 뒤의 재평가를 읽습니다.
@@ -210,6 +216,18 @@ status: 검토완료
 ## 사상의학 이야기
 
 사상의학 이야기는 별도 회차로 이어집니다. 최신 이야기부터 읽을 수 있습니다.
+
+### [12. 혀가 말리고 말이 끊겼다 — 이제마가 지켜본 합곡 자침](sasang/hegu-acupuncture-speech-record.md) {#hegu-acupuncture-speech-record}
+
+말을 하지 못하던 소음인에게 한 의원이 합곡을 자침했습니다. 이제마가 직접 본 짧은 치료 기록과 그 뒤에 남긴 체질별 경혈 연구의 제안을 읽습니다.
+
+**주제** 이제마 · 소음인 · 합곡 · 침구 · 설권불어 · 승강완속
+
+### [11. “나도 이 병을 앓았다” — 이제마가 남긴 열격 기록](sasang/yi-jema-own-yeolgeok-record.md) {#yi-jema-own-yeolgeok-record}
+
+열격을 여섯에서 일곱 해 앓고 침과 거품을 토하기를 수십 년. 이제마가 자기 몸으로 겪은 병력과 열·격·반위의 구분, 해역을 함께 살핀 경중 판단, 미후등식장탕 원방을 읽습니다.
+
+**주제** 이제마 · 태양인 · 열격과 반위 · 해역 · 미후등식장탕
 
 ### [10. 열 살 겨울, 늘 낫던 복통이 달라졌다](sasang/soeumin-watery-diarrhea-reassessment.md) {#soeumin-watery-diarrhea-reassessment}
 

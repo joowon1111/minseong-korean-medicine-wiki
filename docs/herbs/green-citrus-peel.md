@@ -58,3 +58,7 @@ last_reviewed: 2026-09-21
 - 식품의약품안전처 한약(생약) 공정서 — 기원·규격 확인
 - [분심기음](../formulas/fenxin-qiyin.md) · [향부자](cyperus.md) · [진피](citrus-peel.md)
 - [소화불량](../conditions/dyspepsia.md) · [복부팽만](../conditions/bloating.md)
+
+## 수록형별 처방 구성에서 찾아보기 {#ontology-herb-formula-sources}
+
+<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
