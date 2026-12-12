@@ -235,15 +235,19 @@
   function search(data, raw) {
     const query = { qn: normalize(raw), qc: compact(raw),
       terms: queryTerms(raw).map((term) => [term, term.replace(/\s+/g, '')]) };
+    // Citation punctuation splits identifiers into common tokens such as "10".
+    const literal = /^(?:doi\s*:?\s*10\.\d{4,9}\/|10\.\d{4,9}\/|pmid\s*:?\s*\d{6,9})/i.test(raw.trim()) ||
+      (query.qc.length >= 6 && /\p{Script=Han}/u.test(raw));
     const evidenceFirst = evidenceQueries.has(query.qc);
     return data
       .map((prepared) => ({ doc: prepared.doc, score: scoreDoc(prepared, query),
         preferred: (evidenceFirst && prepared.doc.url === '/portal/evidence/') ||
           prepared.primaryQueries.has(query.qc),
+        literal: literal && prepared.textC.includes(query.qc),
         exact: prepared.titleC === query.qc || prepared.primaryTitle === query.qc }))
       .filter((x) => x.preferred || x.score > 0)
       .sort((a, b) => Number(b.preferred) - Number(a.preferred) || Number(b.exact) - Number(a.exact) ||
-        b.score - a.score || a.doc.title.localeCompare(b.doc.title, "ko"))
+        Number(b.literal) - Number(a.literal) || b.score - a.score || a.doc.title.localeCompare(b.doc.title, "ko"))
       .slice(0, RESULT_LIMIT);
   }
 
@@ -251,27 +255,40 @@
     const source = doc.text || "";
     const terms = queryTerms(raw).map(compact).filter(term => term.length >= 2)
       .sort((a, b) => b.length - a.length);
-    // Match against normalized text but slice the original prose. NFKC and
-    // whitespace normalization change offsets (e.g. ＳＴ３６, repeated spaces).
+    const result = {title: doc.title, url: doc.url, snippet: doc.snippet || source.slice(0, 260)};
+    const match = locate(source, terms);
+    if (!match) return result;
+    const {from, to, term} = match;
+    const block = doc.passages?.find(([a, b]) => from >= a && to <= b);
+    if (block && /^[a-f0-9]{12}$/.test(block[3])) {
+      result.url += "#ms-p-" + block[3];
+      result.section = doc.sections[block[2]];
+      result.term = term;
+    }
+    const start = Math.max(0, from - 28);
+    const end = Math.min(source.length, start + 260);
+    result.snippet = (start ? "…" : "") + source.slice(start, end) + (end < source.length ? "…" : "");
+    result.begin = from - start + Number(start > 0);
+    result.end = result.begin + to - from;
+    return result;
+  }
+
+  function locate(source, terms) {
     const chars = [], offsets = [];
     for (let pos = 0; pos < source.length;) {
       const character = String.fromCodePoint(source.codePointAt(pos));
-      for (const normalized of compact(character)) {
-        chars.push(normalized);
-        offsets.push(pos);
-      }
+      const normalized = compact(character);
+      chars.push(normalized);
+      for (let i = 0; i < normalized.length; i++) offsets.push(pos);
       pos += character.length;
     }
     const normalized = chars.join("");
-    let found = -1;
     for (const term of terms) {
       const position = normalized.indexOf(term);
-      if (position >= 0) { found = offsets[position]; break; }
+      if (position < 0) continue;
+      const last = offsets[position + term.length - 1];
+      return {from: offsets[position], to: last + (source.codePointAt(last) > 65535 ? 2 : 1), term};
     }
-    if (found < 0) return doc.snippet || source.slice(0, 260);
-    const start = Math.max(0, found - 65);
-    const end = Math.min(source.length, start + 260);
-    return (start ? "…" : "") + source.slice(start, end) + (end < source.length ? "…" : "");
   }
 
   if (workerContext) {
@@ -281,9 +298,7 @@
       try {
         const dataRows = await loadIndex();
         if (latest !== data.id) { self.postMessage({id: data.id, results: []}); return; }
-        const results = search(dataRows, data.raw).map(({doc}) => ({doc: {
-          title: doc.title, url: doc.url, snippet: matchSnippet(doc, data.raw)
-        }}));
+        const results = search(dataRows, data.raw).map(({doc}) => ({doc: matchSnippet(doc, data.raw)}));
         self.postMessage({id: data.id, results});
       } catch (error) { self.postMessage({id: data.id, error: "full index unavailable"}); }
     };
@@ -316,7 +331,7 @@
     panel.innerHTML = html;
     if (href) {
       const replacement = [...panel.querySelectorAll("a[href]")]
-        .find(link => link.getAttribute("href") === href);
+        .find(link => link.getAttribute("href").split("#")[0] === href.split("#")[0]);
       (replacement || document.querySelector(".md-search__input"))?.focus();
     }
   }
@@ -350,10 +365,14 @@
       return;
     }
 
+    const excerpt = ({snippet = "", begin, end}) => begin == null ? escapeHtml(snippet) :
+      escapeHtml(snippet.slice(0, begin)) + "<mark>" + escapeHtml(snippet.slice(begin, end)) +
+      "</mark>" + escapeHtml(snippet.slice(end));
     const items = results.map(({ doc }) => `
-      <a class="ms-ksearch-item" href="${escapeHtml(doc.url)}">
+      <a class="ms-ksearch-item" href="${escapeHtml(doc.url)}" data-term="${escapeHtml(doc.term)}">
         <span class="ms-ksearch-title">${escapeHtml(doc.title)}</span>
-        <span class="ms-ksearch-snippet">${escapeHtml(doc.snippet || "")}</span>
+        ${doc.section ? "<small>" + escapeHtml(doc.section) + "</small>" : ""}
+        <span class="ms-ksearch-snippet">${excerpt(doc)}</span>
       </a>`).join("");
 
     setPanelHtml(panel, `
@@ -414,9 +433,7 @@
       }
       const data = await loadIndex();
       if (current !== seq) return;
-      render(panel, raw, search(data, raw).map(({doc}) => ({doc: {
-        ...doc, snippet: matchSnippet(doc, raw)
-      }})), false, indexLoadFailed);
+      render(panel, raw, search(data, raw).map(({doc}) => ({doc: matchSnippet(doc, raw)})), false, indexLoadFailed);
     };
 
     input.addEventListener("input", run);
@@ -455,6 +472,61 @@
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeSearch();
   });
+
+  // Keep the search phrase out of URLs and server logs. The fragment also
+  // works on its own when shared, or when session storage is disabled.
+  const storageKey = "ms-search-passage";
+  document.addEventListener("click", event => {
+    const link = event.target.closest?.(".ms-ksearch-item[data-term]");
+    if (!link?.dataset.term) return;
+    try { sessionStorage.setItem(storageKey, JSON.stringify([link.href, link.dataset.term])); } catch {}
+    closeSearch();
+    const toggle = document.getElementById("__search");
+    if (toggle) toggle.checked = false;
+    if (link.href === location.href) showPassage();
+  });
+
+  function showPassage() {
+    document.querySelectorAll("mark[data-ms-hit]").forEach(mark => mark.replaceWith(mark.textContent));
+    if (!/^#ms-p-[a-f0-9]{12}$/.test(location.hash)) return;
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target) return;
+    let hit;
+    try {
+      const [url, term] = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
+      if (url === location.href && term) {
+        hit = locate(target.textContent, [term]);
+        sessionStorage.removeItem(storageKey);
+      }
+    } catch {}
+    const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    let offset = 0;
+    if (hit) for (const node of nodes) {
+      const start = Math.max(0, hit.from - offset);
+      const end = Math.min(node.length, hit.to - offset);
+      offset += node.length;
+      if (end <= start) continue;
+      const range = new Range();
+      range.setStart(node, start);
+      range.setEnd(node, end);
+      const mark = document.createElement("mark");
+      mark.dataset.msHit = "";
+      range.surroundContents(mark);
+    }
+    for (let el = target.parentElement; el; el = el.parentElement)
+      if (el.tagName === "DETAILS") el.open = true;
+    if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
+    target.focus({preventScroll: true});
+    (target.querySelector("mark[data-ms-hit]") || target).scrollIntoView({block: "center"});
+  }
+
+  if (typeof location !== "undefined") {
+    window.addEventListener("hashchange", showPassage);
+    if (document.readyState === "complete") showPassage();
+    else window.addEventListener("load", showPassage, {once: true});
+  }
 
   // Subscribe once, rather than once for every new search input.
   if (typeof document$ !== "undefined" && document$?.subscribe) {

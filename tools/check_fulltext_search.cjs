@@ -34,10 +34,25 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
         'Final results must preserve the focused result');
       for (const [query, url] of [['42584167', '/formulas/wuling-san/'], ['e14035', '/conditions/insomnia/']]) {
         await input.fill(query);
-        const result = panel.locator(`.ms-ksearch-item[href="${url}"]`);
+        const result = panel.locator(`.ms-ksearch-item[href^="${url}#ms-p-"]`);
         await result.waitFor();
         await page.waitForFunction(() => document.getElementById('ms-ksearch-panel')?.getAttribute('aria-busy') === 'false');
         assert((await result.innerText()).includes(query), 'Show the matching late-article passage');
+      }
+      const wuling = panel.locator('.ms-ksearch-item[href^="/formulas/wuling-san/#ms-p-"]');
+      for (const [query, expected] of [
+        ['10.3389/fphar.2024.1412190', '10.3389/fphar.2024.1412190'],
+        ['豬苓（十八銖，去皮）　澤瀉（一兩六銖）', '十八銖'],
+        ['비수술만성경막하혈종', '비수술 만성 경막하혈종'],
+        ['비수술 만성 경막 하 혈종', '비수술 만성 경막하혈종'],
+      ]) {
+        await input.fill(query);
+        await wuling.locator('mark').filter({hasText: expected}).waitFor();
+        const hash = new URL(await wuling.evaluate(a => a.href)).hash;
+        const article = await browser.newPage({viewport: {width, height: 900}});
+        await article.goto(base + '/formulas/wuling-san/' + hash);
+        assert((await article.locator(':target').innerText()).includes(expected));
+        await article.close();
       }
       await input.fill('오령산');
       await page.waitForFunction(() => document.querySelector('#ms-ksearch-panel .ms-ksearch-item')?.getAttribute('href') === '/formulas/wuling-san/' && document.getElementById('ms-ksearch-panel').getAttribute('aria-busy') === 'false');
@@ -71,7 +86,12 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       if (await toggle.isVisible()) await toggle.click();
       await input.waitFor({state: 'visible'});
       await input.fill('42584167');
-      await page.locator('#ms-ksearch-panel .ms-ksearch-item[href="/formulas/wuling-san/"]').waitFor();
+      await page.locator('#ms-ksearch-panel .ms-ksearch-item[href^="/formulas/wuling-san/#ms-p-"]').waitFor();
+      const link = page.locator('.ms-ksearch-item[href^="/formulas/wuling-san/#ms-p-"]');
+      assert.match(await link.innerText(), /비수술 환자와 적용 범위/);
+      await link.press('Enter');
+      await page.locator(':target mark[data-ms-hit]').waitFor();
+      assert.equal(await page.locator(':target mark[data-ms-hit]').innerText(), '42584167');
       await page.close();
     }
     console.log('PASS: 390/1440px full-text worker, lazy loading, late passages, focus, compression fallback and dedicated-worker startup fallback');
