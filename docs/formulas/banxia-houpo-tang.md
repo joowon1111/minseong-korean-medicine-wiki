@@ -1,7 +1,7 @@
 ---
 title: 반하후박탕(半夏厚朴湯)
 tags: [방제학, 기체, 담음, 매핵기, 인후이물감]
-search_primary_queries: [반하후박탕 상대 용량비, 반하후박탕, 사칠탕, 국방 사칠탕]
+search_primary_queries: [반하후박탕 상대 용량비, 반하후박탕, 사칠탕, 국방 사칠탕, 반하후박탕 금궤요략, 금궤요략 반하후박탕]
 status: 검토완료
 last_reviewed: 2026-09-06
 search_title: "반하후박탕 구성·목 이물감·매핵기"
