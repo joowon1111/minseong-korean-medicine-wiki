@@ -2,7 +2,8 @@
 
 The Korean panel already loads its own index on a query. Material 9.7.0 also
 eagerly loads the much larger fallback index on every HTTP page. Retain that
-fallback, including deep-linked highlights, while changing only its fetch gate.
+fallback, including deep-linked highlights. Preserve verified passage links
+when the theme tracks headings during scrolling.
 Review this guarded transformation when upgrading the pinned theme version.
 """
 import hashlib
@@ -17,6 +18,9 @@ from mkdocs.structure.files import File
 
 SUPPORTED_VERSION = "9.7.0"
 INDEX_REQUEST = 'ze(new URL("search/search_index.json",Or.base))'
+TRACKING_CALLBACK = 'let c=we(),p=a[a.length-1];if(p&&p.length){let[l]=p,{hash:f}=new URL(l.href);'
+PASSAGE_GUARD = (r'if(/^#ms-p-[a-f0-9]{12}$/.test(location.hash)&&'
+                 'document.getElementById(location.hash.slice(1)))return;')
 _bundle = None
 
 
@@ -28,6 +32,11 @@ def defer_index(source, theme_version):
     gated = ('L($(Boolean(new URL(location.href).searchParams.get("h"))),Je("search"))'
              '.pipe(Re(Boolean),b(()=>' + INDEX_REQUEST + '),Z(1))')
     source = source.replace(INDEX_REQUEST, gated)
+    # Scope the guard to Material's automatic TOC writes. A deliberate link
+    # to a heading changes the hash and resumes normal tracking immediately.
+    if source.count(TRACKING_CALLBACK) != 1:
+        raise PluginError("Review Material navigation.tracking before updating passage handling")
+    source = source.replace(TRACKING_CALLBACK, PASSAGE_GUARD + TRACKING_CALLBACK)
     # The upstream map describes the unmodified bundle, not this derived file.
     return re.sub(r'(?m)^//# sourceMappingURL=.*(?:\n|$)', '', source)
 
