@@ -71,15 +71,48 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       assert.equal(requests.filter(url => url.endsWith('.json.gz')).length, 1);
       await input.fill('오령산');
       await sections.first().waitFor();
+      const expected = await sections.first().evaluate(link => link.href);
       await sections.first().press('Enter');
       const nav = page.locator('.ms-passage-nav');
       await nav.waitFor();
+      // Material debounces scroll tracking. Force a second heading into view
+      // and allow the tracking callback to run before testing the shared URL.
+      const scrollAcrossHeadings = async tab => {
+        await tab.waitForTimeout(800);
+        await tab.mouse.wheel(0, 800);
+        await tab.waitForTimeout(650);
+        await tab.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+        await tab.waitForTimeout(900);
+      };
+      await scrollAcrossHeadings(page);
+      assert.equal(page.url(), expected);
+      const shared = await browser.newPage({viewport: {width, height: 900}});
+      await shared.goto(page.url());
+      const target = shared.locator(':target');
+      assert.equal(await target.getAttribute('id'), new URL(expected).hash.slice(1));
+      assert((await target.innerText()).includes('오령산'));
+      assert.equal(await shared.locator('.ms-passage-nav').count(), 0);
+      await scrollAcrossHeadings(shared);
+      assert.equal(shared.url(), expected);
+      // Explicit TOC links must still work and release the passage guard.
+      const heading = await shared.locator('a.md-nav__link[href^="#"]').first().evaluate(link => {
+        link.click();
+        return link.hash;
+      });
+      await shared.waitForFunction(hash => location.hash === hash, heading);
+      await scrollAcrossHeadings(shared);
+      assert.notEqual(new URL(shared.url()).hash, heading);
+      assert(!new URL(shared.url()).hash.startsWith('#ms-p-'));
+      await shared.close();
       const first = page.url();
       const count = await nav.locator('[role=status]').innerText();
       const historyLength = await page.evaluate(() => history.length);
       assert(await nav.evaluate(el => el.getBoundingClientRect().width <= innerWidth));
       const next = nav.getByRole('button', {name: '다음 일치 문단'});
       await next.click();
+      const second = page.url();
+      await page.waitForTimeout(900);
+      assert.equal(page.url(), second);
       assert.notEqual(page.url(), first);
       assert.notEqual(await nav.locator('[role=status]').innerText(), count);
       assert.equal(await page.locator(':target mark[data-ms-hit]').first().innerText(), '오령산');
@@ -124,6 +157,6 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
       assert.equal(await page.locator('.ms-passage-nav').count(), 0);
       await page.close();
     }
-    console.log('PASS: 390/1440px full-text worker, lazy loading, late passages, focus, compression fallback and dedicated-worker startup fallback');
+    console.log('PASS: 390/1440px full-text worker, lazy loading, late passages, shared fragments, TOC tracking, focus, compression fallback and dedicated-worker startup fallback');
   } finally {await browser.close();}
 })().catch(error => {console.error(error); process.exitCode = 1;});
