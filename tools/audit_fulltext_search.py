@@ -46,7 +46,7 @@ def audit(folder):
         if not anchors:
             raise ValueError("No rendered passage anchors")
         print(f"Verified {anchors} search passage anchors")
-    manifest_path = folder / 'korean-search-manifest.json'
+    manifest_path = folder / 'korean-search-version.json'
     if manifest_path.exists():
         manifest = json.loads(manifest_path.read_text())
         def read_asset(ref):

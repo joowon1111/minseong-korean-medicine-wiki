@@ -12,7 +12,7 @@ const base = process.env.ARCHIVE_TEST_BASE || 'http://127.0.0.1:8766';
     for (const width of [390, 1440]) {
       const page = await browser.newPage({viewport: {width, height: 900}});
       const requests = [], errors = [], nativeRequests = [];
-      page.on('request', r => {if (/korean-search(?:-index|-manifest|\/)/.test(r.url())) requests.push(r.url());});
+      page.on('request', r => {if (/korean-search(?:-index|-version|\/)/.test(r.url())) requests.push(r.url());});
       page.on('request', r => {if (r.url().endsWith('/search/search_index.json')) nativeRequests.push(r.url());});
       page.on('pageerror', e => errors.push(e.message));
       let release;

@@ -56,7 +56,7 @@
 
   function loadManifest() {
     if (typeof crypto === "undefined" || !crypto.subtle) return Promise.resolve(null);
-    if (!manifestLoading) manifestLoading = fetch("/assets/korean-search-manifest.json", fetchOptions())
+    if (!manifestLoading) manifestLoading = fetch("/assets/korean-search-version.json", fetchOptions())
       .then(r => { if (!r.ok) throw new Error("manifest unavailable"); return r.json(); })
       .then(data => {
         if (data.version !== 1 || !validAsset(data.core) || !validAsset(data.catalog))

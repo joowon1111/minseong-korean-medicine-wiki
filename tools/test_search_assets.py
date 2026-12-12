@@ -18,7 +18,7 @@ class SearchAssetsTests(unittest.TestCase):
             folder = Path(tmp)
             write_search_assets(folder, rows)
             snapshot = {p.name: p.read_bytes() for p in folder.rglob("*.json*")}
-            manifest = json.loads((folder / "korean-search-manifest.json").read_bytes())
+            manifest = json.loads((folder / "korean-search-version.json").read_bytes())
             core = json.loads((folder / "korean-search" / manifest["core"]["file"]).read_bytes())
             self.assertNotIn("passages", core[0])
             self.assertEqual(core[0]["text"], rows[0]["text"])
@@ -36,7 +36,7 @@ class SearchAssetsTests(unittest.TestCase):
                 self.assertEqual(gzip.decompress(path.read_bytes()), path.with_suffix("").read_bytes())
             rows[0]["text"] += " 갱신"
             write_search_assets(folder, rows)
-            changed = json.loads((folder / "korean-search-manifest.json").read_bytes())
+            changed = json.loads((folder / "korean-search-version.json").read_bytes())
             self.assertNotEqual(manifest["core"], changed["core"])
             self.assertEqual(manifest["catalog"], changed["catalog"])
             self.assertFalse((folder / "korean-search" / manifest["core"]["file"]).exists())

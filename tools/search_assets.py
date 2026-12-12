@@ -31,4 +31,4 @@ def write_search_assets(folder, rows):
             doc["locations"] = asset("passages", {"passages": row["passages"], "sections": row["sections"]})
         core.append(doc)
     manifest = {"version": 1, "core": asset("core", core), "catalog": asset("catalog", catalog)}
-    (folder / "korean-search-manifest.json").write_bytes(encode(manifest))
+    (folder / "korean-search-version.json").write_bytes(encode(manifest))

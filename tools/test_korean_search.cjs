@@ -889,7 +889,7 @@ function hashedFixture({blockedCache = false, brokenGzip = false, missingPassage
       }}},
     fetch: async url => {
       requests.push(url);
-      if (url.endsWith('-manifest.json')) return new Response(JSON.stringify(manifest));
+      if (url.endsWith('-version.json')) return new Response(JSON.stringify(manifest));
       if (url.startsWith('/assets/korean-search-index.json')) return url.endsWith('.gz') ?
         new Response(require('node:zlib').gzipSync(JSON.stringify(full))) : new Response(JSON.stringify(full));
       if (missingPassages && url.includes('passages-')) return new Response('', {status: 404});
@@ -910,7 +910,7 @@ test('hashed prose and on-demand passages reuse verified browser cache across wo
   await second.send(2, '42584167');
   assert.deepEqual(JSON.parse(JSON.stringify(first.messages[0].results)), JSON.parse(JSON.stringify(second.messages[0].results)));
   assert.equal(f.requests.filter(url => url.endsWith('.gz')).length, 2, 'No body/locations retransmission on another page');
-  assert.equal(f.requests.filter(url => url.endsWith('-manifest.json')).length, 2, 'Revalidate current generation');
+  assert.equal(f.requests.filter(url => url.endsWith('-version.json')).length, 2, 'Revalidate current generation');
 });
 
 test('bad cached bytes are evicted and fetched again; a changed hash uses fresh prose', async () => {
