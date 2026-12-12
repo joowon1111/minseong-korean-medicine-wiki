@@ -5,7 +5,7 @@
   "content_sha256": "4905ee1db1f45fafb91dcb70163bfe37ff78b2386e6cc2838860a7705f36b48a",
   "dose_profiles": {
     "schema_version": "1.0",
-    "sha256": "7fc2c338054f0e064459b469e96c4a7500c9d6f9f1c2347a96eeb241a260cdc3"
+    "sha256": "e13f3efddc055a94b407d07f2e32871859bde8b7a27aa65d5dfc52d574108580"
   },
   "entity_count": 2385,
   "entity_types": {
@@ -51,7 +51,7 @@
   "ontology": {
     "concept_count": 1231,
     "predicate_count": 18,
-    "sha256": "c28ee83c5a78b95c88d3713d25c1f68c2400401dda59f6f7cacccf783160c85f",
+    "sha256": "6d675f3fd1dcbb64424daf13b18fef1b2c3d8daa8282de3200546ffce6b9b80c",
     "source_version": "1.0",
     "statement_count": 3399
   },

@@ -195,8 +195,8 @@
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/gegen-tang.md",
-        "source_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a",
-        "text_sha256": "6ea22b4e060c4cd3dcc01b9cfde89c2e821b88ead415dc86e079cf40048c518a"
+        "source_sha256": "01be9c7fc68954814465f09ee9f6f131f4f5a2f78a9d00918573812bc6c84d91",
+        "text_sha256": "01be9c7fc68954814465f09ee9f6f131f4f5a2f78a9d00918573812bc6c84d91"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/gegen-tang/#source-dose-original"
     },
@@ -478,8 +478,8 @@
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/shaoyao-gancao-tang.md",
-        "source_sha256": "023b6ebd628f650913afcf5db8e9a13dfc5e8af99b84f2deb3d619e73c57e511",
-        "text_sha256": "023b6ebd628f650913afcf5db8e9a13dfc5e8af99b84f2deb3d619e73c57e511"
+        "source_sha256": "f13c054caa55c7f73afc8f4726e4e0a854064a854d6900321863a3f101d36cd7",
+        "text_sha256": "f13c054caa55c7f73afc8f4726e4e0a854064a854d6900321863a3f101d36cd7"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/shaoyao-gancao-tang/#source-dose-original"
     },
@@ -503,19 +503,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4060,
+              "end": 4053,
               "line_end": 88,
               "line_start": 88,
               "prefix": "-reading.md#historical-fen)\n\n《경방예석(經方例釋)》 하편 오령산의 〔泉案〕은 두 처방문의 수량을 직접 대조합니다.\n\n> ",
-              "start": 4015,
+              "start": 4008,
               "suffix": "\n\n“옛 단위를 살피면 24수가 1량, 6수가 1分이므로 18수는 3分, 1량 6수는 1량 1分, 반량은 2分에 해당하여 표기는 달라도 뜻은 같"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
-          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+          "source_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22",
+          "text_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22"
         },
         "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#wuling-metrology",
         "unit_relations": {
@@ -595,19 +595,19 @@
         "end_exclusive": true,
         "matches": [
           {
-            "end": 3011,
+            "end": 3004,
             "line_end": 66,
             "line_start": 66,
             "prefix": " 단위를 각각 보존합니다. [《金匱要略方論》 五苓散](https://jicheng.tw/tcm/book/金匱要略方論/index.html)\n\n> ",
-            "start": 2973,
+            "start": 2966,
             "suffix": "\n\n| 약미 | 금궤 전사본 | 상한론 송본 |\n|---|---|---|\n| [택사](../herbs/alisma.md) | 一兩一分 | 一兩六"
           }
         ],
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/wuling-san.md",
-        "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
-        "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+        "source_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22",
+        "text_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#jinkui-version"
     },
@@ -631,19 +631,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4060,
+              "end": 4053,
               "line_end": 88,
               "line_start": 88,
               "prefix": "-reading.md#historical-fen)\n\n《경방예석(經方例釋)》 하편 오령산의 〔泉案〕은 두 처방문의 수량을 직접 대조합니다.\n\n> ",
-              "start": 4015,
+              "start": 4008,
               "suffix": "\n\n“옛 단위를 살피면 24수가 1량, 6수가 1分이므로 18수는 3分, 1량 6수는 1량 1分, 반량은 2分에 해당하여 표기는 달라도 뜻은 같"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/wuling-san.md",
-          "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
-          "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+          "source_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22",
+          "text_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22"
         },
         "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#wuling-metrology",
         "unit_relations": {
@@ -728,14 +728,14 @@
             "line_start": 46,
             "prefix": "治中第六」. [해당 문헌 확인](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)\n\n**원문 발췌**\n\n> ",
             "start": 1943,
-            "suffix": "\n\n**해석·주치와 배합:** 수습과 기화불리에서 갈증·소변불리 등이 함께 나타나는 문맥입니다. 택사·저령·복령·백출의 이수건비에 계지를 두며,"
+            "suffix": "\n\n**해석·주치와 배합:** 수습과 기화불리에서 갈증·소변불리 등이 함께 나타나는 문맥입니다. 택사·저령·복령·백출의 이수건비와 계지를 함께 "
           }
         ],
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/wuling-san.md",
-        "source_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4",
-        "text_sha256": "63cd56ba4d44d396e05b09f13c3de8c7a8091332654387b53804b97f2a23acb4"
+        "source_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22",
+        "text_sha256": "d27c209b44d10e0d8a86876eaa9f85a8b162d55a72521c70576c6dbe48e35d22"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/wuling-san/#source-dose-original"
     },
@@ -834,8 +834,8 @@
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/xiaojianzhong-tang.md",
-        "source_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36",
-        "text_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36"
+        "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
+        "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#jinkui-dose-original"
     },
@@ -934,8 +934,8 @@
         "offset_unit": "unicode-codepoint",
         "representation": "source-markdown-utf8-sig-lf-v1",
         "source_path": "formulas/xiaojianzhong-tang.md",
-        "source_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36",
-        "text_sha256": "c2af1d5c775ece03c2eec014b95b95a42672c34065348d56d0d49e504476cb36"
+        "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
+        "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
       },
       "source_url": "https://wiki.minseong.co.kr/formulas/xiaojianzhong-tang/#source-dose-original"
     }

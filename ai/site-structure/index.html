@@ -98,9 +98,9 @@
 <meta name="twitter:title" content="AI·검색엔진용 사이트 구조">
 <meta name="twitter:description" content="민성 한의학 아카이브의 AI 탐색 안내. 페이지 색인·본문 JSON·한의학 온톨로지의 역할과 실제 관계 탐색, 출처 앵커·문서 버전·임상근거를 확인하는 방법을 설명합니다.">
 <meta name="archive:document-id" content="MSA-9561CC9BC7568575">
-<meta name="archive:text-sha256" content="bc402d58d326ad522bcdc2234cafe80b1955dfa7db8f2f24552a7c5a4a71bc77">
-<meta name="archive:source-sha256" content="4028d817b40cef530a34dadc41e32abe9a615656b7b89bf1cbefcaaab90eb02b">
-<meta name="archive:commit" content="eba27a5fe1d5c2af3d92124bd37243b19c857de4">
+<meta name="archive:text-sha256" content="e4398724fdc918560b5257bdc5fa0737578bc7c4856f1bfcdcbdd09c826969e7">
+<meta name="archive:source-sha256" content="76130a60724dc362b33d94e8b7e3e6e30ea176d3cdf23d77e0fb6961a5dd8e19">
+<meta name="archive:commit" content="b00df02ed025a75fae75fa4939c6929da99a2cc3">
 </head>
   
   
@@ -6406,7 +6406,7 @@
 </tr>
 </tbody>
 </table>
-<p id="ms-p-228ef79e45af">하루 카드의 날짜는 한국 시간을 기준으로 하며, 절기 당일에는 해당 절기 안내를 우선 표시합니다. 다른 날짜에 순환해서 읽는 절기 카드와 당일 안내를 구분합니다. 일력의 절기 당일 표시는 날짜 전체에 적용되고, 계산기는 절입 시각을 별도로 보여줍니다. 고전 원문·아카이브의 풀이·현대 생활 제안의 역할을 나누어 읽고, 역사적 치료 기록을 현대 치료의 효과 입증으로 바꾸어 인용하지 않습니다.</p>
+<p id="ms-p-46de7f4dfb66">하루 카드의 날짜는 한국 시간을 기준으로 하며, 절기 당일에는 해당 절기 안내를 우선 표시합니다. 다른 날짜에 순환해서 읽는 절기 카드와 당일 안내를 구분합니다. 일력의 절기 당일 표시는 날짜 전체에 적용되고, 계산기는 절입 시각을 별도로 보여줍니다. 고전 원문·아카이브 풀이·현대 생활 제안을 구분하고, 역사적 치료 기록은 해당 시대의 관찰로 인용합니다.</p>
 <h3 id="page-json-navigation">페이지별 본문과 지식 그래프를 구분해 사용합니다<a class="headerlink" href="#page-json-navigation" title="Permanent link">&para;</a></h3>
 <p id="ms-p-83cfc7b01f89"><a href="https://wiki.minseong.co.kr/assets/ai/page-index.json">page-index.json</a>은 각 페이지의 제목·대표 HTML 주소(<code>url</code>)·JSON 주소(<code>document</code>)를 제공합니다. 한 주제의 본문을 읽을 때는 해당 <code>document</code>를 선택하거나 HTML의 JSON 대체 링크를 사용합니다. 페이지별 JSON에는 렌더링한 본문, 실제 제목 앵커, 출처·관련 링크가 담깁니다.</p>
 <h4 id="page-json-fields">본문 JSON의 필드<a class="headerlink" href="#page-json-fields" title="Permanent link">&para;</a></h4>
@@ -6485,7 +6485,7 @@
 </tr>
 </tbody>
 </table>
-<p id="ms-p-798b241a73a4">절의 <code>links</code>는 그 위치에 나타나는 링크 목록입니다. 참고문헌·내부 탐색 링크가 함께 들어갈 수 있으므로, 링크의 존재를 그 절의 모든 주장이 검증되었다는 뜻으로 해석하지 않습니다. 본문의 문헌명·판본·조문, 원방·가감방, 연구 제제와 적용 범위는 인용 과정에서도 유지합니다. <a href="../../guide/editorial-policy/#source-differences">자료 차이의 처리</a> · <a href="../../guide/status-policy/#reading-status">문서 상태 해석</a></p>
+<p id="ms-p-60fac444b44d">절의 <code>links</code>는 그 위치에 나타나는 링크 목록입니다. 각 절의 주장과 연결한 참고문헌의 연구 대상·결과를 대조해 확인합니다. 본문의 문헌명·판본·조문, 원방·가감방, 연구 제제와 적용 범위는 인용 과정에서도 유지합니다. <a href="../../guide/editorial-policy/#source-differences">자료 차이의 처리</a> · <a href="../../guide/status-policy/#reading-status">문서 상태 해석</a></p>
 <h4 id="retrieval-gaps">필드가 없거나 답이 충분하지 않을 때<a class="headerlink" href="#retrieval-gaps" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
@@ -7058,7 +7058,7 @@
 <h3 id="crawler-discovery">검색·수집 도구가 찾는 공개 경로<a class="headerlink" href="#crawler-discovery" title="Permanent link">&para;</a></h3>
 <p id="ms-p-e789efe14b1f"><a href="../../robots.txt">robots.txt</a>는 공개 경로의 수집 설정과 <a href="https://wiki.minseong.co.kr/sitemap.xml">sitemap.xml</a> 주소를 제공합니다. <a href="../../llms.txt">llms.txt</a>는 주제별 대표 자료와 기계 판독용 파일의 역할을 안내하며, 본문 HTML의 JSON 대체 링크와 온톨로지 설명 링크를 통해 실제 자료로 이어집니다. 출처 표기와 자료 활용 범위는 <a href="../../guide/content-use/">콘텐츠 이용 안내</a>에서 확인할 수 있습니다.</p>
 <h2 id="_3">최종 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p id="ms-p-539f56a31194"><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="bc402d58d326" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
+<p id="ms-p-539f56a31194"><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="e4398724fdc9" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
 
 
 
