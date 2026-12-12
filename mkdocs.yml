@@ -15,7 +15,7 @@ extra_javascript:
   - assets/archive-tools/search-core.js?v=20261009-03
   - assets/archive-tools/ai-client.js?v=20261009-03
   - assets/archive-tools/tools.js?v=20261013-full-formulas
-  - assets/korean-search-185.js?v=20261211-fulltext
+  - assets/korean-search-185.js?v=20261212-passages
   - assets/donguisusebowon/reader.js
   - assets/donguibogam/bootstrap.js
   - assets/acupoint-atlas/explorer.js
@@ -53,6 +53,7 @@ hooks:
 - tools/content_provenance.py
 - tools/network_redirects.py
 - tools/agent_readiness.py
+- tools/search_passages.py
 plugins:
 - search:
     lang: ko
