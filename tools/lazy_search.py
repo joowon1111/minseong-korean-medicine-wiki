@@ -20,7 +20,8 @@ SUPPORTED_VERSION = "9.7.0"
 INDEX_REQUEST = 'ze(new URL("search/search_index.json",Or.base))'
 TRACKING_CALLBACK = 'let c=we(),p=a[a.length-1];if(p&&p.length){let[l]=p,{hash:f}=new URL(l.href);'
 PASSAGE_GUARD = (r'if(/^#ms-p-[a-f0-9]{12}$/.test(location.hash)&&'
-                 'document.getElementById(location.hash.slice(1)))return;')
+                 '(document.getElementById(location.hash.slice(1))||'
+                 'document.querySelector(`[data-ms-previous~="${location.hash.slice(1)}"]`)))return;')
 _bundle = None
 
 
