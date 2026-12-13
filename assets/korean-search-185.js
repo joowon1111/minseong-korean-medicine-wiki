@@ -630,7 +630,9 @@
     dismissPassages?.(false);
     clearHighlight();
     if (!/^#ms-p-[a-f0-9]{12}$/.test(location.hash)) return;
-    const target = document.getElementById(location.hash.slice(1));
+    const id = location.hash.slice(1);
+    const target = document.getElementById(id) ||
+      document.querySelector('[data-ms-previous~="' + id + '"]');
     if (!target) return;
     let query;
     try {
