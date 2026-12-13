@@ -47,6 +47,11 @@ jobs:
       - run: python tools/audit_internal_links.py --site
       - run: python tools/audit_page_discovery.py
       - run: python tools/audit_fulltext_search.py
+      - name: Check previously shared passage links
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python tools/check_passage_history.py "$BASE_SHA"
       - run: python tools/audit_content_provenance.py
       - run: python tools/audit_seo.py
       - name: Check English guide on mobile and desktop

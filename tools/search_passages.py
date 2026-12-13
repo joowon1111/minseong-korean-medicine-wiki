@@ -9,10 +9,38 @@ from urllib.parse import unquote
 from search_assets import write_search_assets
 
 rows = {}
+aliases = {}
+REGISTRY = Path(__file__).resolve().parents[1] / "data/search-passage-aliases.json"
+
+
+def passage_key(heading, text):
+    return sha256((heading + "\n" + text).encode()).hexdigest()[:12]
+
+
+def resolve_aliases(history, live, reserved):
+    """Follow only reviewed, document-local replacements. None retires an ID."""
+    targets = {}
+    for old in history:
+        if not re.fullmatch("[a-f0-9]{12}", old) or old in live or "ms-p-" + old in reserved:
+            raise ValueError(f"Invalid or reused historical passage {old}")
+        key, seen = old, set()
+        while key in history:
+            if key in seen:
+                raise ValueError(f"Cyclic passage history at {key}")
+            seen.add(key)
+            key = history[key]
+        if key is None:
+            continue
+        if key not in live or "ms-p-" + key in reserved:
+            raise ValueError(f"Missing passage {key}. Review its replacement or retire it.")
+        targets.setdefault(key, []).append(old)
+    return targets
 
 
 def on_pre_build(config):
     rows.clear()
+    aliases.clear()
+    aliases.update(json.loads(REGISTRY.read_text(encoding="utf-8")))
     path = Path(config.docs_dir) / "assets/korean-search-index.json"
     for row in json.loads(path.read_text(encoding="utf-8")):
         rows[unquote(row["url"])] = row
@@ -58,6 +86,10 @@ class Passages(HTMLParser):
             return
         start = self.source.find(text, self.cursor)
         if start < 0:
+            # A rendered block can lack verified search offsets after an edit.
+            # Keep it eligible only for an explicitly reviewed historical link.
+            if not self.ident:
+                self.blocks.append((self.pos, None, None, self.heading, text))
             return
         self.cursor = start + len(text)
         if not self.ident:
@@ -65,7 +97,8 @@ class Passages(HTMLParser):
 
 
 def on_page_content(html, page, config, files):
-    row = rows.get("/" + unquote(page.url).lstrip("/"))
+    url = "/" + unquote(page.url).lstrip("/")
+    row = rows.get(url)
     if not row:
         return html
     parsed = Passages(html, row)
@@ -75,15 +108,25 @@ def on_page_content(html, page, config, files):
     astral = [m.start() for m in re.finditer(r"[\U00010000-\U0010ffff]", row["text"])]
     def offset(i):
         return i + sum(p < i for p in astral)
-    for pos, start, end, heading, text in parsed.blocks:
-        key = sha256((heading + "\n" + text).encode()).hexdigest()[:12]
+    keys = [passage_key(h, t) for _, _, _, h, t in parsed.blocks]
+    history = aliases.get(url, {})
+    targets = resolve_aliases(history, set(keys), parsed.ids) if history else {}
+    for key, (pos, start, end, heading, _) in zip(keys, parsed.blocks):
         ident = "ms-p-" + key
-        if ident in parsed.ids:
+        if key in targets and keys.count(key) != 1:
+            raise ValueError(f"Ambiguous passage in {url}")
+        if ident in parsed.ids or (start is None and key not in targets):
             continue
-        parsed.ids.add(ident)
-        chunks.extend((html[last:pos], f' id="{ident}"'))
+        chunks.append(html[last:pos])
+        if start is not None:
+            parsed.ids.add(ident)
+            chunks.append(f' id="{ident}"')
+            section = headings.setdefault(heading, len(headings))
+            locations.append([offset(start), offset(end), section, key])
+        if key in targets:
+            previous = " ".join("ms-p-" + k for k in targets[key])
+            chunks.append(f' data-ms-previous="{previous}"')
         last = pos
-        locations.append([offset(start), offset(end), headings.setdefault(heading, len(headings)), key])
     if locations:
         row.update(passages=locations, sections=list(headings))
     return "".join(chunks) + html[last:]
@@ -95,6 +138,20 @@ def on_post_page(output, page, config):
         ids = re.findall(r' id="ms-p-([a-f0-9]{12})"', output)
         if ids != [item[3] for item in row["passages"]]:
             raise ValueError(f"Search passage mismatch in {page.url}")
+    url = "/" + unquote(page.url).lstrip("/")
+    if url in aliases:
+        actual = [key for group in re.findall(r' data-ms-previous="([^"]+)"', output)
+                  for key in group.split()]
+        history = aliases[url]
+        expected = []
+        for old in history:
+            key = old
+            while key in history:
+                key = history[key]
+            if key is not None:
+                expected.append("ms-p-" + old)
+        if sorted(actual) != sorted(expected):
+            raise ValueError(f"Lost historical passage in {url}")
     return output
 
 
