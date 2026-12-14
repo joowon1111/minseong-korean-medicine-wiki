@@ -1585,6 +1585,10 @@
     "6eaa9ac34180": "11473917acc0",
     "f8a974e5771d": "9b75546e0f56"
   },
+  "/conditions/arm-numbness/": {
+    "18340c6023cc": "08e7be6f61e3",
+    "c58f8fa18428": "f3f68fa30efd"
+  },
   "/conditions/assisted-reproduction-support/": {
     "1a70452f68b5": "eb3c396049a0",
     "43d08f268afd": "0fb15e7d7926",
@@ -1916,7 +1920,12 @@
     "5888e27e70e8": "0bc84541d926"
   },
   "/conditions/thoracic-outlet-symptoms/": {
-    "65a0092b1204": "0f8bc6e2eae8"
+    "2ce9b094586e": "c68edb22c29c",
+    "64b11e7058fd": "b9dffe4f1787",
+    "65a0092b1204": "0f8bc6e2eae8",
+    "7ad573663013": "052619c67a00",
+    "9f810510c574": "b9dffe4f1787",
+    "f19288ab02ed": "f2b031728b91"
   },
   "/conditions/tinnitus/": {
     "90d5316ae7d6": "e3bb622dbbc7"
