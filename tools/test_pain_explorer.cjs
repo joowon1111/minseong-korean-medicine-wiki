@@ -45,9 +45,9 @@ test('all published symptom indices keep their destinations after regional addit
   const published={
     "head": [["/conditions/migraine/"],["/conditions/tension-headache/"],["/conditions/cervicogenic-headache/","/conditions/occipital-neuralgia/"]],
     "jaw": [["/conditions/temporomandibular-disorder/"],["/conditions/jaw-clenching-bruxism/"],["/conditions/trigeminal-neuralgia/","/conditions/facial-pain/"]],
-    "neck": [["/conditions/neck-pain/"],["/conditions/cervical-disc-herniation/","/conditions/arm-numbness/"],["/conditions/traffic-accident-sequelae/"]],
+    "neck": [["/conditions/neck-pain/"],["/conditions/cervical-disc-herniation/","/conditions/arm-numbness/","/conditions/thoracic-outlet-symptoms/"],["/conditions/traffic-accident-sequelae/"]],
     "shoulder": [["/conditions/overhead-shoulder-pain/","/conditions/rotator-cuff-pain/"],["/conditions/frozen-shoulder/"],["/conditions/shoulder-pain/"]],
-    "elbow": [["/conditions/tennis-elbow/"],["/conditions/golfer-elbow/"],["/conditions/arm-numbness/"]],
+    "elbow": [["/conditions/tennis-elbow/"],["/conditions/golfer-elbow/"],["/conditions/arm-numbness/","/conditions/thoracic-outlet-symptoms/"]],
     "wrist": [["/conditions/wrist-pain/"],["/conditions/dequervain/"],["/conditions/carpal-tunnel/"],["/conditions/trigger-finger/"]],
     "back": [["/conditions/thoracic-back-pain/","/conditions/scapular-pain/"],["/conditions/intercostal-neuralgia/"],["/conditions/shingles/"]],
     "chest": [["/conditions/chest-tightness/"],["/conditions/intercostal-neuralgia/","/conditions/thoracic-back-pain/"],["/conditions/flank-pain/"]],
