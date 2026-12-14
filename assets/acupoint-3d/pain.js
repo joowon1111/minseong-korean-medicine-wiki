@@ -18,7 +18,7 @@
     ], guide: 'temporomandibular-disorder' },
     { id: 'neck', label: '목·뒷목', at: [0,146,-3], symptoms: [
       symptom('목이 뻣뻣하고 돌릴 때 아파요', condition('neck-pain','목통증의 원인·치료 보기')),
-      symptom('목에서 어깨·팔까지 아프고 저려요', condition('cervical-disc-herniation','목디스크·경추 신경근병증 보기'), condition('arm-numbness','팔·손 저림 비교하기')),
+      symptom('목에서 어깨·팔까지 아프고 저려요', condition('cervical-disc-herniation','목디스크·경추 신경근병증 보기'), condition('arm-numbness','팔·손 저림 비교하기'), condition('thoracic-outlet-symptoms','팔을 들 때 심해지는 저림·흉곽출구 증상 보기')),
       symptom('교통사고 뒤 목이 아프고 뻣뻣해요', condition('traffic-accident-sequelae','교통사고 후유증과 경과 보기'))
     ], guide: 'neck-pain' },
     { id: 'shoulder', label: '어깨', at: [20,138,0], symptoms: [
@@ -30,9 +30,9 @@
     { id: 'elbow', label: '팔꿈치·팔', at: [24,113,0], symptoms: [
       symptom('물건을 들거나 쥘 때 팔꿈치 바깥쪽이 아파요', condition('tennis-elbow','테니스엘보 보기')),
       symptom('팔꿈치 안쪽이 아프고 손을 쓰면 심해져요', condition('golfer-elbow','골프엘보 보기')),
-      symptom('팔에서 손가락까지 저리고 찌릿해요', condition('arm-numbness','팔·손 저림의 분포와 원인 보기')),
+      symptom('팔에서 손가락까지 저리고 찌릿해요', condition('arm-numbness','팔·손 저림의 분포와 원인 보기'), condition('thoracic-outlet-symptoms','팔을 들 때 심해지는 저림·흉곽출구 증상 보기')),
       symptom('팔꿈치를 굽히면 약지·새끼손가락이 저려요', article('/nerve-entrapment/ulnar-entrapment/','척골신경 포착의 감별·치료·손 기능 회복 보기'))
-    ], guide: 'arm-numbness' },
+    ], safety: '한쪽 팔이 갑자기 붓거나 파래지면 즉시 응급실로 가세요. 손이 갑자기 차고 창백하며 심하게 아프거나 갑작스러운 숨참·가슴통증이 있으면 119에 연락하세요.', guide: 'arm-numbness' },
     { id: 'wrist', label: '손목·손', at: [27,87,3], symptoms: [
       symptom('손목을 짚거나 움직일 때 아파요', condition('wrist-pain','손목통증 보기')),
       symptom('엄지 쪽 손목이 아프고 들 때 불편해요', condition('dequervain','드퀘르벵 건초염 보기')),
