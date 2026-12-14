@@ -179,6 +179,34 @@ tags: [본초학, 처방구성, 원문약명]
 
 - [목향순기산 — 잡병원류서촉 종창 7미형](../formulas/xiangsha-liujunzi-tang.md#muxiang-shunqi-swelling-seven): 제조량과 매회량을 각각 확인합니다.
 
+## 우황 — 牛黃 {#bovine-calculus-source-name}
+
+세 수록형 모두 12의 숫자가 보이지만 국방은 1냥 2전, 나머지는 1전 2분입니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
+## 대두황권 — 大豆黃卷 {#soybean-sprout-source-name}
+
+콩을 발아시킨 약재입니다. 국방에는 부수어 볶는 과정이 적혀 있습니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
+## 용뇌 — 龍腦 {#longnao-source-name}
+
+국방에서 따로 갈아 합치는 방향성 재료입니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
+## 백렴 — 白蘞 {#bailian-source-name}
+
+국방의 白歛을 함께 표기합니다. 동의보감의 7분 반과 태음인 신정방의 7분을 구별합니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
+## 주사 — 朱砂 {#cinnabar-source-name}
+
+황화수은 광물입니다. 동의보감 우황청심원에는 수비한 주사를 쓰며 국방과 태음인 신정방의 해당 목록에는 없습니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
+## 웅황 — 雄黃 {#realgar-source-name}
+
+황화비소 광물입니다. 국방과 동의보감에 모두 보이며 주사와 구별합니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
+## 금박 — 金箔 {#gold-leaf-source-name}
+
+환을 싸는 몫은 전체 장수에 포함됩니다. 국방은 1,200장 중 400장, 동의보감은 120장 중 40장, 태음인 신정방은 70장 중 20장입니다. [우황청심원 출전 비교](../formulas/uhwang-cheongsim-won.md#compare)
+
 ## 출전별 구성 처방과 조제 조건 {#ontology-herb-formula-sources}
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->

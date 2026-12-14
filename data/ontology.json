@@ -12513,6 +12513,109 @@
         "청훈화담탕",
         "清暈化痰湯"
       ]
+    },
+    {
+      "id": "bovine-calculus-source-name",
+      "type": "Herb",
+      "label": "우황",
+      "page": "herbs/formulary-material-names.md#bovine-calculus-source-name",
+      "definition": "세 수록형 모두 12의 숫자가 보이지만 국방은 1냥 2전, 나머지는 1전 2분입니다.",
+      "aliases": [
+        "牛黃"
+      ]
+    },
+    {
+      "id": "soybean-sprout-source-name",
+      "type": "Herb",
+      "label": "대두황권",
+      "page": "herbs/formulary-material-names.md#soybean-sprout-source-name",
+      "definition": "콩을 발아시킨 약재입니다. 국방에는 부수어 볶는 과정이 적혀 있습니다.",
+      "aliases": [
+        "大豆黃卷"
+      ]
+    },
+    {
+      "id": "longnao-source-name",
+      "type": "Herb",
+      "label": "용뇌",
+      "page": "herbs/formulary-material-names.md#longnao-source-name",
+      "definition": "국방에서 따로 갈아 합치는 방향성 재료입니다.",
+      "aliases": [
+        "龍腦"
+      ]
+    },
+    {
+      "id": "bailian-source-name",
+      "type": "Herb",
+      "label": "백렴",
+      "page": "herbs/formulary-material-names.md#bailian-source-name",
+      "definition": "국방의 白歛을 함께 표기합니다. 동의보감의 7분 반과 태음인 신정방의 7분을 구별합니다.",
+      "aliases": [
+        "白蘞"
+      ]
+    },
+    {
+      "id": "cinnabar-source-name",
+      "type": "Herb",
+      "label": "주사",
+      "page": "herbs/formulary-material-names.md#cinnabar-source-name",
+      "definition": "황화수은 광물입니다. 동의보감 우황청심원에는 수비한 주사를 쓰며 국방과 태음인 신정방의 해당 목록에는 없습니다.",
+      "aliases": [
+        "朱砂"
+      ]
+    },
+    {
+      "id": "realgar-source-name",
+      "type": "Herb",
+      "label": "웅황",
+      "page": "herbs/formulary-material-names.md#realgar-source-name",
+      "definition": "황화비소 광물입니다. 국방과 동의보감에 모두 보이며 주사와 구별합니다.",
+      "aliases": [
+        "雄黃"
+      ]
+    },
+    {
+      "id": "gold-leaf-source-name",
+      "type": "Herb",
+      "label": "금박",
+      "page": "herbs/formulary-material-names.md#gold-leaf-source-name",
+      "definition": "환을 싸는 몫은 전체 장수에 포함됩니다. 국방은 1,200장 중 400장, 동의보감은 120장 중 40장, 태음인 신정방은 70장 중 20장입니다.",
+      "aliases": [
+        "金箔"
+      ]
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang",
+      "type": "Formula",
+      "label": "우황청심원 — 태평혜민화제국방 수록형",
+      "page": "formulas/uhwang-cheongsim-won.md#jufang",
+      "definition": "권1 「治諸風」의 牛黃清心圓은 말을 하기 어렵고 팔다리를 뜻대로 움직이지 못하는 증상과 함께 심계·건망·현훈·담연옹색을 열거합니다. 행인과 두 뿔의 가루, 우황·사향·웅황·용뇌 등을 따로 다룬 뒤 나머지 고운 가루와 합칩니다. 찐 대추는 껍질과 씨를 빼고 으깨 연밀과 함께 반죽합니다. 한 냥에 열 환을 빚고 금박을 입힙니다.",
+      "aliases": [
+        "우황청심원",
+        "牛黃清心圓"
+      ]
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui",
+      "type": "Formula",
+      "label": "우황청심원 — 동의보감 수록형",
+      "page": "formulas/uhwang-cheongsim-won.md#dongui",
+      "definition": "잡병편 권2 「풍」의 牛黃淸心元은 《고금의감》을 출전으로 밝힙니다. 중풍으로 갑자기 쓰러지고 말을 못 하거나 입과 눈이 비뚤어지는 양상을 기록했습니다. 대추고와 연밀로 반죽하여 한 냥에 열 환을 빚습니다. 아래 분량은 《동의보감》을 따릅니다.",
+      "aliases": [
+        "우황청심원",
+        "牛黃淸心元"
+      ]
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum",
+      "type": "Formula",
+      "label": "우황청심원 — 동의수세보원 태음인 신정방 수록형",
+      "page": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "definition": "권4 「신정태음인병응용요약이십사방」에 실린 태음인 처방입니다. 오매를 쪄서 씨를 빼고 과육으로 고를 만듭니다. 약가루를 오매고로 반죽해 한 냥에 스무 환을 빚습니다. 이 대목에는 연밀이 따로 적혀 있지 않습니다.",
+      "aliases": [
+        "우황청심원",
+        "牛黃淸心元"
+      ]
     }
   ],
   "predicates": {
@@ -46079,6 +46182,715 @@
       "source": "conditions/dizziness.md#qingyun-huatan-wanbing-version",
       "scope": "만병회춘 眩暈 수록형. 기본 12미와 생강 三片 전탕을 구분하고 기허·열·혈허의 조건부 가감은 기본 구성에 포함하지 않는다. 分 원문 단위 보존. 전탕 추가재료. 三片. 방후의 조건별 가감약은 기본 약미에 추가하지 않는다.",
       "quote": "한 제를 썰어 생강 三片을 더하고 물에 달여 따뜻하게 복용한다는 기록입니다. 分은 수록본의 원문 단위로 보존합니다. 방후는 기허에 인삼 七分과 백출, 열에 황련 六分, 혈허에 천궁·당귀 각 一錢을 더하는 가감을 따로 싣습니다. **백출의 가미량은 이 문장에 없으며**, 기본방의 천궁 八分과 방후의 천궁 一錢도 각각의 기록으로 구분합니다."
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--dioscorea",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "dioscorea",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 산약 7냥",
+      "quote": "| [산약](../herbs/dioscorea.md) | 7냥 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--licorice",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 감초 5냥",
+      "quote": "| [감초](../herbs/licorice.md) | 5냥 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--ginseng",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 인삼 2냥 반",
+      "quote": "| [인삼](../herbs/ginseng.md)·[신곡](../herbs/massa-medicata-fermentata.md) | 2냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--massa-medicata-fermentata",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "massa-medicata-fermentata",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 신곡 2냥 반",
+      "quote": "| [인삼](../herbs/ginseng.md)·[신곡](../herbs/massa-medicata-fermentata.md) | 2냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--cattail-pollen",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "cattail-pollen",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 포황 2냥 반",
+      "quote": "| [포황](../herbs/cattail-pollen.md) | 2냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--rhinoceros-horn-history",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "rhinoceros-horn-history",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 서각 2냥",
+      "quote": "| [서각](../herbs/rhinoceros-horn-history.md) | 2냥 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--soybean-sprout-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "soybean-sprout-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 대두황권 1냥7전 반",
+      "quote": "| [대두황권](../herbs/formulary-material-names.md#soybean-sprout-source-name) | 1냥7전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--cinnamon-bark",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "cinnamon-bark",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 육계 1냥7전 반",
+      "quote": "| [육계](../herbs/cinnamon-bark.md)·[아교](../herbs/donkey-hide-gelatin.md) | 1냥7전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--donkey-hide-gelatin",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "donkey-hide-gelatin",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 아교 1냥7전 반",
+      "quote": "| [육계](../herbs/cinnamon-bark.md)·[아교](../herbs/donkey-hide-gelatin.md) | 1냥7전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--ophiopogon",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 맥문동 1냥 반",
+      "quote": "| [맥문동](../herbs/ophiopogon.md)·[황금](../herbs/scutellaria.md) | 1냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--scutellaria",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "scutellaria",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 황금 1냥 반",
+      "quote": "| [맥문동](../herbs/ophiopogon.md)·[황금](../herbs/scutellaria.md) | 1냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--white-peony",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 백작약 1냥 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--angelica",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 당귀 1냥 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--saposhnikovia",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "saposhnikovia",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 방풍 1냥 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--atractylodes",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 백출 1냥 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1냥 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--platycodon",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 길경 1냥2전 반",
+      "quote": "| [길경](../herbs/platycodon.md)·[행인](../herbs/apricot-kernel.md) | 1냥2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--apricot-kernel",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "apricot-kernel",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 행인 1냥2전 반",
+      "quote": "| [길경](../herbs/platycodon.md)·[행인](../herbs/apricot-kernel.md) | 1냥2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--bupleurum",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "bupleurum",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 시호 1냥2전 반",
+      "quote": "| [시호](../herbs/bupleurum.md)·[백복령](../herbs/poria.md)·[천궁](../herbs/chuanxiong.md) | 1냥2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--white-poria",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "white-poria",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 백복령 1냥2전 반",
+      "quote": "| [시호](../herbs/bupleurum.md)·[백복령](../herbs/poria.md)·[천궁](../herbs/chuanxiong.md) | 1냥2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--chuanxiong",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 천궁 1냥2전 반",
+      "quote": "| [시호](../herbs/bupleurum.md)·[백복령](../herbs/poria.md)·[천궁](../herbs/chuanxiong.md) | 1냥2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--bovine-calculus-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "bovine-calculus-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 우황 1냥2전",
+      "quote": "| [우황](../herbs/formulary-material-names.md#bovine-calculus-source-name) | 1냥2전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--antelope-horn-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "antelope-horn-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 영양각 1냥",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1냥 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--moschus",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "moschus",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 사향 1냥",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1냥 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--longnao-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "longnao-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 용뇌 1냥",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1냥 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--realgar-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "realgar-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 웅황 8전",
+      "quote": "| [웅황](../herbs/formulary-material-names.md#realgar-source-name) | 8전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--bailian-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "bailian-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 백렴 7전 반",
+      "quote": "| [백렴](../herbs/formulary-material-names.md#bailian-source-name) | 7전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--dried-ginger",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "dried-ginger",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 기본 구성 · 건강 7전 반",
+      "quote": "| [건강](../herbs/dried-ginger.md) | 7전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--gold-leaf-source-name",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "gold-leaf-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 제환 재료 · 금박 1,200장(환의 400장)",
+      "quote": "| [금박](../herbs/formulary-material-names.md#gold-leaf-source-name) | 1,200장(환의 400장) |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--jujube-fruit",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 제환 재료 · 대조 100알",
+      "quote": "| [대조](../herbs/jujube-fruit.md) | 100알 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-jufang--containsHerb--honey",
+      "subject": "uhwang-cheongsim-won-jufang",
+      "predicate": "containsHerb",
+      "object": "honey",
+      "source": "formulas/uhwang-cheongsim-won.md#jufang",
+      "scope": "우황청심원 — 태평혜민화제국방 수록형. 제환 재료 · 봉밀 연밀·분량 미기재",
+      "quote": "| [봉밀](../herbs/honey.md) | 연밀·분량 미기재 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--dioscorea",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "dioscorea",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 산약 7전",
+      "quote": "| [산약](../herbs/dioscorea.md) | 7전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--licorice",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 감초 5전",
+      "quote": "| [감초](../herbs/licorice.md) | 5전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--ginseng",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "ginseng",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 인삼 2전 반",
+      "quote": "| [인삼](../herbs/ginseng.md)·[신곡](../herbs/massa-medicata-fermentata.md) | 2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--massa-medicata-fermentata",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "massa-medicata-fermentata",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 신곡 2전 반",
+      "quote": "| [인삼](../herbs/ginseng.md)·[신곡](../herbs/massa-medicata-fermentata.md) | 2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--cattail-pollen",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "cattail-pollen",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 포황 2전 반",
+      "quote": "| [포황](../herbs/cattail-pollen.md) | 2전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--rhinoceros-horn-history",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "rhinoceros-horn-history",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 서각 2전",
+      "quote": "| [서각](../herbs/rhinoceros-horn-history.md) | 2전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--soybean-sprout-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "soybean-sprout-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 대두황권 1전7분 반",
+      "quote": "| [대두황권](../herbs/formulary-material-names.md#soybean-sprout-source-name) | 1전7분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--cinnamon-bark",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "cinnamon-bark",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 육계 1전7분 반",
+      "quote": "| [육계](../herbs/cinnamon-bark.md)·[아교](../herbs/donkey-hide-gelatin.md) | 1전7분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--donkey-hide-gelatin",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "donkey-hide-gelatin",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 아교 1전7분 반",
+      "quote": "| [육계](../herbs/cinnamon-bark.md)·[아교](../herbs/donkey-hide-gelatin.md) | 1전7분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--ophiopogon",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 맥문동 1전 반",
+      "quote": "| [맥문동](../herbs/ophiopogon.md)·[황금](../herbs/scutellaria.md) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--scutellaria",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "scutellaria",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 황금 1전 반",
+      "quote": "| [맥문동](../herbs/ophiopogon.md)·[황금](../herbs/scutellaria.md) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--white-peony",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "white-peony",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 백작약 1전 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--angelica",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "angelica",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 당귀 1전 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--saposhnikovia",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "saposhnikovia",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 방풍 1전 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--atractylodes",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "atractylodes",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 백출 1전 반",
+      "quote": "| [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[방풍](../herbs/saposhnikovia.md)·[백출](../herbs/atractylodes.md) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--cinnabar-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "cinnabar-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 주사 1전 반",
+      "quote": "| [주사](../herbs/formulary-material-names.md#cinnabar-source-name) | 1전 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--platycodon",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 길경 1전2분 반",
+      "quote": "| [길경](../herbs/platycodon.md)·[행인](../herbs/apricot-kernel.md) | 1전2분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--apricot-kernel",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "apricot-kernel",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 행인 1전2분 반",
+      "quote": "| [길경](../herbs/platycodon.md)·[행인](../herbs/apricot-kernel.md) | 1전2분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--bupleurum",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "bupleurum",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 시호 1전2분 반",
+      "quote": "| [시호](../herbs/bupleurum.md)·[백복령](../herbs/poria.md)·[천궁](../herbs/chuanxiong.md) | 1전2분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--white-poria",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "white-poria",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 백복령 1전2분 반",
+      "quote": "| [시호](../herbs/bupleurum.md)·[백복령](../herbs/poria.md)·[천궁](../herbs/chuanxiong.md) | 1전2분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--chuanxiong",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "chuanxiong",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 천궁 1전2분 반",
+      "quote": "| [시호](../herbs/bupleurum.md)·[백복령](../herbs/poria.md)·[천궁](../herbs/chuanxiong.md) | 1전2분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--bovine-calculus-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "bovine-calculus-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 우황 1전2분",
+      "quote": "| [우황](../herbs/formulary-material-names.md#bovine-calculus-source-name) | 1전2분 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--antelope-horn-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "antelope-horn-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 영양각 1전",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--moschus",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "moschus",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 사향 1전",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--longnao-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "longnao-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 용뇌 1전",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1전 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--realgar-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "realgar-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 웅황 8분",
+      "quote": "| [웅황](../herbs/formulary-material-names.md#realgar-source-name) | 8분 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--bailian-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "bailian-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 백렴 7분 반",
+      "quote": "| [백렴](../herbs/formulary-material-names.md#bailian-source-name) | 7분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--dried-ginger",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "dried-ginger",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 기본 구성 · 건강 7분 반",
+      "quote": "| [건강](../herbs/dried-ginger.md) | 7분 반 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--gold-leaf-source-name",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "gold-leaf-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 제환 재료 · 금박 120장(환의 40장)",
+      "quote": "| [금박](../herbs/formulary-material-names.md#gold-leaf-source-name) | 120장(환의 40장) |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--jujube-fruit",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 제환 재료 · 대조 20알",
+      "quote": "| [대조](../herbs/jujube-fruit.md) | 20알 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-dongui--containsHerb--honey",
+      "subject": "uhwang-cheongsim-won-dongui",
+      "predicate": "containsHerb",
+      "object": "honey",
+      "source": "formulas/uhwang-cheongsim-won.md#dongui",
+      "scope": "우황청심원 — 동의보감 수록형. 제환 재료 · 봉밀 연밀·분량 미기재",
+      "quote": "| [봉밀](../herbs/honey.md) | 연밀·분량 미기재 |"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--formulaOfConstitution--sasang-taeeumin",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "formulaOfConstitution",
+      "object": "sasang-taeeumin",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 신정방 소속",
+      "quote": "권4 「신정태음인병응용요약이십사방」에 실린 태음인 처방입니다. 오매를 쪄서 씨를 빼고 과육으로 고를 만듭니다. 약가루를 오매고로 반죽해 한 냥에 스무 환을 빚습니다. 이 대목에는 연밀이 따로 적혀 있지 않습니다.",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--dioscorea",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "dioscorea",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 산약 7전",
+      "quote": "| [산약](../herbs/dioscorea.md) | 7전 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--cattail-pollen",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "cattail-pollen",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 포황 2전 반",
+      "quote": "| [포황](../herbs/cattail-pollen.md) | 2전 반 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--rhinoceros-horn-history",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "rhinoceros-horn-history",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 서각 2전",
+      "quote": "| [서각](../herbs/rhinoceros-horn-history.md) | 2전 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--soybean-sprout-source-name",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "soybean-sprout-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 대두황권 1전7분",
+      "quote": "| [대두황권](../herbs/formulary-material-names.md#soybean-sprout-source-name) | 1전7분 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--ophiopogon",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "ophiopogon",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 맥문동 1전 반",
+      "quote": "| [맥문동](../herbs/ophiopogon.md)·[황금](../herbs/scutellaria.md) | 1전 반 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--scutellaria",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "scutellaria",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 황금 1전 반",
+      "quote": "| [맥문동](../herbs/ophiopogon.md)·[황금](../herbs/scutellaria.md) | 1전 반 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--platycodon",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 길경 1전3분",
+      "quote": "| [길경](../herbs/platycodon.md)·[행인](../herbs/apricot-kernel.md) | 1전3분 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--apricot-kernel",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "apricot-kernel",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 행인 1전3분",
+      "quote": "| [길경](../herbs/platycodon.md)·[행인](../herbs/apricot-kernel.md) | 1전3분 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--bovine-calculus-source-name",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "bovine-calculus-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 우황 1전2분",
+      "quote": "| [우황](../herbs/formulary-material-names.md#bovine-calculus-source-name) | 1전2분 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--antelope-horn-source-name",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "antelope-horn-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 영양각 1전",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1전 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--moschus",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "moschus",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 사향 1전",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1전 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--longnao-source-name",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "longnao-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 용뇌 1전",
+      "quote": "| [영양각](../herbs/formulary-material-names.md#antelope-horn-source-name)·[사향](../herbs/moschus.md)·[용뇌](../herbs/formulary-material-names.md#longnao-source-name) | 1전 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--bailian-source-name",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "bailian-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 기본 구성 · 백렴 7분",
+      "quote": "| [백렴](../herbs/formulary-material-names.md#bailian-source-name) | 7분 |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--gold-leaf-source-name",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "gold-leaf-source-name",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 제환 재료 · 금박 70장(환의 20장)",
+      "quote": "| [금박](../herbs/formulary-material-names.md#gold-leaf-source-name) | 70장(환의 20장) |",
+      "evidence_layer": "classical-text"
+    },
+    {
+      "id": "uhwang-cheongsim-won-taeeum--containsHerb--mume-fruit",
+      "subject": "uhwang-cheongsim-won-taeeum",
+      "predicate": "containsHerb",
+      "object": "mume-fruit",
+      "source": "formulas/uhwang-cheongsim-won.md#taeeum",
+      "scope": "우황청심원 — 동의수세보원 태음인 신정방 수록형. 제환 재료 · 오매 20알",
+      "quote": "| [오매](../herbs/mume-fruit.md) | 20알 |",
+      "evidence_layer": "classical-text"
     }
   ]
 }
