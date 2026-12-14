@@ -162,6 +162,7 @@ last_reviewed: '2026-09-21'
 - [억간산·억간산가진피반하](yigan-san.md) — 신경과민·불면, 일본 ‘짜증약’의 구성·허가사항과 임상연구
 - [시호가용골모려탕](chaihu-jia-longgu-muli-tang.md) — 흉만·번경·심계·수면 불안정의 복합 증후와 불면·정서 임상연구
 
+- [우황청심원](uhwang-cheongsim-won.md) — 국방·동의보감·태음인 신정방의 약량과 제법, 천왕보심단과의 감별
 - [청심보혈탕](qingxin-buxue-tang.md) · [청심온담탕](qingxin-wendan-tang.md) · [자음녕신탕·자음영신탕](ziyin-ningshen-tang.md) — 심씨존생서의 혈분·담·허약·번조 배합 비교
 
 - [영지화담탕·녕지화담탕](ningzhi-huatan-tang.md) — 심씨존생서의 화담·안신·보익 9미와 경과에 따른 양혈 기록

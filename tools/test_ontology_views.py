@@ -339,10 +339,23 @@ class OntologyViews(unittest.TestCase):
             with self.assertRaises(ValueError):
                 views.on_page_markdown(views.HERB_MARKER, page=page, config=config, files=[])
 
+    def test_uhwang_source_links_by_material(self):
+        for slug, sources in {
+            'moschus': {'jufang', 'dongui', 'taeeum'},
+            'jujube-fruit': {'jufang', 'dongui'},
+            'dried-ginger': {'jufang', 'dongui'},
+            'mume-fruit': {'taeeum'},
+        }.items():
+            with self.subTest(herb=slug):
+                table = views.herb_formula_table(self.payload, f'herbs/{slug}.md')
+                for anchor in ('jufang', 'dongui', 'taeeum'):
+                    link = f'uhwang-cheongsim-won/#{anchor}'
+                    self.assertEqual(link in table, anchor in sources)
+
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 86, 'jujube-fruit': 64, 'cinnamon-twig': 30,
-                    'pinellia': 47, 'moschus': 2, 'cervi-parvum-cornu': 3,
-                    'cornus-fructus': 12, 'dried-ginger': 26}
+        expected = {'fresh-ginger': 86, 'jujube-fruit': 66, 'cinnamon-twig': 30,
+                    'pinellia': 47, 'moschus': 5, 'cervi-parvum-cornu': 3,
+                    'cornus-fructus': 12, 'dried-ginger': 28}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
                 source = 'herbs/' + slug + '.md'
