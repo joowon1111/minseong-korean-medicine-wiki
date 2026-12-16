@@ -1337,7 +1337,19 @@
   },
   "/authority/formulas/kidney-disease-herbal-map/": {
     "0bbafb0363d1": "752e80dd7250",
-    "6cb31c576fda": "0bbafb0363d1"
+    "1ce64aff8f53": "8594f090577f",
+    "22a5c0ed70a9": "eeea9bfd347f",
+    "27d6092630b1": "752e80dd7250",
+    "6aecb0a6d07c": "752e80dd7250",
+    "6cb31c576fda": "0bbafb0363d1",
+    "8e97aadf70cc": "eeea9bfd347f",
+    "9d32e5521b6e": "eeea9bfd347f",
+    "afe24ccd19e1": "b2ee0c8bf691",
+    "b4c6c7f41a65": "752e80dd7250",
+    "cc95d65c06c6": "752e80dd7250",
+    "d9b7aecb34ba": "eeea9bfd347f",
+    "d9b98b9e2ab6": "752e80dd7250",
+    "dac700b8efff": "eeea9bfd347f"
   },
   "/authority/formulas/liuwei-dihuang-wan/": {
     "0e0fdb0c70d1": "72377d9ff641"
@@ -1653,6 +1665,14 @@
   "/conditions/chronic-fatigue/": {
     "0b9a4d6120f4": "40194c079886",
     "4f168b285eab": "829eaf364662"
+  },
+  "/conditions/chronic-kidney-disease/": {
+    "3f289b61874c": "d9450a8db7d6",
+    "5abcc29be922": "ee7a042fb6c7",
+    "7cd236120c43": "ee7a042fb6c7",
+    "a973fbaced34": "ee7a042fb6c7",
+    "cdb2b8be8b9c": "ee7a042fb6c7",
+    "fffea265f2b6": "459e59b9fdaa"
   },
   "/conditions/chronic-prostatitis/": {
     "61e99d4c698d": "945c78fd5286",
