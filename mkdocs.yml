@@ -1091,6 +1091,7 @@ nav:
       - 갑상선 검사·TSH: conditions/thyroid-lab.md
       - 갑상선기능저하증: conditions/hypothyroidism.md
       - 갑상선기능항진증: conditions/hyperthyroidism.md
+      - 단백뇨·거품뇨와 신증후군: conditions/proteinuria.md
       - 급성 신손상·크레아티닌 상승: conditions/acute-kidney-injury.md
       - 만성콩팥병·만성신장병: conditions/chronic-kidney-disease.md
       - 당뇨병성 콩팥병·미세알부민뇨: conditions/diabetic-kidney-disease.md
@@ -1100,6 +1101,7 @@ nav:
       - 과민성방광: conditions/overactive-bladder.md
       - 혈뇨·요잠혈: conditions/hematuria.md
       - 방광염·반복 요로감염: conditions/cystitis.md
+      - 요폐·잔뇨와 융폐: conditions/urinary-retention.md
       - 전립선비대증: conditions/benign-prostatic-hyperplasia.md
       - 빈뇨·배뇨일지: conditions/frequent-urination.md
       - 만성전립선염·골반통: conditions/chronic-prostatitis.md
