@@ -8,14 +8,20 @@ description: "만성콩팥병·당뇨병성 콩팥병의 황기·황촉규 직�
 [황기 임상연구](#astragalus-rct) · [중국·프랑스 공동시험](#huangkui-france-china) · [간·신장 안전성](../../herbal-integrated/safety.md#safety-evidence-guide)
 
 ## 만성신장질환
-- 2024 meta-analysis에서 한약치료는 전체 임상효과를 높이고 serum creatinine을 감소시키며 eGFR을 증가시켰습니다. 24시간 단백뇨도 개선되었습니다. PMID `38334322`.
+
+[만성신장병의 변증과 주요 처방](../../conditions/chronic-kidney-disease.md#renal-prescriptions)을 살필 때는 먼저 콩팥이 손상된 원인을 확인합니다. 같은 단백뇨라도 IgA신증 연구에서는 하루 동안 소변으로 빠진 단백질의 양을, 아래 당뇨병성 콩팥병 연구에서는 주로 알부민뇨와 여과기능을 평가했습니다.
+
+### IgA신증에서 황촉규와 로사르탄을 비교한 결과 {#iga-huangkui}
+
+[조직검사로 IgA신증을 확인한 성인](../../conditions/chronic-kidney-disease.md#iga-biopsy) 1,470명을 대상으로 한 중국 다기관 무작위 이중눈가림 비열등성 시험입니다. 두 군 모두 시험약과 상대 약을 닮은 위약을 함께 받았습니다. 참여자의 평균 eGFR은 95mL/min/1.73㎡, 하루 단백뇨는 평균 1.2g이었습니다.
+
+48주 후 하루 단백뇨가 황촉규 제제군에서 평균 **230mg**, 로사르탄군에서 **253mg** 줄었습니다. 논문에 보고된 감소량 차이는 −23.32mg(95% 신뢰구간 −123.2~76.6mg)으로, 황촉규가 더 우수하다는 결과는 없었습니다. 두 약을 함께 썼을 때의 추가 효과는 이 시험으로 알 수 없습니다.
+
+하루 단백뇨가 3g을 넘거나 eGFR이 45 미만인 환자에게 같은 결과를 기대하기는 어렵습니다. 48주간 단백뇨를 비교한 결과만으로 장기 신부전 예방 효과까지 같다고 볼 수 없어 신장보호 약제를 임의로 교체해서는 안 됩니다. [시험 원문 정보와 연구 한계, PMID 32535481](https://pubmed.ncbi.nlm.nih.gov/32535481/)
 
 ## 당뇨병성 신장질환
-- 2024 evidence mapping: **1,926 RCT + 110 systematic review/meta-analysis**를 분석했으며, 94개 근거자료에서 한약치료의 긍정적 효과가 확인되었습니다. PMID `38601203`.
-- 육미지황환 → 초기 DKD 11 RCT·1,007명, PMID `42051693`
-- 육미지황환 계열 → 단백뇨 14개 연구, PMID `30356440`
-- Tangshen Formula → 4 RCT·639명, PMID `40589511`
-- 승강산 계열 → 23 RCT·1,682명, PMID `39109075`
+
+표준치료에 육미지황 계열 가감방이나 황기를 더한 시험에서는 **eGFR 감소 속도**에 차이가 있었고 알부민뇨의 군 간 차이는 뚜렷하지 않았습니다. 반면 황촉규와 이르베사르탄 병용시험에서는 **알부민뇨**에 차이가 있었고 eGFR 차이는 뚜렷하지 않았습니다. 세 연구는 서로 다른 환자를 모집했으므로 수치만으로 처방의 우열을 매길 수 없습니다.
 
 ## 육미 계열·경옥고·공진단의 근거 비교 {#renal-formula-comparison}
 
@@ -43,21 +49,12 @@ description: "만성콩팥병·당뇨병성 콩팥병의 황기·황촉규 직�
 
 Chan KW et al. *Add-on astragalus in type 2 diabetes and chronic kidney disease: A multi-center, assessor-blind, randomized controlled trial.* *Phytomedicine.* 2024;130:155457. [PMID 38810556](https://pubmed.ncbi.nlm.nih.gov/38810556/) · [DOI 10.1016/j.phymed.2024.155457](https://doi.org/10.1016/j.phymed.2024.155457) · [홍콩대 연구정보](https://hub.hku.hk/handle/10722/351312)
 
-### 국내 황기 증례: eGFR 47에서 72로 {#astragalus-korean-case}
+<span id="astragalus-korean-case"></span>
+<span id="astragalus-japan-series"></span>
 
-2014년 *Endocrinology, Diabetes & Metabolism Case Reports*에는 당뇨병 병력 30년인 62세 환자의 황기 추출물 치료 사례가 실렸습니다. **1개월 뒤 eGFR이 47에서 72mL/min/1.73m²로 증가**했고 이후 1개월 추적에서도 유지됐으며, 단백뇨 감소가 함께 보고됐습니다.
+### 황기 함유 처방을 비교할 때
 
-여기서 **72는 백분율이 아니라 eGFR의 도달값**입니다. 1명의 단기 경과이므로 개선 가능성을 보여주는 임상 사례로 읽고, 집단의 성공률이나 신장기능 ‘72% 회복’으로 표현하지 않습니다. 단일 사례의 변화에는 동반 치료와 검사 변동도 영향을 줄 수 있습니다.
-
-*Effect of Astragalus membranaceus extract on diabetic nephropathy.* 2014;140063. [PMID 25298884](https://pubmed.ncbi.nlm.nih.gov/25298884/) · [DOI 10.1530/EDM-14-0063](https://doi.org/10.1530/EDM-14-0063) · [PMC 원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC4176648/)
-
-### 일본 황기 함유 처방 37명 관찰연구 {#astragalus-japan-series}
-
-게이오대 연구진의 2022년 후향적 자기대조 사례군은 경도·중등도 CKD 환자 37명에서 황기 함유 처방 전후를 비교했습니다. 평균 eGFR은 **66±12에서 70±14mL/min/1.73m²로 증가**했으며(P<0.001), 의무기록에 중증 이상반응은 보고되지 않았습니다. 처방기간 중앙값은 3.4개월이었습니다.
-
-이는 **연구 집단 평균에서 확인한 유의한 변화**입니다. 비교군 부재, 검사자료 누락, 짧은 추적과 처방 차이가 있어 장기 효과·안전성은 추가 검증이 필요합니다. 크레아티닌 기반 eGFR의 변화와 실제 여과기능 변화가 일치하는지도 살펴야 합니다.
-
-Yoshino T et al. *Oral Astragalus Root Supplementation for Mild to Moderate Chronic Kidney Disease: A Self-Controlled Case-Series.* *Front Pharmacol.* 2022;13:775798. [원문·DOI 10.3389/fphar.2022.775798](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.775798/full)
+이 시험에서 사용한 황기 과립과 [방기황기탕](../../formulas/fangji-huangqi-tang.md)은 구성이 다릅니다. 방기황기탕을 검토할 때는 땀과 부종, 몸이 무거운 정도를 묻고, 복용 전후 혈압과 체중을 확인합니다. 황기 단일 제제의 eGFR 결과를 복합 처방의 예상 효과로 제시할 수는 없습니다.
 
 ### 중국·프랑스 공동연구: 황촉규 413명 시험 {#huangkui-france-china}
 
@@ -65,7 +62,7 @@ Yoshino T et al. *Oral Astragalus Root Supplementation for Mild to Moderate Chro
 
 시험제제 Huangkui capsule은 **황촉규(Abelmoschus manihot) 꽃의 에탄올 추출물**로, 황기(Astragalus)와 다른 식물·제제입니다. 병용군의 uACR 감소는 이르베사르탄 단독보다 조정 평균 **197.94mg/g 더 컸습니다**(95% 신뢰구간 84.25–311.63; P<0.001). 황촉규 단독과 이르베사르탄의 차이는 유의하지 않았고, eGFR의 군 간 차이도 유의하지 않았습니다. 제제군·병용군에서 간기능이나 신장기능 저하 관련 중증 이상반응은 보고되지 않았습니다.
 
-이 연구는 국제 협약 소식보다 구체적인 **알부민뇨 개선의 직접 비교 근거**입니다. 특정 중국 제제의 결과이며 모든 국내 탕약이나 프랑스 전체의 치료정책을 설명하는 자료는 아닙니다.
+이 결과의 적용 범위는 해당 황촉규 추출물과 이르베사르탄 병용입니다. 같은 식물을 원료로 써도 추출법과 함량이 달라지면 효과와 안전성을 별도로 확인해야 합니다.
 
 Zhao J et al. *Efficacy of Combined Abelmoschus manihot and Irbesartan for Reduction of Albuminuria in Patients With Type 2 Diabetes and Diabetic Kidney Disease: A Multicenter Randomized Double-Blind Parallel Controlled Clinical Trial.* *Diabetes Care.* 2022;45:e113–e114. [PMID 35613364](https://pubmed.ncbi.nlm.nih.gov/35613364/) · [DOI 10.2337/dc22-0607](https://doi.org/10.2337/dc22-0607) · [PMC 원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC9274216/)
 
