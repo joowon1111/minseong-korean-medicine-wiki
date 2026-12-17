@@ -10,23 +10,41 @@
     return [...new Set([...list, ...expanded])].slice(0, 24);
   }
   function search(rows, query, kind = '') {
-    const words = terms(query); if (!words.length) return [];
+    const normalized = norm(query);
+    const phrase = normalized.replace(/ /g, '');
+    const korean = /^[가-힣]{3,}$/.test(phrase);
+    const words = terms(query);
+    if (!words.length && !(korean && normalized.split(' ').every(w => w.length === 1))) return [];
     const general = new Set(['차이','감별','비교','구성','배합','약미','약량','용량','연구','논문','근거','처방','본초','치법']);
     const specific = words.filter(w => !general.has(w));
+    const compactWords = new Set(words.filter(w => /^[가-힣]{3,}$/.test(w)));
     const ranked = rows.filter(r => !kind || r.kind === kind).map((r, order) => {
-      const title = norm(r.title), heading = norm(r.heading), text = norm(r.text), tags = norm((r.tags || []).join(' '));
-      if (specific.length && !specific.some(w => (title + ' ' + heading + ' ' + text + ' ' + tags).includes(w))) return {row:r,score:0,order};
-      let score = 0, matched = 0;
-      for (const w of words) {
-        if (title.includes(w) || heading.includes(w) || text.includes(w) || tags.includes(w)) matched++;
-        const important = !general.has(w);
-        score += (title.includes(w) ? (important ? 28 : 2) : 0) + (heading.includes(w) ? (important ? 14 : 1) : 0) + (tags.includes(w) ? (important ? 6 : 1) : 0) + (text.includes(w) ? (important ? 3 : 0.5) : 0);
+      // Keep field and tag boundaries intact. Only the comparison strings change.
+      const title = norm(r.title), heading = norm(r.heading), text = norm(r.text);
+      const tags = (r.tags || []).map(norm).join('\n');
+      const fields = [title, heading, tags, text];
+      const compact = korean || compactWords.size ? fields.map(field => field.replaceAll(' ', '')) : fields;
+      // Rank a complete Korean phrase ahead of scattered token matches.
+      if (korean) {
+        const [t, h, tag, body] = compact.map(value => value.includes(phrase));
+        const tier = (compact[0] === phrase ? 50 : 0) + (t ? 28 : 0) + (h ? 14 : 0)
+          + (tag ? 6 : 0) + (body ? 3 : 0);
+        if (tier) return {row: r, tier, score: 0, order};
       }
-      if (title === norm(query)) score += 50;
-      const covered = specific.filter(w => (title + ' ' + heading + ' ' + text + ' ' + tags).includes(w)).length;
+      let score = 0, covered = 0;
+      for (const w of words) {
+        const important = !general.has(w);
+        const source = compactWords.has(w) ? compact : fields;
+        const [t, h, tag, body] = source.map(value => value.includes(w));
+        if (important && (t || h || tag || body)) covered++;
+        score += (t ? (important ? 28 : 2) : 0) + (h ? (important ? 14 : 1) : 0)
+          + (tag ? (important ? 6 : 1) : 0) + (body ? (important ? 3 : 0.5) : 0);
+      }
+      if (specific.length && !covered) return null;
+      if (title === normalized) score += 50;
       score += covered * covered * 4;
-      return {row: r, score, order};
-    }).filter(r => r.score > 0).sort((a, b) => b.score - a.score || a.order - b.order);
+      return score ? {row: r, tier: 0, score, order} : null;
+    }).filter(Boolean).sort((a, b) => b.tier - a.tier || b.score - a.score || a.order - b.order);
     const seen = new Set(), result = [];
     for (const item of ranked) {const key = item.row.url + '\n' + item.row.heading; if (seen.has(key)) continue; seen.add(key); result.push(item.row); if (result.length === 20) break;}
     return result;
