@@ -12,10 +12,22 @@ last_reviewed: 2026-10-07
 
 배뇨 증상은 여성에게도 생깁니다. 이 허브의 배뇨 안내는 남녀 모두가 참고할 수 있으며, 전립선·남성 성기능·남성 난임은 별도 맥락으로 설명합니다. 어린이의 밤 소변 실수는 [소아 야뇨증](../conditions/child-enuresis.md)과 [소아·성장·면역 허브](pediatrics.md)에서 이어집니다.
 
-- [증상으로 문서 찾기](#_2) · [빨리 진료받을 신호](#_3)
+- [신장·비뇨기 검사와 증상](#kidney-guide) · [증상으로 문서 찾기](#_2) · [빨리 진료받을 신호](#_3)
 - [초진과 검사](#_4) · [배뇨·전립선 감별](#urinary-patterns) · [골반통](#pelvic-pain)
 - [성기능·피로](#sexual-health) · [남성 난임](#male-fertility)
 - [한약·침구치료](#_5) · [생활관리](#daily-care) · [경과 기록](#_7)
+
+## 신장·비뇨기 검사와 증상 {#kidney-guide}
+
+**갑자기 소변이 전혀 나오지 않거나 옆구리 통증에 열이나 오한이 동반되면 즉시 응급실로 가세요.** [급성 요폐와 요로폐쇄의 응급 신호](#_3)
+
+- **검진 이상 소견** — [단백뇨·거품뇨](../conditions/proteinuria.md#urine-tests) · [혈뇨](../conditions/hematuria.md) · [eGFR 저하](../conditions/chronic-kidney-disease.md#egfr). 몸이 붓는다면 [신증후군을 의심하는 소견](../conditions/proteinuria.md#glomerular)과 [수종의 변증](../conditions/edema-swelling.md#water-patterns)을 함께 확인하세요.
+- **배뇨 증상** — [소변이 남은 느낌](../conditions/residual-urine.md)과 [방광에 실제로 남은 소변량](../conditions/urinary-retention.md#residual)은 다를 수 있습니다. [융폐와 임증의 차이·처방 선택](../conditions/urinary-retention.md#patterns)도 살펴보세요.
+- **옆구리 통증** — [요로결석의 크기와 위치](../conditions/kidney-stones.md#location)에 따라 [자연 배출을 기다려도 되는지](../conditions/kidney-stones.md#treatment) 확인하세요. 치료 뒤에도 배뇨통이 남으면 [임증에서 살피는 통증과 배뇨 양상](../conditions/kidney-stones.md#lin)을 참고하세요.
+- **영상검사 소견** — 초음파에서 소변이 모이는 공간이 늘어났는지, 물혹이 보이는지에 따라 [수신증과 신낭종](../conditions/renal-cysts.md#comparison)을 구분합니다. [요관협착 추적 검사](../conditions/hydronephrosis.md#stricture)와 [신낭종 등급별 관리](../conditions/renal-cysts.md#bosniak)는 결과지에 적힌 소견에 맞춰 확인하세요.
+- **비뇨기 시술 후 관리** — 요관 스텐트를 넣었다면 [흔한 불편과 응급 신호](../conditions/ureteral-stent.md#symptoms), [제거·교체 일정](../conditions/ureteral-stent.md#schedule)을 확인하세요. 방광에 넣은 [도뇨관을 뺀 뒤](../conditions/urinary-retention.md#follow-up)에는 첫 소변과 잔뇨량을 살핍니다.
+
+영상 소견이나 시술 이름만으로 한약을 정하지 않습니다. 감염과 소변 배출 상태를 확인한 뒤에도 불편이 남으면 [배뇨 증상별 변증](#_5)과 [처방별 차이](#_6)를 비교합니다.
 
 ## 증상별 빠른 길 {#_2}
 
@@ -37,7 +49,8 @@ last_reviewed: 2026-10-07
 
 | 상황 | 대응 |
 |---|---|
-| 소변이 전혀 나오지 않고 아랫배가 팽팽하거나 심하게 아픔 | 급성 요폐 가능성이 있어 즉시 평가·처치를 받습니다.[^retention] |
+| 갑자기 소변이 전혀 나오지 않음 | [급성 요폐](../conditions/urinary-retention.md)가 의심되면 아랫배 통증이 심해질 때까지 기다리지 말고 즉시 응급실로 갑니다.[^retention] |
+| [수신증](../conditions/hydronephrosis.md)이나 [요로결석](../conditions/kidney-stones.md)이 있으면서 열·오한이 생기거나 소변이 거의 나오지 않음 | 즉시 응급실로 갑니다. 요로폐쇄에 감염이 겹치면 소변을 빼내는 응급 처치가 필요할 수 있습니다.[^obstruction] |
 | 고열·오한과 배뇨통·회음부통 또는 옆구리통증·구토 | 감염의 위치와 전신 상태를 신속히 확인합니다. 남성의 발열성 요로감염도 평소 전립선 불편으로 넘기지 않습니다.[^prostatitis] |
 | 눈에 보이는 혈뇨, 특히 피덩어리와 배출 장애 | 통증이 없어도 원인 평가를 받습니다. 피덩어리로 소변이 막히면 즉시 진료합니다.[^hematuria] |
 | 갑작스럽고 심한 한쪽 고환 통증, 구역·구토 또는 부종 | 고환염전 등 신속한 처치가 필요한 원인을 확인하기 위해 응급평가를 받습니다.[^testicle] |
@@ -67,6 +80,8 @@ last_reviewed: 2026-10-07
 | 평가 | 확인하는 정보 | 해석할 때 구분할 점 |
 |---|---|---|
 | 소변검사·필요시 배양 | 혈뇨·염증·감염 등 | 소변색이나 냄새만으로 감염 확정은 어려움 |
+| [UACR과 UPCR](../conditions/proteinuria.md#urine-tests) | 소변 크레아티닌에 대한 알부민(UACR) 또는 총단백질(UPCR)의 비율 | 이전 결과와 비교할 때 검사명과 단위를 맞춤 |
+| [eGFR](../conditions/chronic-kidney-disease.md#egfr) | 혈액검사로 추정한 콩팥의 여과 기능 | 알부민뇨가 있어도 eGFR은 정상일 수 있음 |
 | 배뇨 후 잔뇨량 | 방광에 실제 남은 소변 | “남은 느낌”과 측정량은 다를 수 있음 |
 | 요속검사 | 소변이 나오는 속도와 양상 | 요속 저하만으로 전립선 폐색 원인을 확정하지 않음 |
 | 진찰·전립선 크기 평가 | 전립선·외부 생식기·하복부 등의 상태 | 크기와 불편 정도는 항상 비례하지 않음 |
@@ -267,6 +282,7 @@ EAU는 특히 야간뇨 평가에서 최소 3일의 배뇨일지를 권합니다
 
 [^luts]: EAU. [Non-neurogenic Male LUTS: Diagnostic Evaluation](https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/diagnostic-evaluation). 병력·설문·소변검사·잔뇨·요속과 배뇨일지의 평가 역할.
 [^bph]: NIDDK. [Enlarged Prostate (Benign Prostatic Hyperplasia)](https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia). 전립선 크기·배뇨 증상, 원인별 치료와 생활관리.
+[^obstruction]: EAU. [Urolithiasis](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines). 감염이나 무뇨가 동반된 요로폐쇄의 응급 처치.
 [^retention]: NIDDK. [Symptoms & Causes of Urinary Retention](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes). 급성 요폐와 응급평가 신호.
 [^prostatitis]: NIDDK. [Prostatitis: Inflammation of the Prostate](https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/prostatitis-inflammation-prostate). 세균성 전립선염과 만성골반통의 구분.
 [^hematuria]: NIDDK. [Hematuria (Blood in the Urine)](https://www.niddk.nih.gov/health-information/urologic-diseases/hematuria-blood-urine). 무통성 혈뇨와 혈전·원인 평가.
