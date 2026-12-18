@@ -2735,6 +2735,12 @@
   "/jingui-network/": {
     "966c60363c32": "99d9f41fa5a0"
   },
+  "/learning/": {
+    "10929de34133": "94b31ac42af7",
+    "6dfd5c147dc0": "c8deac77bb13",
+    "d16194a28e3f": "9ca1d903b834",
+    "d42c13207253": "136ba9c3b020"
+  },
   "/learning/acupuncture/": {
     "86765a264b32": "dd5bea6b8fc2",
     "93912ad61984": "b7ea598d63b2",
@@ -2744,7 +2750,9 @@
     "b525a71accb7": "0f980a1a936b"
   },
   "/learning/herbs/": {
+    "14a72c92cc2c": "89b82aa1b62c",
     "90424cecedb1": "f18ea0c7111b",
+    "a24432002303": "4401f5f6af79",
     "c6d20fd410f9": "304e5d158afa"
   },
   "/meridian-network/": {
