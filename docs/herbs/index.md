@@ -106,6 +106,7 @@ last_reviewed: '2026-10-07'
 
 - [구기자](cornus-extra.md) — 자보간신·익정과 정혈 보익
 
+- [보골지·파고지](psoralea-fruit.md) — 신허요통 처방의 배합과 포제
 - [토사자](cuscuta-seed.md) · [육종용](cistanche.md) — 보신익정과 윤장 역할을 구분
 
 ### 자음·생진·허열 조절
