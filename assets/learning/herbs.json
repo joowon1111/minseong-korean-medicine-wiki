@@ -2674,6 +2674,20 @@
       "sourceTitle": "숙지황(熟地黃) 원문"
     },
     {
+      "id": "herb-psoralea-fruit",
+      "title": "보골지(補骨脂)·파고지(破故紙)",
+      "category": "보익·수삽",
+      "prompt": "보골지(補骨脂)·파고지(破故紙)의 효능·약용 부위·배합을 설명해 보세요.",
+      "facts": [
+        {
+          "label": "전통 효능",
+          "value": "온신조양(溫腎助陽)"
+        }
+      ],
+      "source": "/herbs/psoralea-fruit/",
+      "sourceTitle": "보골지(補骨脂)·파고지(破故紙) 원문"
+    },
+    {
       "id": "herb-pueraria",
       "title": "갈근(葛根)",
       "category": "기원·문헌 본초",
@@ -6287,6 +6301,12 @@
       "prompt": "익지인(益智仁)의 전통 효능으로 정리된 것은?",
       "options": [
         {
+          "text": "온신조양(溫腎助陽)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "보비지사·익신삽정·양심안신",
           "owner": "연자육·연자(蓮子肉)",
           "ownerId": "herb-lotus-seed",
@@ -6299,19 +6319,13 @@
           "source": "/herbs/alpinia-oxyphylla/"
         },
         {
-          "text": "렴폐지해, 생진렴한, 삽정지사, 영심안신",
-          "owner": "오미자(五味子)",
-          "ownerId": "herb-schisandra",
-          "source": "/herbs/schisandra/"
-        },
-        {
           "text": "조습거풍·살충지양·온신조양",
           "owner": "사상자(蛇床子)",
           "ownerId": "herb-cnidium-fruit",
           "source": "/herbs/cnidium-fruit/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "익지인(益智仁) — 전통 효능: 온비지사·온신고정·축뇨",
       "source": "/herbs/alpinia-oxyphylla/"
     },
@@ -6330,16 +6344,16 @@
           "source": "/herbs/cnidium-fruit/"
         },
         {
-          "text": "오미자(五味子)",
-          "owner": "오미자(五味子)",
-          "ownerId": "herb-schisandra",
-          "source": "/herbs/schisandra/"
-        },
-        {
           "text": "익지인(益智仁)",
           "owner": "익지인(益智仁)",
           "ownerId": "herb-alpinia-oxyphylla",
           "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "보골지(補骨脂)·파고지(破故紙)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "연자육·연자(蓮子肉)",
@@ -6348,7 +6362,7 @@
           "source": "/herbs/lotus-seed/"
         }
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "익지인(益智仁) — 전통 효능: 온비지사·온신고정·축뇨",
       "source": "/herbs/alpinia-oxyphylla/"
     },
@@ -9631,16 +9645,16 @@
       "context": "생약명: Cervi Parvum Cornu",
       "options": [
         {
+          "text": "보골지(補骨脂)·파고지(破故紙)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "녹용(鹿茸)",
           "owner": "녹용(鹿茸)",
           "ownerId": "herb-cervi-parvum-cornu",
           "source": "/herbs/cervi-parvum-cornu/"
-        },
-        {
-          "text": "백작약(白芍)",
-          "owner": "백작약(白芍)",
-          "ownerId": "herb-white-peony",
-          "source": "/herbs/white-peony/"
         },
         {
           "text": "건율(乾栗)",
@@ -9655,7 +9669,7 @@
           "source": "/herbs/achyranthes/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "녹용(鹿茸) — 생약명: Cervi Parvum Cornu",
       "source": "/herbs/cervi-parvum-cornu/"
     },
@@ -11121,16 +11135,16 @@
       "prompt": "사상자(蛇床子)의 전통 효능으로 정리된 것은?",
       "options": [
         {
+          "text": "온신조양(溫腎助陽)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        },
+        {
           "text": "거풍습, 보간신, 강근골",
           "owner": "오가피(五加皮)",
           "ownerId": "herb-acanthopanax-bark",
           "source": "/herbs/acanthopanax-bark/"
-        },
-        {
-          "text": "활혈통경·거어 · 보간신·강근골 · 이수통림 · 인혈하행",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
         },
         {
           "text": "조습거풍·살충지양·온신조양",
@@ -11170,16 +11184,16 @@
           "source": "/herbs/cnidium-fruit/"
         },
         {
-          "text": "우슬(牛膝)",
-          "owner": "우슬(牛膝)",
-          "ownerId": "herb-achyranthes",
-          "source": "/herbs/achyranthes/"
-        },
-        {
           "text": "익지인(益智仁)",
           "owner": "익지인(益智仁)",
           "ownerId": "herb-alpinia-oxyphylla",
           "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "보골지(補骨脂)·파고지(破故紙)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         }
       ],
       "answer": 1,
@@ -18400,10 +18414,10 @@
           "source": "/herbs/cistanche/"
         },
         {
-          "text": "백작약(白芍)",
-          "owner": "백작약(白芍)",
-          "ownerId": "herb-white-peony",
-          "source": "/herbs/white-peony/"
+          "text": "보골지(補骨脂)·파고지(破故紙)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
         },
         {
           "text": "백합(百合)",
@@ -23649,6 +23663,79 @@
       "answer": 2,
       "explanation": "숙지황(熟地黃) — 전통 효능: 보혈자음(補血滋陰), 익정전수(益精填髓)",
       "source": "/herbs/prepared-rehmannia/"
+    },
+    {
+      "id": "herb-psoralea-fruit-fact-전통 효능",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "fact",
+      "prompt": "보골지(補骨脂)·파고지(破故紙)의 전통 효능으로 정리된 것은?",
+      "options": [
+        {
+          "text": "보신강골 · 속상지통",
+          "owner": "골쇄보(骨碎補)",
+          "ownerId": "herb-drynaria",
+          "source": "/herbs/drynaria/"
+        },
+        {
+          "text": "조습거풍·살충지양·온신조양",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "온비지사·온신고정·축뇨",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "온신조양(溫腎助陽)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "보골지(補骨脂)·파고지(破故紙) — 전통 효능: 온신조양(溫腎助陽)",
+      "source": "/herbs/psoralea-fruit/"
+    },
+    {
+      "id": "herb-psoralea-fruit-recall-전통 효능",
+      "cardId": "herb-psoralea-fruit",
+      "category": "보익·수삽",
+      "kind": "recall",
+      "prompt": "원문의 다음 설명과 연결된 학습 항목은?",
+      "context": "전통 효능: 온신조양(溫腎助陽)",
+      "options": [
+        {
+          "text": "골쇄보(骨碎補)",
+          "owner": "골쇄보(骨碎補)",
+          "ownerId": "herb-drynaria",
+          "source": "/herbs/drynaria/"
+        },
+        {
+          "text": "사상자(蛇床子)",
+          "owner": "사상자(蛇床子)",
+          "ownerId": "herb-cnidium-fruit",
+          "source": "/herbs/cnidium-fruit/"
+        },
+        {
+          "text": "익지인(益智仁)",
+          "owner": "익지인(益智仁)",
+          "ownerId": "herb-alpinia-oxyphylla",
+          "source": "/herbs/alpinia-oxyphylla/"
+        },
+        {
+          "text": "보골지(補骨脂)·파고지(破故紙)",
+          "owner": "보골지(補骨脂)·파고지(破故紙)",
+          "ownerId": "herb-psoralea-fruit",
+          "source": "/herbs/psoralea-fruit/"
+        }
+      ],
+      "answer": 3,
+      "explanation": "보골지(補骨脂)·파고지(破故紙) — 전통 효능: 온신조양(溫腎助陽)",
+      "source": "/herbs/psoralea-fruit/"
     },
     {
       "id": "herb-pueraria-fact-생약명",
