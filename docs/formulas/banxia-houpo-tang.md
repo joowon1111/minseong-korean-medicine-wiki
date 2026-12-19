@@ -193,3 +193,7 @@ Kawago 등은 2019년 *Annals of Thoracic and Cardiovascular Surgery*에 일본 
 신물·속쓰림, 실제 삼킴장애와 다른 목이물감, 긴장에 따른 소화불편을 구분해 읽습니다. 소화력·오심·냉열·피로에 따른 변증과 처방의 차이로 이어집니다.
 
 [역류성식도염](../conditions/gerd.md) · [매핵기](../conditions/globus.md) · [스트레스성 소화불량](../autonomic/stress-digestion.md)
+
+## 사칠탕과 기요통의 칠기탕 {#chilgi-reading}
+
+《동의보감》 기문의 사칠탕은 반하·적복령·후박·자소엽을 중심으로 목의 이물감을 설명합니다. 바로 앞 칠기탕은 반하·인삼·육계·자감초로 구성됩니다. [요문에서 말하는 복령 가감의 판독 문제](chilgi-tang.md#fuling-reading)를 살필 때 두 이름을 구별해야 합니다.

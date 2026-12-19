@@ -31,3 +31,7 @@ search_primary_queries: [칠미창백산, 칠미창백산 구성, 七味蒼柏�
 위 구성과 분량은 수록본 대조용입니다. 고전의 주치와 배합 해설만으로 현대 요통 환자에서의 효과나 복용량을 정할 수 없습니다.
 
 [십종요통 감별](../clinical-reasoning/low-back-pain.md#ten-lumbar-patterns) · [통증 처방 지도](../herbal-integrated/formula-for-pain.md#lumbar-prescriptions) · [요통 위험신호](../conditions/low-back-pain.md#_2)
+
+## 족문까지 이어서 읽기 {#foot-comparison}
+
+습열요통 조문에는 세 처방이 가깝게 놓여 있지만 구성의 출처가 다릅니다. [이초창백산의 포제와 이묘환이라는 이름](ermiao-san.md#dongui-two-fried), [당귀점통탕의 16미와 하지 종통](danggwi-jeomtong-tang.md#foot-version)은 족문에서 확인합니다. 칠미창백산은 요문에 일곱 약재가 직접 실려 있습니다.
