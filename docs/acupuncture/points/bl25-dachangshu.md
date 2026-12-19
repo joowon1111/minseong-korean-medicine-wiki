@@ -116,3 +116,7 @@ tags: [경혈, 침구, 임상한의학]
 
 WHO Western Pacific Region의 361 표준경혈 체계와 이를 기반으로 정리된 KMCRIC 표준경혈 DB를 기준으로 위치·취혈 구조를 맞췄습니다. 구조화 데이터는 WHO 표준 기반의 KM-Agent `acupoints.csv`(CC BY 4.0)를 사용했습니다.
 <!-- MS_ACUPOINT_ATLAS_43_END -->
+
+## 대장수와 관원수가 함께 등장하는 이유 {#lumbar-pair}
+
+[만성 좌골신경통 시험](../../conditions/sciatica.md#sciatica-trial-points)에서는 제4요추 높이의 대장수와 그 아래 [관원수](bl26.md#lumbar-pair)를 양측 공통혈로 두고, 방사통이 내려가는 쪽에 따라 하지 배혈을 달리했습니다. 대장수를 썼다는 사실로 제4요추 신경근의 병변을 추정할 수는 없습니다. [신수 중심의 만성 요통 연구](bl23-shenshu.md#lumbar-local)와 비교할 때는 먼저 참가자의 다리 증상을 살핍니다.

@@ -73,6 +73,20 @@ last_reviewed: 2026-09-19
 - 약침은 제제·알레르기·항응고제와 깊은 둔부의 좌골신경·혈관 안전을 확인합니다.
 - 감각저하 부위에 강한 자극을 반복하지 않고 치료 후 근력과 보행을 재확인합니다.
 
+### 다리 뒤쪽과 바깥쪽에 따라 달라진 연구 배혈 {#sciatica-trial-points}
+
+[Tu 등, 2024](https://doi.org/10.1001/jamainternmed.2024.5463)의 디스크 관련 만성 좌골신경통 시험에서는 양쪽 [대장수 BL25](../acupuncture/points/bl25-dachangshu.md#lumbar-pair)와 [관원수 BL26](../acupuncture/points/bl26.md#lumbar-pair)을 공통으로 두었습니다. 여기에 통증이 뻗는 경로를 기준으로 증상이 있는 쪽의 다섯 혈을 더했습니다.
+
+| 방사통 경로 | 연구에서 선택한 혈위 |
+|---|---|
+| 다리 뒤쪽 | [질변 BL54](../acupuncture/points/bl54.md#posterior-path) · [승부 BL36](../acupuncture/points/bl36.md#posterior-path) · [위중 BL40](../acupuncture/points/bl40-weizhong.md#lumbar-distal) · [승산 BL57](../acupuncture/points/bl57-chengshan.md) · [곤륜 BL60](../acupuncture/points/bl60-kunlun.md) |
+| 다리 바깥쪽 | 환도 GB30 · 풍시 GB31 · 슬양관 GB33 · [양릉천 GB34](../acupuncture/points/gb34-yanglingquan.md) · 현종 GB39 |
+| 두 경로가 겹침 | 위 열 혈 중 시술자가 다섯 혈을 선택 |
+
+**혈명 대조** — 결과 논문의 중재 방법에는 Zhibian(BL36), Chengfu(BL40), Weizhong(BL54)으로 실려 있습니다. [사전 연구계획서](https://pmc.ncbi.nlm.nih.gov/articles/PMC9114849/)와 결과 논문에 공통으로 포함된 번호를 [WHO 표준 명칭표](https://apps.who.int/iris/bitstream/handle/10665/40001/9241544171_eng.pdf)에 맞춰 위 표에 표시했습니다. 세 위치는 각각 둔부의 엉치뼈 옆, 엉덩이 주름, 무릎 뒤로 구분합니다. 논문의 표기 차이만으로 실제 시술 위치의 오류 여부는 판단할 수 없습니다.
+
+이 분류는 시험에서 배혈을 정한 방법입니다. 통증이 다리 뒤로 뻗는다는 정보만으로 압박된 신경근의 높이를 확정할 수 없습니다. [다리 힘과 감각의 변화](#_5)를 함께 살피고 허리 통증이 중심이면 [만성 요통 시험의 비교군](low-back-pain.md#lumbar-trial-comparison)을 확인합니다.
+
 ### 좌골신경통 침치료의 임상연구 {#pain-research}
 
 #### 디스크 관련 만성 좌골신경통: 가짜침 비교시험 {#disc-sciatica-rct}

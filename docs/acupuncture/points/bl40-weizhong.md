@@ -116,3 +116,9 @@ last_reviewed: 2026-08-22
 - [임상 핵심 배혈](../../network/acupuncture-clinical-map.md#_4)
 - [침구·한의치료 허브](../../pillar/acupuncture-treatment.md)
 - [현대 임상근거](../../pillar/clinical-evidence.md)
+
+## 위중이 두 연구에서 맡은 역할 {#lumbar-distal}
+
+[만성 기계적 요통 시험](../../conditions/low-back-pain.md#lumbar-trial-comparison)의 표준 침군은 방사통 경로에 따라 혈을 바꾸지 않고 양쪽 위중을 포함했습니다. [디스크 관련 만성 좌골신경통 시험](../../conditions/sciatica.md#sciatica-trial-points)에서는 다리 뒤쪽 경로에 위중이 들어가며, 바깥쪽에만 통증이 있는 군은 다른 혈을 사용했습니다.
+
+[고전의 위중 출혈 기록](../../clinical-reasoning/low-back-pain.md#lumbar-acupuncture-reasoning)과 현대 시험의 침치료는 시술 방식이 다릅니다. 무릎 뒤의 혈관·신경을 고려해 옛 기록을 자가 시술에 적용하지 않습니다.
