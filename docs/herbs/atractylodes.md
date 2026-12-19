@@ -73,6 +73,10 @@ last_reviewed: 2026-10-23
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
+### 신착탕에서 백출의 비중 {#sinchak-ratio}
+
+[신착탕의 두 수록형](../formulas/sinchak-tang.md#source-ratios)을 비교하면 《금궤요략광주》에서 백출은 복령의 절반입니다. 《동의보감》에서는 백출 2돈 5푼에 적복령 1돈 5푼으로 관계가 바뀝니다. 두 약재가 함께 든 처방에서 비의 운화를 돕는 배합과 수습을 빼는 배합을 어떻게 조절했는지 읽는 사례입니다.
+
 ## 백출의 기원종과 성분 지문 {#species-fractions}
 
 백출·창출의 기원 규정은 국가별 공정서와 유통 원료를 확인합니다. *A. macrocephala*뿐 아니라 *A. japonica* 원료를 다룬 국내 연구도 있으므로 학명을 생략하지 않습니다.

@@ -56,6 +56,16 @@ last_reviewed: '2026-08-29'
 
 소변검사로 혈뇨·감염을 확인하고, 결석이 의심되는 비임신 성인에서는 상황에 따라 비조영 CT가 우선 검사로 사용됩니다. 초음파는 임신, 방사선 노출을 줄여야 하는 상황, 수신증 확인 등에 활용됩니다. 검사 선택은 연령·임신·재발 여부와 임상상에 따라 달라집니다.
 
+### 소변량이 그대로인데 한쪽 요관이 막힐 수 있나요? {#flank-or-lumbar}
+
+그럴 수 있습니다. 양쪽 콩팥이 기능하는 사람은 한쪽 요관이 막혀도 반대편에서 소변이 계속 만들어집니다. 전체 소변량만으로 [요로결석](kidney-stones.md)이나 [수신증](hydronephrosis.md)을 배제하기 어렵습니다.
+
+“등이 시리다”는 말을 들으면 손으로 아픈 위치를 짚어 보고 체온을 확인합니다. **한쪽 옆구리 통증에 발열이나 떨리는 오한이 동반되면 즉시 응급 평가를 받습니다.** 감염과 폐쇄가 함께 있으면 소변이 빠져나갈 통로를 신속히 확보해야 할 수 있습니다.
+
+[신착증 조문](../formulas/sinchak-tang.md#clinical-boundary)의 ‘小便自利’는 당시 증후를 설명하는 말입니다. 지금 소변을 잘 본다는 사실이 검사나 진찰을 대신할 수는 없습니다.
+
+[MSD 매뉴얼의 편측 요로 폐쇄 설명](https://www.msdmanuals.com/professional/genitourinary-disorders/obstructive-uropathy/obstructive-uropathy) · [유럽비뇨의학회 요로결석 지침의 감염성 폐쇄 대응](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines)
+
 ## 한의학적 변증
 
 | 변증 | 함께 보이는 양상 | 치료 방향 |

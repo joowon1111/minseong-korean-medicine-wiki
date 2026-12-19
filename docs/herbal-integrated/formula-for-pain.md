@@ -145,6 +145,10 @@ last_reviewed: 2026-09-18
 
 [습열요통 세 처방 비교](../formulas/danggwi-jeomtong-tang.md#three-formulas) · [침향강기탕과 조기산의 합방](../formulas/chilgi-tang.md#combined-formula) · [허리 움직임과 처방을 잇는 문진](../formulas/categories/wind-damp-musculoskeletal.md#lumbar-pattern-links)
 
+### 습요통에서 처방의 출전을 따라가는 법 {#lumbar-damp-sources}
+
+습요통 본문에는 [오적산 가미](../formulas/wujisan.md#lumbar-four)와 [출부탕](../formulas/chulbu-tang.md#sinchak-comparison)이 나옵니다. 이어 신착증도 함께 참고하라고 안내합니다. 이 연결을 따라가면 [신착탕과 감강령출탕의 약재 비율](../formulas/sinchak-tang.md#source-ratios)을 확인할 수 있습니다. 네 약재의 이름만 옮기면 건강·복령을 가장 많이 쓴 수록형과 백출이 가장 많은 수록형의 차이가 사라집니다.
+
 ## 처방을 고르는 관점 {#_4}
 
 통증은 한습·어혈·기체·허증뿐 아니라 **급성인지 만성인지, 외상이 있었는지, 냉감·열감·부종·저림·근력저하·근육경련이 동반되는지**를 함께 봅니다. 한약은 침·전침·약침·운동·재활과 서로 다른 치료축으로 연결할 수 있습니다.

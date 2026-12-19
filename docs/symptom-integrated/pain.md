@@ -45,6 +45,8 @@ description: 허리·목·어깨·무릎·팔꿈치·손목·발목·발뒤꿈�
 | 요슬 무력·냉감과 신양허 양상 | [팔미지황탕](../formulas/bawei-dihuang-wan.md): 온보신양의 방향을 소변·냉감·체력과 함께 판단 |
 | 과로 뒤 근육 당김과 기혈 소모·피로 | [쌍화탕](../formulas/ssanghwa-tang.md): 보혈·보기와 완급을 함께 구성 |
 
+허리가 차고 무겁다면 [신착증을 함께 읽는 습요통](../formulas/sinchak-tang.md#sinchak-reading)과 [추위에 재발하는 한요통](../clinical-reasoning/low-back-pain.md#cold-heavy-cases)을 비교합니다. 한쪽 옆구리 통증과 오한이 함께 생기면 [감염·요로 폐쇄 평가](../conditions/flank-pain.md#flank-or-lumbar)가 우선입니다.
+
 실제 경련이 중심이면 작약감초탕을, 풍한습비에 기혈·간신허가 겹치면 독활기생탕을 함께 비교합니다. [요통의 한약치료 상세](../conditions/low-back-pain.md#herbal-care)에서 신착탕·여신양영전 등으로 이어집니다.
 
 - **본초:** 두충·우슬·속단·골쇄보 → [본초 비교](../herbal-integrated/herb-comparisons.md).
