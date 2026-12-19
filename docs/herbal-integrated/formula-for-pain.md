@@ -128,6 +128,21 @@ last_reviewed: 2026-09-18
 
 사물탕·우귀음과 보익 방향을 비교할 수 있지만 천궁·산수유·산약 등의 유무가 달라 두 원방의 단순 합방으로 보지 않습니다. [독활기생탕](../formulas/duhuo-jisheng-tang.md#lumbar-tonification)의 거풍습·보익과도 냉감·허약·통증 양상으로 감별합니다. 보익과 온통의 목표는 통증뿐 아니라 보행·일상 활동·활동 후 회복으로 기록하며, 부자·세신은 규격·포제·병용약을 확인해 사용합니다.
 
+## 십종요통의 처방은 어디서 갈리는가 {#lumbar-prescriptions}
+
+[십종요통의 원문과 임상 감별](../clinical-reasoning/low-back-pain.md#ten-lumbar-patterns)에서 위험신호와 발병 순서를 확인한 뒤 아래 처방을 비교합니다.
+
+| 《동의보감》 요문의 단서 | 직접 수록된 처방과 배합의 차이 |
+|---|---|
+| 요배통과 소화 불편 | [궁하탕 가미와 사물탕 합 이진탕 가미](../formulas/gungha-tang.md#lumbar-food)는 음식·음주와 발병의 시간 관계를 살핍니다. |
+| 들거나 비틀다가 삔 뒤 | [여신탕](../formulas/yeosin-tang.md)과 [서근산](../formulas/seogeun-san.md)은 현호색·당귀·계심을 공유합니다. [독활탕](../formulas/dokhwal-tang.md)은 강활·독활·방풍을 함께 씁니다. |
+| 외상 뒤 돌아눕기 어려울 때 | [파혈산동탕](../formulas/pahyeol-sandong-tang.md)은 옆구리에 남은 통증을, [천궁육계탕](../formulas/chuanxiong-rougui-tang.md)은 어혈과 한습 노출을 함께 살핍니다. |
+| 냉감과 무거움 | [오적산의 네 가감](../formulas/wujisan.md#lumbar-four)과 [출부탕](../formulas/chulbu-tang.md)의 온양제습을 비교합니다. 습열과 허약이 겹치면 [칠미창백산](../formulas/chilmi-changbaek-san.md)의 창출·황백 배합을 살핍니다. |
+| 허리와 무릎의 무력 | [청아원](../formulas/cheongawon.md)·[가미청아원](../formulas/gami-cheongawon.md) 외에 육미지황원 또는 팔미원에 녹용·당귀·모과·속단을 더한 기록이 있습니다. |
+| 실의와 걱정, 분노 뒤의 통증 | 실의에는 칠기탕의 복령을 배로 하고 침향·유향을 더합니다. 우사·분노에는 침향강기탕과 조기산의 합방을 제시합니다. |
+
+**임상에서 함께 비교하는 방제**로는 만성 요슬통에 기혈허와 간신부족이 겹친 경우의 [독활기생탕](../formulas/duhuo-jisheng-tang.md), 하지 당김과 습체를 살피는 빈소산이 있습니다. 두 처방은 위 열 조문의 직접 수록방과 구별합니다. [육미지황환과 탕제](../formulas/liuwei-dihuang-wan.md#lumbar-yin-deficiency)를 비교할 때에도 원문의 환제 가미 기록과 오늘날의 탕제 구성을 따로 표시합니다.
+
 ## 처방을 고르는 관점 {#_4}
 
 통증은 한습·어혈·기체·허증뿐 아니라 **급성인지 만성인지, 외상이 있었는지, 냉감·열감·부종·저림·근력저하·근육경련이 동반되는지**를 함께 봅니다. 한약은 침·전침·약침·운동·재활과 서로 다른 치료축으로 연결할 수 있습니다.

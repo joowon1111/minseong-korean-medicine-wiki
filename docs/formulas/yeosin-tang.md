@@ -57,3 +57,9 @@ last_reviewed: 2026-09-21
 
 - [요통](../conditions/low-back-pain.md) · [급성요통 감별](../clinical-reasoning/low-back-pain.md)
 - [통증 한약 처방 지도](../herbal-integrated/formula-for-pain.md)
+
+## 좌섬 뒤 세 처방을 나누는 기준 {#lumbar-sprain}
+
+[《동의보감》 외형편 권3 「요」](https://ko.wikisource.org/wiki/동의보감/외형편)의 여신탕(《雲岐》)은 이름에 湯이 있지만 네 약재를 가루로 기록합니다. [서근산](seogeun-san.md)은 현호색·당귀·계심이 공통이고 우슬·도인·속단은 가미례입니다. 여신탕은 두충을 처음부터 포함합니다. [독활탕](dokhwal-tang.md)은 노역 뒤 허리가 끊어질 듯 아픈 양상에 강활·독활·방풍과 당귀·도인 등을 함께 씁니다.
+
+[십종요통 임상 감별](../clinical-reasoning/low-back-pain.md#ten-lumbar-patterns)에서는 발병 당시의 좌섬과 이후 남은 어혈 소견을 구별합니다.

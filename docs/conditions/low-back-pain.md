@@ -125,6 +125,8 @@ MRI는 모든 급성요통에 즉시 필요하지 않습니다. 위험신호, �
 
 #### 《동의보감》 십종요통: 허리통증을 열 가지로 나눈 이유 {#ten-types-low-back-pain}
 
+[열 가지 요통의 임상 감별](../clinical-reasoning/low-back-pain.md#ten-lumbar-patterns)에서 비슷한 증상을 구분하는 문진을, [요통 처방 지도](../herbal-integrated/formula-for-pain.md#lumbar-prescriptions)에서 원전 처방과 임상 응용의 차이를 살펴볼 수 있습니다.
+
 《동의보감》 **외형편 「요(腰)」의 「요통유십(腰痛有十)」**은 요통을 다음과 같이 분류합니다. 흔히 **십종요통(十種腰痛)**이라고 부르는 내용입니다.
 
 > 有腎虛有痰飮有食積有挫閃有瘀血有風有寒有濕有濕熱有氣凡十種

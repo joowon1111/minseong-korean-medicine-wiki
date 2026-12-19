@@ -125,3 +125,11 @@ last_reviewed: 2026-10-08
 - [비위·담음 처방군](../formula-architecture/spleen-phlegm-family.md)
 - [반하를 쓰는 처방](../network/herb-to-formula-map.md#_6)
 - [방제 찾기](../herbal-integrated/formulas.md)
+
+## 식사 뒤 허리가 아프면 무엇을 더 묻는가 {#lumbar-food}
+
+[《동의보감》 외형편 권3 「요」](https://ko.wikisource.org/wiki/동의보감/외형편) 담음요통은 이진탕 또는 궁하탕을 언급하며 남성·창출·황백 가미를 기록합니다. 남성·반하에 기를 소통시키는 약을 보태는 설명은 오심과 흉복부 답답함을 함께 묻는 단서입니다.
+
+식적요통에는 사물탕과 이진탕을 합해 맥아·신국·갈화·축사(사인)·두충·황백·관계·지각·길경을 더합니다. 맥아·신국·갈화는 음식과 술, 사인·지각·길경은 중초와 기의 승강, 두충은 허리의 지지와 연결해 읽습니다. 두 처방 모두 소화 증상에 주목하므로 평소 양상과 특정 과음·포식 이후의 변화를 구별합니다.
+
+[십종요통 임상 감별](../clinical-reasoning/low-back-pain.md#ten-lumbar-patterns) · [복부와 옆구리 증상을 동반할 때](../conditions/low-back-pain.md#_2)
