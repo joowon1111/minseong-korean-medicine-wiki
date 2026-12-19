@@ -129,6 +129,8 @@ last_reviewed: '2026-09-21'
 - [여신탕](yeosin-tang.md) — 좌섬·염좌 뒤 국소 요통과 움직임 제한
 - [서근산](seogeun-san.md) · [독활탕](dokhwal-tang.md) — 좌섬 뒤 혈의 정체와 노역 후 통증
 - [파혈산동탕](pahyeol-sandong-tang.md) · [천궁육계탕](chuanxiong-rougui-tang.md) — 외상 뒤 협통과 한습 노출 후 전측 곤란
+- [신착탕·감강령출탕](sinchak-tang.md) — 습요통에서 함께 읽는 신착증과 출전별 약재 비율
+
 - [출부탕](chulbu-tang.md) · [칠미창백산](chilmi-changbaek-san.md) — 냉중과 습열에 허약이 겹친 경우
 - [천궁다조산](chuanxiong-chatiao-san.md) · [청상견통탕](qingshang-juantong-tang.md#headache-formula-layers) — 소풍지통과 청열·자윤의 비중 비교
 - [소경활혈탕](shujing-huoxue-tang.md#source-herbs-and-bi-pattern) · [당귀수산](danggui-susan.md) — 오래된 복합 비증과 타박 뒤 어혈 비교
