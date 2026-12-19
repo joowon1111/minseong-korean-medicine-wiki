@@ -2,7 +2,7 @@
   "base_url": "https://wiki.minseong.co.kr",
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
-  "content_sha256": "f55581b82e767fcbbd7d3a15683290808a09c37c90b6f3d00696501bc6ab1c00",
+  "content_sha256": "2f9e16999731931bee160a62ba6b9f31dbc2ceef1fc9de45930d2cba0af8f76c",
   "dose_profiles": {
     "schema_version": "1.0",
     "sha256": "e13f3efddc055a94b407d07f2e32871859bde8b7a27aa65d5dfc52d574108580"
