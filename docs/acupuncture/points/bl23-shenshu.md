@@ -106,3 +106,9 @@ last_reviewed: 2026-08-22
 - [임상 핵심 배혈](../../network/acupuncture-clinical-map.md#_4)
 - [침구·한의치료 허브](../../pillar/acupuncture-treatment.md)
 - [현대 임상근거](../../pillar/clinical-evidence.md)
+
+## 요통에서 신수를 국소혈로 읽는 경우 {#lumbar-local}
+
+《동의보감》 요문의 신수 뜸 기록에는 신허요통에만 쓴다는 한정이 없습니다. [요문의 침구법과 십종요통](../../clinical-reasoning/low-back-pain.md#lumbar-acupuncture-reasoning)을 구분해 읽으면 신수 부근의 압통을 곧바로 신허의 진단 근거로 삼기 어려운 이유를 알 수 있습니다.
+
+[만성 기계적 요통 시험](../../conditions/low-back-pain.md#lumbar-trial-comparison)의 표준 침군에서는 제2요추 높이의 신수를 [위중](bl40-weizhong.md#lumbar-distal) 등과 함께 썼습니다. 반면 다리 방사통을 주로 평가한 시험은 [대장수와 관원수](bl25-dachangshu.md#lumbar-pair)를 공통으로 두었습니다. 두 시험은 요부 혈위의 높이를 서로 비교하도록 설계되지 않았습니다.
