@@ -13,6 +13,8 @@ last_reviewed: 2026-12-19
 예를 들어 30대에 시작한 허리·둔부 통증이 수개월째 이어지고, 밤 후반에 깨며 일어나 움직이면 덜하고 건선 병력도 있다면 [축성 척추관절염 의뢰 기준](../symptom-clinical/low-back-pain.md#axial-spa-referral)을 먼저 확인한다. 반대로 들어 올리거나 비튼 뒤 국소 통증과 압통이 시작됐다면 손상 기전과 [골절·신경학적 위험신호](../conditions/low-back-pain.md#_2)를 확인한 뒤 활동 제한과 치료 방향을 정한다.
 
 ## 2. 변증
+통증의 기간·위치에 발병 계기와 냉온 반응, 평소 체력과 회복 상태를 더해 [요통 변증과 치법](../conditions/low-back-pain.md#_5)을 비교한다. 원인 평가와 변증은 각각 기록하고 치료 뒤에는 통증과 걷기·앉기·수면의 변화를 함께 확인한다.
+
 ### 십종요통을 어떻게 나누어 묻는가 {#ten-lumbar-patterns}
 
 먼저 새 요폐나 회음부 감각 저하, 진행하는 하지 근력 저하가 있으면 즉시 응급 평가를 받도록 한다. 발열·큰 외상·암 병력·원인 불명의 체중 감소가 있으면 감염·골절·종양 가능성을 먼저 평가한다. 옆구리 산통과 혈뇨, 복통을 동반하면 요로·복부 원인도 살핀다. [마미증후군 안내](https://www.cuh.nhs.uk/patient-information/back-pain/)
@@ -42,8 +44,6 @@ last_reviewed: 2026-12-19
 
 **신허와 기 — 활동을 중단하는 이유는 무엇인가?** 평소 요슬무력과 회복 지연이 지속되는지, 정서적 사건과 함께 증상이 변하는지 묻는다. 다리가 저려 걷다 앉으면 풀리는 경우에는 척추관협착증 등 파행 원인을 먼저 검토한다. 정서 요인으로 신체 원인을 배제하지 않는다.
 
-통증의 기간·위치에 발병 계기와 냉온 반응, 평소 체력과 회복 상태를 더해 [요통 변증과 치법](../conditions/low-back-pain.md#_5)을 비교한다. 원인 평가와 변증은 각각 기록하고 치료 뒤에는 통증과 걷기·앉기·수면의 변화를 함께 확인한다.
-
 ## 3. 치료
 국소·경락 치료:
 - [침](../treatments/acupuncture.md)
@@ -56,6 +56,8 @@ last_reviewed: 2026-12-19
 - [위중 BL40](../acupuncture/points/bl40-weizhong.md)
 
 방제:
+→ [독활기생탕](../formulas/duhuo-jisheng-tang.md)
+
 [원전 수록방과 임상 비교방](../herbal-integrated/formula-for-pain.md#lumbar-prescriptions)에서 구별한다. 오래된 요슬통에 간신부족·기혈허가 겹치면 [독활기생탕](../formulas/duhuo-jisheng-tang.md#lumbar-tonification)을 비교한다.
 
 → [요통 근거 카드](../conditions/low-back-pain.md#back-research)
