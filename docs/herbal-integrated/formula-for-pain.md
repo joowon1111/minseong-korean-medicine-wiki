@@ -139,9 +139,11 @@ last_reviewed: 2026-09-18
 | 외상 뒤 돌아눕기 어려울 때 | [파혈산동탕](../formulas/pahyeol-sandong-tang.md)은 옆구리에 남은 통증을, [천궁육계탕](../formulas/chuanxiong-rougui-tang.md)은 어혈과 한습 노출을 함께 살핍니다. |
 | 냉감과 무거움 | [오적산의 네 가감](../formulas/wujisan.md#lumbar-four)과 [출부탕](../formulas/chulbu-tang.md)의 온양제습을 비교합니다. 습열과 허약이 겹치면 [칠미창백산](../formulas/chilmi-changbaek-san.md)의 창출·황백 배합을 살핍니다. |
 | 허리와 무릎의 무력 | [청아원](../formulas/cheongawon.md)·[가미청아원](../formulas/gami-cheongawon.md) 외에 육미지황원 또는 팔미원에 녹용·당귀·모과·속단을 더한 기록이 있습니다. |
-| 실의와 걱정, 분노 뒤의 통증 | 실의에는 칠기탕의 복령을 배로 하고 침향·유향을 더합니다. 우사·분노에는 침향강기탕과 조기산의 합방을 제시합니다. |
+| 실의와 걱정, 분노 뒤의 통증 | 요문은 실의에 칠기탕 가미를 들지만 [기문의 원방에는 복령이 없어 배량을 확정하기 어렵습니다](../formulas/chilgi-tang.md#fuling-reading). 우사·분노에는 침향강기탕과 조기산의 합방을 제시합니다. |
 
 **임상에서 함께 비교하는 방제**로는 만성 요슬통에 기혈허와 간신부족이 겹친 경우의 [독활기생탕](../formulas/duhuo-jisheng-tang.md), 하지 당김과 습체를 살피는 빈소산이 있습니다. 두 처방은 위 열 조문의 직접 수록방과 구별합니다. [육미지황환과 탕제](../formulas/liuwei-dihuang-wan.md#lumbar-yin-deficiency)를 비교할 때에도 원문의 환제 가미 기록과 오늘날의 탕제 구성을 따로 표시합니다.
+
+[습열요통 세 처방 비교](../formulas/danggwi-jeomtong-tang.md#three-formulas) · [침향강기탕과 조기산의 합방](../formulas/chilgi-tang.md#combined-formula) · [허리 움직임과 처방을 잇는 문진](../formulas/categories/wind-damp-musculoskeletal.md#lumbar-pattern-links)
 
 ## 처방을 고르는 관점 {#_4}
 

@@ -50,3 +50,15 @@ last_reviewed: 2026-09-06
 같은 통증 부위라도 급성 부종·열감, 오래된 강직·허약, 골절 회복은 평가가 다릅니다. 각 안내에서 검사와 치료 목표를 확인합니다.
 
 [통풍·요산 관리](../../conditions/gout.md) · [류마티스관절염](../../conditions/rheumatoid-arthritis.md) · [골절 후 회복](../../conditions/fracture-recovery.md)
+
+## 허리를 돌리기 힘들 때 먼저 묻는 세 가지 {#lumbar-pattern-links}
+
+[요통 임상 감별](../../symptom-clinical/low-back-pain.md)에서 위험신호와 하지 증상을 확인하고 [십종요통](../../clinical-reasoning/low-back-pain.md#ten-lumbar-patterns)의 발병 계기와 비교합니다.
+
+| 문진 | 함께 읽을 처방 |
+|---|---|
+| 물건을 들다 삐었는가, 넘어진 뒤 옆구리까지 아픈가? | [서근산](../seogeun-san.md)과 [독활탕](../dokhwal-tang.md)의 좌섬, [파혈산동탕](../pahyeol-sandong-tang.md)의 외상 후 협통을 비교합니다. |
+| 습한 곳에서 잔 뒤인가, 허리가 돌처럼 차고 무거운가? | [천궁육계탕](../chuanxiong-rougui-tang.md)은 어혈과 한습 두 조문에 등장합니다. [출부탕](../chulbu-tang.md)은 백출·포부자·두충으로 냉중에 집중합니다. |
+| 허리가 무력한가, 다리까지 눈에 띄게 붓고 아픈가? | [칠미창백산](../chilmi-changbaek-san.md)과 [당귀점통탕](../danggwi-jeomtong-tang.md)의 약재 구성을 비교합니다. 새로 생긴 편측 부종은 혈관 문제부터 평가합니다. |
+
+서거나 걷는 시간의 변화가 주된 호소라면 [기요통의 보행 문진](../chilgi-tang.md#walking)으로 이어집니다.

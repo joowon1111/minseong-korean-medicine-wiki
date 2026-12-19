@@ -123,6 +123,9 @@ last_reviewed: '2026-09-21'
 - [독활기생탕](duhuo-jisheng-tang.md) · [갈근탕](gegen-tang.md) · [계지가갈근탕](guizhi-jia-gegen-tang.md)
 - [자혈양근탕·자근양혈탕](zixue-yangjin-tang.md) — 기혈 허약과 하지무력의 16미; 독활기생탕·소경활혈탕과 배합 비교
 - [청아원](cheongawon.md) · [가미청아원](gami-cheongawon.md) — 신허요통에서 두충·파고지의 포제와 육종용고 제환법 비교
+- [칠기탕](chilgi-tang.md) — 기요통과 사칠탕의 복령 기록 대조
+- [이초창백산](ermiao-san.md#dongui-two-fried) · [당귀점통탕](danggwi-jeomtong-tang.md) — 습열요통과 족문의 처방 구성
+
 - [여신탕](yeosin-tang.md) — 좌섬·염좌 뒤 국소 요통과 움직임 제한
 - [서근산](seogeun-san.md) · [독활탕](dokhwal-tang.md) — 좌섬 뒤 혈의 정체와 노역 후 통증
 - [파혈산동탕](pahyeol-sandong-tang.md) · [천궁육계탕](chuanxiong-rougui-tang.md) — 외상 뒤 협통과 한습 노출 후 전측 곤란

@@ -44,6 +44,11 @@ last_reviewed: 2026-12-19
 
 **신허와 기 — 활동을 중단하는 이유는 무엇인가?** 평소 요슬무력과 회복 지연이 지속되는지, 정서적 사건과 함께 증상이 변하는지 묻는다. 다리가 저려 걷다 앉으면 풀리는 경우에는 척추관협착증 등 파행 원인을 먼저 검토한다. 정서 요인으로 신체 원인을 배제하지 않는다.
 
+### 처방 이름만으로 구성하기 어려운 두 경우 {#lumbar-source-reading}
+
+- **습열요통**은 요문에서 허실을 나누고 족문에서 [이초창백산의 포제](../formulas/ermiao-san.md#dongui-two-fried)와 [당귀점통탕의 구성](../formulas/danggwi-jeomtong-tang.md#foot-version)을 확인한다. 다리 부종은 허리 통증과 별개로 발생한 혈관 문제일 수도 있다.
+- **기요통**은 [칠기탕의 복령 기록](../formulas/chilgi-tang.md#fuling-reading)에 차이가 있어 가감량을 확정하기 어렵다. [보행을 중단하는 이유와 회복 자세](../symptom-clinical/low-back-pain.md#walking-history)를 먼저 확인한다.
+
 ## 3. 치료
 국소·경락 치료:
 - [침](../treatments/acupuncture.md)
