@@ -84,6 +84,8 @@ tags: [금궤요략, 원문, 고전독해, 잡병]
 
 [대조 원문 21.4](https://jicheng.tw/tcm/book/%E9%87%91%E5%8C%B1%E8%A6%81%E7%95%A5%E6%96%B9%E8%AB%96/index.html#21.4)
 
+세 재료의 역할과 후대 당귀양육탕의 다른 제법은 [약솥에 양고기를 넣었다](../../../classical-stories/angelica-ginger-mutton.md#postpartum)에서 이야기로 풉니다. 본편의 산후 복통 조문을 제10편의 원방과 나란히 비교할 수 있습니다.
+
 ## 21.5 · 지실작약산 {#clause-21-005}
 
 > 產後腹痛，煩滿不得臥，枳實芍藥散主之。

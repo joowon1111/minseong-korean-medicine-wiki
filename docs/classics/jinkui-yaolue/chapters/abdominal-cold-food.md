@@ -304,6 +304,8 @@ tags: [금궤요략, 원문, 고전독해, 잡병]
 
 [대조 원문 10.18](https://jicheng.tw/tcm/book/%E9%87%91%E5%8C%B1%E8%A6%81%E7%95%A5%E6%96%B9%E8%AB%96/index.html#10.18)
 
+[당귀·생강·양고기를 함께 달인 이야기](../../../classical-stories/angelica-ginger-mutton.md#three-ingredients)는 이 조문의 세 재료와 생강의 증량, 물·취액량 조정을 산후편의 복통 기록까지 이어 설명합니다.
+
 ## 10.19 · 오두계지탕 {#clause-10-019}
 
 > 寒疝腹中痛，逆冷，手足不仁，若身疼痛，灸刺諸藥不能治，抵當烏頭桂枝湯主之。
