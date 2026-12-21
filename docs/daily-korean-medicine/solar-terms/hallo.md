@@ -90,23 +90,23 @@ tags: [24절기, 한로, 한로 뜻, 한로 날짜, 절기 음식, 세시풍속,
 
 > 養目血，止淚出，淸利頭目。
 
-“눈에 가는 혈을 기르고 눈물을 멎게 하며 머리와 눈을 맑게 한다고 했다.” [탕액편 권2 〈甘菊花〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-e976c941d3dc#reader) · [영인 PDF 39쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/39)
+“눈에 가는 혈을 기르고 눈물을 멎게 하며 머리와 눈을 맑게 한다고 했다.” [탕액편 권2 〈甘菊花〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-e976c941d3dc#reader) · [영인 PDF 39쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/39) · [교토대본 1704](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01704_0.ptif/full/1500,/0/default.jpg)
 
 눈물이 나는데도 건조하다고 호소하는 사람이 있습니다. 옛 지루출(止淚出)을 눈물 분비량 수치로 번역하기보다 언제 눈물이 흐르고 어떤 자극이 있었는지 묻는 편이 낫습니다.
 
 ### 구기자(枸杞子) · 익은 열매 {#material-2}
 
-> 補益精氣，易顔色變白，明目安神。
+> 補益精氣，易顔色，變白，明目安神。
 
-“정기를 보하고 안색을 바꾸며 흰 것을 변하게 하고, 눈을 밝히고 정신을 편안하게 한다고 했다.” [탕액편 권3 〈枸杞子〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-e4cf42a26a4c#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/28)
+“정기를 보하고 얼굴빛을 바꾸며 희어진 수염과 머리카락을 다시 검게 하고, 눈을 밝히고 정신을 편안하게 한다고 했다.” [탕액편 권3 〈枸杞子〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-e4cf42a26a4c#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/28) · [교토대본 1750](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01750_0.ptif/full/1500,/0/default.jpg)
 
-‘易顔色’은 얼굴빛의 변화를, ‘變白’은 흰 것의 변화를 말합니다. 이 구절에는 백(白)이 가리키는 대상이 명시되어 있지 않아 직역했습니다. 명목(明目)은 눈에 관한 전통적인 쓰임을 가리킵니다.
+여기서 ‘易顔色’은 얼굴빛을 바꾼다는 뜻입니다. 뒤의 ‘變白’에서 백(白)은 무엇을 가리킬까요? 《본초강목》의 구기주 기록은 ‘變白’으로 시작해 뒤에서 ‘髭髮卻黑’, 곧 수염과 머리카락이 다시 검어진다고 풀이합니다. 이 용례에 따라 백(白)을 희어진 수염과 머리카락으로 읽었습니다. [구기자의 판본과 풀이 근거](../../herbs/cornus-extra.md#bianbai)
 
 ### 산수유(山茱萸) · 씨를 제거한 열매의 살 {#material-3}
 
 > 强陰益精，補腎氣。
 
-“음을 튼튼히 하고 정을 도우며 신기를 보한다고 했다.” [탕액편 권3 〈山茱萸〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-3306dc7a7027#reader) · [영인 PDF 33쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/33)
+“음을 튼튼히 하고 정을 도우며 신기를 보한다고 했다.” [탕액편 권3 〈山茱萸〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-3306dc7a7027#reader) · [영인 PDF 33쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/33) · [교토대본 1756](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01756_0.ptif/full/1500,/0/default.jpg)
 
 시 속의 수유가 곧 약장의 산수유라는 증명은 되지 않습니다. 처방에서 산수유를 확인하려면 시어보다 지황환의 약재 목록이 직접적인 단서입니다.
 

@@ -140,7 +140,7 @@ tags: [24절기, 동지, 동지 뜻, 동지 날짜, 절기 음식, 세시풍속,
 >
 > 主下水，排癰腫膿血，治消渴，止泄，利小便，下水腫脹滿。
 
-《동의보감》 탕액편 권1 곡부 〈적소두〉, 《본초》 인용. 읽기 쉽도록 구두점을 붙였습니다. [적소두 전사](../../classics/donguibogam/original.md?record=tangaek-1-dff85b5e951c#reader) · [영인 PDF 23쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/23)
+《동의보감》 탕액편 권1 곡부 〈적소두〉, 《본초》 인용. 읽기 쉽도록 구두점을 붙였습니다. [적소두 전사](../../classics/donguibogam/original.md?record=tangaek-1-dff85b5e951c#reader) · [영인 PDF 23쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/23) · [교토대본 1616](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F22%2FRB00004297_01616_0.ptif/full/1500,/0/default.jpg)
 
 “성질은 평하다. 조금 차다고도 하고 따뜻하다고도 한다. 맛은 달고 시며 독이 없다. 수기를 내리고 옹종의 고름과 피를 배출하며, 소갈을 다스리고 설사를 멎게 한다. 소변을 잘 통하게 하고 부기와 팽만을 가라앉힌다.”
 

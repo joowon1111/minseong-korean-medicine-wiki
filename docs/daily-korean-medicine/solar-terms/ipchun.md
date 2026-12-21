@@ -80,7 +80,7 @@ tags: [24절기, 입춘, 입춘 뜻, 입춘 날짜, 절기 음식, 세시풍속,
 
 > 破惡血，養新血。
 
-“악혈(惡血)을 풀고 새 피를 기른다고 했다.” [탕액편 권3 〈當歸〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-20cf04f4469e#reader) · [영인 PDF 4쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/4)
+“악혈(惡血)을 풀고 새 피를 기른다고 했다.” [탕액편 권3 〈當歸〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-20cf04f4469e#reader) · [영인 PDF 4쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/4) · [교토대본 1723](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01723_0.ptif/full/1500,/0/default.jpg)
 
 파(破)와 양(養)이 한 줄에 있습니다. 보혈이라는 말 하나로 줄이기 아까운 대목입니다. 여기서 악혈은 옛 병리 용어로, 특정 혈액검사 수치를 가리키지 않습니다.
 
@@ -88,7 +88,7 @@ tags: [24절기, 입춘, 입춘 뜻, 입춘 날짜, 절기 음식, 세시풍속,
 
 > 破宿血，養新血。
 
-“오래 머문 피를 풀고 새 피를 기른다.” [탕액편 권2 〈芎藭〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-af67de55e296#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/45)
+“오래 머문 피를 풀고 새 피를 기른다.” [탕액편 권2 〈芎藭〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-af67de55e296#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/45) · [교토대본 1712](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01712_0.ptif/full/1500,/0/default.jpg)
 
 궁궁이라는 옛 약명입니다. 당귀 항목의 악(惡) 대신 숙(宿)을 썼습니다. 두 약재가 같은 처방에서 만나는 이유를 글자 하나의 차이와 함께 살필 수 있습니다.
 
@@ -96,7 +96,7 @@ tags: [24절기, 입춘, 입춘 뜻, 입춘 날짜, 절기 음식, 세시풍속,
 
 > 健脾强胃，止瀉除濕。
 
-“비위를 튼튼히 하고 설사를 그치며 습을 덜어 준다고 했다.” [탕액편 권2 〈白朮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-7f642301d7ca#reader) · [영인 PDF 40쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/40)
+“비위를 튼튼히 하고 설사를 그치며 습을 덜어 준다고 했다.” [탕액편 권2 〈白朮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-7f642301d7ca#reader) · [영인 PDF 40쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/40) · [교토대본 1706](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01706_0.ptif/full/1500,/0/default.jpg)
 
 혈을 다루는 약들 사이에 백출이 보인다면 수분의 운행과 소화 상태도 함께 읽을 단서입니다. 이 한 줄이 처방 전체의 적응증을 대신하지는 않습니다.
 

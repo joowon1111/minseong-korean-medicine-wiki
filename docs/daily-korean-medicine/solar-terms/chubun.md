@@ -90,7 +90,7 @@ tags: [24절기, 추분, 추분 뜻, 추분 날짜, 절기 음식, 세시풍속,
 
 > 伐腎邪，利小便，下水腫。
 
-“신(腎)의 사기(邪氣)를 덜고 소변을 통하게 하며 수종을 가라앉힌다고 했다.” [탕액편 권3 〈茯苓〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-a19ca045baa2#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/28)
+“신(腎)의 사기(邪氣)를 덜고 소변을 통하게 하며 수종을 가라앉힌다고 했다.” [탕액편 권3 〈茯苓〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-a19ca045baa2#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/28) · [교토대본 1751](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01751_0.ptif/full/1500,/0/default.jpg)
 
 앞의 안심신과 지금의 이소변이 한 항목에서 이어집니다. 신사(腎邪)는 전통 병리 표현입니다. 신장 조직의 특정 손상을 되돌린다는 뜻으로 읽을 수 없습니다.
 
@@ -98,7 +98,7 @@ tags: [24절기, 추분, 추분 뜻, 추분 날짜, 절기 음식, 세시풍속,
 
 > 此物力勢和緩。
 
-“이 약은 작용이 부드럽고 완만하다.” [탕액편 권1 〈薏苡仁〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-45fc9f16cc23#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/28)
+“이 약은 작용이 부드럽고 완만하다.” [탕액편 권1 〈薏苡仁〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-45fc9f16cc23#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/28) · [교토대본 1621](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F22%2FRB00004297_01621_0.ptif/full/1500,/0/default.jpg)
 
 약성이 움직이는 속도까지 표현한 문장입니다. 삼령백출산에서는 율무가 연자육·백편두와 함께 들어갑니다. 음식에도 쓰인다는 사실이 복용량을 스스로 늘릴 이유가 되지는 않습니다.
 
@@ -106,7 +106,7 @@ tags: [24절기, 추분, 추분 뜻, 추분 날짜, 절기 음식, 세시풍속,
 
 > 利大小便，療水腫風腫脚氣。
 
-“대소변을 통하게 하고 수종·풍종과 각기를 다룬다.” [탕액편 권3 〈防己〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-7319c5894417#reader) · [영인 PDF 11쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/11)
+“대소변을 통하게 하고 수종·풍종과 각기를 다룬다.” [탕액편 권3 〈防己〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-7319c5894417#reader) · [영인 PDF 11쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/11) · [교토대본 1731](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01731_0.ptif/full/1500,/0/default.jpg)
 
 여기서 각기는 다리가 붓고 불편한 옛 병증입니다. 방기는 동명 약재의 기원과 안전성 확인이 특히 중요해 이름만 보고 유사 식물을 대용할 수 없습니다.
 

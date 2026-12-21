@@ -92,7 +92,7 @@ tags: [24절기, 대설, 대설 뜻, 대설 날짜, 절기 음식, 세시풍속,
 
 > 養氣力，除百疾，補五藏，止渴，止痢，益神安心。
 
-“기력을 기르고 여러 병을 덜며 오장을 보하고 갈증과 이질을 멎게 하며 정신을 북돋우고 마음을 편안하게 한다고 했다.” [탕액편 권2 〈蓮實〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-19713be8c92c#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18)
+“기력을 기르고 여러 병을 덜며 오장을 보하고 갈증과 이질을 멎게 하며 정신을 북돋우고 마음을 편안하게 한다고 했다.” [탕액편 권2 〈蓮實〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-19713be8c92c#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18) · [교토대본 1681](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01681_0.ptif/full/1500,/0/default.jpg)
 
 백질은 수많은 쓰임을 포괄하는 고전의 표현입니다. 지금의 모든 질환에 효과가 확인됐다는 말로 읽을 수 없습니다. 처방에서는 껍질과 심을 어떻게 했는지까지 확인합니다.
 
@@ -100,7 +100,7 @@ tags: [24절기, 대설, 대설 뜻, 대설 날짜, 절기 음식, 세시풍속,
 
 > 薏，蓮心也。
 
-“여기서 의란 연밥 속의 심을 가리킨다.” [탕액편 권2 〈蓮薏〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-85adb8740d4f#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18)
+“여기서 의란 연밥 속의 심을 가리킨다.” [탕액편 권2 〈蓮薏〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-85adb8740d4f#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18) · [교토대본 1682](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01682_0.ptif/full/1500,/0/default.jpg)
 
 같은 항목의 미심고(味甚苦)는 몹시 쓰다는 뜻입니다. 의이인의 율무를 떠올리기 쉽지만 연밥 속 초록색 부분을 설명하는 대목입니다.
 
@@ -108,7 +108,7 @@ tags: [24절기, 대설, 대설 뜻, 대설 날짜, 절기 음식, 세시풍속,
 
 > 補虛勞羸瘦，充五藏，益氣力，長肌肉。
 
-“허로로 여윈 상태를 보하고 오장을 채우며 기력을 돕고 살을 기른다고 했다.” [탕액편 권2 〈薯蕷〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-ff9ecee8345a#reader) · [영인 PDF 43쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/43)
+“허로로 여윈 상태를 보하고 오장을 채우며 기력을 돕고 살을 기른다고 했다.” [탕액편 권2 〈薯蕷〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-ff9ecee8345a#reader) · [영인 PDF 43쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/43) · [교토대본 1709](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01709_0.ptif/full/1500,/0/default.jpg)
 
 마의 땅속 부분과 연의 씨를 비슷한 음식으로 떠올릴 수 있으나 약용 부위가 다릅니다. 삼령백출산에서는 두 재료가 실제 한 처방에 들어갑니다.
 

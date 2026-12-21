@@ -31,6 +31,14 @@ description: 구기자의 붉은 열매·지골피 구분, 대보원전·좌귀�
 
 [원문 뷰어·영인 위치](../classics/donguibogam/original.md?record=tangaek-3-e4cf42a26a4c#reader) · [공개 전사의 고정판](https://ko.wikisource.org/w/index.php?oldid=417273). 원문 기여 이력·CC BY-SA 4.0 이용조건은 [자료 안내](../classics/donguibogam/original.md#sources)에 표시하며 풀이는 자체 작성했습니다.
 
+### 구기자 조문의 ‘變白’은 무엇을 뜻할까? {#bianbai}
+
+[한로에 인용한 구기자 조문](../daily-korean-medicine/solar-terms/hallo.md#material-2)의 ‘易顔色變白’은 [탕액편 권3 영인본](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/28)과 [교토대 소장 《정정동의보감》](https://rmda.kulib.kyoto-u.ac.jp/item/rb00004297)에서 같은 순서로 나옵니다. 앞의 易은 얼굴빛을, 뒤의 變은 희어진 수염과 머리카락을 바꾼다는 뜻으로 읽습니다. 두 구절 사이의 쉼표는 뜻을 드러내기 위해 넣었습니다.
+
+[《증류본초》 권12 〈구기〉](https://zh.wikisource.org/wiki/證類本草/12)는 《약성론》을 인용하면서 열매와 잎을 함께 설명합니다. [《본초강목》 권36](https://zh.wikisource.org/wiki/本草綱目_(四庫全書本)/卷36)에도 견권(甄權)의 말로 같은 표현이 실려 있습니다.
+
+백(白)의 뜻을 짐작할 단서는 [《본초강목》 〈구기〉의 구기주 기록](https://zh.wikisource.org/wiki/本草綱目/木之三)에 있습니다. 《경험후방》에서 가져온 이 기록은 첫머리에 ‘變白’을 쓰고 뒤에 ‘髭髮卻黑’이라고 적었습니다. 구기자에 생지황즙을 더한 술에 관한 옛 기록으로, 구기자 열매만으로 새치가 개선되는지는 별도의 임상 근거가 필요합니다.
+
 ## 임상에서 읽는 법
 
 정혈·간신 부족은 시력 한 항목보다 허리·무릎 무력, 건조·어지럼, 오래된 소모와 함께 읽습니다. 명목은 눈의 자양과 불편을 다루는 전통적인 주치 표현입니다. 눈피로는 굴절·안구표면·수면 문제도 함께 평가합니다.
