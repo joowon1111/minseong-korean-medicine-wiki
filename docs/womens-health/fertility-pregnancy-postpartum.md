@@ -39,7 +39,7 @@ last_reviewed: 2026-09-05
 | 산후의 중심 질문 | 자세한 경로 |
 |---|---|
 | 오로가 줄다가 늘거나 냄새·통증이 있어요 | [오로의 기록·원인 평가](../conditions/postpartum-recovery.md#_5) |
-| 소변이 새거나 비우기 어려워요 | [누출과 배출곤란 구분](../conditions/postpartum-recovery.md#postpartum-urinary) |
+| 소변이 새거나 비우기 어려워요 | [누출과 배출곤란 구분](../conditions/postpartum-recovery.md#postpartum-urinary) · [아기를 안고 일어설 때 새는 소변](../conditions/stress-urinary-incontinence.md#postpartum-menopause) |
 | 몸이 붓고 무거워요 | [위치·좌우 차이·동반 증상](../conditions/postpartum-recovery.md#postpartum-edema) |
 | 아기를 안으면 손목이 아파요 | [산후 손목의 돌봄 부하·기능](../conditions/postpartum-wrist-pain.md#caregiving-load) |
 | 피로와 여러 부위 통증이 함께 있어요 | [우선 회복 목표 정하기](../symptom-integrated/postpartum-fatigue-pain.md#recovery-priorities) |
