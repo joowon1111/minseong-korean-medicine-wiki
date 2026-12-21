@@ -166,7 +166,11 @@
     "a0a043d1c7ee": "c59e15477af2"
   },
   "/acupuncture/points/bl35/": {
-    "e73204186a5d": "36367b9b6e72"
+    "e73204186a5d": "36367b9b6e72",
+    "9ac0af1d9ec2": "5e28483c8bd9",
+    "e408ca1ff28b": "fc7d5853b4ec",
+    "6424fccca431": null,
+    "2a7f3ce54d01": "fb5d148b451b"
   },
   "/acupuncture/points/bl36/": {
     "4140529d98ce": "bf22983915f1"
@@ -1090,7 +1094,13 @@
   },
   "/acupuncture/points/st29/": {
     "9f5f85698c07": "3b9abc7662d4",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "7807a07ac7f2": "888edee357ae",
+    "7a08bc9425c8": "a7af712635ae",
+    "e8852d19b0b6": null,
+    "d9fea5682846": null,
+    "c3b22b0671d7": null,
+    "2a7f3ce54d01": "4def9fdfd330"
   },
   "/acupuncture/points/st3/": {
     "8be75750acd4": "ef096155905d"
