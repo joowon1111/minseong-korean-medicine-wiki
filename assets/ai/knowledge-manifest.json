@@ -2,7 +2,7 @@
   "base_url": "https://wiki.minseong.co.kr",
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
-  "content_sha256": "d089eada38d9e77ea3ca3c6674fa387510daa532d9e35ba0ba5f022bc3e98d74",
+  "content_sha256": "a37dec730f5455a682d72dc0738a0066cc02cc2a84362072d51c5d560a09caff",
   "dose_profiles": {
     "schema_version": "1.0",
     "sha256": "9a9e0dcc1624a610f28939bbb4b2ebd67208616c9fe32b01c351f00ed98a7578"
@@ -56,9 +56,9 @@
     "statement_count": 3476
   },
   "red_flag_section_entities": 279,
-  "relation_count": 33339,
+  "relation_count": 33340,
   "relation_types": {
-    "links_to": 12302,
+    "links_to": 12303,
     "links_to_acupoint": 2556,
     "links_to_condition": 6272,
     "links_to_evidence": 244,
