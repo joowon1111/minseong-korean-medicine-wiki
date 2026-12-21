@@ -1991,10 +1991,14 @@
     "55048839980c": "d12b783cc524",
     "6659373141bc": "7c7df5729651",
     "8691f6b6558d": "df896585fe7d",
-    "fdd2133c2ef6": "8c4c9f69de1c"
+    "fdd2133c2ef6": "8c4c9f69de1c",
+    "0715133d29d6": "82dbdb44393d"
   },
   "/daily-korean-medicine/solar-terms/ipdong/": {
-    "07138b1447e8": "df6a1adca64c"
+    "07138b1447e8": "df6a1adca64c",
+    "014f885e7fb4": "1766343b5d47",
+    "0ec6c47504b6": "5107ec28b61e",
+    "3a3b241abedf": "834d3ffa4670"
   },
   "/diagnostics/blood-stasis/": {
     "0fa17e8891b4": "333afd15a9ad",
@@ -3222,5 +3226,119 @@
     "0a18361924c6": "76d0c3f562d2",
     "58b9cb24b008": "7aef4680ee4e",
     "efdbeae80051": "0540f1293b10"
+  },
+  "/daily-korean-medicine/solar-terms/baengno/": {
+    "537f5b286c05": "ec1b214ee3ad",
+    "8a7fb26f5a51": "d8e3a1dc413f",
+    "cf4bb3477da8": "e3d57592e620"
+  },
+  "/daily-korean-medicine/solar-terms/cheongmyeong/": {
+    "3bc33c75529c": "c27a14877577",
+    "45eb0df770c5": "89f9483a4144",
+    "8b8b09d6e2d8": "c4b51f10cf44",
+    "e6a72eb9fd22": "64cbc6094d23"
+  },
+  "/daily-korean-medicine/solar-terms/cheoseo/": {
+    "71e006662f57": "a97c67ada120",
+    "906cecfbb605": "30866a55f82c",
+    "f231170a58be": "7948e52b320b"
+  },
+  "/daily-korean-medicine/solar-terms/chubun/": {
+    "1359f45d6b42": "85d0c85ab988",
+    "278a4da2c38a": "e98fd1f6a16f",
+    "3aded27fceb0": "68e6688cddb5"
+  },
+  "/daily-korean-medicine/solar-terms/chunbun/": {
+    "454e350972dc": "627731f3425e",
+    "9af028e23759": "668d258982ab",
+    "d14bc4b24579": "f6e297974f23"
+  },
+  "/daily-korean-medicine/solar-terms/daehan/": {
+    "3f4b8e002cae": "0fb9f1659207",
+    "473ff876f6c7": "ed00224053f5",
+    "972d2a20ab02": "91f960ff30cb"
+  },
+  "/daily-korean-medicine/solar-terms/daeseo/": {
+    "0ade47a1b610": "be000ae46f15",
+    "44f828b71f20": "32fba6330933",
+    "649ad1353aba": "2cb851604f7e"
+  },
+  "/daily-korean-medicine/solar-terms/daeseol/": {
+    "20947c11cb3c": "1aa2269087d3",
+    "66487f7f9df6": "5a54d778e415",
+    "8fc60558b29b": "93995caad819"
+  },
+  "/daily-korean-medicine/solar-terms/gogu/": {
+    "6edffd10ab97": "690683630140",
+    "8e42ad2dbacf": "fecc18d69a75",
+    "bc77247fb2b1": "76ec6a7190af"
+  },
+  "/daily-korean-medicine/solar-terms/gyeongchip/": {
+    "1bb3f3a8c989": "ecf95b14b094",
+    "5430a0af9187": "bced9b641a4e",
+    "60b041442d98": "4b214ca8e65e"
+  },
+  "/daily-korean-medicine/solar-terms/haji/": {
+    "837ac101bb46": "201cb27ad43d",
+    "caf48a083340": "25c893351058",
+    "cd56522b55f1": "c3a49d2ff4af"
+  },
+  "/daily-korean-medicine/solar-terms/hallo/": {
+    "2b6ec0b32861": "40ccae230949",
+    "52c0bba0a30d": "ca6872d75d87",
+    "7f67857b5cd9": "b518e4fd854a",
+    "f816548609cf": "37364c83cbe5"
+  },
+  "/daily-korean-medicine/solar-terms/ipchu/": {
+    "2e607e0651ad": "dbea36c9027f",
+    "34f1c3381b9b": "cc3662beb361",
+    "957e6a1161d9": "690aff94d170",
+    "d39eade9c258": "deaaa079bfcb"
+  },
+  "/daily-korean-medicine/solar-terms/ipchun/": {
+    "13fba5e94602": "59e661c2fc95",
+    "1c0d8ed170d8": "59abd5eda232",
+    "d78f755f098d": "26164bf464ff"
+  },
+  "/daily-korean-medicine/solar-terms/ipha/": {
+    "25297178c7ae": "227adb94813c",
+    "d4e077b0f4ff": "76b24a75306f",
+    "e9098affea1e": "59abd5eda232"
+  },
+  "/daily-korean-medicine/solar-terms/mangjong/": {
+    "2ee0f0754f7a": "d90f88fe0324",
+    "6db866f2d753": "79ad4667ffad",
+    "f5c1b6fa115d": "46434d5e3975"
+  },
+  "/daily-korean-medicine/solar-terms/sanggang/": {
+    "9776a2c22600": "8acc35d522f7",
+    "b34bb7d48205": "902da2e4afd4",
+    "ba020be25936": "8d20273c02bb"
+  },
+  "/daily-korean-medicine/solar-terms/sohan/": {
+    "3602fc384baa": "c661d5655037",
+    "51940a436620": "f7a80ec7e16c",
+    "f52aa99f1966": "ea695c91bbbd"
+  },
+  "/daily-korean-medicine/solar-terms/soman/": {
+    "0045edd6de01": "943121ef4191",
+    "35c4642e34cf": "a04dfb0551b6",
+    "b7f4b7963e5a": "5ea619f1777a"
+  },
+  "/daily-korean-medicine/solar-terms/soseo/": {
+    "02650a5d7e76": "f6b27fa6bcf1",
+    "0a3bb82c221e": "84dd2e4588e3",
+    "cf6d9a16bd5d": "df75a16d2c63"
+  },
+  "/daily-korean-medicine/solar-terms/soseol/": {
+    "6c471bf74f34": "18541dcac45f",
+    "77a4796d773f": "71e3a6d9652b",
+    "8b520947fdfa": "a2a48609d9d0",
+    "c27dad77f96e": "7e0d33e7a20c"
+  },
+  "/daily-korean-medicine/solar-terms/usu/": {
+    "13987f3b7ec4": "62015328ebb9",
+    "4678485ac043": "082303eb2421",
+    "bc148baa2120": "ef06381ed81c"
   }
 }

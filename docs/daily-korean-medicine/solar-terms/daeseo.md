@@ -88,7 +88,7 @@ tags: [24절기, 대서, 대서 뜻, 대서 날짜, 절기 음식, 세시풍속,
 
 > 壓煩渴，消暑毒。
 
-“답답하게 목마른 것을 누르고 더위로 생긴 해를 덜어 준다고 했다.” [탕액편 권2 〈西瓜〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-e4663ec35978#reader)
+“가슴이 답답하고 목이 마른 번갈(煩渴)을 가라앉히고 더위로 인한 해를 덜어 준다고 했다.” [탕액편 권2 〈西瓜〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-e4663ec35978#reader) · [영인 PDF 30쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/30)
 
 번갈의 번은 물을 원하는 데 더해 안절부절못할 만큼 불편한 느낌입니다. 옛 음식 기록을 오늘날 열사병 응급처치법으로 옮길 수 없습니다.
 
@@ -96,7 +96,7 @@ tags: [24절기, 대서, 대서 뜻, 대서 날짜, 절기 음식, 세시풍속,
 
 > 其實有黑白二種。
 
-“열매에 검은 것과 흰 것 두 종류가 있다.” [탕액편 권1 〈藊豆〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-1-363cccdff740#reader)
+“열매에 검은 것과 흰 것 두 종류가 있다.” [탕액편 권1 〈藊豆〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-363cccdff740#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/27)
 
 같은 항목은 약으로 흰 것을 택했다고 덧붙입니다. 백편두의 백은 단순한 꾸밈말이 아닙니다. 잘 익힌 콩을 넣은 식사와 약재 배합도 구별해야 합니다.
 
@@ -104,7 +104,7 @@ tags: [24절기, 대서, 대서 뜻, 대서 날짜, 절기 음식, 세시풍속,
 
 > 平胃氣，長肌肉，溫中止痢。
 
-“위기를 고르게 하고 살을 기르며 속을 덥히고 이질을 멎게 한다고 했다.” [탕액편 권1 〈粳米〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-1-ed466e11c6b1#reader)
+“위기(胃氣)를 고르게 하고 살을 기르며 속을 덥히고 이질을 멎게 한다고 했다.” [탕액편 권1 〈粳米〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-ed466e11c6b1#reader) · [영인 PDF 24쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/24)
 
 멥쌀을 열을 식히는 약과 한 솥에 넣습니다. 쌀은 위를 돌보는 구성 재료이면서 어느 정도 익었는지를 눈으로 확인할 수 있는 표지이기도 했습니다.
 

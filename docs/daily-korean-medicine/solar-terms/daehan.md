@@ -94,7 +94,7 @@ tags: [24절기, 대한, 대한 뜻, 대한 날짜, 절기 음식, 세시풍속,
 
 > 飴糖又云膠飴，是濕糖。
 
-“이당은 교이라고도 하는데 물기가 있는 엿이다.” [탕액편 권1 〈飴糖〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-1-19219c04f25a#reader)
+“이당은 교이라고도 하는데 물기가 있는 엿이다.” [탕액편 권1 〈飴糖〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-19219c04f25a#reader) · [영인 PDF 31쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/31)
 
 건중탕의 단맛은 완성된 약을 먹기 편하게 하려고 나중에 임의로 넣은 것이 아닙니다. 원방은 약을 달여 찌꺼기를 거른 다음 엿을 넣고 다시 녹이는 순서를 따로 남겼습니다.
 
@@ -102,7 +102,7 @@ tags: [24절기, 대한, 대한 뜻, 대한 날짜, 절기 음식, 세시풍속,
 
 > 緩中，散惡血，消癰腫，止腹痛。
 
-“가운데를 느슨하게 하고 악혈을 흩으며 옹종을 삭이고 배 아픔을 멎게 한다.” [탕액편 권3 〈芍藥〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-5aeb6beab9e6#reader)
+“속의 긴장을 풀고 악혈을 흩으며 옹종을 삭이고 복통을 멎게 한다고 했다.” [탕액편 권3 〈芍藥〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5aeb6beab9e6#reader) · [영인 PDF 5쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/5)
 
 여러 쓰임 중 건중탕에서는 완중과 지복통이 눈에 띕니다. 원문의 작약을 오늘날 백작약으로 해설할 때에는 고전 약명과 현재의 분류를 구별해야 합니다.
 
@@ -110,7 +110,7 @@ tags: [24절기, 대한, 대한 뜻, 대한 날짜, 절기 음식, 세시풍속,
 
 > 主虛損羸瘦，益氣長肉。
 
-“허손으로 몸이 여윈 경우를 다스리고 기운과 살을 기른다고 했다.” [탕액편 권2 〈黃芪〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-3ad44972cb6b#reader)
+“허손으로 몸이 여윈 경우를 다스리고 기운과 살을 기른다고 했다.” [탕액편 권2 〈黃芪〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-3ad44972cb6b#reader) · [영인 PDF 46쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/46)
 
 이수(羸瘦)는 야위고 쇠약해진 모습입니다. 일이 끝난 날의 피로와 몇 달 사이 체중이 줄고 기력이 떨어진 상태의 차이를 생각해 볼 수 있습니다.
 

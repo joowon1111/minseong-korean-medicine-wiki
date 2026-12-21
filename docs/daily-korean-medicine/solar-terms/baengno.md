@@ -94,7 +94,7 @@ tags: [24절기, 백로, 백로 뜻, 백로 날짜, 절기 음식, 세시풍속,
 
 > 口乾燥渴。
 
-“입이 마르고 건조해 목이 마르다.” [탕액편 권2 〈麥門冬〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-35f5c16ba06b#reader)
+“입이 마르고 갈증이 난다.” [탕액편 권2 〈麥門冬〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-35f5c16ba06b#reader) · [영인 PDF 41쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/41)
 
 입과 목의 감각을 표현한 글입니다. 맥문동탕의 인후불리(咽喉不利)와 비교하면 갈증과 목으로 무언가 통하기 불편한 상태의 차이를 생각하게 됩니다.
 
@@ -102,7 +102,7 @@ tags: [24절기, 백로, 백로 뜻, 백로 날짜, 절기 음식, 세시풍속,
 
 > 療傷寒百合病。
 
-“상한의 백합병을 다스린다고 했다.” [탕액편 권3 〈百合〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-148ce3ee7c53#reader)
+“상한의 백합병을 다스린다고 했다.” [탕액편 권3 〈百合〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-148ce3ee7c53#reader) · [영인 PDF 6쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/6)
 
 앞의 백합은 약 이름이고 뒤의 백합병은 병증 이름입니다. 《금궤요략》은 먹거나 눕거나 걷고 싶어도 뜻대로 되지 않는 복잡한 양상을 기술합니다. 가을에 마른기침이 난다는 한 가지 증상으로 줄이기 어렵습니다.
 
@@ -110,7 +110,7 @@ tags: [24절기, 백로, 백로 뜻, 백로 날짜, 절기 음식, 세시풍속,
 
 > 作飯及粥食之，稍生則不益脾，過熟則佳。
 
-“밥과 죽을 지어 먹을 때 덜 익으면 비에 이롭지 않고 푹 익은 것을 좋게 여겼다.” [탕액편 권1 〈粳米〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-1-ed466e11c6b1#reader)
+“밥과 죽을 지어 먹을 때 덜 익으면 비에 이롭지 않고 푹 익은 것을 좋게 여겼다.” [탕액편 권1 〈粳米〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-ed466e11c6b1#reader) · [영인 PDF 24쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/24)
 
 옛 식양에서 재료만큼 질감도 살폈음을 보여 줍니다. 다만 식사 때마다 사레가 든다면 묽은 죽이 더 안전하다고 단정할 수 없습니다.
 

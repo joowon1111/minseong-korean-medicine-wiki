@@ -90,7 +90,7 @@ tags: [24절기, 소한, 소한 뜻, 소한 날짜, 절기 음식, 세시풍속,
 
 > 衛和則表密，汗自止，非桂枝能收汗也。
 
-“위기가 조화되면 몸의 겉이 치밀해져 땀이 저절로 멎는다. 계지가 땀을 거두어들이는 것은 아니다.” [탕액편 권3 〈桂枝〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-e2f2727dc366#reader)
+“위기(衛氣)가 조화를 이루면 몸의 겉이 치밀해져 땀이 저절로 멎는다. 계지가 직접 땀을 거두는 것은 아니다.” [탕액편 권3 〈桂枝〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-e2f2727dc366#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/26)
 
 발산하는 약을 왜 저절로 땀이 나는 사람에게 썼을까요. 인용된 《단심》은 수한(收汗)이라는 약 하나의 직접 작용과 영위가 조화를 되찾은 뒤 나타나는 결과를 구별했습니다.
 
@@ -98,7 +98,7 @@ tags: [24절기, 소한, 소한 뜻, 소한 날짜, 절기 음식, 세시풍속,
 
 > 色紫而厚者佳，刮去麄皮用。
 
-“자줏빛이 돌며 두터운 것을 좋게 여기고 거친 겉껍질을 긁어 쓴다.” [탕액편 권3 〈肉桂〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-11f0c50099a7#reader)
+“자줏빛이 돌고 두꺼운 것이 좋다. 거친 겉껍질을 긁어 내고 쓴다.” [탕액편 권3 〈肉桂〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-11f0c50099a7#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/26)
 
 같은 나무 이야기에서 계지는 가볍고 얇음을, 육계는 두터움을 꼽습니다. 전통 문헌의 가지 위 껍질이라는 표현까지 감안하면 계지탕의 거피(去皮)를 시판 계핏가루로 풀이하기 어렵습니다.
 
@@ -106,7 +106,7 @@ tags: [24절기, 소한, 소한 뜻, 소한 날짜, 절기 음식, 세시풍속,
 
 > 所以合湯皆擘之也。
 
-“그래서 탕에 넣을 때 모두 쪼갠다.” [탕액편 권2 〈大棗〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-8d9c7c750264#reader)
+“그래서 탕에 넣을 때 모두 쪼갠다.” [탕액편 권2 〈大棗〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-8d9c7c750264#reader) · [영인 PDF 19쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/19)
 
 벽(擘)은 쪼갠다는 동사입니다. 대추라는 명사만 남기면 단단한 껍질 안의 과육을 드러내려 한 손질이 사라집니다.
 

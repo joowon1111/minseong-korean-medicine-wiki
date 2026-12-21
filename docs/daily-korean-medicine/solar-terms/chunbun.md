@@ -94,7 +94,7 @@ tags: [24절기, 춘분, 춘분 뜻, 춘분 날짜, 절기 음식, 세시풍속,
 
 > 主煩心不得眠。
 
-“가슴이 번거롭고 편치 않아 잠들지 못하는 경우를 주로 다룬다.” [탕액편 권3 〈酸棗仁〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-ba8d45e1d406#reader)
+“가슴이 답답하고 마음이 불편해 잠들지 못하는 경우를 주로 다룬다.” [탕액편 권3 〈酸棗仁〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-ba8d45e1d406#reader) · [영인 PDF 29쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/29)
 
 심번(心煩)은 단순히 깨어 있다는 상태보다 불편한 마음과 몸의 느낌을 덧붙입니다. 산조인은 산대추의 씨입니다. 차에 넣은 대추 과육과 부위가 다릅니다.
 
@@ -102,7 +102,7 @@ tags: [24절기, 춘분, 춘분 뜻, 춘분 날짜, 절기 음식, 세시풍속,
 
 > 止驚悸，治健忘。
 
-“놀라 가슴이 뛰는 것을 가라앉히고 잘 잊는 증상을 다룬다.” [탕액편 권3 〈茯神〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-fb5ac00e1299#reader)
+“놀라 가슴이 뛰는 것을 가라앉히고 잘 잊는 증상을 다룬다.” [탕액편 권3 〈茯神〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-fb5ac00e1299#reader) · [영인 PDF 29쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/29)
 
 《제생방》 귀비탕의 약재명은 복신입니다. 소나무 뿌리를 품은 부분을 따로 부른 이름으로, 산조인탕의 복령과 표기를 대조할 수 있습니다.
 
@@ -110,7 +110,7 @@ tags: [24절기, 춘분, 춘분 뜻, 춘분 날짜, 절기 음식, 세시풍속,
 
 > 止消渴，療久瘧黃疸。
 
-“소갈을 그치게 하고 오래된 학질과 황달을 다스린다고 했다.” [탕액편 권3 〈知母〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-9a1fb3ef865f#reader)
+“소갈을 그치게 하고 오래된 학질과 황달을 다스린다고 했다.” [탕액편 권3 〈知母〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-9a1fb3ef865f#reader) · [영인 PDF 6쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/6)
 
 이 문장만으로 지모를 수면약이라 부르기는 어렵습니다. 처방 안에서는 허로와 번(煩)을 다루면서 열을 식히고 진액을 돌보는 역할을 맡는다고 풀이합니다.
 

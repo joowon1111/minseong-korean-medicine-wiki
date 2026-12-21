@@ -92,7 +92,7 @@ tags: [24절기, 망종, 망종 뜻, 망종 날짜, 절기 음식, 세시풍속,
 
 > 益氣調中，止泄補虛。
 
-“기를 돕고 속을 조화시키며 설사를 그치고 허한 것을 보한다고 했다.” [탕액편 권1 〈大麥〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-1-228cbaab491a#reader)
+“기를 돕고 속을 조화시키며 설사를 그치고 허한 것을 보한다고 했다.” [탕액편 권1 〈大麥〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-228cbaab491a#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/26)
 
 보리 자체를 다룬 곡부의 말입니다. 싹을 낸 대맥얼이나 보리를 볶은 음료까지 모두 이 구절로 설명하기는 어렵습니다.
 
@@ -100,7 +100,7 @@ tags: [24절기, 망종, 망종 뜻, 망종 날짜, 절기 음식, 세시풍속,
 
 > 主五藏氣不足，安精神。
 
-“오장의 기가 부족한 경우를 다루고 정신을 편안하게 한다.” [탕액편 권2 〈人參〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-4eb366f7f3e2#reader)
+“오장의 기가 부족한 경우를 다루고 정신을 편안하게 한다.” [탕액편 권2 〈人參〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-4eb366f7f3e2#reader) · [영인 PDF 39쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/39)
 
 피로 한 가지보다 식욕과 목소리, 움직인 뒤 회복까지 함께 관찰하는 전통적 보기의 범위를 보여 줍니다.
 
@@ -108,7 +108,7 @@ tags: [24절기, 망종, 망종 뜻, 망종 날짜, 절기 음식, 세시풍속,
 
 > 益氣長肉。
 
-“기운을 북돋우고 살을 기른다고 했다.” [탕액편 권2 〈黃芪〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-3ad44972cb6b#reader)
+“기운을 북돋우고 살을 기른다고 했다.” [탕액편 권2 〈黃芪〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-3ad44972cb6b#reader) · [영인 PDF 46쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/46)
 
 장육은 오래 쇠약해진 사람이 살을 회복하는 장면과 어울립니다. 급히 기운을 끌어올려 더 오래 일하려는 목적과는 차이가 있습니다.
 

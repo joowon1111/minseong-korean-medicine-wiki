@@ -86,7 +86,7 @@ tags: [24절기, 소서, 소서 뜻, 소서 날짜, 절기 음식, 세시풍속,
 
 > 主虛勞客熱，口乾燥渴。
 
-“허로에 열이 끼고 입이 마르며 갈증이 나는 경우를 다룬다.” [탕액편 권2 〈麥門冬〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-35f5c16ba06b#reader)
+“허로에 열이 끼고 입이 마르며 갈증이 나는 경우를 다룬다.” [탕액편 권2 〈麥門冬〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-35f5c16ba06b#reader) · [영인 PDF 41쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/41)
 
 구건은 입안이 마른 감각이고 갈은 물을 원하는 상태입니다. 두 말이 한 구절에 나란히 놓였습니다. 전통적으로 진액을 기른다는 표현의 구체적인 배경입니다.
 
@@ -94,7 +94,7 @@ tags: [24절기, 소서, 소서 뜻, 소서 날짜, 절기 음식, 세시풍속,
 
 > 皮肉甘酸，核中辛苦，都有醎味。
 
-“껍질과 살은 달고 시며 씨 안은 맵고 쓰고 두루 짠맛이 있다.” [탕액편 권2 〈五味子〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-cf2cbefe50d9#reader)
+“껍질과 과육은 달고 시며, 씨 속은 맵고 쓰다. 짠맛은 어느 부분에나 있다.” [탕액편 권2 〈五味子〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-cf2cbefe50d9#reader) · [영인 PDF 48쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/48)
 
 다섯 맛을 한꺼번에 말하면서 부위를 나눈 점이 흥미롭습니다. 생맥산 해설에서는 그중 산미가 흩어지는 기를 거두는 역할에 주목합니다.
 
@@ -102,7 +102,7 @@ tags: [24절기, 소서, 소서 뜻, 소서 날짜, 절기 음식, 세시풍속,
 
 > 三椏五葉，背陽向陰。
 
-“세 갈래와 다섯 잎이 있고 볕을 등지며 그늘을 향한다.” [탕액편 권2 〈人參〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-4eb366f7f3e2#reader)
+“가지가 세 갈래로 갈라지고 잎은 다섯이며, 볕을 등지고 그늘을 향한다.” [탕액편 권2 〈人參〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-4eb366f7f3e2#reader) · [영인 PDF 39쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/39)
 
 인삼 항목의 찬(讚)에 실린 구절로, 산에서 식물을 찾던 사람의 관찰입니다. 처방에 들어가는 뿌리의 쓰임을 설명한 문장과 구분해 읽습니다.
 

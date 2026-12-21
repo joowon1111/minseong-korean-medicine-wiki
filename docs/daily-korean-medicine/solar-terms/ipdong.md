@@ -100,7 +100,7 @@ tags: [24절기, 입동, 입동 뜻, 입동 날짜, 절기 음식, 세시풍속,
 
 > 性熱，味辛，有毒，一云小毒，溫中。
 
-“성질은 덥고 맛은 매우며 독이 있다고 했다. 독이 조금 있다고도 했으며 속을 덥힌다고 보았다.” [탕액편 권3 〈蜀椒〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-ded1a5a5187d#reader)
+“성질은 덥고 맛은 매우며 독이 있다고 했다. 독이 조금 있다고도 했으며 속을 덥힌다고 보았다.” [탕액편 권3 〈蜀椒〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-ded1a5a5187d#reader) · [영인 PDF 37쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/37)
 
 촉초 항목에는 초피나무 열매를 가리키는 옛 한글 이름이 붙어 있습니다. 강한 향기를 내는 향신료의 양을 그대로 약재의 사용량으로 삼을 수 없습니다.
 
@@ -108,7 +108,7 @@ tags: [24절기, 입동, 입동 뜻, 입동 날짜, 절기 음식, 세시풍속,
 
 > 能行水，利小便。
 
-“물을 돌게 하고 소변을 잘 통하게 한다.” [탕액편 권3 〈椒目〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-f6a83dd2302d#reader)
+“물을 돌게 하고 소변을 잘 통하게 한다.” [탕액편 권3 〈椒目〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-f6a83dd2302d#reader) · [영인 PDF 37쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/37)
 
 검은 씨가 눈동자를 닮아 목(目)이 붙은 이름입니다. 문헌은 열매껍질과 씨의 쓰임을 따로 적었습니다. 풀과 나무를 뜻하는 초목(草木)과 소리가 같습니다.
 
@@ -116,7 +116,7 @@ tags: [24절기, 입동, 입동 뜻, 입동 날짜, 절기 음식, 세시풍속,
 
 > 性溫，味辛，一云苦。
 
-“성질이 따뜻하며 맛은 맵고 쓰다고도 했다.” [탕액편 권3 〈秦椒〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-5509699845cc#reader)
+“성질이 따뜻하며 맛은 맵고 쓰다고도 했다.” [탕액편 권3 〈秦椒〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5509699845cc#reader) · [영인 PDF 37쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/37)
 
 진초에는 분디라는 우리말이 보입니다. 지역에서 쓰는 이름과 본초 표제가 언제나 일대일로 맞지는 않아 식물 기원과 부위를 확인해야 합니다.
 
