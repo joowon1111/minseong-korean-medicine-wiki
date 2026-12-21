@@ -47,6 +47,8 @@ last_reviewed: 2026-09-18
 
 ## 계지·육계는 왜 구분하는가
 
+[소한에 읽는 계지(桂枝)](../daily-korean-medicine/solar-terms/sohan.md#material-1)에서 어린 가지를 쓴 계지와 껍질을 쓴 육계의 기록을 비교할 수 있습니다.
+
 | 구분 | 계지 | [육계](cinnamon-bark.md) |
 |---|---|---|
 | 약용 부위 | 어린 가지 | 주로 줄기·가지의 수피 |

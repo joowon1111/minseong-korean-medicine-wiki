@@ -43,6 +43,7 @@ extra:
   generator: false
   homepage_title: 민성 한의학 아카이브 | 한의학 정보·자료·연구·데이터
 hooks:
+- tools/reading_routes.py
 - tools/lazy_search.py
 - tools/ontology_views.py
 - tools/daily_solar_stories.py

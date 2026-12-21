@@ -40,6 +40,8 @@ last_reviewed: 2026-10-23
 
 ## 원문으로 읽는 약재의 중심 {#tonic-original}
 
+[소한의 육계(肉桂) 원문](../daily-korean-medicine/solar-terms/sohan.md#material-2)에는 줄기의 껍질을 약으로 쓴 기록과 계지와의 차이가 나옵니다.
+
 《동의보감》 탕액편 「肉桂」의 공개 전사에서 다음 대목을 확인할 수 있습니다.
 
 > 宜入治藏及下焦藥
