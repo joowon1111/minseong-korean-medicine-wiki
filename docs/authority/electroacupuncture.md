@@ -27,7 +27,9 @@ last_reviewed: 2026-09-06
 
 이차 평가에서 **6주 패드검사 누출량이 기저치보다 50% 이상 줄어든 비율은 전침 64.6%(159/246명), 가짜 전침 21.7%(52/240명)**였습니다. 27–30주 배뇨일지에서 **72시간당 요실금 횟수가 50% 이상 줄어든 비율은 67.5% 대 42.0%**였습니다. 앞의 값은 패드로 측정한 누출량, 뒤의 값은 일지의 발생 횟수로 서로 다른 지표이며 완치율이 아닙니다. 객관적인 양의 감소와 생활 속 누출 횟수를 함께 평가한 점이 강점입니다. [JAMA 원문·표 2](https://jamanetwork.com/journals/jama/fullarticle/2633916)
 
-복압성 요실금은 기침·웃음·활동 시 새는 양상을 중심으로 평가합니다. 이 결과를 과민성방광·배뇨곤란·모든 남성 요실금에 그대로 적용하지 않습니다. → [배뇨 증상과 경혈](../acupuncture-integrated/points-for-urinary.md) · [과민성방광 구분](../conditions/overactive-bladder.md) · [복압성 요실금의 감별과 골반저근 훈련·전침 8주 병행시험](../conditions/stress-urinary-incontinence.md#electroacupuncture)
+복압성 요실금은 기침·웃음·활동 시 새는 양상을 중심으로 평가합니다. 이 결과를 과민성방광·배뇨곤란·모든 남성 요실금에 그대로 적용하지 않습니다. → [배뇨 증상과 경혈](../acupuncture-integrated/points-for-urinary.md) · [과민성방광 구분](../conditions/overactive-bladder.md)
+
+[복압성 요실금의 골반저 재활과 전침 병행시험](../conditions/stress-urinary-incontinence.md#electroacupuncture)에서는 두 군 모두 골반저근 훈련을 받은 여성 304명의 8주 누출량 변화를 비교할 수 있습니다.
 
 ## 대상포진후신경통 — 다기관 전침 시험 {#ea-postherpetic-trial}
 
