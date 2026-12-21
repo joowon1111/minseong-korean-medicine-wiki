@@ -61,6 +61,7 @@ last_reviewed: 2026-10-12
 | 임신을 준비함 | [난임·임신준비](../conditions/infertility-preconception.md) | 여성·남성요인, 검사와 치료 시점 |
 | 난임시술 중임 | [시험관·인공수정 준비](../conditions/assisted-reproduction-support.md) | 난소자극·채취·이식·투약 일정 |
 | 출산·유산 뒤 회복이 더딤 | [산후회복](../conditions/postpartum-recovery.md) · [유산 후 회복](../conditions/miscarriage-recovery.md) | 출혈·빈혈·감염·수유·수면·정서 |
+| 출산 후나 폐경 전후에 기침하면 소변이 샘 | [복압성 요실금](../conditions/stress-urinary-incontinence.md#postpartum-menopause) | 누출 순간·절박감·골반저 기능 |
 | 폐경 전 주기가 달라짐 | [폐경이행기](../conditions/perimenopause.md) | 출혈 양상·임신 가능성·열감과 수면 |
 | 열감·불면·발한 변화 | [갱년기](../conditions/menopause.md) | 월경 변화·수면·기분·골건강·심혈관 위험 |
 

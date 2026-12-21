@@ -326,6 +326,7 @@ last_reviewed: 2026-09-21
 - [빈뇨 — 소변 횟수·양·배뇨일지](frequent-urination.md)
 - [방광염·반복되는 요로감염](cystitis.md)
 - [과민성방광·절박뇨](overactive-bladder.md)
+- [복압성 요실금·기침이나 운동 때 새는 소변](stress-urinary-incontinence.md)
 - [야간뇨·밤에 자주 소변을 봐요](nocturia.md)
 - [전립선비대증·소변줄기가 약해요](benign-prostatic-hyperplasia.md)
 

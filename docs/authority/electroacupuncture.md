@@ -29,6 +29,8 @@ last_reviewed: 2026-09-06
 
 복압성 요실금은 기침·웃음·활동 시 새는 양상을 중심으로 평가합니다. 이 결과를 과민성방광·배뇨곤란·모든 남성 요실금에 그대로 적용하지 않습니다. → [배뇨 증상과 경혈](../acupuncture-integrated/points-for-urinary.md) · [과민성방광 구분](../conditions/overactive-bladder.md)
 
+[복압성 요실금의 골반저 재활과 전침 병행시험](../conditions/stress-urinary-incontinence.md#electroacupuncture)에서는 두 군 모두 골반저근 훈련을 받은 여성 304명의 8주 누출량 변화를 비교할 수 있습니다.
+
 ## 대상포진후신경통 — 다기관 전침 시험 {#ea-postherpetic-trial}
 
 **Chen 등의 2026년 JAMA Neurology 시험**은 중국 7개 병원의 대상포진후신경통 환자 **448명**을 전침과 비관통·무전류 가짜침에 배정했습니다. 4주 20회 치료 후 4주를 더 추적했고 383명이 시험을 완료했습니다. 기존 진통제 사용은 허용됐으나 모든 참여자가 약물치료를 받은 시험은 아닙니다.

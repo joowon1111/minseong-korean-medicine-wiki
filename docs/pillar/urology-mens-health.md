@@ -35,6 +35,7 @@ last_reviewed: 2026-10-07
 |---|---|---|
 | 배뇨통·빈뇨가 갑자기 생김 | [방광염](../conditions/cystitis.md) | 발열·옆구리통증, 요도 분비물, 감염검사 |
 | 갑자기 참기 어렵고 자주 감 | [과민성방광](../conditions/overactive-bladder.md) | 절박감·누수, 1회 소변량, 유발 음료 |
+| 기침·재채기·운동 때 소변이 샘 | [복압성 요실금](../conditions/stress-urinary-incontinence.md#types) | 절박감이 먼저인지, 두 유형이 겹치는지 확인 |
 | 밤에 소변 때문에 깸 | [야간뇨](../conditions/nocturia.md) | 야간 소변량, 깬 이유, 코골이·부종 |
 | 줄기가 약하고 오래 걸림 | [전립선비대증](../conditions/benign-prostatic-hyperplasia.md) · [약한 소변줄기](../conditions/weak-urine-stream.md) | 시작 지연·끊김, 잔뇨·복용약 |
 | 긴장할 때 화장실을 자주 감 | [스트레스성 빈뇨](../conditions/urinary-frequency-stress.md#stress-bladder-diary) | 1회 양·절박감·상황을 함께 기록 |
