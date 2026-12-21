@@ -98,7 +98,7 @@ tags: [24절기, 처서, 처서 뜻, 처서 날짜, 절기 음식, 세시풍속,
 
 > 以圓白陳久者爲勝。
 
-“둥글고 희며 오래 묵은 것을 나은 것으로 보았다.” [탕액편 권3 〈半夏〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-beba23010cf3#reader) · [영인 PDF 16쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/16)
+“둥글고 희며 오래 묵은 것을 나은 것으로 보았다.” [탕액편 권3 〈半夏〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-beba23010cf3#reader) · [영인 PDF 16쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/16) · [교토대본 1738](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01738_0.ptif/full/1500,/0/default.jpg)
 
 오래되었다는 말 앞에 모양과 색이 붙습니다. 더욱이 같은 항목에는 유독하다는 표기도 있습니다. 묵히기만 하면 법제가 끝난다는 뜻은 없습니다.
 
@@ -106,7 +106,7 @@ tags: [24절기, 처서, 처서 뜻, 처서 날짜, 절기 음식, 세시풍속,
 
 > 六七月而成實，至冬黃熟。
 
-“유월과 칠월에 열매가 맺히고 겨울에 이르면 노랗게 익는다.” [탕액편 권2 〈橘皮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-67754e79041c#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18)
+“유월과 칠월에 열매가 맺히고 겨울에 이르면 노랗게 익는다.” [탕액편 권2 〈橘皮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-67754e79041c#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18) · [교토대본 1682](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01682_0.ptif/full/1500,/0/default.jpg)
 
 열매가 나무에서 익는 시간과 껍질을 벗긴 뒤 약재로 보관하는 시간은 따로 흐릅니다. 익기 전에 딴 푸른 껍질을 오래 두는 것으로 진피의 수확 조건까지 충족하지는 못합니다.
 
@@ -114,7 +114,7 @@ tags: [24절기, 처서, 처서 뜻, 처서 날짜, 절기 음식, 세시풍속,
 
 > 卽刮靑竹皮也。
 
-“푸른 대나무 껍질을 긁어 얻은 것이다.” [탕액편 권3 〈竹茹〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5437a58e6fd9#reader) · [영인 PDF 32쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/32)
+“푸른 대나무 껍질을 긁어 얻은 것이다.” [탕액편 권3 〈竹茹〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5437a58e6fd9#reader) · [영인 PDF 32쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/32) · [교토대본 1755](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01755_0.ptif/full/1500,/0/default.jpg)
 
 여(茹)라는 이름만으로는 어떤 재료인지 그리기 어렵습니다. 죽엽과 죽여는 잎을 썼는지 줄기에서 긁어 얻었는지에 따라 갈라집니다.
 

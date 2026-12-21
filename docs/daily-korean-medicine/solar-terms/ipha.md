@@ -84,7 +84,7 @@ tags: [24절기, 입하, 입하 뜻, 입하 날짜, 절기 음식, 세시풍속,
 
 > 主婦人崩漏，安胎，止腹痛。
 
-“붕루를 다루고 태를 편안하게 하며 복통을 그치게 한다고 적었다.” [탕액편 권3 〈艾葉〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-bb66c13e0da0#reader) · [영인 PDF 10쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/10)
+“붕루를 다루고 태를 편안하게 하며 복통을 그치게 한다고 적었다.” [탕액편 권3 〈艾葉〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-bb66c13e0da0#reader) · [영인 PDF 10쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/10) · [교토대본 1730](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01730_0.ptif/full/1500,/0/default.jpg)
 
 붕과 루는 갑자기 쏟아지는 출혈과 조금씩 이어지는 출혈을 구별한 말입니다. 안태라는 전통 용어를 임신 중 자가 사용의 안전성 보증으로 오해해서는 안 됩니다.
 
@@ -92,7 +92,7 @@ tags: [24절기, 입하, 입하 뜻, 입하 날짜, 절기 음식, 세시풍속,
 
 > 女子下血，安胎。
 
-“여성의 하혈을 다스리고 태를 편안하게 한다고 했다.” [탕액편 권1 〈阿膠〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-85f344fbffbe#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/45)
+“여성의 하혈을 다스리고 태를 편안하게 한다고 했다.” [탕액편 권1 〈阿膠〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-85f344fbffbe#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/45) · [교토대본 1641](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F22%2FRB00004297_01641_0.ptif/full/1500,/0/default.jpg)
 
 잎과 달리 아교는 동물성 교질입니다. 교애탕 방후문이 다른 약을 거른 뒤 아교를 녹이는 순서를 적은 이유를 재료의 물성에서도 이해할 수 있습니다.
 
@@ -100,7 +100,7 @@ tags: [24절기, 입하, 입하 뜻, 입하 날짜, 절기 음식, 세시풍속,
 
 > 破惡血，養新血。
 
-“악혈(惡血)을 풀고 새 피를 기른다고 했다.” [탕액편 권3 〈當歸〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-20cf04f4469e#reader) · [영인 PDF 4쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/4)
+“악혈(惡血)을 풀고 새 피를 기른다고 했다.” [탕액편 권3 〈當歸〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-20cf04f4469e#reader) · [영인 PDF 4쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/4) · [교토대본 1723](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01723_0.ptif/full/1500,/0/default.jpg)
 
 출혈을 적은 처방인데 피를 움직인다고 설명하는 약도 함께 들어 있습니다. 한 가지 효능으로 모든 구성 약재를 설명하기 어려운 사례입니다.
 

@@ -84,7 +84,7 @@ tags: [24절기, 상강, 상강 뜻, 상강 날짜, 절기 음식, 세시풍속,
 
 > 去痰下氣，止嘔吐。
 
-“담을 덜고 치미는 기를 내리며 구토를 멎게 한다고 했다.” [탕액편 권2 〈生薑〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-262a49f49a4a#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/27)
+“담을 덜고 치미는 기를 내리며 구토를 멎게 한다고 했다.” [탕액편 권2 〈生薑〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-262a49f49a4a#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/27) · [교토대본 1691](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01691_0.ptif/full/1500,/0/default.jpg)
 
 내린다는 방향에 주목하면 음식 냄새가 나면서 위로 올라오는 트림을 왜 세밀히 묘사했는지 알 수 있습니다. 같은 단락에는 오히려 아래로 쏟는 설사도 있습니다.
 
@@ -92,7 +92,7 @@ tags: [24절기, 상강, 상강 뜻, 상강 날짜, 절기 음식, 세시풍속,
 
 > 溫脾胃，消宿食，去冷痰。
 
-“비위를 덥히고 오래 남은 음식을 소화시키며 냉담을 덜어 준다고 했다.” [탕액편 권2 〈乾薑〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-26fafdd3f3c1#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/27)
+“비위를 덥히고 오래 남은 음식을 소화시키며 냉담을 덜어 준다고 했다.” [탕액편 권2 〈乾薑〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-26fafdd3f3c1#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/27) · [교토대본 1691](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01691_0.ptif/full/1500,/0/default.jpg)
 
 생강의 미온과 건강의 대열은 본초서가 두 약을 따로 분류했다는 단서입니다. 실제 차의 온도나 매운맛의 세기를 계량한 값은 아닙니다.
 
@@ -100,7 +100,7 @@ tags: [24절기, 상강, 상강 뜻, 상강 날짜, 절기 음식, 세시풍속,
 
 > 性寒，味苦。
 
-“성질은 차고 맛은 쓰다.” [탕액편 권2 〈黃連〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-26334837479d#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/45)
+“성질은 차고 맛은 쓰다.” [탕액편 권2 〈黃連〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-26334837479d#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/45) · [교토대본 1712](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01712_0.ptif/full/1500,/0/default.jpg)
 
 건강과 반대되는 성미가 눈에 띕니다. 한 처방 안에 고한한 황련과 신열한 건강을 함께 두어 막히고 오르내림이 어긋난 상태를 다르게 다뤘습니다.
 

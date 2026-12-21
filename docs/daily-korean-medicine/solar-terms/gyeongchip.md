@@ -90,7 +90,7 @@ tags: [24절기, 경칩, 경칩 뜻, 경칩 날짜, 절기 음식, 세시풍속,
 
 > 通順血脉，緩中。
 
-“혈맥을 순조롭게 하고 속의 긴장을 풀어 준다고 했다.” [탕액편 권3 〈芍藥〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5aeb6beab9e6#reader) · [영인 PDF 5쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/5)
+“혈맥을 순조롭게 하고 속의 긴장을 풀어 준다고 했다.” [탕액편 권3 〈芍藥〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5aeb6beab9e6#reader) · [영인 PDF 5쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/5) · [교토대본 1724](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01724_0.ptif/full/1500,/0/default.jpg)
 
 완(緩)은 팽팽한 것을 풀어 준다는 뜻을 품습니다. 작약감초탕에서 굳었던 다리가 펴진다는 표현과 비교하면 약명과 증상 사이의 관계가 또렷합니다.
 
@@ -98,7 +98,7 @@ tags: [24절기, 경칩, 경칩 뜻, 경칩 날짜, 절기 음식, 세시풍속,
 
 > 調和諸藥，使有功，故號爲國老。
 
-“여러 약을 조화시켜 제 역할을 하게 하므로 국로라 불렀다.” [탕액편 권2 〈甘草〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-8cb48d1e17ac#reader) · [영인 PDF 39쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/39)
+“여러 약을 조화시켜 제 역할을 하게 하므로 국로라 불렀다.” [탕액편 권2 〈甘草〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-8cb48d1e17ac#reader) · [영인 PDF 39쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/39) · [교토대본 1705](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01705_0.ptif/full/1500,/0/default.jpg)
 
 국로는 나라의 원로라는 비유입니다. 두 약만 든 작약감초탕에서 감초는 작약과 같은 분량입니다. 맛을 내려고 한 꼬집 덧붙인 약으로 보기 어렵습니다.
 
@@ -106,7 +106,7 @@ tags: [24절기, 경칩, 경칩 뜻, 경칩 날짜, 절기 음식, 세시풍속,
 
 > 除風寒濕氣。
 
-“풍·한·습의 기운을 덜어 낸다고 보았다.” [탕액편 권2 〈生薑〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-262a49f49a4a#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/27)
+“풍·한·습의 기운을 덜어 낸다고 보았다.” [탕액편 권2 〈生薑〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-262a49f49a4a#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/27) · [교토대본 1691](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01691_0.ptif/full/1500,/0/default.jpg)
 
 황기계지오물탕에는 생강이 계지의 두 배 분량으로 기재됩니다. 다섯 약을 세어 보는 데서 한발 더 나아가 어떤 약에 무게를 두었는지도 볼 수 있습니다.
 

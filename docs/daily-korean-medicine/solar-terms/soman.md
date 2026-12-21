@@ -86,7 +86,7 @@ tags: [24절기, 소만, 소만 뜻, 소만 날짜, 절기 음식, 세시풍속,
 
 > 大麥水漬候芽生。
 
-“보리를 물에 담가 싹이 나기를 기다린다.” [탕액편 권1 〈大麥糵〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-e7743552ea10#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/27)
+“보리를 물에 담가 싹이 나기를 기다린다.” [탕액편 권1 〈大麥糵〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-e7743552ea10#reader) · [영인 PDF 27쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/27) · [교토대본 1620](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F22%2FRB00004297_01620_0.ptif/full/1500,/0/default.jpg)
 
 후(候)는 기다리며 상태를 살핀다는 말입니다. 몇 월 며칠에 거두었다는 정보만으로는 발아 여부를 확인할 수 없습니다. 보릿기름의 기름도 짜낸 지방을 가리키지 않습니다.
 
@@ -94,7 +94,7 @@ tags: [24절기, 소만, 소만 뜻, 소만 날짜, 절기 음식, 세시풍속,
 
 > 開胃健脾，消化水穀。
 
-“입맛을 돋우고 비를 튼튼하게 하며 음식물을 소화시킨다고 했다.” [탕액편 권1 〈神麴〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-95fa4bbea801#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/26)
+“입맛을 돋우고 비를 튼튼하게 하며 음식물을 소화시킨다고 했다.” [탕액편 권1 〈神麴〉 전사](../../classics/donguibogam/original.md?record=tangaek-1-95fa4bbea801#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_22_탕액편-01.pdf/26) · [교토대본 1619](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F22%2FRB00004297_01619_0.ptif/full/1500,/0/default.jpg)
 
 맥아와 비슷한 쓰임이 보이지만 누룩을 만드는 과정이 개입합니다. 보화환의 신국(神麯)은 판본에 따라 마지막 글자가 달라 보일 수 있습니다.
 
@@ -102,7 +102,7 @@ tags: [24절기, 소만, 소만 뜻, 소만 날짜, 절기 음식, 세시풍속,
 
 > 消食積，化宿滯，行結氣。
 
-“음식이 쌓인 것과 오래 남은 체기를 풀고 맺힌 기를 돌린다.” [탕액편 권2 〈山査子〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-b764157b12f2#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/26)
+“음식이 쌓인 것과 오래 남은 체기를 풀고 맺힌 기를 돌린다.” [탕액편 권2 〈山査子〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-b764157b12f2#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/26) · [교토대본 1691](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01691_0.ptif/full/1500,/0/default.jpg)
 
 식적과 숙체에 이어 기가 맺힌 느낌도 언급합니다. 먹은 양에 비해 속이 답답한 사정을 살필 때 시작 시점과 평소 식사량도 함께 묻게 됩니다.
 

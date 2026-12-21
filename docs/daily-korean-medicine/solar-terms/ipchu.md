@@ -84,7 +84,7 @@ tags: [24절기, 입추, 입추 뜻, 입추 날짜, 절기 음식, 세시풍속,
 
 > 消食，去痰癖。
 
-“음식물의 소화를 돕고 담이 뭉쳐 쌓인 담벽(痰癖)을 풀어 준다고 했다.” [탕액편 권2 〈萊菔〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-57e84647fe78#reader) · [영인 PDF 29쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/29)
+“음식물의 소화를 돕고 담이 뭉쳐 쌓인 담벽(痰癖)을 풀어 준다고 했다.” [탕액편 권2 〈萊菔〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-57e84647fe78#reader) · [영인 PDF 29쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/29) · [교토대본 1693](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01693_0.ptif/full/1500,/0/default.jpg)
 
 채소의 맛과 쓰임을 설명하는 대목입니다. 같은 항목은 ‘處處種之’라 하여 여기저기 심는 흔한 채소였다는 생활사도 전합니다.
 
@@ -92,7 +92,7 @@ tags: [24절기, 입추, 입추 뜻, 입추 날짜, 절기 음식, 세시풍속,
 
 > 治膨脹積聚。
 
-“배가 부풀어 오르는 팽창(膨脹)과 배 안에 덩이가 맺히는 적취(積聚)를 다스린다고 했다.” [탕액편 권2 〈萊菔〉의 〈子〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-21c1206d83eb#reader) · [영인 PDF 29쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/29)
+“배가 부풀어 오르는 팽창(膨脹)과 배 안에 덩이가 맺히는 적취(積聚)를 다스린다고 했다.” [탕액편 권2 〈萊菔〉의 〈子〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-21c1206d83eb#reader) · [영인 PDF 29쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/29) · [교토대본 1694](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01694_0.ptif/full/1500,/0/default.jpg)
 
 이 대목은 무를 다룬 〈萊菔〉 아래의 〈子〉에 실려 있습니다. 이어지는 문장에 무씨를 가리키는 ‘蘿葍子’가 나옵니다. 앞에 나오는 순무(蔓菁)의 씨와 구별하는 단서입니다. 배에 덩이가 만져지면 진료를 통해 원인을 확인해야 합니다.
 
@@ -100,7 +100,7 @@ tags: [24절기, 입추, 입추 뜻, 입추 날짜, 절기 음식, 세시풍속,
 
 > 消食止汗，除心下急滿。
 
-“음식을 소화시키고 땀을 그치게 하며 명치 아래 당기고 그득한 것을 푼다.” [탕액편 권2 〈白朮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-7f642301d7ca#reader) · [영인 PDF 40쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/40)
+“음식을 소화시키고 땀을 그치게 하며 명치 아래 당기고 그득한 것을 푼다.” [탕액편 권2 〈白朮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-7f642301d7ca#reader) · [영인 PDF 40쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/40) · [교토대본 1706](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01706_0.ptif/full/1500,/0/default.jpg)
 
 이 대목을 앞의 건비강위와 함께 읽으면 많이 먹은 날의 일시적인 포만과 평소 조금만 먹어도 그득한 경우를 나누어 생각할 수 있습니다.
 

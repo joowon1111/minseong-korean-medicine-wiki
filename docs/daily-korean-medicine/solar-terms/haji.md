@@ -86,7 +86,7 @@ tags: [24절기, 하지, 하지 뜻, 하지 날짜, 절기 음식, 세시풍속,
 
 > 性平，生微寒，熟溫，味辛，有毒。
 
-“성질은 평하며 날것은 조금 차고 익힌 것은 따뜻하다. 맛은 맵고 독이 있다.” [탕액편 권3 〈半夏〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-beba23010cf3#reader) · [영인 PDF 16쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/16)
+“성질은 평하며 날것은 조금 차고 익힌 것은 따뜻하다. 맛은 맵고 독이 있다.” [탕액편 권3 〈半夏〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-beba23010cf3#reader) · [영인 PDF 16쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/16) · [교토대본 1738](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01738_0.ptif/full/1500,/0/default.jpg)
 
 생과 숙을 따로 두고 독성도 명시했습니다. 야생 반하는 식용 감자와 달리 입과 인후를 심하게 자극할 수 있습니다. 채취해 맛보거나 집에서 손질해 먹지 마세요.
 
@@ -94,7 +94,7 @@ tags: [24절기, 하지, 하지 뜻, 하지 날짜, 절기 음식, 세시풍속,
 
 > 腹中脹滿，雷鳴，宿食不消。
 
-“배가 불러 그득하고 우레처럼 소리가 나며 묵은 음식이 소화되지 않는 모습을 적었다.” [탕액편 권3 〈厚朴〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-6f842a8b0be1#reader) · [영인 PDF 36쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/36)
+“배가 불러 그득하고 우레처럼 소리가 나며 묵은 음식이 소화되지 않는 모습을 적었다.” [탕액편 권3 〈厚朴〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-6f842a8b0be1#reader) · [영인 PDF 36쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/36) · [교토대본 1760](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F24%2FRB00004297_01760_0.ptif/full/1500,/0/default.jpg)
 
 나무껍질을 쓰는 후박의 기록에는 배 안의 소리까지 등장합니다. 반하후박탕에서는 위쪽으로 치밀고 막힌 듯한 느낌에 관심을 둡니다.
 
@@ -102,7 +102,7 @@ tags: [24절기, 하지, 하지 뜻, 하지 날짜, 절기 음식, 세시풍속,
 
 > 又能下胸膈痰氣。
 
-“또 가슴과 횡격막 부근에 맺힌 담기를 내린다고 했다.” [탕액편 권2 〈紫蘇〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-d4dab5678fcd#reader) · [영인 PDF 34쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/34)
+“또 가슴과 횡격막 부근에 맺힌 담기를 내린다고 했다.” [탕액편 권2 〈紫蘇〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-d4dab5678fcd#reader) · [영인 PDF 34쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/34) · [교토대본 1699](https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004297%2F23%2FRB00004297_01699_0.ptif/full/1500,/0/default.jpg)
 
 자소 전체를 다룬 표제와 처방에 적힌 잎이라는 부위를 구분하세요. 같은 식물의 씨인 자소자와도 약재명이 갈립니다.
 
