@@ -90,7 +90,7 @@ tags: [24절기, 곡우, 곡우 뜻, 곡우 날짜, 절기 음식, 세시풍속,
 
 > 淸頭目，利小便，止消渴，令人少睡。
 
-“머리와 눈을 맑게 하고 소변을 통하게 하며 갈증을 덜고 잠을 적게 자게 한다고 했다.” [탕액편 권3 〈苦茶〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-eb3b678a5a60#reader)
+“머리와 눈을 맑게 하고 소변을 잘 통하게 하며 소갈(消渴)을 멎게 하고 잠을 줄인다고 했다.” [탕액편 권3 〈苦茶〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-eb3b678a5a60#reader) · [영인 PDF 36쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/36)
 
 눈이 맑아진다는 앞말과 잠이 줄 수 있다는 뒷말을 함께 읽어야 합니다. 오전에 반가운 또렷함이 잠자리에 들 때까지 이어지면 불편할 수 있습니다.
 
@@ -98,7 +98,7 @@ tags: [24절기, 곡우, 곡우 뜻, 곡우 날짜, 절기 음식, 세시풍속,
 
 > 除風寒入腦頭痛。
 
-“풍한이 머리 깊이 들어 생긴다고 여긴 두통을 다스린다.” [탕액편 권2 〈芎藭〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-af67de55e296#reader)
+“풍한이 머리 깊이 들어 생긴다고 여긴 두통을 다스린다.” [탕액편 권2 〈芎藭〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-af67de55e296#reader) · [영인 PDF 45쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/45)
 
 입뇌는 고전의 병인 설명입니다. 뇌 속 특정 위치에 병변이 있다는 현대 영상 소견으로 옮길 수 없습니다. 천궁다조산에서는 백지와 강활 등 다른 약이 뒤따릅니다.
 
@@ -106,7 +106,7 @@ tags: [24절기, 곡우, 곡우 뜻, 곡우 날짜, 절기 음식, 세시풍속,
 
 > 主傷寒寒熱往來。
 
-“상한에서 춥고 더운 느낌이 번갈아 오는 경우를 주로 다룬다.” [탕액편 권2 〈柴胡〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-8e4e76b625e5#reader)
+“상한에서 춥고 더운 느낌이 번갈아 오는 경우를 주로 다룬다.” [탕액편 권2 〈柴胡〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-8e4e76b625e5#reader) · [영인 PDF 41쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/41)
 
 왕래는 두 감각이 시간차를 두고 교대한다는 뜻입니다. 따뜻한 찻잔을 들고도 손이 차다는 이야기와는 구별됩니다.
 

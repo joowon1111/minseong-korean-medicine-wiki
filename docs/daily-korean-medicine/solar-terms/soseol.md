@@ -82,7 +82,7 @@ tags: [24절기, 소설, 소설 뜻, 소설 날짜, 절기 음식, 세시풍속,
 
 > 能治胸膈間氣，開胃止痢，消痰涎。
 
-“가슴과 횡격막 부근의 기 문제를 다루고 위를 열며 이질을 멎게 하고 담연을 삭인다.” [탕액편 권2 〈橘皮〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-67754e79041c#reader)
+“가슴과 횡격막 사이의 기(氣)를 다스리고 입맛을 돋우며 이질을 멎게 하고 담과 침을 삭인다고 했다.” [탕액편 권2 〈橘皮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-67754e79041c#reader) · [영인 PDF 18쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/18)
 
 귤피 항목에는 기와 담, 위장 증상이 모두 나옵니다. 귤피탕의 짧은 조문은 그중 어느 부분을 택했을까요. 첫 두 글자가 건구(乾嘔)입니다.
 
@@ -90,7 +90,7 @@ tags: [24절기, 소설, 소설 뜻, 소설 날짜, 절기 음식, 세시풍속,
 
 > 形小而色靑。
 
-“모양이 작고 빛깔이 푸르다.” [탕액편 권2 〈靑橘皮〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-0c7defc93c20#reader)
+“모양이 작고 빛깔이 푸르다.” [탕액편 권2 〈靑橘皮〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-0c7defc93c20#reader) · [영인 PDF 19쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/19)
 
 크기와 색을 함께 말했습니다. 청피와 진피는 단지 통에 넣어 둔 기간만 다른 것이 아닙니다. 수확 때의 성숙도와 이후 손질을 함께 봅니다.
 
@@ -98,9 +98,9 @@ tags: [24절기, 소설, 소설 뜻, 소설 날짜, 절기 음식, 세시풍속,
 
 > 主嘔噦咳逆。
 
-“구토와 얼, 기침하며 치미는 증상을 주로 다룬다.” [탕액편 권3 〈竹茹〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-5437a58e6fd9#reader)
+“구토와 얼(噦)·해역(咳逆)을 주로 다스린다고 했다.” [탕액편 권3 〈竹茹〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-5437a58e6fd9#reader) · [영인 PDF 32쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/32)
 
-얼(噦)은 문맥에 따라 딸꾹질처럼 치솟는 소리나 구역의 양상으로 풀이합니다. 원문의 한 글자를 오늘날 한 병명에 고정하지 않고 앞뒤 동사를 살펴야 합니다.
+《동의보감》 잡병편 권5에서는 해역(咳逆)을 얼역(噦逆)이라고 풀이합니다. 죽여 조문을 읽을 때도 구토와 함께 딸꾹질처럼 기운이 치밀어 오르는 증상을 떠올릴 수 있습니다. [한국전통지식포탈 〈얼역〉](https://koreantk.com/ktkp2014/disease/disease-view.view?disCd=D0006761&tempLang=ko)
 
 ### 진피·청피·죽여의 쓰임 비교 {#comparison}
 

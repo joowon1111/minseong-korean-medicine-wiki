@@ -88,7 +88,7 @@ tags: [24절기, 우수, 우수 뜻, 우수 날짜, 절기 음식, 세시풍속,
 
 > 逐膀胱停水。
 
-“방광에 머물러 있는 물을 몰아낸다고 했다.” [탕액편 권2 〈澤瀉〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-2-0458a33d4790#reader)
+“방광에 머물러 있는 물을 몰아낸다고 했다.” [탕액편 권2 〈澤瀉〉 전사](../../classics/donguibogam/original.md?record=tangaek-2-0458a33d4790#reader) · [영인 PDF 43쪽](https://ko.wikisource.org/wiki/페이지:동의보감_23_탕액편-02.pdf/43)
 
 정수(停水)의 정은 멈추었다는 뜻입니다. 오령산에서 택사가 유난히 큰 비중을 차지하는 까닭을 짐작하게 합니다. 소변량이 줄어든 실제 원인은 따로 확인해야 합니다.
 
@@ -96,7 +96,7 @@ tags: [24절기, 우수, 우수 뜻, 우수 날짜, 절기 음식, 세시풍속,
 
 > 利小便，下水腫。
 
-“소변이 잘 통하게 하며 부기를 내린다.” [탕액편 권3 〈茯苓〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-a19ca045baa2#reader)
+“소변이 잘 통하게 하며 부기를 내린다.” [탕액편 권3 〈茯苓〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-a19ca045baa2#reader) · [영인 PDF 28쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/28)
 
 복령은 두 처방에 모두 들어갑니다. 그래서 복령이 있다는 사실보다 옆에 저령과 택사가 있는지, 감초가 있는지가 두 처방을 구별하는 데 도움이 됩니다.
 
@@ -104,7 +104,7 @@ tags: [24절기, 우수, 우수 뜻, 우수 날짜, 절기 음식, 세시풍속,
 
 > 桂枝氣味俱輕，故能上行，發散於表。
 
-“계지는 기와 맛이 모두 가벼워 위로 가고 겉으로 흩는다고 했다.” [탕액편 권3 〈桂枝〉 전사와 영인 위치](../../classics/donguibogam/original.md?record=tangaek-3-e2f2727dc366#reader)
+“계지는 기(氣)와 맛이 모두 가벼워 위로 올라가 몸의 겉에서 발산한다고 했다.” [탕액편 권3 〈桂枝〉 전사](../../classics/donguibogam/original.md?record=tangaek-3-e2f2727dc366#reader) · [영인 PDF 26쪽](https://ko.wikisource.org/wiki/페이지:동의보감_24_탕액편-03.pdf/26)
 
 물의 정체를 설명하는 처방에 바깥으로 흩는 약을 곁들인 셈입니다. 이때 계지를 단독 이뇨제로 이해하면 전통적인 기화(氣化) 설명을 놓칩니다.
 
