@@ -5,6 +5,7 @@ from html import escape
 from pathlib import Path
 
 from ontology import BASE, build_ontology
+from knowledge_map import write_map_data
 
 MARKER = '<!-- MINSEONG_ONTOLOGY_COMPOSITION_TABLES -->'
 HERB_MARKER = '<!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->'
@@ -340,6 +341,5 @@ def on_page_markdown(markdown, *, page, config, files):
 
 def on_post_build(config, **kwargs):
     """Use the same source-qualified statements as the network tables."""
-    from knowledge_map import write_map_data
     write_map_data(herb_payload(str(config['docs_dir'])),
                    Path(config['site_dir']) / 'network' / 'map-data.js')
