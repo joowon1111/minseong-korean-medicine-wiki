@@ -12951,6 +12951,61 @@
         "침향소화환",
         "沉香消化丸"
       ]
+    },
+    {
+      "id": "buzhong-neiwaishang",
+      "type": "Formula",
+      "label": "보중익기탕 — 내외상변혹론 수록형",
+      "page": "formulas/buzhong-yiqi-tang.md#dongyuan-variants",
+      "definition": "승마·시호·귤피를 각각 三分으로 기록한 음식노권론의 여덟 약.",
+      "aliases": [
+        "보중익기탕",
+        "補中益氣湯"
+      ]
+    },
+    {
+      "id": "shengyang-piwei",
+      "type": "Formula",
+      "label": "승양익위탕 — 비위론 수록형",
+      "page": "classics/piwei-lun.md#shengyang",
+      "definition": "가을의 신중·절통과 식욕 부진을 함께 다룬 황련 二錢 수록형.",
+      "aliases": [
+        "승양익위탕",
+        "升陽益胃湯"
+      ]
+    },
+    {
+      "id": "shengyang-neiwaishang",
+      "type": "Formula",
+      "label": "승양익위탕 — 내외상변혹론 수록형",
+      "page": "classics/piwei-lun.md#shengyang",
+      "definition": "폐지비위허방에서 황련 一錢을 기록한 수록형.",
+      "aliases": [
+        "승양익위탕",
+        "升陽益胃湯"
+      ]
+    },
+    {
+      "id": "qingshu-piwei",
+      "type": "Formula",
+      "label": "청서익기탕 — 비위론 수록형",
+      "page": "formulas/qingshu-yiqi-tang.md#summer-variants",
+      "definition": "장하의 습열에 황기·창출·승마를 각 一錢으로 적은 열다섯 약.",
+      "aliases": [
+        "청서익기탕",
+        "清暑益氣湯"
+      ]
+    },
+    {
+      "id": "qingshu-neiwaishang",
+      "type": "Formula",
+      "label": "청서익기탕 — 내외상변혹론 수록형",
+      "page": "formulas/qingshu-yiqi-tang.md#source-dose-original",
+      "definition": "서상위기론에서 황기·창출을 각 一錢五分으로 적은 열다섯 약.",
+      "aliases": [
+        "청서익기탕",
+        "清暑益氣湯"
+      ]
     }
   ],
   "predicates": {
@@ -13109,6 +13164,12 @@
       "definition": "고전에서 두 처방을 번갈아 쓴 기록이다.",
       "domain": "Formula",
       "range": "Formula"
+    },
+    "recordsHerbAdjustment": {
+      "label": "원문에 기록된 본초 가감",
+      "domain": "Formula",
+      "range": "Herb",
+      "definition": "해당 수록형에서 조건에 따라 약재를 더하거나 덜어낸 문헌 기록이다. 판단 조건과 방향은 인용문과 범위에 한정된다."
     }
   },
   "statements": [
@@ -48201,6 +48262,123 @@
       "source": "classics/shiyao-shenshu.md#recovery",
       "quote": "백봉고의 수혈과 달리 보수단의 주치에서 두드러지는 것은 오래 앓아 여위고 초췌해진 모습이다.",
       "scope": "십약신서 계열 문헌 대조. 수혈과 이수의 구별."
+    },
+    {
+      "id": "buzhong-neiwaishang--comparesFormulaStructure--buzhong-piwei",
+      "subject": "buzhong-neiwaishang",
+      "predicate": "comparesFormulaStructure",
+      "object": "buzhong-piwei",
+      "source": "formulas/buzhong-yiqi-tang.md#dongyuan-variants",
+      "scope": "이동원 의서 대조. 승마·시호·귤피의 약량 표기.",
+      "quote": "《내외상변혹론》 보중익기탕은 승마·시호·귤피를 각 三分으로 적고 《비위론》 보중익기탕은 세 약 각각에 二分 또는 三分을 병기합니다."
+    },
+    {
+      "id": "shengyang-neiwaishang--comparesFormulaStructure--shengyang-piwei",
+      "subject": "shengyang-neiwaishang",
+      "predicate": "comparesFormulaStructure",
+      "object": "shengyang-piwei",
+      "source": "classics/piwei-lun.md#shengyang",
+      "scope": "이동원 의서 대조. 전체 배합의 황련 기재량 비교.",
+      "quote": "《내외상변혹론》 승양익위탕과 《비위론》 승양익위탕은 모두 황기를 二兩으로 적고 황련은 각각 一錢과 二錢으로 달리 적었습니다."
+    },
+    {
+      "id": "qingshu-neiwaishang--comparesFormulaStructure--qingshu-piwei",
+      "subject": "qingshu-neiwaishang",
+      "predicate": "comparesFormulaStructure",
+      "object": "qingshu-piwei",
+      "source": "formulas/qingshu-yiqi-tang.md#summer-variants",
+      "scope": "이동원 의서 대조. 황기와 창출 기재량 차이.",
+      "quote": "《내외상변혹론》 청서익기탕은 황기·창출을 각 一錢五分으로, 《비위론》 청서익기탕은 황기·창출·승마를 각 一錢으로 적었습니다."
+    },
+    {
+      "id": "buzhong-piwei--comparesFormulaStructure--shengyang-piwei",
+      "subject": "buzhong-piwei",
+      "predicate": "comparesFormulaStructure",
+      "object": "shengyang-piwei",
+      "source": "classics/piwei-lun.md#three-formulas",
+      "scope": "이동원 의서 대조. 시호를 공유하는 두 방의 배합 비교.",
+      "quote": "보중익기탕과 승양익위탕은 시호를 공유하지만 보중익기탕에는 승마가, 승양익위탕에는 강활·독활·방풍이 들어 있습니다."
+    },
+    {
+      "id": "buzhong-piwei--comparesFormulaStructure--qingshu-piwei",
+      "subject": "buzhong-piwei",
+      "predicate": "comparesFormulaStructure",
+      "object": "qingshu-piwei",
+      "source": "classics/piwei-lun.md#three-formulas",
+      "scope": "이동원 의서 대조. 승마와 당귀신을 공유하는 두 방의 배합 비교.",
+      "quote": "보중익기탕과 청서익기탕은 승마와 당귀신을 함께 쓰며 청서익기탕에는 시호 없이 갈근·창출·맥문동·오미자가 들어 있습니다."
+    },
+    {
+      "id": "shengyang-piwei--differentiatesFormula--qingshu-piwei",
+      "subject": "shengyang-piwei",
+      "predicate": "differentiatesFormula",
+      "object": "qingshu-piwei",
+      "source": "classics/piwei-lun.md#three-formulas",
+      "scope": "이동원 의서 대조. 장하의 습열과 가을에 남은 신중·절통 감별.",
+      "quote": "승양익위탕은 가을에 습열이 조금 물러가도 남는 몸의 무거움과 관절통을, 청서익기탕은 장하의 습열 속에 땀과 묽은 변이 겹치는 양상을 다룹니다."
+    },
+    {
+      "id": "donguibogam-xulao-yangrong--differentiatesFormula--buzhong-piwei",
+      "subject": "donguibogam-xulao-yangrong",
+      "predicate": "differentiatesFormula",
+      "object": "buzhong-piwei",
+      "source": "classics/donguibogam/xulao.md#dongyuan-fatigue",
+      "scope": "이동원 의서 대조. 허로문 인삼양영탕과 노권에 따른 열중의 감별.",
+      "quote": "《동의보감》 인삼양영탕은 수척과 식소에 기단이 겹치는 허손을, 《비위론》 보중익기탕은 음식과 노역에 상한 뒤 열이 나고 바람을 견디기 어려운 경과를 다룬다."
+    },
+    {
+      "id": "buzhong-piwei--recordsHerbAdjustment--ginseng",
+      "subject": "buzhong-piwei",
+      "predicate": "recordsHerbAdjustment",
+      "object": "ginseng",
+      "source": "formulas/buzhong-yiqi-tang.md#dongyuan-changes",
+      "scope": "이동원 의서 대조. 구병의 담해에 인삼을 빼고 초병에는 유지.",
+      "quote": "《비위론》 보중익기탕 가감문은 오래 앓아 가래 기침이 있을 때 인삼을 빼고 병이 시작된 때에는 남겨 둡니다."
+    },
+    {
+      "id": "shengyang-piwei--recordsHerbAdjustment--poria",
+      "subject": "shengyang-piwei",
+      "predicate": "recordsHerbAdjustment",
+      "object": "poria",
+      "source": "classics/piwei-lun.md#shengyang",
+      "scope": "이동원 의서 대조. 배뇨 후 악화 때 복령 감량.",
+      "quote": "《비위론》 승양익위탕 방후에는 소변을 본 뒤 병세가 더 심해지면 복령과 택사를 덜어낸다고 적혀 있습니다."
+    },
+    {
+      "id": "shengyang-piwei--recordsHerbAdjustment--alisma",
+      "subject": "shengyang-piwei",
+      "predicate": "recordsHerbAdjustment",
+      "object": "alisma",
+      "source": "classics/piwei-lun.md#shengyang",
+      "scope": "이동원 의서 대조. 배뇨 후 악화 때 택사 감량.",
+      "quote": "《비위론》 승양익위탕 방후에는 소변을 본 뒤 병세가 더 심해지면 복령과 택사를 덜어낸다고 적혀 있습니다."
+    },
+    {
+      "id": "qingshu-piwei--recordsHerbAdjustment--astragalus",
+      "subject": "qingshu-piwei",
+      "predicate": "recordsHerbAdjustment",
+      "object": "astragalus",
+      "source": "formulas/qingshu-yiqi-tang.md#summer-changes",
+      "scope": "이동원 의서 대조. 땀이 적을 때 황기 감량.",
+      "quote": "《비위론》 청서익기탕은 땀이 적으면 황기를 줄이고, 방후 해설은 중초가 그득하면 감초를 빼며 기침이 심하면 인삼을 뺀다고 적습니다."
+    },
+    {
+      "id": "qingshu-piwei--recordsHerbAdjustment--licorice",
+      "subject": "qingshu-piwei",
+      "predicate": "recordsHerbAdjustment",
+      "object": "licorice",
+      "source": "formulas/qingshu-yiqi-tang.md#summer-changes",
+      "scope": "이동원 의서 대조. 중만 때 감초 제외.",
+      "quote": "《비위론》 청서익기탕은 땀이 적으면 황기를 줄이고, 방후 해설은 중초가 그득하면 감초를 빼며 기침이 심하면 인삼을 뺀다고 적습니다."
+    },
+    {
+      "id": "qingshu-piwei--recordsHerbAdjustment--ginseng",
+      "subject": "qingshu-piwei",
+      "predicate": "recordsHerbAdjustment",
+      "object": "ginseng",
+      "source": "formulas/qingshu-yiqi-tang.md#summer-changes",
+      "scope": "이동원 의서 대조. 기침이 심할 때 인삼 제외.",
+      "quote": "《비위론》 청서익기탕은 땀이 적으면 황기를 줄이고, 방후 해설은 중초가 그득하면 감초를 빼며 기침이 심하면 인삼을 뺀다고 적습니다."
     }
   ]
 }

@@ -56,6 +56,8 @@ last_reviewed: 2026-08-19
 - [보중익기탕·십전대보탕 비교](../compare/buzhong-vs-sipjeondaebo.md): 승양과 기혈 보익의 차이
 - [황기](../herbs/astragalus.md)·[인삼](../herbs/ginseng.md)·[백출](../herbs/atractylodes.md)·[당귀](../herbs/angelica.md): 처방 안에서의 배합 역할
 
+[《비위론》에 실린 세 처방](../classics/piwei-lun.md#three-formulas)을 펼쳐 보면 승양의 배합에도 차이가 있습니다. 보중익기탕에서는 승마와 시호가 짝을 이루고, 승양익위탕에서는 시호 곁에 강활·독활·방풍이 놓입니다. 청서익기탕에서는 승마에 갈근이 어울립니다. [보중익기탕의 두 수록본](../formulas/buzhong-yiqi-tang.md#dongyuan-variants)에서는 이동원이 승마·시호·귤피의 분량과 역할을 어떻게 적었는지 살필 수 있습니다.
+
 ## 문헌에서 임상으로 {#formula-lineage}
 
 | 대표 저술 | 주요 내용 | 이어 볼 자료 |
