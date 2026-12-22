@@ -22,6 +22,8 @@ WHO의 [Global Traditional Medicine Strategy 2025–2034](https://www.who.int/pu
 
 ## 주요 고전 {#_2}
 
+[갈가구의 《십약신서》](shiyao-shenshu.md)는 출혈 전후의 쇠약과 오래 끄는 기침을 열 처방에 담았다. 《동의보감》 허로문과 나란히 놓고 보화탕·보진탕의 가감을 살핀다.
+
 | 알고 싶은 내용 | 먼저 볼 책 | 더 자세히 탐색하기 |
 |---|---|---|
 | 음양·장부·기혈·경락의 기본 개념 | [황제내경](huangdi-neijing.md) | [내경의 개념별 지식망](../neijing-network/index.md) |
