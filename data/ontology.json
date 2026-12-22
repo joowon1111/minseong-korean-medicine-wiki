@@ -47884,21 +47884,21 @@
       "quote": "십사미건중탕은 허로로 기혈이 부족한 경우에 십전대보탕에 포부자·육종용·반하·맥문동을 같은 비중으로 더한 방이다."
     },
     {
-      "id": "donguibogam-xulao-yangrong--sharesNameWith--renshen-yangrong-guofang",
+      "id": "donguibogam-xulao-yangrong--comparesFormulaStructure--renshen-yangrong-guofang",
       "subject": "donguibogam-xulao-yangrong",
-      "predicate": "sharesNameWith",
+      "predicate": "comparesFormulaStructure",
       "object": "renshen-yangrong-guofang",
       "source": "classics/donguibogam/xulao.md#yangrong",
-      "scope": "회춘 인용 방풍 수록형과 국방 복령 수록형의 차이.",
+      "scope": "동명방의 원문 배합 비교. 회춘 인용 방풍 수록형과 국방 복령 수록형의 차이.",
       "quote": "《동의보감》 인삼양영탕은 숙지황·오미자와 함께 방풍을 적고, 《태평혜민화제국방》 인삼양영탕은 이 자리에 복령을 둔다."
     },
     {
-      "id": "donguibogam-xulao-da--sharesNameWith--dajianzhong-tang-jinkui",
+      "id": "donguibogam-xulao-da--comparesFormulaStructure--dajianzhong-tang-jinkui",
       "subject": "donguibogam-xulao-da",
-      "predicate": "sharesNameWith",
+      "predicate": "comparesFormulaStructure",
       "object": "dajianzhong-tang-jinkui",
       "source": "classics/donguibogam/xulao.md#dajianzhong",
-      "scope": "득효 인용의 소복급통과 금궤 심흉한통 동명방. 제제와 연구를 분리한다.",
+      "scope": "동명방의 원문 배합 비교. 득효 인용의 소복급통과 금궤 심흉한통 동명방. 제제와 연구를 분리한다.",
       "quote": "《동의보감》 허로통치약의 대건중탕은 황기·포부자·녹용 등을 쓰는 《득효》 인용방이고, 《금궤요략》 대건중탕은 촉초·건강·인삼을 달여 교이를 넣는 처방이다."
     },
     {
@@ -47911,12 +47911,12 @@
       "quote": "「신허약」의 신기환은 육미지황원 한 제에 오미자 4량을 더한 처방이다."
     },
     {
-      "id": "donguibogam-xulao-shen--sharesNameWith--shenqi-jinkui",
+      "id": "donguibogam-xulao-shen--comparesFormulaStructure--shenqi-jinkui",
       "subject": "donguibogam-xulao-shen",
-      "predicate": "sharesNameWith",
+      "predicate": "comparesFormulaStructure",
       "object": "shenqi-jinkui",
       "source": "classics/donguibogam/xulao.md#shenqi",
-      "scope": "신허약의 오미자 배합과 금궤의 계지·포부자 배합을 구별한다.",
+      "scope": "동명방의 원문 배합 비교. 신허약의 오미자 배합과 금궤의 계지·포부자 배합을 구별한다.",
       "quote": "《동의보감》 신기환은 오미자를 더한 일곱 약이고 《금궤요략》 신기환은 건지황·계지·포부자를 포함한 여덟 약이다."
     }
   ]

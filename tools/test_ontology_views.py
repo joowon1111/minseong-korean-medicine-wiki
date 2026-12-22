@@ -10,15 +10,26 @@ import ontology_views as views
 
 
 class OntologyViews(unittest.TestCase):
+    def test_donguibogam_sweating_branches_keep_distinct_conditions(self):
+        records = [n for n in self.payload['@graph']
+                   if n.get('rdf:subject', {}).get('@id', '').endswith('#donguibogam-xulao-xiao')
+                   and n.get('rdf:predicate', {}).get('@id') == 'km:explicitAddition']
+        targets = {n['rdf:object']['@id'].split('#')[-1]: n for n in records}
+        for key, condition, herb in [('huang', '기허자한', '황기'), ('dang', '혈허자한', '당귀')]:
+            record = targets['donguibogam-xulao-' + key]
+            self.assertTrue(record['dcterms:source']['@id'].endswith('/xulao/#jianzhong'))
+            self.assertIn(condition, record['skos:scopeNote']['@value'])
+            self.assertIn(herb + ' 1전', record['dcterms:description']['@value'])
+
     def test_treatment_routes_keep_exact_ids_and_both_qualified_sources(self):
         rendered = views.pattern_treatment_routes(self.payload)
         rows = [line for line in rendered.splitlines() if line.startswith('| <a')]
-        self.assertEqual(len(rows), 118)
+        self.assertEqual(len(rows), 119)
         blood = next(row for row in rows if '사물탕 — 국방 수록형' in row)
         self.assertIn('>혈허</a>', blood)
         self.assertIn('>보혈</a>', blood)
         self.assertNotIn('>기혈쌍보</a>', blood)
-        for name in ('팔진탕 — 만병회춘 수록형', '십전대보탕 — 국방 수록형'):
+        for name in ('팔진탕 — 만병회춘 수록형', '십전대보탕 — 국방 수록형', '팔물탕 — 동의보감 허로문'):
             row = next(row for row in rows if name in row)
             self.assertIn('>기혈양허</a>', row)
             self.assertIn('>기혈쌍보</a>', row)
@@ -27,7 +38,7 @@ class OntologyViews(unittest.TestCase):
             row = next(row for row in rows if name in row)
             self.assertIn('>기음양허·진액소모</a>', row)
             self.assertIn(source, row)
-        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 118)
+        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 119)
         self.assertIn('외과이례', rendered)
         self.assertIn('五分', rendered)
         self.assertIn('냉감', rendered)
@@ -76,7 +87,7 @@ class OntologyViews(unittest.TestCase):
         record['dcterms:description']['@value'] = '<img src=x onerror=bad()> | [click](javascript:bad) **excerpt**'
         payload['@graph'].append(record)
         rendered = views.pattern_treatment_routes(payload)
-        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 119)
+        self.assertEqual(rendered.count('class="ontology-treatment-route"'), 120)
         self.assertIn(record['dcterms:source']['@id'], rendered)
         self.assertIn('left &#124; right<br> &lt;script&gt;', rendered)
         self.assertIn('&lt;img', rendered)
