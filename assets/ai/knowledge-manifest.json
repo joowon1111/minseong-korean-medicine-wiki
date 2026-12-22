@@ -2,19 +2,19 @@
   "base_url": "https://wiki.minseong.co.kr",
   "code_policy": "explicit_metadata_only",
   "contains_patient_data": false,
-  "content_sha256": "1d29f341e80325645a2624ad2f28cca8a9a8347eefe162a89f4c07f9d5ea457b",
+  "content_sha256": "dee391b2e6447acb5c0fe9871225d8d357f13bbabb4ddda625ca0c6964b476b2",
   "dose_profiles": {
     "schema_version": "1.0",
-    "sha256": "9a9e0dcc1624a610f28939bbb4b2ebd67208616c9fe32b01c351f00ed98a7578"
+    "sha256": "098742201eccca1754649a59bd789eb20250c498b5f20cf3f7d6c536ee01d03d"
   },
-  "entity_count": 2409,
+  "entity_count": 2410,
   "entity_types": {
     "acupoint": 410,
     "acupuncture": 48,
     "article": 315,
     "auricular_anatomy": 1,
     "auricular_point_combination": 2,
-    "classical_source": 89,
+    "classical_source": 90,
     "condition": 312,
     "condition_evidence": 90,
     "evidence_guide": 18,
@@ -49,22 +49,22 @@
     "ko-KR"
   ],
   "ontology": {
-    "concept_count": 1247,
-    "predicate_count": 23,
-    "sha256": "44836f6554175f0b4f51ca67f3fc8476da4df2a73dc00fa4331fe647031c2082",
+    "concept_count": 1259,
+    "predicate_count": 24,
+    "sha256": "169b060d37092f688cde1e15adc4839a331002f567fe90d1058daf84de2fb5e4",
     "source_version": "1.0",
-    "statement_count": 3551
+    "statement_count": 3566
   },
   "red_flag_section_entities": 279,
-  "relation_count": 33469,
+  "relation_count": 33499,
   "relation_types": {
-    "links_to": 12314,
+    "links_to": 12330,
     "links_to_acupoint": 2558,
-    "links_to_condition": 6286,
+    "links_to_condition": 6287,
     "links_to_evidence": 244,
-    "links_to_formula": 7224,
+    "links_to_formula": 7236,
     "links_to_herb": 4636,
-    "links_to_pattern": 131,
+    "links_to_pattern": 132,
     "links_to_treatment_principle": 76
   },
   "safety_section_entities": 986,

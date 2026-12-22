@@ -240,6 +240,24 @@
       }
     },
     {
+      "@id": "km:describesCombinationWith",
+      "@type": "rdf:Property",
+      "rdfs:comment": {
+        "@language": "ko",
+        "@value": "문헌에서 합방의 취지를 설명할 때 지목한 구성방. 개별 약량 합산과 구별한다."
+      },
+      "rdfs:domain": {
+        "@id": "km:Formula"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "합방의 구성방"
+      },
+      "rdfs:range": {
+        "@id": "km:Formula"
+      }
+    },
+    {
       "@id": "km:differentiatesFormula",
       "@type": "rdf:Property",
       "rdfs:comment": {
@@ -5909,6 +5927,295 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "속단"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ba",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#ssanghwa"
+      },
+      "skos:altLabel": [
+        "팔물탕",
+        "팔진탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "기혈양허에 여덟 약을 각 1전 2分으로 배합한 팔진탕 이명 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "팔물탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-da",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#dajianzhong"
+      },
+      "skos:altLabel": [
+        "대건중탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "황기·포부자·녹용 등을 포함하는 득효 인용방."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "대건중탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-dang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#jianzhong"
+      },
+      "skos:altLabel": [
+        "당귀건중탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "소건중탕에 당귀 1전을 더한 혈허자한 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "당귀건중탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-fourteen",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan-changes"
+      },
+      "skos:altLabel": [
+        "십사미건중탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "십전대보탕에 포부자·육종용·반하·맥문동을 더한 득효 인용방."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "십사미건중탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-huang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#jianzhong"
+      },
+      "skos:altLabel": [
+        "황기건중탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "소건중탕에 밀초 황기 1전을 더한 기허자한 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "황기건중탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-jia",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan-changes"
+      },
+      "skos:altLabel": [
+        "가미십전대보탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "십전대보탕에 시호와 황련을 더한 단심 인용방."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "가미십전대보탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-liu",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shenqi"
+      },
+      "skos:altLabel": [
+        "육미지황원"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "신허약의 신기환 조문이 기본방으로 지목한 육미지황원."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "육미지황원 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shen",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shenqi"
+      },
+      "skos:altLabel": [
+        "신기환"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "육미지황원 한 제에 오미자 4량을 더한 역로 인용방."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "신기환 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan"
+      },
+      "skos:altLabel": [
+        "십전대보탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "황기건중탕과 팔물탕의 합방 취지로 설명한 열 약 각 1전 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "십전대보탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ssanghwa",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#ssanghwa"
+      },
+      "skos:altLabel": [
+        "쌍화탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "허로문 음양구허용약의 백작약 2전 반, 황기·계피 배합 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "쌍화탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-xiao",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#jianzhong"
+      },
+      "skos:altLabel": [
+        "소건중탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "백작약 5전, 계지 3전, 자감초 1전과 생강·대조·교이를 쓰는 허로통치약 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "소건중탕 — 동의보감 허로문"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-yangrong",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#yangrong"
+      },
+      "skos:altLabel": [
+        "인삼양영탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "주초 백작약과 방풍이 들어가는 회춘 인용방."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "인삼양영탕 — 동의보감 허로문"
       }
     },
     {
@@ -34613,8 +34920,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34658,8 +34965,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34703,8 +35010,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34748,8 +35055,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34793,8 +35100,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34838,8 +35145,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34883,8 +35190,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34928,8 +35235,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -34973,8 +35280,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/bazhen-tang.md",
-          "source_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1",
-          "text_sha256": "59d1204a54433be0981b2aa73e42667d03d8f4fb459c8fdf2db10b01188998e1"
+          "source_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d",
+          "text_sha256": "d39978a1226963b482cf926b3b4f86f620ab52b25a30c32a770d3567ab5b230d"
         }
       },
       "rdf:object": {
@@ -47231,8 +47538,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/dajianzhong-tang.md",
-          "source_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8",
-          "text_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8"
+          "source_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536",
+          "text_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536"
         }
       },
       "rdf:object": {
@@ -47276,8 +47583,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/dajianzhong-tang.md",
-          "source_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8",
-          "text_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8"
+          "source_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536",
+          "text_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536"
         }
       },
       "rdf:object": {
@@ -47321,8 +47628,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/dajianzhong-tang.md",
-          "source_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8",
-          "text_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8"
+          "source_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536",
+          "text_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536"
         }
       },
       "rdf:object": {
@@ -47366,8 +47673,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/dajianzhong-tang.md",
-          "source_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8",
-          "text_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8"
+          "source_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536",
+          "text_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536"
         }
       },
       "rdf:object": {
@@ -47411,8 +47718,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/dajianzhong-tang.md",
-          "source_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8",
-          "text_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8"
+          "source_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536",
+          "text_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536"
         }
       },
       "rdf:object": {
@@ -49587,6 +49894,681 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "정천탕 — 의방집해 수록형에 대한 기존 본문의 후대 방제학적 변증 해설. 원전 직접 인용·현대 질환 진단·치료효과와 구분하며 수록형과 동반 증후를 함께 확인한다. 원문의 폐허감한·기역격열과 표한·담열의 동반을 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-ba--comparesFormulaStructure--donguibogam-xulao-shi",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "팔물탕과 십전대보탕의 약미를 대조하면 황기와 육계가 더 보이고, 여덟 약 각 1전 2分에서 열 약 각 1전으로 배합비도 달라진다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shiquan",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 5893,
+              "line_end": 111,
+              "line_start": 111,
+              "prefix": "\n> 黃芪建中湯、八物湯合爲一方。\n\n《동의보감》 십전대보탕의 해장 인용은 황기건중탕과 팔물탕을 합한 방이라고 설명한다.\n\n",
+              "start": 5821,
+              "suffix": "\n\n황기건중탕의 계지는 이 처방표에서 육계로 적혀 있고 교이는 들어 있지 않다. 두 처방의 취지를 합쳤다는 설명과 실제 열 약의 목록을 함께 보"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ba"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "팔물탕과 십전대보탕의 여덟 약 및 약량 차이."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-ba--hasTraditionalPatternContext--qi-blood-deficiency",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 팔물탕은 허로로 기와 혈이 모두 허할 때 인삼·백출·백복령·감초와 숙지황·백작약·천궁·당귀를 각 1전 2分씩 고르게 둔다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#ssanghwa"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "ssanghwa",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 5477,
+              "line_end": 99,
+              "line_start": 99,
+              "prefix": "formulas/siwu-tang.md)의 네 약을 비교하면 과로 뒤 몸이 당기고 큰 병 뒤 기운이 달리며 땀이 나는 문맥을 이해하기 쉽다.\n\n",
+              "start": 5402,
+              "suffix": "\n\n쌍화탕은 심신이 함께 지치거나 큰 병 뒤 기운이 달리고 절로 땀이 나는 경과에 작약의 비중을 높였고, 팔물탕은 기혈양허에 보기약과 보혈약을 "
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qi-blood-deficiency"
+      },
+      "rdf:predicate": {
+        "@id": "km:hasTraditionalPatternContext"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ba"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "음양구허용약에서 설명한 기혈양허의 전통적 배합 맥락."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-da--comparesFormulaStructure--dajianzhong-tang-jinkui",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 허로통치약의 대건중탕은 황기·포부자·녹용 등을 쓰는 《득효》 인용방이고, 《금궤요략》 대건중탕은 촉초·건강·인삼을 달여 교이를 넣는 처방이다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#dajianzhong"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "dajianzhong",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 7243,
+              "line_end": 139,
+              "line_start": 139,
+              "prefix": "\n",
+              "start": 7157,
+              "suffix": "\n\n앞의 조문에는 허약한 사람이 아랫배가 급히 아프고 조열·도한과 가래·기침이 겹쳐 누워 지내는 시간이 많은 모습이 나온다. 뒤의 조문은 가슴과"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dajianzhong-tang-jinkui"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-da"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "동명방의 원문 배합 비교. 득효 인용의 소복급통과 금궤 심흉한통 동명방. 제제와 연구를 분리한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-liu--explicitAddition--donguibogam-xulao-shen",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "「신허약」의 신기환은 육미지황원 한 제에 오미자 4량을 더한 처방이다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shenqi"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shenqi",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 7545,
+              "line_end": 145,
+              "line_start": 145,
+              "prefix": "\n",
+              "start": 7506,
+              "suffix": "\n\n《동의보감》 신기환은 오미자를 더한 일곱 약이고 《금궤요략》 신기환은 건지황·계지·포부자를 포함한 여덟 약이다.\n\n“六味地黃元一劑加五味子四兩"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shen"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-liu"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "역로 인용의 육미지황원 한 제에 대한 오미자 가미."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-shen--comparesFormulaStructure--shenqi-jinkui",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 신기환은 오미자를 더한 일곱 약이고 《금궤요략》 신기환은 건지황·계지·포부자를 포함한 여덟 약이다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shenqi"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shenqi",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 7609,
+              "line_end": 147,
+              "line_start": 147,
+              "prefix": "\n「신허약」의 신기환은 육미지황원 한 제에 오미자 4량을 더한 처방이다.\n\n",
+              "start": 7547,
+              "suffix": "\n\n“六味地黃元一劑加五味子四兩”의 ‘一劑’는 환제를 만드는 한 배합을 가리킨다. 신허라는 말만 보고 처방을 찾기보다 [육미지황환과 도기환](.."
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shenqi-jinkui"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shen"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "동명방의 원문 배합 비교. 신허약의 오미자 배합과 금궤의 계지·포부자 배합을 구별한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-shi--describesCombinationWith--donguibogam-xulao-ba",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 십전대보탕의 해장 인용은 황기건중탕과 팔물탕을 합한 방이라고 설명한다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shiquan",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 5819,
+              "line_end": 109,
+              "line_start": 109,
+              "prefix": "\n> 黃芪建中湯、八物湯合爲一方。\n\n",
+              "start": 5773,
+              "suffix": "\n\n팔물탕과 십전대보탕의 약미를 대조하면 황기와 육계가 더 보이고, 여덟 약 각 1전 2分에서 열 약 각 1전으로 배합비도 달라진다.\n\n황기건중"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ba"
+      },
+      "rdf:predicate": {
+        "@id": "km:describesCombinationWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "해장 인용의 합방 설명 중 팔물탕. 열 약 각 1전의 수록형."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-shi--describesCombinationWith--donguibogam-xulao-huang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 십전대보탕의 해장 인용은 황기건중탕과 팔물탕을 합한 방이라고 설명한다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shiquan",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 5819,
+              "line_end": 109,
+              "line_start": 109,
+              "prefix": "\n> 黃芪建中湯、八物湯合爲一方。\n\n",
+              "start": 5773,
+              "suffix": "\n\n팔물탕과 십전대보탕의 약미를 대조하면 황기와 육계가 더 보이고, 여덟 약 각 1전 2分에서 열 약 각 1전으로 배합비도 달라진다.\n\n황기건중"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-huang"
+      },
+      "rdf:predicate": {
+        "@id": "km:describesCombinationWith"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "해장 인용의 합방 설명 중 황기건중탕. 계지와 육계 및 교이의 차이를 구별한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-shi--differentiatesFormula--donguibogam-xulao-yangrong",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "십전대보탕의 자한과 인삼양영탕의 자한은 겹친다. 숨이 짧아지고 식사량이 줄면서 수척해진 경과는 인삼양영탕 조문에서 더 구체적으로 드러난다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#yangrong"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "yangrong",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 6309,
+              "line_end": 119,
+              "line_start": 119,
+              "prefix": "\n《동의보감》 인삼양영탕은 수척하고 나른하며 숨이 짧고 먹는 양이 적은 허손에 주초 백작약 2전을 앞세우고 진피·오미자·원지를 함께 둔다.\n\n",
+              "start": 6232,
+              "suffix": "\n\n십전대보탕에서 보이던 천궁이 빠지고, 입맛과 호흡, 잠과 두근거림의 경과를 함께 살필 여지가 커진다. 특히 판본을 확인해야 할 약은 복령과 "
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-yangrong"
+      },
+      "rdf:predicate": {
+        "@id": "km:differentiatesFormula"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "동의보감 음양구허용약의 자한·식소·기단 감별."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-shi--explicitAddition--donguibogam-xulao-fourteen",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "십사미건중탕은 허로로 기혈이 부족한 경우에 십전대보탕에 포부자·육종용·반하·맥문동을 같은 비중으로 더한 방이다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan-changes"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shiquan-changes",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 6909,
+              "line_end": 133,
+              "line_start": 133,
+              "prefix": "\n가미십전대보탕은 허로로 기혈이 함께 손상되어 점차 노채로 진행하는 문맥에서 십전대보탕에 시호 1전과 황련 5分을 더한다.\n\n",
+              "start": 6847,
+              "suffix": "\n\n첫 처방은 「음양구허용약」에, 둘째는 「허로통치약」에 실렸다. 십사미건중탕은 이름에 ‘건중’이 들어가지만 원서가 지목하는 출발점은 십전대보탕"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-fourteen"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "득효 인용의 허로 기혈부족 문맥. 포부자 포함 수록형."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-shi--explicitAddition--donguibogam-xulao-jia",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "가미십전대보탕은 허로로 기혈이 함께 손상되어 점차 노채로 진행하는 문맥에서 십전대보탕에 시호 1전과 황련 5分을 더한다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#shiquan-changes"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shiquan-changes",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 6845,
+              "line_end": 131,
+              "line_start": 131,
+              "prefix": "\n",
+              "start": 6778,
+              "suffix": "\n\n십사미건중탕은 허로로 기혈이 부족한 경우에 십전대보탕에 포부자·육종용·반하·맥문동을 같은 비중으로 더한 방이다.\n\n첫 처방은 「음양구허용약」"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-jia"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-shi"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "단심 인용에서 기혈구손에 시호·황련을 더한 방. 노채는 전통 병명이다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-ssanghwa--differentiatesFormula--donguibogam-xulao-ba",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "쌍화탕은 심신이 함께 지치거나 큰 병 뒤 기운이 달리고 절로 땀이 나는 경과에 작약의 비중을 높였고, 팔물탕은 기혈양허에 보기약과 보혈약을 고르게 배합했다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#ssanghwa"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "ssanghwa",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 5566,
+              "line_end": 101,
+              "line_start": 101,
+              "prefix": ".\n\n《동의보감》 팔물탕은 허로로 기와 혈이 모두 허할 때 인삼·백출·백복령·감초와 숙지황·백작약·천궁·당귀를 각 1전 2分씩 고르게 둔다.\n\n",
+              "start": 5479,
+              "suffix": "\n\n팔진탕(八珍湯)이라는 이름도 함께 전한다. [팔물탕의 출전과 구성](../../formulas/bazhen-tang.md)에서 볼 수 있듯,"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ba"
+      },
+      "rdf:predicate": {
+        "@id": "km:differentiatesFormula"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-ssanghwa"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "음양구허용약의 과로·병후 자한과 기혈양허에 대한 배합 비교."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-xiao--comparesFormulaStructure--xiaojianzhong-jinkui",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 소건중탕의 백작약과 계지는 5 대 3이고 《금궤요략》 소건중탕의 작약과 계지는 6 대 3이다. 두 책 모두 교이를 뒤에 넣어 녹인다. [소건중탕 원문과 제법](../../formulas/xiaojianzhong-tang.md#source-dose-original)에서 약량의 단위와 생강·대조도 함께 볼 수 있다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#jianzhong"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "jianzhong",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 4948,
+              "line_end": 89,
+              "line_start": 89,
+              "prefix": "급과 여러 부족에 황기 1량 반 |\n| 《동의보감》 잡병편 권4 | 백작약 5전, 계지 3전, 자감초 1전 | 기허자한에 밀초 황기 1전 |\n\n",
+              "start": 4766,
+              "suffix": "\n\n"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaojianzhong-jinkui"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-xiao"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "백작약과 작약의 표기, 계지와의 상대비 및 교이 후하 비교."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-xiao--explicitAddition--donguibogam-xulao-dang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "같은 소건중탕에서 혈허로 저절로 땀이 나면 당귀 1전을 더해 당귀건중탕이라 했다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#jianzhong"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "jianzhong",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 4373,
+              "line_end": 80,
+              "line_start": 80,
+              "prefix": "黃芪蜜炒一錢……血虛自汗，本方加當歸一錢。\n\n《동의보감》 소건중탕에서 기허로 저절로 땀이 나면 꿀에 볶은 황기 1전을 더해 황기건중탕이라 했다.\n\n",
+              "start": 4328,
+              "suffix": "\n\n땀이 나는 양은 두 처방을 가르는 기준이 되기 어렵다. 배가 당기는 공통된 배경에서 짧은 호흡과 말할 기운의 부족이 앞서는지, 안색이 옅어지"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-dang"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-xiao"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "혈허자한에 당귀 1전을 더하는 허로통치약 방후."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-xiao--explicitAddition--donguibogam-xulao-huang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 소건중탕에서 기허로 저절로 땀이 나면 꿀에 볶은 황기 1전을 더해 황기건중탕이라 했다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#jianzhong"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "jianzhong",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 4326,
+              "line_end": 78,
+              "line_start": 78,
+              "prefix": ". 진찰할 때는 평소에 저절로 당기는지, 눌렀을 때 비로소 아픈지를 나눠 묻는다.\n\n> 氣虛自汗，本方加黃芪蜜炒一錢……血虛自汗，本方加當歸一錢。\n\n",
+              "start": 4271,
+              "suffix": "\n\n같은 소건중탕에서 혈허로 저절로 땀이 나면 당귀 1전을 더해 당귀건중탕이라 했다.\n\n땀이 나는 양은 두 처방을 가르는 기준이 되기 어렵다. "
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-huang"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-xiao"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "기허자한에 황기 밀초 1전을 더하는 허로통치약 방후."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-yangrong--comparesFormulaStructure--renshen-yangrong-guofang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 인삼양영탕은 숙지황·오미자와 함께 방풍을 적고, 《태평혜민화제국방》 인삼양영탕은 이 자리에 복령을 둔다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#yangrong"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "yangrong",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 6461,
+              "line_end": 123,
+              "line_start": 123,
+              "prefix": "에서 보이던 천궁이 빠지고, 입맛과 호흡, 잠과 두근거림의 경과를 함께 살필 여지가 커진다. 특히 판본을 확인해야 할 약은 복령과 방풍이다.\n\n",
+              "start": 6396,
+              "suffix": "\n\n[인삼양영탕의 다섯 문헌 대조표](../../formulas/renshen-yangrong-tang.md#five-source-variant"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a",
+          "text_sha256": "caaa58674b2029ab829fb0febf5db316d5170b200a8b924a742470ba7c33818a"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#renshen-yangrong-guofang"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-yangrong"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "동명방의 원문 배합 비교. 회춘 인용 방풍 수록형과 국방 복령 수록형의 차이."
       }
     },
     {
@@ -67244,8 +68226,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67289,8 +68271,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67334,8 +68316,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67379,8 +68361,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67424,8 +68406,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67469,8 +68451,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67514,8 +68496,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -67559,8 +68541,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -80606,8 +81588,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -80651,8 +81633,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -80696,8 +81678,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -80741,8 +81723,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -80786,8 +81768,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -80831,8 +81813,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -80876,8 +81858,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/liuwei-dihuang-wan.md",
-          "source_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76",
-          "text_sha256": "30c63fdd0a3999c8617193f83998bea7ba552a76e2181c757d8624c4e3df2d76"
+          "source_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b",
+          "text_sha256": "b527152f5c224bee515143671972420a176f0e247ccf81181d200d734def2f0b"
         }
       },
       "rdf:object": {
@@ -86996,8 +87978,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/dajianzhong-tang.md",
-          "source_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8",
-          "text_sha256": "7870f50cd14b41ae1248a17ce71683e12359494fbdfb6e89ecae104028bf5fe8"
+          "source_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536",
+          "text_sha256": "43aec095b1c66807891c95595a16ea9f680599bbcfc981af6daa6fc05db9f536"
         }
       },
       "rdf:object": {
@@ -87806,8 +88788,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/huangqi-jianzhong-tang.md",
-          "source_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18",
-          "text_sha256": "f3090ce1e78e3931eadfe1ac7b3591ad1431f8af6168bb85217bb9deaa0fef18"
+          "source_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135",
+          "text_sha256": "eeee6af9a5e36cc91faa1a17c59c8e5e8c4ca996abb94dcc31c7cc4a9307d135"
         }
       },
       "rdf:object": {
@@ -88616,8 +89598,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -89228,8 +90210,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -90091,8 +91073,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -98581,8 +99563,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98626,8 +99608,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98671,8 +99653,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98716,8 +99698,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98761,8 +99743,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98806,8 +99788,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98851,8 +99833,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98896,8 +99878,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98941,8 +99923,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -98986,8 +99968,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -99031,8 +100013,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -99076,8 +100058,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -99121,8 +100103,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -99166,8 +100148,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -99211,8 +100193,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/renshen-yangrong-tang.md",
-          "source_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1",
-          "text_sha256": "1020400e2125cace16952a1fb5b54b617125936c26a71602c0c108d4cfb203f1"
+          "source_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2",
+          "text_sha256": "96f10013d84a6d00f7b868797ace2eca8d0efe13a445065a4814686fbc6deec2"
         }
       },
       "rdf:object": {
@@ -154116,8 +155098,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154161,8 +155143,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154206,8 +155188,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154251,8 +155233,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154296,8 +155278,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154341,8 +155323,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154386,8 +155368,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154431,8 +155413,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154476,8 +155458,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154521,8 +155503,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -154555,19 +155537,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 8030,
-              "line_end": 153,
-              "line_start": 153,
+              "end": 8151,
+              "line_end": 155,
+              "line_start": 155,
               "prefix": "\n",
-              "start": 7969,
+              "start": 8090,
               "suffix": "\n\n[면역 전체 안내](../immune-allergy/index.md) · [면역력 저하·잦은 감기](../conditions/low-immu"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/shi-quan-da-bu-tang.md",
-          "source_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870",
-          "text_sha256": "3af0da04f1e568a569fcfa0b92a9126574d315e74f91b8bbc99567d1cc536870"
+          "source_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592",
+          "text_sha256": "4e5adbb7a54714f9940979847927d98b7111ac9821f575f082a05a43361c9592"
         }
       },
       "rdf:object": {
@@ -159456,8 +160438,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159501,8 +160483,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159546,8 +160528,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159591,8 +160573,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159636,8 +160618,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159681,8 +160663,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159726,8 +160708,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -159771,8 +160753,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/ssanghwa-tang.md",
-          "source_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800",
-          "text_sha256": "2574a783f8cb00ac917a3c56e10c5b1e6e6f79816fb781f320afd66710a9e800"
+          "source_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69",
+          "text_sha256": "948b245c6ba7801c2d8f9260e3b54f7d32dc8d0c28cc9e1d1ada0fbc1943df69"
         }
       },
       "rdf:object": {
@@ -178701,8 +179683,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -178746,8 +179728,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -178791,8 +179773,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -178836,8 +179818,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -178881,8 +179863,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -178926,8 +179908,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -178971,8 +179953,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179016,8 +179998,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179061,8 +180043,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179106,8 +180088,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179151,8 +180133,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179196,8 +180178,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179241,8 +180223,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179286,8 +180268,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
@@ -179331,8 +180313,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/xiaojianzhong-tang.md",
-          "source_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e",
-          "text_sha256": "ec89686a6b6026932bfb9a6b418803176fd016529ae66170a355cb190206b81e"
+          "source_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c",
+          "text_sha256": "bdf0c3e1d92d07e4f713fc01a99bca654e3dc2d44bb2d8ddc3f7fba6dec6c50c"
         }
       },
       "rdf:object": {
