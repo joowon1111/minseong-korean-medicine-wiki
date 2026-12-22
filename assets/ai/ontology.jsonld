@@ -600,6 +600,24 @@
       }
     },
     {
+      "@id": "km:recordsHerbAdjustment",
+      "@type": "rdf:Property",
+      "rdfs:comment": {
+        "@language": "ko",
+        "@value": "해당 수록형에서 조건에 따라 약재를 더하거나 덜어낸 문헌 기록이다. 판단 조건과 방향은 인용문과 범위에 한정된다."
+      },
+      "rdfs:domain": {
+        "@id": "km:Formula"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "원문에 기록된 본초 가감"
+      },
+      "rdfs:range": {
+        "@id": "km:Herb"
+      }
+    },
+    {
       "@id": "km:sharesFormulaStructureWith",
       "@type": "rdf:Property",
       "rdfs:comment": {
@@ -3913,6 +3931,31 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "보양환오탕 — 의림개착 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-neiwaishang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/buzhong-yiqi-tang/#dongyuan-variants"
+      },
+      "skos:altLabel": [
+        "보중익기탕",
+        "補中益氣湯"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "승마·시호·귤피를 각각 三分으로 기록한 음식노권론의 여덟 약."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "보중익기탕 — 내외상변혹론 수록형"
       }
     },
     {
@@ -18793,6 +18836,56 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-neiwaishang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/qingshu-yiqi-tang/#source-dose-original"
+      },
+      "skos:altLabel": [
+        "청서익기탕",
+        "清暑益氣湯"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "서상위기론에서 황기·창출을 각 一錢五分으로 적은 열다섯 약."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "청서익기탕 — 내외상변혹론 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formulas/qingshu-yiqi-tang/#summer-variants"
+      },
+      "skos:altLabel": [
+        "청서익기탕",
+        "清暑益氣湯"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "장하의 습열에 황기·창출·승마를 각 一錢으로 적은 열다섯 약."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "청서익기탕 — 비위론 수록형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingxin-lianzi-yin-bangyak-db",
       "@type": [
         "skos:Concept",
@@ -25051,6 +25144,56 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "생맥산 — 의학심오 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-neiwaishang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#shengyang"
+      },
+      "skos:altLabel": [
+        "승양익위탕",
+        "升陽益胃湯"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "폐지비위허방에서 황련 一錢을 기록한 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "승양익위탕 — 내외상변혹론 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-piwei",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#shengyang"
+      },
+      "skos:altLabel": [
+        "승양익위탕",
+        "升陽益胃湯"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "가을의 신중·절통과 식욕 부진을 함께 다룬 황련 二錢 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "승양익위탕 — 비위론 수록형"
       }
     },
     {
@@ -40383,6 +40526,141 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-buzhong-neiwaishang--comparesFormulaStructure--buzhong-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《내외상변혹론》 보중익기탕은 승마·시호·귤피를 각 三分으로 적고 《비위론》 보중익기탕은 세 약 각각에 二分 또는 三分을 병기합니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/buzhong-yiqi-tang/#dongyuan-variants"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "dongyuan-variants",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 2469,
+              "line_end": 57,
+              "line_start": 57,
+              "prefix": "w/tcm/book/脾胃論/index.html)은 여덟 약의 이름이 같습니다. 약재마다 붙은 작은 글씨를 보면 무엇을 조절했는지 드러납니다.\n\n",
+              "start": 2396,
+              "suffix": "\n\n황기는 두 책 모두 감초와 함께 五分으로 묶으면서 노역으로 열이 심한 경우에는 一錢을 따로 적었습니다. 《비위론》은 귤피의 흰 부분을 남기는"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/buzhong-yiqi-tang.md",
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-neiwaishang"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 승마·시호·귤피의 약량 표기."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-buzhong-piwei--comparesFormulaStructure--qingshu-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "보중익기탕과 청서익기탕은 승마와 당귀신을 함께 쓰며 청서익기탕에는 시호 없이 갈근·창출·맥문동·오미자가 들어 있습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#three-formulas"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "three-formulas",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 8390,
+              "line_end": 140,
+              "line_start": 140,
+              "prefix": "며 묽은 변이 잦아짐 |\n\n보중익기탕과 승양익위탕은 시호를 공유하지만 보중익기탕에는 승마가, 승양익위탕에는 강활·독활·방풍이 들어 있습니다.\n\n",
+              "start": 8324,
+              "suffix": "\n\n승양익위탕은 가을에 습열이 조금 물러가도 남는 몸의 무거움과 관절통을, 청서익기탕은 장하의 습열 속에 땀과 묽은 변이 겹치는 양상을 다룹니다"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/piwei-lun.md",
+          "source_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb",
+          "text_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 승마와 당귀신을 공유하는 두 방의 배합 비교."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-buzhong-piwei--comparesFormulaStructure--shengyang-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "보중익기탕과 승양익위탕은 시호를 공유하지만 보중익기탕에는 승마가, 승양익위탕에는 강활·독활·방풍이 들어 있습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#three-formulas"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "three-formulas",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 8322,
+              "line_end": 138,
+              "line_start": 138,
+              "prefix": "i-tang.md#summer-variants)의 승마·갈근, 창출·택사와 맥문동·오미자 | 몸이 무겁고 명치가 막히며 묽은 변이 잦아짐 |\n\n",
+              "start": 8259,
+              "suffix": "\n\n보중익기탕과 청서익기탕은 승마와 당귀신을 함께 쓰며 청서익기탕에는 시호 없이 갈근·창출·맥문동·오미자가 들어 있습니다.\n\n승양익위탕은 가을에"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/piwei-lun.md",
+          "source_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb",
+          "text_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 시호를 공유하는 두 방의 배합 비교."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-buzhong-piwei--containsHerb--angelica",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -40409,8 +40687,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40454,8 +40732,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40493,14 +40771,14 @@
               "line_start": 51,
               "prefix": " [시호](../herbs/bupleurum.md) · 柴胡 | 二分 또는 三分 | 별도 포제 표기 없음 | 소양·간울의 기기 조절을 맡음 |\n",
               "start": 2074,
-              "suffix": "\n\n### 같은 이름의 수록방과 제제를 함께 유지하기 {#versions-and-preparations}\n\n《비위론》 원방과 후대 《방약합편》 "
+              "suffix": "\n\n### 《내외상변혹론》에서 《비위론》으로 {#dongyuan-variants}\n\n[《내외상변혹론》 권중 「음식노권론」](https://jic"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40544,8 +40822,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40589,8 +40867,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40634,8 +40912,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40679,8 +40957,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40724,8 +41002,8 @@
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40758,19 +41036,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4973,
-              "line_end": 112,
-              "line_start": 112,
+              "end": 6551,
+              "line_end": 139,
+              "line_start": 139,
               "prefix": "\n",
-              "start": 4924,
+              "start": 6502,
               "suffix": " 《비위론》 수록형의 8미 구성과 승마·시호의 승양 설명을 바탕으로 한 해설이며, [중기하함의 보기승양](../pattern-treatment/"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formulas/buzhong-yiqi-tang.md",
-          "source_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11",
-          "text_sha256": "3f3ff711d157a0a761887ef6f1643839ca868f97289040e00c27b7f1814e1a11"
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
         }
       },
       "rdf:object": {
@@ -40785,6 +41063,51 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "비위론의 8미 구성과 승마·시호의 승양 설명을 바탕으로 한 현대 방제학적 해설. 원문 음식실절·노권·열중과 현대 중기하함 명칭을 구분하며, 원문 약량·가감 조건과 후대 수록방·현대 제제를 각각 유지한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-buzhong-piwei--recordsHerbAdjustment--ginseng",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《비위론》 보중익기탕 가감문은 오래 앓아 가래 기침이 있을 때 인삼을 빼고 병이 시작된 때에는 남겨 둡니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/buzhong-yiqi-tang/#dongyuan-changes"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "dongyuan-changes",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 2940,
+              "line_end": 65,
+              "line_start": 65,
+              "prefix": "“기침이 있으면 뺀다”는 뜻입니다. 같은 처방의 가감문에는 “初病者，勿去之”가 이어집니다. “병이 처음 생겼을 때는 빼지 말라”는 뜻입니다.\n\n",
+              "start": 2880,
+              "suffix": "\n\n‘기침이 있다’는 기록에 **언제부터였고 가래가 동반되는지**가 더해져야 두 문장을 함께 이해할 수 있습니다. 복통과 두통의 가감도 통증이 "
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/buzhong-yiqi-tang.md",
+          "source_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393",
+          "text_sha256": "71309cd3514841748713ebc7565f7b594c95bbb26c85fa7ac687ed3df55c2393"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ginseng"
+      },
+      "rdf:predicate": {
+        "@id": "km:recordsHerbAdjustment"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 구병의 담해에 인삼을 빼고 초병에는 유지."
       }
     },
     {
@@ -50658,19 +50981,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5893,
-              "line_end": 111,
-              "line_start": 111,
+              "end": 6309,
+              "line_end": 117,
+              "line_start": 117,
               "prefix": "\n> 黃芪建中湯、八物湯合爲一方。\n\n《동의보감》 십전대보탕의 해장 인용은 황기건중탕과 팔물탕을 합한 방이라고 설명한다.\n\n",
-              "start": 5821,
+              "start": 6237,
               "suffix": "\n\n황기건중탕의 계지는 이 처방표에서 육계로 적혀 있고 교이는 들어 있지 않다. 두 처방의 취지를 합쳤다는 설명과 실제 열 약의 목록을 함께 보"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50703,19 +51026,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5477,
-              "line_end": 99,
-              "line_start": 99,
+              "end": 5893,
+              "line_end": 105,
+              "line_start": 105,
               "prefix": "formulas/siwu-tang.md)의 네 약을 비교하면 과로 뒤 몸이 당기고 큰 병 뒤 기운이 달리며 땀이 나는 문맥을 이해하기 쉽다.\n\n",
-              "start": 5402,
+              "start": 5818,
               "suffix": "\n\n쌍화탕은 심신이 함께 지치거나 큰 병 뒤 기운이 달리고 절로 땀이 나는 경과에 작약의 비중을 높였고, 팔물탕은 기혈양허에 보기약과 보혈약을 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50748,19 +51071,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 7243,
-              "line_end": 139,
-              "line_start": 139,
+              "end": 7659,
+              "line_end": 145,
+              "line_start": 145,
               "prefix": "\n",
-              "start": 7157,
+              "start": 7573,
               "suffix": "\n\n앞의 조문에는 허약한 사람이 아랫배가 급히 아프고 조열·도한과 가래·기침이 겹쳐 누워 지내는 시간이 많은 모습이 나온다. 뒤의 조문은 가슴과"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50793,19 +51116,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 7545,
-              "line_end": 145,
-              "line_start": 145,
+              "end": 7961,
+              "line_end": 151,
+              "line_start": 151,
               "prefix": "\n",
-              "start": 7506,
+              "start": 7922,
               "suffix": "\n\n《동의보감》 신기환은 오미자를 더한 일곱 약이고 《금궤요략》 신기환은 건지황·계지·포부자를 포함한 여덟 약이다.\n\n“六味地黃元一劑加五味子四兩"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50838,19 +51161,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 7609,
-              "line_end": 147,
-              "line_start": 147,
+              "end": 8025,
+              "line_end": 153,
+              "line_start": 153,
               "prefix": "\n「신허약」의 신기환은 육미지황원 한 제에 오미자 4량을 더한 처방이다.\n\n",
-              "start": 7547,
+              "start": 7963,
               "suffix": "\n\n“六味地黃元一劑加五味子四兩”의 ‘一劑’는 환제를 만드는 한 배합을 가리킨다. 신허라는 말만 보고 처방을 찾기보다 [육미지황환과 도기환](.."
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50883,19 +51206,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5819,
-              "line_end": 109,
-              "line_start": 109,
+              "end": 6235,
+              "line_end": 115,
+              "line_start": 115,
               "prefix": "\n> 黃芪建中湯、八物湯合爲一方。\n\n",
-              "start": 5773,
+              "start": 6189,
               "suffix": "\n\n팔물탕과 십전대보탕의 약미를 대조하면 황기와 육계가 더 보이고, 여덟 약 각 1전 2分에서 열 약 각 1전으로 배합비도 달라진다.\n\n황기건중"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50928,19 +51251,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5819,
-              "line_end": 109,
-              "line_start": 109,
+              "end": 6235,
+              "line_end": 115,
+              "line_start": 115,
               "prefix": "\n> 黃芪建中湯、八物湯合爲一方。\n\n",
-              "start": 5773,
+              "start": 6189,
               "suffix": "\n\n팔물탕과 십전대보탕의 약미를 대조하면 황기와 육계가 더 보이고, 여덟 약 각 1전 2分에서 열 약 각 1전으로 배합비도 달라진다.\n\n황기건중"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -50973,19 +51296,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 6309,
-              "line_end": 119,
-              "line_start": 119,
+              "end": 6725,
+              "line_end": 125,
+              "line_start": 125,
               "prefix": "\n《동의보감》 인삼양영탕은 수척하고 나른하며 숨이 짧고 먹는 양이 적은 허손에 주초 백작약 2전을 앞세우고 진피·오미자·원지를 함께 둔다.\n\n",
-              "start": 6232,
+              "start": 6648,
               "suffix": "\n\n십전대보탕에서 보이던 천궁이 빠지고, 입맛과 호흡, 잠과 두근거림의 경과를 함께 살필 여지가 커진다. 특히 판본을 확인해야 할 약은 복령과 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51018,19 +51341,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 6909,
-              "line_end": 133,
-              "line_start": 133,
+              "end": 7325,
+              "line_end": 139,
+              "line_start": 139,
               "prefix": "\n가미십전대보탕은 허로로 기혈이 함께 손상되어 점차 노채로 진행하는 문맥에서 십전대보탕에 시호 1전과 황련 5分을 더한다.\n\n",
-              "start": 6847,
+              "start": 7263,
               "suffix": "\n\n첫 처방은 「음양구허용약」에, 둘째는 「허로통치약」에 실렸다. 십사미건중탕은 이름에 ‘건중’이 들어가지만 원서가 지목하는 출발점은 십전대보탕"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51063,19 +51386,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 6845,
-              "line_end": 131,
-              "line_start": 131,
+              "end": 7261,
+              "line_end": 137,
+              "line_start": 137,
               "prefix": "\n",
-              "start": 6778,
+              "start": 7194,
               "suffix": "\n\n십사미건중탕은 허로로 기혈이 부족한 경우에 십전대보탕에 포부자·육종용·반하·맥문동을 같은 비중으로 더한 방이다.\n\n첫 처방은 「음양구허용약」"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51108,19 +51431,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5566,
-              "line_end": 101,
-              "line_start": 101,
+              "end": 5982,
+              "line_end": 107,
+              "line_start": 107,
               "prefix": ".\n\n《동의보감》 팔물탕은 허로로 기와 혈이 모두 허할 때 인삼·백출·백복령·감초와 숙지황·백작약·천궁·당귀를 각 1전 2分씩 고르게 둔다.\n\n",
-              "start": 5479,
+              "start": 5895,
               "suffix": "\n\n팔진탕(八珍湯)이라는 이름도 함께 전한다. [팔물탕의 출전과 구성](../../formulas/bazhen-tang.md)에서 볼 수 있듯,"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51153,19 +51476,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4948,
-              "line_end": 89,
-              "line_start": 89,
+              "end": 5364,
+              "line_end": 95,
+              "line_start": 95,
               "prefix": "급과 여러 부족에 황기 1량 반 |\n| 《동의보감》 잡병편 권4 | 백작약 5전, 계지 3전, 자감초 1전 | 기허자한에 밀초 황기 1전 |\n\n",
-              "start": 4766,
+              "start": 5182,
               "suffix": "\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51198,19 +51521,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4373,
-              "line_end": 80,
-              "line_start": 80,
+              "end": 4789,
+              "line_end": 86,
+              "line_start": 86,
               "prefix": "黃芪蜜炒一錢……血虛自汗，本方加當歸一錢。\n\n《동의보감》 소건중탕에서 기허로 저절로 땀이 나면 꿀에 볶은 황기 1전을 더해 황기건중탕이라 했다.\n\n",
-              "start": 4328,
+              "start": 4744,
               "suffix": "\n\n땀이 나는 양은 두 처방을 가르는 기준이 되기 어렵다. 배가 당기는 공통된 배경에서 짧은 호흡과 말할 기운의 부족이 앞서는지, 안색이 옅어지"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51243,19 +51566,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4326,
-              "line_end": 78,
-              "line_start": 78,
+              "end": 4742,
+              "line_end": 84,
+              "line_start": 84,
               "prefix": ". 진찰할 때는 평소에 저절로 당기는지, 눌렀을 때 비로소 아픈지를 나눠 묻는다.\n\n> 氣虛自汗，本方加黃芪蜜炒一錢……血虛自汗，本方加當歸一錢。\n\n",
-              "start": 4271,
+              "start": 4687,
               "suffix": "\n\n같은 소건중탕에서 혈허로 저절로 땀이 나면 당귀 1전을 더해 당귀건중탕이라 했다.\n\n땀이 나는 양은 두 처방을 가르는 기준이 되기 어렵다. "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51288,19 +51611,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 6461,
-              "line_end": 123,
-              "line_start": 123,
+              "end": 6877,
+              "line_end": 129,
+              "line_start": 129,
               "prefix": "에서 보이던 천궁이 빠지고, 입맛과 호흡, 잠과 두근거림의 경과를 함께 살필 여지가 커진다. 특히 판본을 확인해야 할 약은 복령과 방풍이다.\n\n",
-              "start": 6396,
+              "start": 6812,
               "suffix": "\n\n[인삼양영탕의 다섯 문헌 대조표](../../formulas/renshen-yangrong-tang.md#five-source-variant"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "classics/donguibogam/xulao.md",
-          "source_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba",
-          "text_sha256": "e9d3a2e4fddfae696eeabd6f90cf799e5c0ebca4638387ad8882f7e3e6ade7ba"
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
         }
       },
       "rdf:object": {
@@ -51315,6 +51638,51 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "동명방의 원문 배합 비교. 회춘 인용 방풍 수록형과 국방 복령 수록형의 차이."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-donguibogam-xulao-yangrong--differentiatesFormula--buzhong-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《동의보감》 인삼양영탕은 수척과 식소에 기단이 겹치는 허손을, 《비위론》 보중익기탕은 음식과 노역에 상한 뒤 열이 나고 바람을 견디기 어려운 경과를 다룬다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/donguibogam/xulao/#dongyuan-fatigue"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "dongyuan-fatigue",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 2048,
+              "line_end": 36,
+              "line_start": 36,
+              "prefix": "\n",
+              "start": 1961,
+              "suffix": "\n\n두 사람이 모두 한 끼를 절반밖에 못 먹는다고 해도 물어볼 말이 다르다. 오래 앓는 동안 체중과 활동량이 나란히 줄었다면 [인삼양영탕의 수척"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/donguibogam/xulao.md",
+          "source_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743",
+          "text_sha256": "6ba13416a0053d4c229108c750dcce04f4377c4beee9ae590a5562dfb7615743"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#buzhong-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:differentiatesFormula"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#donguibogam-xulao-yangrong"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 허로문 인삼양영탕과 노권에 따른 열중의 감별."
       }
     },
     {
@@ -96365,6 +96733,186 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "청상견통탕 — 공정현 수세보원 수록형에 대한 기존 본문의 후대 방제학적 변증 해설. 원전 직접 인용·현대 질환 진단·치료효과와 구분하며 수록형과 동반 증후를 함께 확인한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingshu-neiwaishang--comparesFormulaStructure--qingshu-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《내외상변혹론》 청서익기탕은 황기·창출을 각 一錢五分으로, 《비위론》 청서익기탕은 황기·창출·승마를 각 一錢으로 적었습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/qingshu-yiqi-tang/#summer-variants"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "summer-variants",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 3436,
+              "line_end": 78,
+              "line_start": 78,
+              "prefix": "icheng.tw/tcm/book/脾胃論/index.html)은 더운 날씨를 만나기 전부터 식사가 불규칙하고 과로했다는 경위를 함께 봅니다.\n\n",
+              "start": 3367,
+              "suffix": "\n\n| 대조할 약 | 《내외상변혹론》 | 《비위론》 |\n|---|---|---|\n| 승마 | 一錢 | 一錢 |\n| 청피 | 三分 | 二分半 |\n"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/qingshu-yiqi-tang.md",
+          "source_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa",
+          "text_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-neiwaishang"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 황기와 창출 기재량 차이."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingshu-piwei--recordsHerbAdjustment--astragalus",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《비위론》 청서익기탕은 땀이 적으면 황기를 줄이고, 방후 해설은 중초가 그득하면 감초를 빼며 기침이 심하면 인삼을 뺀다고 적습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/qingshu-yiqi-tang/#summer-changes"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "summer-changes",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 3797,
+              "line_end": 92,
+              "line_start": 92,
+              "prefix": "\n",
+              "start": 3724,
+              "suffix": "\n\n여기서 중만(中滿)은 배 가운데가 그득하고 막힌 느낌입니다. 같은 대목에서 배가 당기고 오그라들 듯 아플 때에는 오히려 감초의 비중을 늘립니"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/qingshu-yiqi-tang.md",
+          "source_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa",
+          "text_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#astragalus"
+      },
+      "rdf:predicate": {
+        "@id": "km:recordsHerbAdjustment"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 땀이 적을 때 황기 감량."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingshu-piwei--recordsHerbAdjustment--ginseng",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《비위론》 청서익기탕은 땀이 적으면 황기를 줄이고, 방후 해설은 중초가 그득하면 감초를 빼며 기침이 심하면 인삼을 뺀다고 적습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/qingshu-yiqi-tang/#summer-changes"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "summer-changes",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 3797,
+              "line_end": 92,
+              "line_start": 92,
+              "prefix": "\n",
+              "start": 3724,
+              "suffix": "\n\n여기서 중만(中滿)은 배 가운데가 그득하고 막힌 느낌입니다. 같은 대목에서 배가 당기고 오그라들 듯 아플 때에는 오히려 감초의 비중을 늘립니"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/qingshu-yiqi-tang.md",
+          "source_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa",
+          "text_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#ginseng"
+      },
+      "rdf:predicate": {
+        "@id": "km:recordsHerbAdjustment"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 기침이 심할 때 인삼 제외."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingshu-piwei--recordsHerbAdjustment--licorice",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《비위론》 청서익기탕은 땀이 적으면 황기를 줄이고, 방후 해설은 중초가 그득하면 감초를 빼며 기침이 심하면 인삼을 뺀다고 적습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formulas/qingshu-yiqi-tang/#summer-changes"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "summer-changes",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 3797,
+              "line_end": 92,
+              "line_start": 92,
+              "prefix": "\n",
+              "start": 3724,
+              "suffix": "\n\n여기서 중만(中滿)은 배 가운데가 그득하고 막힌 느낌입니다. 같은 대목에서 배가 당기고 오그라들 듯 아플 때에는 오히려 감초의 비중을 늘립니"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formulas/qingshu-yiqi-tang.md",
+          "source_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa",
+          "text_sha256": "540c18b95119126595b10bc21f75a248eff3fabb52f2c19d5c7b9442e96eb3aa"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#licorice"
+      },
+      "rdf:predicate": {
+        "@id": "km:recordsHerbAdjustment"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 중만 때 감초 제외."
       }
     },
     {
@@ -153205,6 +153753,186 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "같은 세 약의 수록형이며 오미자의 원 단위와 양을 구별한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-shengyang-neiwaishang--comparesFormulaStructure--shengyang-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《내외상변혹론》 승양익위탕과 《비위론》 승양익위탕은 모두 황기를 二兩으로 적고 황련은 각각 一錢과 二錢으로 달리 적었습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#shengyang"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shengyang",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 9211,
+              "line_end": 159,
+              "line_start": 159,
+              "prefix": "배합을 달리합니다. |\n| 백작약·황련 | 신온한 약 사이에 산미와 고한한 약도 함께 놓였습니다. 생강·대추는 달일 때 따로 적었습니다. |\n\n",
+              "start": 9142,
+              "suffix": "\n\n이 수치는 두 전사본의 **전체 배합량**입니다. 두 책 모두 따로 한 번 분량을 三錢으로 적었습니다. 《내외상변혹론》 공개 전사에는 인삼 "
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/piwei-lun.md",
+          "source_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb",
+          "text_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:comparesFormulaStructure"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-neiwaishang"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 전체 배합의 황련 기재량 비교."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-shengyang-piwei--differentiatesFormula--qingshu-piwei",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "승양익위탕은 가을에 습열이 조금 물러가도 남는 몸의 무거움과 관절통을, 청서익기탕은 장하의 습열 속에 땀과 묽은 변이 겹치는 양상을 다룹니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#three-formulas"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "three-formulas",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 8471,
+              "line_end": 142,
+              "line_start": 142,
+              "prefix": "이 들어 있습니다.\n\n보중익기탕과 청서익기탕은 승마와 당귀신을 함께 쓰며 청서익기탕에는 시호 없이 갈근·창출·맥문동·오미자가 들어 있습니다.\n\n",
+              "start": 8392,
+              "suffix": "\n\n가을과 장하라는 계절 이름보다 눈여겨볼 점은 **습열이 한창인지, 물러간 뒤에도 불편이 남았는지**입니다. 두 사람 모두 입맛이 없고 몸이 "
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/piwei-lun.md",
+          "source_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb",
+          "text_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingshu-piwei"
+      },
+      "rdf:predicate": {
+        "@id": "km:differentiatesFormula"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 장하의 습열과 가을에 남은 신중·절통 감별."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-shengyang-piwei--recordsHerbAdjustment--alisma",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《비위론》 승양익위탕 방후에는 소변을 본 뒤 병세가 더 심해지면 복령과 택사를 덜어낸다고 적혀 있습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#shengyang"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shengyang",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 9553,
+              "line_end": 165,
+              "line_start": 165,
+              "prefix": " 빼고, 택사는 임증(淋)이 없으면 빼도록 했습니다. 소변 횟수가 많다는 말만 듣고 배뇨가 시원한지, 껄끄럽고 아픈지까지 알 수는 없습니다.\n\n",
+              "start": 9495,
+              "suffix": "\n\n약을 쓴 뒤의 변화도 가감의 근거가 된 셈입니다. 같은 단락은 식욕이 돌아온 첫날부터 배불리 먹는 일과 무리하게 일을 재개하는 일을 경계합니"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/piwei-lun.md",
+          "source_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb",
+          "text_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#alisma"
+      },
+      "rdf:predicate": {
+        "@id": "km:recordsHerbAdjustment"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 배뇨 후 악화 때 택사 감량."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-shengyang-piwei--recordsHerbAdjustment--poria",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《비위론》 승양익위탕 방후에는 소변을 본 뒤 병세가 더 심해지면 복령과 택사를 덜어낸다고 적혀 있습니다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/classics/piwei-lun/#shengyang"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "shengyang",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 9553,
+              "line_end": 165,
+              "line_start": 165,
+              "prefix": " 빼고, 택사는 임증(淋)이 없으면 빼도록 했습니다. 소변 횟수가 많다는 말만 듣고 배뇨가 시원한지, 껄끄럽고 아픈지까지 알 수는 없습니다.\n\n",
+              "start": 9495,
+              "suffix": "\n\n약을 쓴 뒤의 변화도 가감의 근거가 된 셈입니다. 같은 단락은 식욕이 돌아온 첫날부터 배불리 먹는 일과 무리하게 일을 재개하는 일을 경계합니"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "classics/piwei-lun.md",
+          "source_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb",
+          "text_sha256": "9a75f74e95a9df1f0dd597250534ac11f6971b177e6b88333371110877daf0bb"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#poria"
+      },
+      "rdf:predicate": {
+        "@id": "km:recordsHerbAdjustment"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#shengyang-piwei"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "이동원 의서 대조. 배뇨 후 악화 때 복령 감량."
       }
     },
     {
