@@ -276,6 +276,42 @@
       }
     },
     {
+      "@id": "km:explicitDoseIncrease",
+      "@type": "rdf:Property",
+      "rdfs:comment": {
+        "@language": "ko",
+        "@value": "같은 문헌에서 기존 약재의 양을 늘렸음을 명시한 두 처방을 연결한다."
+      },
+      "rdfs:domain": {
+        "@id": "km:Formula"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "기존 약미 증량"
+      },
+      "rdfs:range": {
+        "@id": "km:Formula"
+      }
+    },
+    {
+      "@id": "km:explicitRemoval",
+      "@type": "rdf:Property",
+      "rdfs:comment": {
+        "@language": "ko",
+        "@value": "같은 문헌에서 특정 약재를 빼도록 명시한 기준방과 그 결과를 연결한다."
+      },
+      "rdfs:domain": {
+        "@id": "km:Formula"
+      },
+      "rdfs:label": {
+        "@language": "ko",
+        "@value": "원서에 명시된 감미"
+      },
+      "rdfs:range": {
+        "@id": "km:Formula"
+      }
+    },
+    {
       "@id": "km:formulaOfConstitution",
       "@type": "rdf:Property",
       "rdfs:comment": {
@@ -8351,6 +8387,54 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-jia-gui-shanghan",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#guizhi-ratio"
+      },
+      "skos:altLabel": [
+        "계지가계탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "분돈 조문에 계지 5량과 작약 3량으로 수록된 처방."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "계지가계탕 — 상한론 송본"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-jia-shaoyao-shanghan",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#guizhi-ratio"
+      },
+      "skos:altLabel": [
+        "계지가작약탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "태음병편 복만시통 조문의 계지 3량·작약 6량 수록형."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "계지가작약탕 — 상한론 송본"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-shanghan",
       "@type": [
         "skos:Concept",
@@ -11954,6 +12038,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "영양각탕 — 증치준승·유방 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liujunzi-shifang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "skos:altLabel": [
+        "육군자탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "같은 책 사군자탕에 진피 1전과 반하 2전을 더한다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "육군자탕 — 시방가괄 수록형"
       }
     },
     {
@@ -18113,6 +18221,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "청심연자음 — 방약합편 DB 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingying-qu-huanglian-wenbing",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#ying-tongue"
+      },
+      "skos:altLabel": [
+        "청영탕거황련"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "설강이건과 불갈이 함께 나타나는 조문에서 황련을 뺀 청영탕."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "청영탕거황련 — 온병조변 상초편 제15조"
       }
     },
     {
@@ -25081,6 +25213,30 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sijunzi-shifang",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "skos:altLabel": [
+        "사군자탕"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "인삼·복령·백출 각 2전과 자감초 1전. 생강과 대조를 넣어 달인다."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "사군자탕 — 시방가괄 수록형"
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sinking-middle-qi",
       "@type": [
         "skos:Concept",
@@ -29900,6 +30056,30 @@
       "skos:prefLabel": {
         "@language": "ko",
         "@value": "소요산 — 국방 수록형"
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaoyao-neike",
+      "@type": [
+        "skos:Concept",
+        "km:Formula"
+      ],
+      "foaf:page": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "skos:altLabel": [
+        "소요산"
+      ],
+      "skos:definition": {
+        "@language": "ko",
+        "@value": "같은 책 가미소요산에서 산치자와 목단피를 뺀 형태."
+      },
+      "skos:inScheme": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "ko",
+        "@value": "소요산 — 내과적요 수록형"
       }
     },
     {
@@ -41640,19 +41820,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 18333,
-              "line_end": 502,
-              "line_start": 502,
+              "end": 21431,
+              "line_end": 554,
+              "line_start": 554,
               "prefix": "ose-original) ↔ [죽엽석고탕](../formulas/zhuye-shigao-tang.md#source-dose-original)\n\n",
-              "start": 18257,
+              "start": 21355,
               "suffix": "\n\n| 공통 | 백호탕에만 | 죽엽석고탕에만 |\n|---|---|---|\n| 석고·감초·갱미 | 지모 | 죽엽·반하·맥문동·인삼 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41685,19 +41865,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 12679,
-              "line_end": 338,
-              "line_start": 338,
+              "end": 15742,
+              "line_end": 388,
+              "line_start": 388,
               "prefix": "source-dose-original) ↔ [도담탕](../formulas/daotan-tang.md#source-dose-original)\n\n",
-              "start": 12604,
+              "start": 15667,
               "suffix": "\n\n| 공통 | 반하백출천마탕에만 | 도담탕에만 |\n|---|---|---|\n| 반하 | 황백·건강·천마·창출·백복령·황기·택사·인삼·백출·신곡"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41730,19 +41910,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 9549,
-              "line_end": 246,
-              "line_start": 246,
+              "end": 12542,
+              "line_end": 292,
+              "line_start": 292,
               "prefix": "d#source-dose-original) ↔ [보화환](../formulas/baohe-wan.md#source-dose-original)\n\n",
-              "start": 9448,
-              "suffix": "\n\n| 공통 | 반하사심탕에만 | 보화환에만 |\n|---|---|---|\n| 반하 | 황금·건강·인삼·감초·황련·대조 | 산사·신곡·복령·진피·"
+              "start": 12441,
+              "suffix": "\n\n[심하비와 결흉의 통증 차이](#epigastrium)\n\n| 공통 | 반하사심탕에만 | 보화환에만 |\n|---|---|---|\n| 반하 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41775,19 +41955,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3767,
-              "line_end": 82,
-              "line_start": 82,
+              "end": 6760,
+              "line_end": 128,
+              "line_start": 128,
               "prefix": "e-original) ↔ [십전대보탕](../formulas/shi-quan-da-bu-tang.md#source-dose-original)\n\n",
-              "start": 3708,
+              "start": 6701,
               "suffix": "\n\n| 공통 | 팔물탕에만 | 십전대보탕에만 |\n|---|---|---|\n| 인삼·백출·복령·당귀·천궁·백작약·숙지황·감초 | — | 육계·황기"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41820,19 +42000,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 23416,
-              "line_end": 646,
-              "line_start": 646,
+              "end": 26579,
+              "line_end": 702,
+              "line_start": 702,
               "prefix": "urce-dose-original) ↔ [생화탕](../formulas/saenghwa-tang.md#source-dose-original)\n\n",
-              "start": 23338,
+              "start": 26501,
               "suffix": "\n\n| 공통 | 불수산에만 | 생화탕에만 |\n|---|---|---|\n| 당귀·천궁 | — | 도인·건강·감초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41865,19 +42045,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4878,
-              "line_end": 112,
-              "line_start": 112,
+              "end": 7871,
+              "line_end": 158,
+              "line_start": 158,
               "prefix": "se-original) ↔ [당귀보혈탕](../formulas/danggui-buxue-tang.md#source-dose-original)\n\n",
-              "start": 4789,
+              "start": 7782,
               "suffix": "\n\n| 공통 | 보중익기탕에만 | 당귀보혈탕에만 |\n|---|---|---|\n| 황기·당귀 | 감초·인삼·진피·승마·시호·백출 | — |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41910,19 +42090,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 24989,
-              "line_end": 688,
-              "line_start": 688,
+              "end": 28152,
+              "line_end": 744,
+              "line_start": 744,
               "prefix": "iginal) ↔ [청상견통탕](../formulas/qingshang-juantong-tang.md#source-dose-original)\n\n",
-              "start": 24911,
+              "start": 28074,
               "suffix": "\n\n| 공통 | 창이자산에만 | 청상견통탕에만 |\n|---|---|---|\n| 백지 | 신이·창이자·박하 | 당귀·천궁·세신·강활·방풍·국화·만"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -41955,19 +42135,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 13726,
-              "line_end": 368,
-              "line_start": 368,
+              "end": 16789,
+              "line_end": 418,
+              "line_start": 418,
               "prefix": "d#source-dose-original) ↔ [월국환](../formulas/yueju-wan.md#source-dose-original)\n\n",
-              "start": 13651,
+              "start": 16714,
               "suffix": "\n\n| 공통 | 시호소간산에만 | 월국환에만 |\n|---|---|---|\n| 천궁·향부자 | 진피·시호·지각·작약·감초 | 창출·신곡·치자 |\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42000,19 +42180,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 26157,
-              "line_end": 720,
-              "line_start": 720,
+              "end": 29356,
+              "line_end": 778,
+              "line_start": 778,
               "prefix": "ce-dose-original) ↔ [대승기탕](../formulas/dachengqi-tang.md#source-dose-original)\n\n",
-              "start": 26077,
+              "start": 29276,
               "suffix": "\n\n| 공통 | 대시호탕에만 | 대승기탕에만 |\n|---|---|---|\n| 지실 | 시호·황금·작약·반하·생강·대조 | 대황·후박·망초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42045,19 +42225,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 24168,
-              "line_end": 668,
-              "line_start": 668,
+              "end": 27331,
+              "line_end": 724,
+              "line_start": 724,
               "prefix": "dose-original) ↔ [혈부축어탕](../formulas/xuefu-zhuyu-tang.md#source-dose-original)\n\n",
-              "start": 24082,
+              "start": 27245,
               "suffix": "\n\n| 공통 | 당귀수산에만 | 혈부축어탕에만 |\n|---|---|---|\n| 당귀·홍화·도인·감초·적작약 | 오약·향부자·소목·육계 | 생지황"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42090,19 +42270,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 17210,
-              "line_end": 470,
-              "line_start": 470,
+              "end": 20308,
+              "line_end": 522,
+              "line_start": 522,
               "prefix": "ose-original) ↔ [소자강기탕](../formulas/suzi-jiangqi-tang.md#source-dose-original)\n\n",
-              "start": 17145,
+              "start": 20243,
               "suffix": "\n\n| 공통 | 정천탕에만 | 소자강기탕에만 |\n|---|---|---|\n| 반하·소자·감초·생강 | 백과·마황·관동화·상백피·행인·황금 | 당"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42135,19 +42315,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 13047,
-              "line_end": 348,
-              "line_start": 348,
+              "end": 16110,
+              "line_end": 398,
+              "line_start": 398,
               "prefix": "ose-original) ↔ [반하후박탕](../formulas/banxia-houpo-tang.md#source-dose-original)\n\n",
-              "start": 12979,
+              "start": 16042,
               "suffix": "\n\n| 공통 | 이진탕에만 | 반하후박탕에만 |\n|---|---|---|\n| 반하·복령·생강 | 진피·감초·오매 | 후박·자소엽 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42180,19 +42360,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 11973,
-              "line_end": 318,
-              "line_start": 318,
+              "end": 15036,
+              "line_end": 368,
+              "line_start": 368,
               "prefix": "source-dose-original) ↔ [온담탕](../formulas/wendan-tang.md#source-dose-original)\n\n",
-              "start": 11900,
+              "start": 14963,
               "suffix": "\n\n| 공통 | 이진탕에만 | 온담탕에만 |\n|---|---|---|\n| 반하·진피·복령·감초·생강 | 오매 | 죽여·지실·대조 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42225,19 +42405,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 19790,
-              "line_end": 542,
-              "line_start": 542,
+              "end": 22922,
+              "line_end": 596,
+              "line_start": 596,
               "prefix": "ource-dose-original) ↔ [소풍산](../formulas/xiaofeng-san.md#source-dose-original)\n\n",
-              "start": 19717,
+              "start": 22849,
               "suffix": "\n\n| 공통 | 방풍통성산에만 | 소풍산에만 |\n|---|---|---|\n| 방풍·당귀·석고·감초·형개 | 천궁·작약·대황·박하·마황·연교·망초"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42270,19 +42450,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 18682,
-              "line_end": 512,
-              "line_start": 512,
+              "end": 21780,
+              "line_end": 564,
+              "line_start": 564,
               "prefix": "se-original) ↔ [갈근금련탕](../formulas/gegen-qinlian-tang.md#source-dose-original)\n\n",
-              "start": 18604,
+              "start": 21702,
               "suffix": "\n\n| 공통 | 갈근탕에만 | 갈근금련탕에만 |\n|---|---|---|\n| 갈근·감초 | 마황·계지·생강·작약·대조 | 황금·황련 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42315,19 +42495,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 7001,
-              "line_end": 172,
-              "line_start": 172,
+              "end": 9994,
+              "line_end": 218,
+              "line_start": 218,
               "prefix": "source-dose-original) ↔ [경옥고](../formulas/gyeongok-go.md#source-dose-original)\n\n",
-              "start": 6919,
+              "start": 9912,
               "suffix": "\n\n| 공통 | 공진단에만 | 경옥고에만 |\n|---|---|---|\n| — | 녹용·산수유·당귀·사향 | 인삼·생지황·복령·봉밀 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42360,19 +42540,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5232,
-              "line_end": 122,
-              "line_start": 122,
+              "end": 8225,
+              "line_end": 168,
+              "line_start": 168,
               "prefix": "e-dose-original) ↔ [산조인탕](../formulas/suanzaoren-tang.md#source-dose-original)\n\n",
-              "start": 5136,
+              "start": 8129,
               "suffix": "\n\n| 공통 | 귀비탕에만 | 산조인탕에만 |\n|---|---|---|\n| 산조인·감초 | 백출·복신·황기·용안육·인삼·목향 | 지모·복령·천궁"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42405,19 +42585,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 21594,
-              "line_end": 596,
-              "line_start": 596,
+              "end": 24757,
+              "line_end": 652,
+              "line_start": 652,
               "prefix": "ose-original) ↔ [소복축어탕](../formulas/shaofu-zhuyu-tang.md#source-dose-original)\n\n",
-              "start": 21517,
+              "start": 24680,
               "suffix": "\n\n| 공통 | 계지복령환에만 | 소복축어탕에만 |\n|---|---|---|\n| — | 계지·복령·목단피·작약·도인 | 소회향·건강·현호색·몰약"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42450,19 +42630,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 15086,
-              "line_end": 410,
-              "line_start": 410,
+              "end": 18184,
+              "line_end": 462,
+              "line_start": 462,
               "prefix": "#source-dose-original) ↔ [갈근탕](../formulas/gegen-tang.md#source-dose-original)\n\n",
-              "start": 15025,
+              "start": 18123,
               "suffix": "\n\n| 공통 | 계지탕에만 | 갈근탕에만 |\n|---|---|---|\n| 계지·작약·감초·생강·대조 | — | 갈근·마황 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42495,19 +42675,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 14783,
-              "line_end": 400,
-              "line_start": 400,
+              "end": 17846,
+              "line_end": 450,
+              "line_start": 450,
               "prefix": "ource-dose-original) ↔ [마황탕](../formulas/mahuang-tang.md#source-dose-original)\n\n",
-              "start": 14708,
-              "suffix": "\n\n| 공통 | 계지탕에만 | 마황탕에만 |\n|---|---|---|\n| 계지·감초 | 작약·생강·대조 | 마황·행인 |\n\n"
+              "start": 17771,
+              "suffix": "\n\n[맥과 자한의 선후를 함께 살피기](#pulse-sweat)\n\n| 공통 | 계지탕에만 | 마황탕에만 |\n|---|---|---|\n| 계지·감"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42540,19 +42720,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 10593,
-              "line_end": 276,
-              "line_start": 276,
+              "end": 13618,
+              "line_end": 324,
+              "line_start": 324,
               "prefix": "ose-original) ↔ [소건중탕](../formulas/xiaojianzhong-tang.md#source-dose-original)\n\n",
-              "start": 10515,
-              "suffix": "\n\n| 공통 | 계지탕에만 | 소건중탕에만 |\n|---|---|---|\n| 계지·작약·감초·생강·대조 | — | 교이 |\n\n"
+              "start": 13540,
+              "suffix": "\n\n[계지가작약탕에도 작약이 6량인 이유](#guizhi-ratio)\n\n| 공통 | 계지탕에만 | 소건중탕에만 |\n|---|---|---|\n| "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42585,19 +42765,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 17974,
-              "line_end": 492,
-              "line_start": 492,
+              "end": 21072,
+              "line_end": 544,
+              "line_start": 544,
               "prefix": "e-original) ↔ [용담사간탕](../formulas/longdan-xiegan-tang.md#source-dose-original)\n\n",
-              "start": 17897,
+              "start": 20995,
               "suffix": "\n\n| 공통 | 황련해독탕에만 | 용담사간탕에만 |\n|---|---|---|\n| — | 황련·황금·황백·치자 | 시호·택사·차전자·목통·생지황·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42630,19 +42810,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 6673,
-              "line_end": 162,
-              "line_start": 162,
+              "end": 9666,
+              "line_end": 208,
+              "line_start": 208,
               "prefix": "source-dose-original) ↔ [계지탕](../formulas/guizhi-tang.md#source-dose-original)\n\n",
-              "start": 6601,
+              "start": 9594,
               "suffix": "\n\n| 공통 | 황기계지오물탕에만 | 계지탕에만 |\n|---|---|---|\n| 작약·계지·생강·대조 | 황기 | 감초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42675,19 +42855,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 23766,
-              "line_end": 658,
-              "line_start": 658,
+              "end": 26929,
+              "line_end": 714,
+              "line_start": 714,
               "prefix": ".md#source-dose-original) ↔ [오적산](../formulas/wujisan.md#source-dose-original)\n\n",
-              "start": 23691,
+              "start": 26854,
               "suffix": "\n\n| 공통 | 회수산에만 | 오적산에만 |\n|---|---|---|\n| 마황·진피·천궁·지각·감초·백지·길경·건강 | 오약·백강잠·강활·독활·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42720,19 +42900,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 16094,
-              "line_end": 440,
-              "line_start": 440,
+              "end": 19192,
+              "line_end": 492,
+              "line_start": 492,
               "prefix": "urce-dose-original) ↔ [삼소음](../formulas/renshen-suyin.md#source-dose-original)\n\n",
-              "start": 16023,
+              "start": 19121,
               "suffix": "\n\n| 공통 | 곽향정기산에만 | 삼소음에만 |\n|---|---|---|\n| 자소엽·복령·반하·진피·길경·감초 | 대복피·백지·백출·후박·곽향 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42765,19 +42945,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 23067,
-              "line_end": 636,
-              "line_start": 636,
+              "end": 26230,
+              "line_end": 692,
+              "line_start": 692,
               "prefix": "source-dose-original) ↔ [수태환](../formulas/shoutai-wan.md#source-dose-original)\n\n",
-              "start": 22980,
+              "start": 26143,
               "suffix": "\n\n| 공통 | 교애탕에만 | 수태환에만 |\n|---|---|---|\n| 아교 | 천궁·감초·애엽·당귀·작약·건지황 | 토사자·상기생·속단 |\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42810,19 +42990,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 11271,
-              "line_end": 296,
-              "line_start": 296,
+              "end": 14334,
+              "line_end": 346,
+              "line_start": 346,
               "prefix": "urce-dose-original) ↔ [마자인환](../formulas/mazi-ren-wan.md#source-dose-original)\n\n",
-              "start": 11192,
+              "start": 14255,
               "suffix": "\n\n| 공통 | 제천전에만 | 마자인환에만 |\n|---|---|---|\n| — | 당귀·우슬·육종용·택사·승마·지각 | 마자인·작약·지실·대황·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42855,19 +43035,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 16840,
-              "line_end": 460,
-              "line_start": 460,
+              "end": 19938,
+              "line_end": 512,
+              "line_start": 512,
               "prefix": "urce-dose-original) ↔ [창이자산](../formulas/cangerzi-san.md#source-dose-original)\n\n",
-              "start": 16769,
+              "start": 19867,
               "suffix": "\n\n| 공통 | 형개연교탕에만 | 창이자산에만 |\n|---|---|---|\n| 백지 | 형개·연교·방풍·당귀·천궁·백작약·시호·지각·황금·치자·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42900,19 +43080,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2387,
-              "line_end": 42,
-              "line_start": 42,
+              "end": 5380,
+              "line_end": 88,
+              "line_start": 88,
               "prefix": "iginal) ↔ [향사육군자탕](../formulas/xiangsha-liujunzi-tang.md#source-dose-original)\n\n",
-              "start": 2322,
+              "start": 5315,
               "suffix": "\n\n| 공통 | 육군자탕에만 | 향사육군자탕에만 |\n|---|---|---|\n| 인삼·백출·복령·감초·반하·진피·생강·대조 | — | 목향·사인"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42945,19 +43125,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 7365,
-              "line_end": 184,
-              "line_start": 184,
+              "end": 10358,
+              "line_end": 230,
+              "line_start": 230,
               "prefix": "ose-original) ↔ [팔미지황환](../formulas/bawei-dihuang-wan.md#source-dose-original)\n\n",
-              "start": 7291,
+              "start": 10284,
               "suffix": "\n\n| 공통 | 육미지황환에만 | 팔미지황환에만 |\n|---|---|---|\n| 산수유·산약·택사·목단피·복령 | 숙지황 | 건지황·계지·부자 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -42990,19 +43170,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 7699,
-              "line_end": 194,
-              "line_start": 194,
+              "end": 10692,
+              "line_end": 240,
+              "line_start": 240,
               "prefix": "#source-dose-original) ↔ [좌귀환](../formulas/zuogui-wan.md#source-dose-original)\n\n",
-              "start": 7630,
+              "start": 10623,
               "suffix": "\n\n| 공통 | 육미지황환에만 | 좌귀환에만 |\n|---|---|---|\n| 숙지황·산수유·산약 | 택사·목단피·복령 | 구기자·우슬·토사자·녹"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43035,19 +43215,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 9906,
-              "line_end": 256,
-              "line_start": 256,
+              "end": 12931,
+              "line_end": 304,
+              "line_start": 304,
               "prefix": "-dose-original) ↔ [대건중탕](../formulas/dajianzhong-tang.md#source-dose-original)\n\n",
-              "start": 9831,
+              "start": 12856,
               "suffix": "\n\n| 공통 | 이중탕에만 | 대건중탕에만 |\n|---|---|---|\n| 인삼·건강 | 감초·백출 | 촉초·교이 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43080,19 +43260,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 15753,
-              "line_end": 430,
-              "line_start": 430,
+              "end": 18851,
+              "line_end": 482,
+              "line_start": 482,
               "prefix": "se-original) ↔ [마행감석탕](../formulas/maxing-ganshi-tang.md#source-dose-original)\n\n",
-              "start": 15692,
+              "start": 18790,
               "suffix": "\n\n| 공통 | 마황탕에만 | 마행감석탕에만 |\n|---|---|---|\n| 마황·감초·행인 | 계지 | 석고 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43125,19 +43305,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 15415,
-              "line_end": 420,
-              "line_start": 420,
+              "end": 18513,
+              "line_end": 472,
+              "line_start": 472,
               "prefix": "dose-original) ↔ [소청룡탕](../formulas/xiaoqinglong-tang.md#source-dose-original)\n\n",
-              "start": 15348,
+              "start": 18446,
               "suffix": "\n\n| 공통 | 마황탕에만 | 소청룡탕에만 |\n|---|---|---|\n| 마황·계지·감초 | 행인 | 작약·세신·건강·오미자·반하 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43170,19 +43350,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 17581,
-              "line_end": 480,
-              "line_start": 480,
+              "end": 20679,
+              "line_end": 532,
+              "line_start": 532,
               "prefix": "ose-original) ↔ [죽엽석고탕](../formulas/zhuye-shigao-tang.md#source-dose-original)\n\n",
-              "start": 17512,
+              "start": 20610,
               "suffix": "\n\n| 공통 | 맥문동탕에만 | 죽엽석고탕에만 |\n|---|---|---|\n| 맥문동·반하·인삼·감초·갱미 | 대조 | 죽엽·석고 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43215,19 +43395,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 11628,
-              "line_end": 306,
-              "line_start": 306,
+              "end": 14691,
+              "line_end": 356,
+              "line_start": 356,
               "prefix": "ce-dose-original) ↔ [대승기탕](../formulas/dachengqi-tang.md#source-dose-original)\n\n",
-              "start": 11560,
+              "start": 14623,
               "suffix": "\n\n| 공통 | 마자인환에만 | 대승기탕에만 |\n|---|---|---|\n| 지실·대황·후박 | 마자인·작약·행인·봉밀 | 망초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43260,19 +43440,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 9173,
-              "line_end": 236,
-              "line_start": 236,
+              "end": 12166,
+              "line_end": 282,
+              "line_start": 282,
               "prefix": "-original) ↔ [곽향정기산](../formulas/huoxiang-zhengqi-san.md#source-dose-original)\n\n",
-              "start": 9100,
+              "start": 12093,
               "suffix": "\n\n| 공통 | 평위산에만 | 곽향정기산에만 |\n|---|---|---|\n| 후박·진피·감초 | 창출 | 대복피·백지·자소엽·복령·반하·백출·길"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43305,19 +43485,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 19401,
-              "line_end": 532,
-              "line_start": 532,
+              "end": 22533,
+              "line_end": 586,
+              "line_start": 586,
               "prefix": "dose-original) ↔ [감로소독단](../formulas/ganlu-xiaodu-dan.md#source-dose-original)\n\n",
-              "start": 19326,
+              "start": 22458,
               "suffix": "\n\n| 공통 | 삼인탕에만 | 감로소독단에만 |\n|---|---|---|\n| 활석·백두구 | 행인·통초·죽엽·후박·의이인·반하 | 인진호·황금·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43350,19 +43530,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5574,
-              "line_end": 132,
-              "line_start": 132,
+              "end": 8567,
+              "line_end": 178,
+              "line_start": 178,
               "prefix": "#source-dose-original) ↔ [보폐탕](../formulas/bufei-tang.md#source-dose-original)\n\n",
-              "start": 5500,
+              "start": 8493,
               "suffix": "\n\n| 공통 | 생맥산에만 | 보폐탕에만 |\n|---|---|---|\n| 인삼·오미자 | 맥문동 | 황기·자완·상백피·숙지황 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43395,19 +43575,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 22326,
-              "line_end": 616,
-              "line_start": 616,
+              "end": 25489,
+              "line_end": 672,
+              "line_start": 672,
               "prefix": "source-dose-original) ↔ [완대탕](../formulas/wandai-tang.md#source-dose-original)\n\n",
-              "start": 22246,
+              "start": 25409,
               "suffix": "\n\n| 공통 | 삼령백출산에만 | 완대탕에만 |\n|---|---|---|\n| 인삼·감초·백출·산약 | 연자육·의이인·사인·길경·백편두·복령 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43440,19 +43620,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4140,
-              "line_end": 92,
-              "line_start": 92,
+              "end": 7133,
+              "line_end": 138,
+              "line_start": 138,
               "prefix": "original) ↔ [인삼양영탕](../formulas/renshen-yangrong-tang.md#source-dose-original)\n\n",
-              "start": 4061,
+              "start": 7054,
               "suffix": "\n\n| 공통 | 십전대보탕에만 | 인삼양영탕에만 |\n|---|---|---|\n| 인삼·육계·숙지황·복령·백출·감초·황기·당귀·백작약 | 천궁 |"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43485,19 +43665,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 4501,
-              "line_end": 102,
-              "line_start": 102,
+              "end": 7494,
+              "line_end": 148,
+              "line_start": 148,
               "prefix": "urce-dose-original) ↔ [쌍화탕](../formulas/ssanghwa-tang.md#source-dose-original)\n\n",
-              "start": 4430,
+              "start": 7423,
               "suffix": "\n\n| 공통 | 십전대보탕에만 | 쌍화탕에만 |\n|---|---|---|\n| 육계·천궁·숙지황·감초·황기·당귀·백작약 | 인삼·복령·백출 | —"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43530,19 +43710,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 24557,
-              "line_end": 678,
-              "line_start": 678,
+              "end": 27720,
+              "line_end": 734,
+              "line_start": 734,
               "prefix": "se-original) ↔ [독활기생탕](../formulas/duhuo-jisheng-tang.md#source-dose-original)\n\n",
-              "start": 24478,
+              "start": 27641,
               "suffix": "\n\n| 공통 | 소경활혈탕에만 | 독활기생탕에만 |\n|---|---|---|\n| 당귀·우슬·천궁·방풍·복령·감초 | 백작약·생지황·창출·진피·도"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43575,19 +43755,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3135,
-              "line_end": 62,
-              "line_start": 62,
+              "end": 6128,
+              "line_end": 108,
+              "line_start": 108,
               "prefix": "source-dose-original) ↔ [팔물탕](../formulas/bazhen-tang.md#source-dose-original)\n\n",
-              "start": 3067,
+              "start": 6060,
               "suffix": "\n\n| 공통 | 사군자탕에만 | 팔물탕에만 |\n|---|---|---|\n| 인삼·백출·복령·감초 | — | 당귀·천궁·백작약·숙지황 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43620,19 +43800,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2036,
-              "line_end": 32,
-              "line_start": 32,
+              "end": 5029,
+              "line_end": 78,
+              "line_start": 78,
               "prefix": "rce-dose-original) ↔ [육군자탕](../formulas/liujunzi-tang.md#source-dose-original)\n\n",
-              "start": 1973,
+              "start": 4966,
               "suffix": "\n\n| 공통 | 사군자탕에만 | 육군자탕에만 |\n|---|---|---|\n| 인삼·백출·복령·감초 | — | 반하·진피·생강·대조 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43665,19 +43845,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 8817,
-              "line_end": 226,
-              "line_start": 226,
+              "end": 11810,
+              "line_end": 272,
+              "line_start": 272,
               "prefix": "e-original) ↔ [삼령백출산](../formulas/shenling-baizhu-san.md#source-dose-original)\n\n",
-              "start": 8753,
+              "start": 11746,
               "suffix": "\n\n| 공통 | 사군자탕에만 | 삼령백출산에만 |\n|---|---|---|\n| 인삼·백출·복령·감초 | — | 연자육·의이인·사인·길경·백편두·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43710,19 +43890,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 3446,
-              "line_end": 72,
-              "line_start": 72,
+              "end": 6439,
+              "line_end": 118,
+              "line_start": 118,
               "prefix": "source-dose-original) ↔ [팔물탕](../formulas/bazhen-tang.md#source-dose-original)\n\n",
-              "start": 3381,
+              "start": 6374,
               "suffix": "\n\n| 공통 | 사물탕에만 | 팔물탕에만 |\n|---|---|---|\n| 당귀·천궁·백작약·숙지황 | — | 인삼·백출·복령·감초 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43755,19 +43935,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 21233,
-              "line_end": 586,
-              "line_start": 586,
+              "end": 24396,
+              "line_end": 642,
+              "line_start": 642,
               "prefix": "e-original) ↔ [당귀작약산](../formulas/danggui-shaoyao-san.md#source-dose-original)\n\n",
-              "start": 21166,
+              "start": 24329,
               "suffix": "\n\n| 공통 | 사물탕에만 | 당귀작약산에만 |\n|---|---|---|\n| 당귀·천궁 | 백작약·숙지황 | 작약·복령·백출·택사 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43800,19 +43980,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 22704,
-              "line_end": 626,
-              "line_start": 626,
+              "end": 25867,
+              "line_end": 682,
+              "line_start": 682,
               "prefix": "original) ↔ [조경종옥탕](../formulas/tiaojing-zhongyu-tang.md#source-dose-original)\n\n",
-              "start": 22627,
+              "start": 25790,
               "suffix": "\n\n| 공통 | 사물탕에만 | 조경종옥탕에만 |\n|---|---|---|\n| 당귀·천궁·백작약·숙지황 | — | 향부자·복령·진피·오수유·목단피"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43845,19 +44025,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 14400,
-              "line_end": 388,
-              "line_start": 388,
+              "end": 17463,
+              "line_end": 438,
+              "line_start": 438,
               "prefix": "se-original) ↔ [천왕보심단](../formulas/tianwang-buxin-dan.md#source-dose-original)\n\n",
-              "start": 14328,
+              "start": 17391,
               "suffix": "\n\n| 공통 | 산조인탕에만 | 천왕보심단에만 |\n|---|---|---|\n| 산조인·복령 | 지모·천궁·감초 | 생지황·인삼·현삼·단삼·길경·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43890,19 +44070,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 12303,
-              "line_end": 328,
-              "line_start": 328,
+              "end": 15366,
+              "line_end": 378,
+              "line_start": 378,
               "prefix": "se-original) ↔ [가미온담탕](../formulas/jiawei-wendan-tang.md#source-dose-original)\n\n",
-              "start": 12238,
+              "start": 15301,
               "suffix": "\n\n| 공통 | 온담탕에만 | 가미온담탕에만 |\n|---|---|---|\n| 반하·죽여·지실·진피·감초·복령·생강·대조 | — | 산조인·원지·"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43935,19 +44115,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 21951,
-              "line_end": 606,
-              "line_start": 606,
+              "end": 25114,
+              "line_end": 662,
+              "line_start": 662,
               "prefix": "source-dose-original) ↔ [교애탕](../formulas/jiaoai-tang.md#source-dose-original)\n\n",
-              "start": 21881,
+              "start": 25044,
               "suffix": "\n\n| 공통 | 온경탕에만 | 교애탕에만 |\n|---|---|---|\n| 당귀·천궁·작약·아교·감초 | 오수유·인삼·계지·생강·목단피·반하·맥문"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -43980,19 +44160,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 20200,
-              "line_end": 554,
-              "line_start": 554,
+              "end": 23332,
+              "line_end": 608,
+              "line_start": 608,
               "prefix": "ource-dose-original) ↔ [저령탕](../formulas/zhuling-tang.md#source-dose-original)\n\n",
-              "start": 20124,
+              "start": 23256,
               "suffix": "\n\n| 공통 | 오령산에만 | 저령탕에만 |\n|---|---|---|\n| 저령·택사·복령 | 백출·계지 | 아교·활석 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44025,19 +44205,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 2789,
-              "line_end": 52,
-              "line_start": 52,
+              "end": 5782,
+              "line_end": 98,
+              "line_start": 98,
               "prefix": "original) ↔ [향사양위탕](../formulas/xiangsha-yangwei-tang.md#source-dose-original)\n\n",
-              "start": 2709,
+              "start": 5702,
               "suffix": "\n\n| 공통 | 향사육군자탕에만 | 향사양위탕에만 |\n|---|---|---|\n| 인삼·백출·감초·진피·반하·사인·생강·대조 | 복령·목향 | "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44070,19 +44250,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 25795,
-              "line_end": 710,
-              "line_start": 710,
+              "end": 28958,
+              "line_end": 766,
+              "line_start": 766,
               "prefix": "rce-dose-original) ↔ [대시호탕](../formulas/dachaihu-tang.md#source-dose-original)\n\n",
-              "start": 25706,
-              "suffix": "\n\n| 공통 | 소시호탕에만 | 대시호탕에만 |\n|---|---|---|\n| 시호·황금·반하·생강·대조 | 인삼·감초 | 작약·지실 |\n\n"
+              "start": 28869,
+              "suffix": "\n\n[심하급과 복중통에 따른 방후 가감](#epigastrium)\n\n| 공통 | 소시호탕에만 | 대시호탕에만 |\n|---|---|---|\n| 시"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44115,19 +44295,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 10252,
-              "line_end": 266,
-              "line_start": 266,
+              "end": 13277,
+              "line_end": 314,
+              "line_start": 314,
               "prefix": "riginal) ↔ [황기건중탕](../formulas/huangqi-jianzhong-tang.md#source-dose-original)\n\n",
-              "start": 10186,
+              "start": 13211,
               "suffix": "\n\n| 공통 | 소건중탕에만 | 황기건중탕에만 |\n|---|---|---|\n| 계지·감초·대조·작약·생강·교이 | — | 황기 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44160,19 +44340,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 10931,
-              "line_end": 286,
-              "line_start": 286,
+              "end": 13994,
+              "line_end": 336,
+              "line_start": 336,
               "prefix": "e-original) ↔ [작약감초탕](../formulas/shaoyao-gancao-tang.md#source-dose-original)\n\n",
-              "start": 10871,
+              "start": 13934,
               "suffix": "\n\n| 공통 | 소건중탕에만 | 작약감초탕에만 |\n|---|---|---|\n| 감초·작약 | 계지·대조·생강·교이 | — |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44205,19 +44385,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 13386,
-              "line_end": 358,
-              "line_start": 358,
+              "end": 16449,
+              "line_end": 408,
+              "line_start": 408,
               "prefix": "se-original) ↔ [가미소요산](../formulas/jiawei-xiaoyao-san.md#source-dose-original)\n\n",
-              "start": 13313,
+              "start": 16376,
               "suffix": "\n\n| 공통 | 소요산에만 | 가미소요산에만 |\n|---|---|---|\n| 감초·당귀·복령·백출·시호 | 백작약 | 작약·목단피·치자 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44250,19 +44430,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 14054,
-              "line_end": 378,
-              "line_start": 378,
+              "end": 17117,
+              "line_end": 428,
+              "line_start": 428,
               "prefix": "d#source-dose-original) ↔ [억간산](../formulas/yigan-san.md#source-dose-original)\n\n",
-              "start": 13978,
+              "start": 17041,
               "suffix": "\n\n| 공통 | 소요산에만 | 억간산에만 |\n|---|---|---|\n| 감초·당귀·복령·백출·시호 | 백작약 | 천궁·조구등 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44295,19 +44475,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 25388,
-              "line_end": 698,
-              "line_start": 698,
+              "end": 28551,
+              "line_end": 754,
+              "line_start": 754,
               "prefix": "se-original) ↔ [보양환오탕](../formulas/buyang-huanwu-tang.md#source-dose-original)\n\n",
-              "start": 25302,
+              "start": 28465,
               "suffix": "\n\n| 공통 | 혈부축어탕에만 | 보양환오탕에만 |\n|---|---|---|\n| 당귀·도인·홍화·적작약·천궁 | 생지황·지각·시호·감초·길경·우"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44340,19 +44520,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 19030,
-              "line_end": 522,
-              "line_start": 522,
+              "end": 22128,
+              "line_end": 574,
+              "line_start": 574,
               "prefix": "urce-dose-original) ↔ [청영탕](../formulas/qingying-tang.md#source-dose-original)\n\n",
-              "start": 18946,
-              "suffix": "\n\n| 공통 | 은교산에만 | 청영탕에만 |\n|---|---|---|\n| 연교·금은화·죽엽 | 길경·박하·감초·형개·담두시·우방자·노근 | 서각"
+              "start": 22044,
+              "suffix": "\n\n[설강·구건과 황련을 빼는 조문](#ying-tongue)\n\n| 공통 | 은교산에만 | 청영탕에만 |\n|---|---|---|\n| 연교·금은"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44385,19 +44565,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 16464,
-              "line_end": 450,
-              "line_start": 450,
+              "end": 19562,
+              "line_end": 502,
+              "line_start": 502,
               "prefix": "#source-dose-original) ↔ [상국음](../formulas/sangju-yin.md#source-dose-original)\n\n",
-              "start": 16381,
+              "start": 19479,
               "suffix": "\n\n| 공통 | 은교산에만 | 상국음에만 |\n|---|---|---|\n| 연교·길경·박하·감초·노근 | 금은화·죽엽·형개·담두시·우방자 | 행인"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44430,19 +44610,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 5920,
-              "line_end": 142,
-              "line_start": 142,
+              "end": 8913,
+              "line_end": 188,
+              "line_start": 188,
               "prefix": "e-original) ↔ [방기황기탕](../formulas/fangji-huangqi-tang.md#source-dose-original)\n\n",
-              "start": 5851,
+              "start": 8844,
               "suffix": "\n\n| 공통 | 옥병풍산에만 | 방기황기탕에만 |\n|---|---|---|\n| 황기·백출 | 방풍 | 방기·감초·생강·대조 |\n\n"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44475,19 +44655,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 20541,
-              "line_end": 564,
-              "line_start": 564,
+              "end": 23673,
+              "line_end": 618,
+              "line_start": 618,
               "prefix": "e-original) ↔ [영계출감탕](../formulas/linggui-zhugan-tang.md#source-dose-original)\n\n",
-              "start": 20457,
-              "suffix": "\n\n| 공통 | 진무탕에만 | 영계출감탕에만 |\n|---|---|---|\n| 복령·백출 | 작약·생강·부자 | 계지·감초 |\n\n"
+              "start": 23589,
+              "suffix": "\n\n[기립 시 어지럼과 침긴맥](#pulse-sweat)\n\n| 공통 | 진무탕에만 | 영계출감탕에만 |\n|---|---|---|\n| 복령·백출 "
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44520,19 +44700,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 6276,
-              "line_end": 152,
-              "line_start": 152,
+              "end": 9269,
+              "line_end": 198,
+              "line_start": 198,
               "prefix": "se-original) ↔ [천왕보심단](../formulas/tianwang-buxin-dan.md#source-dose-original)\n\n",
-              "start": 6197,
+              "start": 9190,
               "suffix": "\n\n| 공통 | 자감초탕에만 | 천왕보심단에만 |\n|---|---|---|\n| 인삼·생지황·맥문동 | 감초·생강·계지·아교·마자인·대조 | 현삼"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44565,19 +44745,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 20867,
-              "line_end": 574,
-              "line_start": 574,
+              "end": 24030,
+              "line_end": 630,
+              "line_start": 630,
               "prefix": "source-dose-original) ↔ [팔정산](../formulas/bazheng-san.md#source-dose-original)\n\n",
-              "start": 20798,
+              "start": 23961,
               "suffix": "\n\n| 공통 | 저령탕에만 | 팔정산에만 |\n|---|---|---|\n| 활석 | 저령·복령·택사·아교 | 차전자·구맥·편축·치자·감초·목통·대"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44610,19 +44790,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 8419,
-              "line_end": 214,
-              "line_start": 214,
+              "end": 11412,
+              "line_end": 260,
+              "line_start": 260,
               "prefix": "se-original) ↔ [청심연자음](../formulas/qingxin-lianzi-yin.md#source-dose-original)\n\n",
-              "start": 8347,
+              "start": 11340,
               "suffix": "\n\n| 공통 | 자음강화탕에만 | 청심연자음에만 |\n|---|---|---|\n| 맥문동·감초 | 당귀·백작약·생지황·숙지황·천문동·백출·진피·황"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -44655,19 +44835,19 @@
           "end_exclusive": true,
           "matches": [
             {
-              "end": 8033,
-              "line_end": 204,
-              "line_start": 204,
+              "end": 11026,
+              "line_end": 250,
+              "line_start": 250,
               "prefix": "#source-dose-original) ↔ [우귀환](../formulas/yougui-wan.md#source-dose-original)\n\n",
-              "start": 7960,
+              "start": 10953,
               "suffix": "\n\n| 공통 | 좌귀환에만 | 우귀환에만 |\n|---|---|---|\n| 숙지황·산약·구기자·산수유·토사자·녹각교 | 우슬·귀판교 | 두충·당귀"
             }
           ],
           "offset_unit": "unicode-codepoint",
           "representation": "source-markdown-utf8-sig-lf-v1",
           "source_path": "formula-architecture/core-100.md",
-          "source_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c",
-          "text_sha256": "9a08f5064a9d570d79232877f8b989cb08e59567188b9365d3665a35fb2d4e9c"
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
         }
       },
       "rdf:object": {
@@ -46482,6 +46662,51 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "상한론 송본 대황 없는 7미 수록형의 기본 구성. 송본 주목록 7미에는 대황이 없다. 一方加大黃二兩의 8미 이본 및 의방집해 대황 포함형과 구분한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-dachaihu-tang-shanghan-seven--explicitAddition--dachaihu-tang-shanghan-eight",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "- **대시호탕 칠미와 팔미**. [《상한론》 태양병 중편](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)은 일곱 약을 적은 뒤 “一方加大黃二兩”을 덧붙인다. 아래 대시호탕은 칠미 본문을 기준으로 삼았다. 대황을 포함한 이본을 비교하면 대승기탕과 겹치는 약에 대황이 더 생긴다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "texts",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 1310,
+              "line_end": 18,
+              "line_start": 18,
+              "prefix": "牡丹皮”는 앞 방에서 산치자와 목단피를 빼라는 뜻이다. 설명 순서와 처방의 성립 순서는 구별된다. 《국방》의 소요산은 작약에 백색을 명시한다.\n",
+              "start": 1133,
+              "suffix": "\n\n《시방가괄》 권상의 사군자탕에 진피 1전과 반하 2전을 더하면 육군자탕이 된다. 이 육군자탕에 다시 목향과 사인 각 8分을 더한 처방이 향사"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dachaihu-tang-shanghan-eight"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#dachaihu-tang-shanghan-seven"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "상한론 송본의 대황 가미 이본. 칠미 본문과 분리한다."
       }
     },
     {
@@ -61179,6 +61404,96 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--explicitDoseIncrease--guizhi-jia-gui-shanghan",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "계지탕에서 계지를 3량에서 5량으로 늘린 계지가계탕은 아랫배에서 가슴 쪽으로 기운이 치받는 분돈을 다룬다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#guizhi-ratio"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "guizhi-ratio",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 1720,
+              "line_end": 26,
+              "line_start": 26,
+              "prefix": " 계지와 작약이 각 3량이다. 아래 두 방도 생강 3량, 자감초 2량, 대조 12매를 그대로 둔다. 차이는 어느 쪽의 양을 늘리는가에 있다.\n\n",
+              "start": 1661,
+              "suffix": "\n\n태양병편의 “更加桂二兩也”는 계지 두 냥을 더한다는 말이다. 뒤의 처방문에 계지 5량과 작약 3량이 적혀 있다. 이 조문에서는 불에 달군 침"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-jia-gui-shanghan"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitDoseIncrease"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-shanghan"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "태양병편 분돈 조문. 계지 3량에서 5량으로 증량."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--explicitDoseIncrease--guizhi-jia-shaoyao-shanghan",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "계지탕에서 작약을 3량에서 6량으로 늘린 계지가작약탕은 하법을 쓴 뒤 배가 그득하고 때때로 아픈 경우를 다룬다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#guizhi-ratio"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "guizhi-ratio",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 1916,
+              "line_end": 30,
+              "line_start": 30,
+              "prefix": "3량이 적혀 있다. 이 조문에서는 불에 달군 침을 써서 땀을 낸 뒤 어떤 일이 있었는지, 증상이 어디서 시작해 어디로 올라가는지가 중요하다.\n\n",
+              "start": 1854,
+              "suffix": "\n\n태음병편에는 “本云：桂枝湯，今加芍藥”이라는 설명이 있다. 이어지는 계지가대황탕에도 작약은 6량이며 대황 2량이 들어간다. 두 방을 가르는 말"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-jia-shaoyao-shanghan"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitDoseIncrease"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#guizhi-shanghan"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "태음병편 복만시통. 작약 3량에서 6량으로 증량."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-guizhi-shanghan--hasTraditionalPatternContext--pattern-guizhi-tang",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -71988,6 +72303,51 @@
       }
     },
     {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-jiawei-xiaoyao-neike--explicitRemoval--xiaoyao-neike",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "- **가미소요산 → 소요산**. [《내과적요》 각증방약](https://jicheng.tw/tcm/book/內科摘要/index.html)의 “即前方去山梔、牡丹皮”는 앞 방에서 산치자와 목단피를 빼라는 뜻이다. 설명 순서와 처방의 성립 순서는 구별된다. 《국방》의 소요산은 작약에 백색을 명시한다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "texts",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 1132,
+              "line_end": 17,
+              "line_start": 17,
+              "prefix": ". 이어 기단·흉만에는 생강을 더하고, 복만에는 대조를 빼고 복령을 넣는다고 구별했다. 여기서 소건중탕은 감초 3량·대조 12매인 금궤본이다.\n",
+              "start": 966,
+              "suffix": "\n- **대시호탕 칠미와 팔미**. [《상한론》 태양병 중편](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.htm"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiaoyao-neike"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitRemoval"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#jiawei-xiaoyao-neike"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "내과적요 각증방약. 수록 순서에 따라 산치자와 목단피를 뺀 방향."
+      }
+    },
+    {
       "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-jiawei-xiaoyao-neike--hasTraditionalPatternContext--pattern-jiawei-xiaoyao-san",
       "@type": "rdf:Statement",
       "dcterms:description": {
@@ -79677,6 +80037,51 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "영양각탕 — 증치준승·유방 수록형. 기본 구성. 원문 약명 白芍藥. 표의 원문량·포제와 해당 출전 절의 제법을 함께 적용한다. 역사량과 공식 DB의 g 수록값은 각각 표시한다. 수록 조건: 각 一兩."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-liujunzi-shifang--explicitAddition--xiangsha-liujunzi-shifang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《시방가괄》 권상의 사군자탕에 진피 1전과 반하 2전을 더하면 육군자탕이 된다. 이 육군자탕에 다시 목향과 사인 각 8分을 더한 처방이 향사육군자탕이다. 원서의 생강과 대조는 사군자탕을 달일 때부터 들어간다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "texts",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 1428,
+              "line_end": 20,
+              "line_start": 20,
+              "prefix": "黃二兩”을 덧붙인다. 아래 대시호탕은 칠미 본문을 기준으로 삼았다. 대황을 포함한 이본을 비교하면 대승기탕과 겹치는 약에 대황이 더 생긴다.\n\n",
+              "start": 1312,
+              "suffix": "\n\n"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#xiangsha-liujunzi-shifang"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liujunzi-shifang"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "시방가괄 권상. 목향과 사인을 더해 창만을 다스리는 수록형."
       }
     },
     {
@@ -95087,6 +95492,51 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "온병조변 역사적 원료 수록형의 기본 구성. 서각은 역사적 구성 기록이며 현행 사용 권고와 구분한다. 수우각 등 대체 원료의 동일 구성·동일량을 추론하지 않는다. 죽엽심·연교 連心用을 보존한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-qingying-tang-wenbing--explicitRemoval--qingying-qu-huanglian-wenbing",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《온병조변》 상초편 제15조는 촌맥이 크고 혀가 짙은 붉은색으로 마르면서도 갈증이 없는 경우에 청영탕에서 황련을 뺀다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#ying-tongue"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "ying-tongue",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 2565,
+              "line_end": 42,
+              "line_start": 42,
+              "prefix": "\n",
+              "start": 2499,
+              "suffix": "\n\n[원문과 오국통의 설명](https://jicheng.tw/tcm/book/溫病條辨/index.html)에서 눈길을 끄는 말은 ‘今反不渴’이"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingying-qu-huanglian-wenbing"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitRemoval"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#qingying-tang-wenbing"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "온병조변 상초편 제15조의 촌맥대·설강이건·불갈에 한정한다."
       }
     },
     {
@@ -157147,6 +157597,51 @@
       "skos:scopeNote": {
         "@language": "ko",
         "@value": "기허 가운데 식욕저하·무력감·비위허약을 함께 살피는 보기건비 맥락. 현재 증상과 진찰에 따라 처방을 비교한다."
+      }
+    },
+    {
+      "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#statement-sijunzi-shifang--explicitAddition--liujunzi-shifang",
+      "@type": "rdf:Statement",
+      "dcterms:description": {
+        "@value": "《시방가괄》 권상의 사군자탕에 진피 1전과 반하 2전을 더하면 육군자탕이 된다. 이 육군자탕에 다시 목향과 사인 각 8分을 더한 처방이 향사육군자탕이다. 원서의 생강과 대조는 사군자탕을 달일 때부터 들어간다."
+      },
+      "dcterms:source": {
+        "@id": "https://wiki.minseong.co.kr/formula-architecture/core-100/#texts"
+      },
+      "km:sourceLocator": {
+        "@type": "@json",
+        "@value": {
+          "anchor": "texts",
+          "end_exclusive": true,
+          "matches": [
+            {
+              "end": 1428,
+              "line_end": 20,
+              "line_start": 20,
+              "prefix": "黃二兩”을 덧붙인다. 아래 대시호탕은 칠미 본문을 기준으로 삼았다. 대황을 포함한 이본을 비교하면 대승기탕과 겹치는 약에 대황이 더 생긴다.\n\n",
+              "start": 1312,
+              "suffix": "\n\n"
+            }
+          ],
+          "offset_unit": "unicode-codepoint",
+          "representation": "source-markdown-utf8-sig-lf-v1",
+          "source_path": "formula-architecture/core-100.md",
+          "source_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61",
+          "text_sha256": "dbf0ccf91a98339b1468df6252aa6221f511eb021ae76abc5d073c57fb798c61"
+        }
+      },
+      "rdf:object": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#liujunzi-shifang"
+      },
+      "rdf:predicate": {
+        "@id": "km:explicitAddition"
+      },
+      "rdf:subject": {
+        "@id": "https://wiki.minseong.co.kr/assets/ai/ontology.jsonld#sijunzi-shifang"
+      },
+      "skos:scopeNote": {
+        "@language": "ko",
+        "@value": "시방가괄 권상. 진피·반하를 더하는 순서이며 국방의 등분 구성과 구분한다."
       }
     },
     {
