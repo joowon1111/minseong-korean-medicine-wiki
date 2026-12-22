@@ -12676,6 +12676,127 @@
       "aliases": [
         "청영탕거황련"
       ]
+    },
+    {
+      "id": "donguibogam-xulao-ssanghwa",
+      "type": "Formula",
+      "label": "쌍화탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#ssanghwa",
+      "definition": "허로문 음양구허용약의 백작약 2전 반, 황기·계피 배합 수록형.",
+      "aliases": [
+        "쌍화탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-xiao",
+      "type": "Formula",
+      "label": "소건중탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#jianzhong",
+      "definition": "백작약 5전, 계지 3전, 자감초 1전과 생강·대조·교이를 쓰는 허로통치약 수록형.",
+      "aliases": [
+        "소건중탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-huang",
+      "type": "Formula",
+      "label": "황기건중탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#jianzhong",
+      "definition": "소건중탕에 밀초 황기 1전을 더한 기허자한 수록형.",
+      "aliases": [
+        "황기건중탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-dang",
+      "type": "Formula",
+      "label": "당귀건중탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#jianzhong",
+      "definition": "소건중탕에 당귀 1전을 더한 혈허자한 수록형.",
+      "aliases": [
+        "당귀건중탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-ba",
+      "type": "Formula",
+      "label": "팔물탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#ssanghwa",
+      "definition": "기혈양허에 여덟 약을 각 1전 2分으로 배합한 팔진탕 이명 수록형.",
+      "aliases": [
+        "팔물탕",
+        "팔진탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-shi",
+      "type": "Formula",
+      "label": "십전대보탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#shiquan",
+      "definition": "황기건중탕과 팔물탕의 합방 취지로 설명한 열 약 각 1전 수록형.",
+      "aliases": [
+        "십전대보탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-jia",
+      "type": "Formula",
+      "label": "가미십전대보탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#shiquan-changes",
+      "definition": "십전대보탕에 시호와 황련을 더한 단심 인용방.",
+      "aliases": [
+        "가미십전대보탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-fourteen",
+      "type": "Formula",
+      "label": "십사미건중탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#shiquan-changes",
+      "definition": "십전대보탕에 포부자·육종용·반하·맥문동을 더한 득효 인용방.",
+      "aliases": [
+        "십사미건중탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-yangrong",
+      "type": "Formula",
+      "label": "인삼양영탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#yangrong",
+      "definition": "주초 백작약과 방풍이 들어가는 회춘 인용방.",
+      "aliases": [
+        "인삼양영탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-da",
+      "type": "Formula",
+      "label": "대건중탕 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#dajianzhong",
+      "definition": "황기·포부자·녹용 등을 포함하는 득효 인용방.",
+      "aliases": [
+        "대건중탕"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-liu",
+      "type": "Formula",
+      "label": "육미지황원 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#shenqi",
+      "definition": "신허약의 신기환 조문이 기본방으로 지목한 육미지황원.",
+      "aliases": [
+        "육미지황원"
+      ]
+    },
+    {
+      "id": "donguibogam-xulao-shen",
+      "type": "Formula",
+      "label": "신기환 — 동의보감 허로문",
+      "page": "classics/donguibogam/xulao.md#shenqi",
+      "definition": "육미지황원 한 제에 오미자 4량을 더한 역로 인용방.",
+      "aliases": [
+        "신기환"
+      ]
     }
   ],
   "predicates": {
@@ -12816,6 +12937,12 @@
       "range": "Formula",
       "label": "기존 약미 증량",
       "definition": "같은 문헌에서 기존 약재의 양을 늘렸음을 명시한 두 처방을 연결한다."
+    },
+    "describesCombinationWith": {
+      "label": "합방의 구성방",
+      "domain": "Formula",
+      "range": "Formula",
+      "definition": "문헌에서 합방의 취지를 설명할 때 지목한 구성방. 개별 약량 합산과 구별한다."
     }
   },
   "statements": [
@@ -47656,6 +47783,141 @@
       "source": "formula-architecture/core-100.md#ying-tongue",
       "scope": "온병조변 상초편 제15조의 촌맥대·설강이건·불갈에 한정한다.",
       "quote": "《온병조변》 상초편 제15조는 촌맥이 크고 혀가 짙은 붉은색으로 마르면서도 갈증이 없는 경우에 청영탕에서 황련을 뺀다."
+    },
+    {
+      "id": "donguibogam-xulao-ssanghwa--differentiatesFormula--donguibogam-xulao-ba",
+      "subject": "donguibogam-xulao-ssanghwa",
+      "predicate": "differentiatesFormula",
+      "object": "donguibogam-xulao-ba",
+      "source": "classics/donguibogam/xulao.md#ssanghwa",
+      "scope": "음양구허용약의 과로·병후 자한과 기혈양허에 대한 배합 비교.",
+      "quote": "쌍화탕은 심신이 함께 지치거나 큰 병 뒤 기운이 달리고 절로 땀이 나는 경과에 작약의 비중을 높였고, 팔물탕은 기혈양허에 보기약과 보혈약을 고르게 배합했다."
+    },
+    {
+      "id": "donguibogam-xulao-shi--differentiatesFormula--donguibogam-xulao-yangrong",
+      "subject": "donguibogam-xulao-shi",
+      "predicate": "differentiatesFormula",
+      "object": "donguibogam-xulao-yangrong",
+      "source": "classics/donguibogam/xulao.md#yangrong",
+      "scope": "동의보감 음양구허용약의 자한·식소·기단 감별.",
+      "quote": "십전대보탕의 자한과 인삼양영탕의 자한은 겹친다. 숨이 짧아지고 식사량이 줄면서 수척해진 경과는 인삼양영탕 조문에서 더 구체적으로 드러난다."
+    },
+    {
+      "id": "donguibogam-xulao-xiao--explicitAddition--donguibogam-xulao-huang",
+      "subject": "donguibogam-xulao-xiao",
+      "predicate": "explicitAddition",
+      "object": "donguibogam-xulao-huang",
+      "source": "classics/donguibogam/xulao.md#jianzhong",
+      "scope": "기허자한에 황기 밀초 1전을 더하는 허로통치약 방후.",
+      "quote": "《동의보감》 소건중탕에서 기허로 저절로 땀이 나면 꿀에 볶은 황기 1전을 더해 황기건중탕이라 했다."
+    },
+    {
+      "id": "donguibogam-xulao-xiao--explicitAddition--donguibogam-xulao-dang",
+      "subject": "donguibogam-xulao-xiao",
+      "predicate": "explicitAddition",
+      "object": "donguibogam-xulao-dang",
+      "source": "classics/donguibogam/xulao.md#jianzhong",
+      "scope": "혈허자한에 당귀 1전을 더하는 허로통치약 방후.",
+      "quote": "같은 소건중탕에서 혈허로 저절로 땀이 나면 당귀 1전을 더해 당귀건중탕이라 했다."
+    },
+    {
+      "id": "donguibogam-xulao-xiao--comparesFormulaStructure--xiaojianzhong-jinkui",
+      "subject": "donguibogam-xulao-xiao",
+      "predicate": "comparesFormulaStructure",
+      "object": "xiaojianzhong-jinkui",
+      "source": "classics/donguibogam/xulao.md#jianzhong",
+      "scope": "백작약과 작약의 표기, 계지와의 상대비 및 교이 후하 비교.",
+      "quote": "《동의보감》 소건중탕의 백작약과 계지는 5 대 3이고 《금궤요략》 소건중탕의 작약과 계지는 6 대 3이다. 두 책 모두 교이를 뒤에 넣어 녹인다. [소건중탕 원문과 제법](../../formulas/xiaojianzhong-tang.md#source-dose-original)에서 약량의 단위와 생강·대조도 함께 볼 수 있다."
+    },
+    {
+      "id": "donguibogam-xulao-ba--hasTraditionalPatternContext--qi-blood-deficiency",
+      "subject": "donguibogam-xulao-ba",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "qi-blood-deficiency",
+      "source": "classics/donguibogam/xulao.md#ssanghwa",
+      "scope": "음양구허용약에서 설명한 기혈양허의 전통적 배합 맥락.",
+      "quote": "《동의보감》 팔물탕은 허로로 기와 혈이 모두 허할 때 인삼·백출·백복령·감초와 숙지황·백작약·천궁·당귀를 각 1전 2分씩 고르게 둔다."
+    },
+    {
+      "id": "donguibogam-xulao-ba--comparesFormulaStructure--donguibogam-xulao-shi",
+      "subject": "donguibogam-xulao-ba",
+      "predicate": "comparesFormulaStructure",
+      "object": "donguibogam-xulao-shi",
+      "source": "classics/donguibogam/xulao.md#shiquan",
+      "scope": "팔물탕과 십전대보탕의 여덟 약 및 약량 차이.",
+      "quote": "팔물탕과 십전대보탕의 약미를 대조하면 황기와 육계가 더 보이고, 여덟 약 각 1전 2分에서 열 약 각 1전으로 배합비도 달라진다."
+    },
+    {
+      "id": "donguibogam-xulao-shi--describesCombinationWith--donguibogam-xulao-huang",
+      "subject": "donguibogam-xulao-shi",
+      "predicate": "describesCombinationWith",
+      "object": "donguibogam-xulao-huang",
+      "source": "classics/donguibogam/xulao.md#shiquan",
+      "scope": "해장 인용의 합방 설명 중 황기건중탕. 계지와 육계 및 교이의 차이를 구별한다.",
+      "quote": "《동의보감》 십전대보탕의 해장 인용은 황기건중탕과 팔물탕을 합한 방이라고 설명한다."
+    },
+    {
+      "id": "donguibogam-xulao-shi--describesCombinationWith--donguibogam-xulao-ba",
+      "subject": "donguibogam-xulao-shi",
+      "predicate": "describesCombinationWith",
+      "object": "donguibogam-xulao-ba",
+      "source": "classics/donguibogam/xulao.md#shiquan",
+      "scope": "해장 인용의 합방 설명 중 팔물탕. 열 약 각 1전의 수록형.",
+      "quote": "《동의보감》 십전대보탕의 해장 인용은 황기건중탕과 팔물탕을 합한 방이라고 설명한다."
+    },
+    {
+      "id": "donguibogam-xulao-shi--explicitAddition--donguibogam-xulao-jia",
+      "subject": "donguibogam-xulao-shi",
+      "predicate": "explicitAddition",
+      "object": "donguibogam-xulao-jia",
+      "source": "classics/donguibogam/xulao.md#shiquan-changes",
+      "scope": "단심 인용에서 기혈구손에 시호·황련을 더한 방. 노채는 전통 병명이다.",
+      "quote": "가미십전대보탕은 허로로 기혈이 함께 손상되어 점차 노채로 진행하는 문맥에서 십전대보탕에 시호 1전과 황련 5分을 더한다."
+    },
+    {
+      "id": "donguibogam-xulao-shi--explicitAddition--donguibogam-xulao-fourteen",
+      "subject": "donguibogam-xulao-shi",
+      "predicate": "explicitAddition",
+      "object": "donguibogam-xulao-fourteen",
+      "source": "classics/donguibogam/xulao.md#shiquan-changes",
+      "scope": "득효 인용의 허로 기혈부족 문맥. 포부자 포함 수록형.",
+      "quote": "십사미건중탕은 허로로 기혈이 부족한 경우에 십전대보탕에 포부자·육종용·반하·맥문동을 같은 비중으로 더한 방이다."
+    },
+    {
+      "id": "donguibogam-xulao-yangrong--sharesNameWith--renshen-yangrong-guofang",
+      "subject": "donguibogam-xulao-yangrong",
+      "predicate": "sharesNameWith",
+      "object": "renshen-yangrong-guofang",
+      "source": "classics/donguibogam/xulao.md#yangrong",
+      "scope": "회춘 인용 방풍 수록형과 국방 복령 수록형의 차이.",
+      "quote": "《동의보감》 인삼양영탕은 숙지황·오미자와 함께 방풍을 적고, 《태평혜민화제국방》 인삼양영탕은 이 자리에 복령을 둔다."
+    },
+    {
+      "id": "donguibogam-xulao-da--sharesNameWith--dajianzhong-tang-jinkui",
+      "subject": "donguibogam-xulao-da",
+      "predicate": "sharesNameWith",
+      "object": "dajianzhong-tang-jinkui",
+      "source": "classics/donguibogam/xulao.md#dajianzhong",
+      "scope": "득효 인용의 소복급통과 금궤 심흉한통 동명방. 제제와 연구를 분리한다.",
+      "quote": "《동의보감》 허로통치약의 대건중탕은 황기·포부자·녹용 등을 쓰는 《득효》 인용방이고, 《금궤요략》 대건중탕은 촉초·건강·인삼을 달여 교이를 넣는 처방이다."
+    },
+    {
+      "id": "donguibogam-xulao-liu--explicitAddition--donguibogam-xulao-shen",
+      "subject": "donguibogam-xulao-liu",
+      "predicate": "explicitAddition",
+      "object": "donguibogam-xulao-shen",
+      "source": "classics/donguibogam/xulao.md#shenqi",
+      "scope": "역로 인용의 육미지황원 한 제에 대한 오미자 가미.",
+      "quote": "「신허약」의 신기환은 육미지황원 한 제에 오미자 4량을 더한 처방이다."
+    },
+    {
+      "id": "donguibogam-xulao-shen--sharesNameWith--shenqi-jinkui",
+      "subject": "donguibogam-xulao-shen",
+      "predicate": "sharesNameWith",
+      "object": "shenqi-jinkui",
+      "source": "classics/donguibogam/xulao.md#shenqi",
+      "scope": "신허약의 오미자 배합과 금궤의 계지·포부자 배합을 구별한다.",
+      "quote": "《동의보감》 신기환은 오미자를 더한 일곱 약이고 《금궤요략》 신기환은 건지황·계지·포부자를 포함한 여덟 약이다."
     }
   ]
 }

@@ -47,6 +47,8 @@ description: 쌍화탕의 기혈쌍보·영위조화 구조와 과로 후 피로
 
 ## 처방 구조 {#_3}
 
+허로문은 건중탕과 사물탕을 합한 뜻을 설명하면서 실제 약재표에서는 백작약을 가장 큰 비중으로 둡니다. [허로문 원문과 처방 비교](../classics/donguibogam/xulao.md#ssanghwa)
+
 | 구성축 | 주요 본초 | 처방 안에서 보는 역할 |
 |---|---|---|
 | 양혈·유근 | [백작약](../herbs/white-peony.md)·[당귀](../herbs/angelica.md)·[숙지황](../herbs/prepared-rehmannia.md)·[천궁](../herbs/chuanxiong.md) | 소모된 혈분을 보완하고 근육의 당김과 회복을 도움 |
