@@ -12616,6 +12616,66 @@
         "우황청심원",
         "牛黃淸心元"
       ]
+    },
+    {
+      "id": "sijunzi-shifang",
+      "type": "Formula",
+      "label": "사군자탕 — 시방가괄 수록형",
+      "page": "formula-architecture/core-100.md#texts",
+      "definition": "인삼·복령·백출 각 2전과 자감초 1전. 생강과 대조를 넣어 달인다.",
+      "aliases": [
+        "사군자탕"
+      ]
+    },
+    {
+      "id": "liujunzi-shifang",
+      "type": "Formula",
+      "label": "육군자탕 — 시방가괄 수록형",
+      "page": "formula-architecture/core-100.md#texts",
+      "definition": "같은 책 사군자탕에 진피 1전과 반하 2전을 더한다.",
+      "aliases": [
+        "육군자탕"
+      ]
+    },
+    {
+      "id": "xiaoyao-neike",
+      "type": "Formula",
+      "label": "소요산 — 내과적요 수록형",
+      "page": "formula-architecture/core-100.md#texts",
+      "definition": "같은 책 가미소요산에서 산치자와 목단피를 뺀 형태.",
+      "aliases": [
+        "소요산"
+      ]
+    },
+    {
+      "id": "guizhi-jia-gui-shanghan",
+      "type": "Formula",
+      "label": "계지가계탕 — 상한론 송본",
+      "page": "formula-architecture/core-100.md#guizhi-ratio",
+      "definition": "분돈 조문에 계지 5량과 작약 3량으로 수록된 처방.",
+      "aliases": [
+        "계지가계탕"
+      ]
+    },
+    {
+      "id": "guizhi-jia-shaoyao-shanghan",
+      "type": "Formula",
+      "label": "계지가작약탕 — 상한론 송본",
+      "page": "formula-architecture/core-100.md#guizhi-ratio",
+      "definition": "태음병편 복만시통 조문의 계지 3량·작약 6량 수록형.",
+      "aliases": [
+        "계지가작약탕"
+      ]
+    },
+    {
+      "id": "qingying-qu-huanglian-wenbing",
+      "type": "Formula",
+      "label": "청영탕거황련 — 온병조변 상초편 제15조",
+      "page": "formula-architecture/core-100.md#ying-tongue",
+      "definition": "설강이건과 불갈이 함께 나타나는 조문에서 황련을 뺀 청영탕.",
+      "aliases": [
+        "청영탕거황련"
+      ]
     }
   ],
   "predicates": {
@@ -12744,6 +12804,18 @@
       "range": "Formula",
       "label": "유사 처방 감별",
       "definition": "증상과 치법이 겹치는 두 처방을 원문 맥락과 동반 소견으로 구별한다."
+    },
+    "explicitRemoval": {
+      "domain": "Formula",
+      "range": "Formula",
+      "label": "원서에 명시된 감미",
+      "definition": "같은 문헌에서 특정 약재를 빼도록 명시한 기준방과 그 결과를 연결한다."
+    },
+    "explicitDoseIncrease": {
+      "domain": "Formula",
+      "range": "Formula",
+      "label": "기존 약미 증량",
+      "definition": "같은 문헌에서 기존 약재의 양을 늘렸음을 명시한 두 처방을 연결한다."
     }
   },
   "statements": [
@@ -47521,6 +47593,69 @@
       "source": "formula-architecture/core-100.md#pair-dachaihu-tang-shanghan-seven-dachengqi-tang-shanghan",
       "scope": "대시호탕(dachaihu-tang-shanghan-seven)와 대승기탕(dachengqi-tang-shanghan)의 유사 처방 감별. 해당 수록형의 배합과 전통 병증에 한정한다.",
       "quote": "대시호탕은 흉협 증후와 구토·심하급을 함께 읽는다. 대승기탕은 복부가 그득하고 변이 굳은 양명부실에서 후박·지실·대황·망초의 역할을 나눠 본다."
+    },
+    {
+      "id": "sijunzi-shifang--explicitAddition--liujunzi-shifang",
+      "subject": "sijunzi-shifang",
+      "predicate": "explicitAddition",
+      "object": "liujunzi-shifang",
+      "source": "formula-architecture/core-100.md#texts",
+      "scope": "시방가괄 권상. 진피·반하를 더하는 순서이며 국방의 등분 구성과 구분한다.",
+      "quote": "《시방가괄》 권상의 사군자탕에 진피 1전과 반하 2전을 더하면 육군자탕이 된다. 이 육군자탕에 다시 목향과 사인 각 8分을 더한 처방이 향사육군자탕이다. 원서의 생강과 대조는 사군자탕을 달일 때부터 들어간다."
+    },
+    {
+      "id": "liujunzi-shifang--explicitAddition--xiangsha-liujunzi-shifang",
+      "subject": "liujunzi-shifang",
+      "predicate": "explicitAddition",
+      "object": "xiangsha-liujunzi-shifang",
+      "source": "formula-architecture/core-100.md#texts",
+      "scope": "시방가괄 권상. 목향과 사인을 더해 창만을 다스리는 수록형.",
+      "quote": "《시방가괄》 권상의 사군자탕에 진피 1전과 반하 2전을 더하면 육군자탕이 된다. 이 육군자탕에 다시 목향과 사인 각 8分을 더한 처방이 향사육군자탕이다. 원서의 생강과 대조는 사군자탕을 달일 때부터 들어간다."
+    },
+    {
+      "id": "jiawei-xiaoyao-neike--explicitRemoval--xiaoyao-neike",
+      "subject": "jiawei-xiaoyao-neike",
+      "predicate": "explicitRemoval",
+      "object": "xiaoyao-neike",
+      "source": "formula-architecture/core-100.md#texts",
+      "scope": "내과적요 각증방약. 수록 순서에 따라 산치자와 목단피를 뺀 방향.",
+      "quote": "- **가미소요산 → 소요산**. [《내과적요》 각증방약](https://jicheng.tw/tcm/book/內科摘要/index.html)의 “即前方去山梔、牡丹皮”는 앞 방에서 산치자와 목단피를 빼라는 뜻이다. 설명 순서와 처방의 성립 순서는 구별된다. 《국방》의 소요산은 작약에 백색을 명시한다."
+    },
+    {
+      "id": "dachaihu-tang-shanghan-seven--explicitAddition--dachaihu-tang-shanghan-eight",
+      "subject": "dachaihu-tang-shanghan-seven",
+      "predicate": "explicitAddition",
+      "object": "dachaihu-tang-shanghan-eight",
+      "source": "formula-architecture/core-100.md#texts",
+      "scope": "상한론 송본의 대황 가미 이본. 칠미 본문과 분리한다.",
+      "quote": "- **대시호탕 칠미와 팔미**. [《상한론》 태양병 중편](https://jicheng.tw/tcm/book/傷寒論（宋本）/index.html)은 일곱 약을 적은 뒤 “一方加大黃二兩”을 덧붙인다. 아래 대시호탕은 칠미 본문을 기준으로 삼았다. 대황을 포함한 이본을 비교하면 대승기탕과 겹치는 약에 대황이 더 생긴다."
+    },
+    {
+      "id": "guizhi-shanghan--explicitDoseIncrease--guizhi-jia-gui-shanghan",
+      "subject": "guizhi-shanghan",
+      "predicate": "explicitDoseIncrease",
+      "object": "guizhi-jia-gui-shanghan",
+      "source": "formula-architecture/core-100.md#guizhi-ratio",
+      "scope": "태양병편 분돈 조문. 계지 3량에서 5량으로 증량.",
+      "quote": "계지탕에서 계지를 3량에서 5량으로 늘린 계지가계탕은 아랫배에서 가슴 쪽으로 기운이 치받는 분돈을 다룬다."
+    },
+    {
+      "id": "guizhi-shanghan--explicitDoseIncrease--guizhi-jia-shaoyao-shanghan",
+      "subject": "guizhi-shanghan",
+      "predicate": "explicitDoseIncrease",
+      "object": "guizhi-jia-shaoyao-shanghan",
+      "source": "formula-architecture/core-100.md#guizhi-ratio",
+      "scope": "태음병편 복만시통. 작약 3량에서 6량으로 증량.",
+      "quote": "계지탕에서 작약을 3량에서 6량으로 늘린 계지가작약탕은 하법을 쓴 뒤 배가 그득하고 때때로 아픈 경우를 다룬다."
+    },
+    {
+      "id": "qingying-tang-wenbing--explicitRemoval--qingying-qu-huanglian-wenbing",
+      "subject": "qingying-tang-wenbing",
+      "predicate": "explicitRemoval",
+      "object": "qingying-qu-huanglian-wenbing",
+      "source": "formula-architecture/core-100.md#ying-tongue",
+      "scope": "온병조변 상초편 제15조의 촌맥대·설강이건·불갈에 한정한다.",
+      "quote": "《온병조변》 상초편 제15조는 촌맥이 크고 혀가 짙은 붉은색으로 마르면서도 갈증이 없는 경우에 청영탕에서 황련을 뺀다."
     }
   ]
 }
