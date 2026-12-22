@@ -32,6 +32,7 @@ last_reviewed: '2026-09-02'
 | 논문과 임상근거를 확인하고 싶어요 | [연구·근거 통합 안내](portal/evidence.md) |
 | 매일 짧게 읽고 생활·학습으로 이어가고 싶어요 | [오늘의 한의학](daily-korean-medicine/index.md) · [양생·치미병](yangsaeng/index.md) |
 | 영어로 한의학을 처음 알아보고 싶어요 | [Korean Medicine Guide](korean-medicine-guide/index.md) |
+| 처방에 공통으로 들어가는 본초나 경혈이 속한 경맥을 찾고 싶어요 | [한의학 지식지도](network/map.html) · [관계와 출처 확인 방법](ai/site-structure.md#knowledge-map) |
 | 전체 지식망을 한눈에 보고 싶어요 | [전체 둘러보기](portal/maps.md) |
 
 ---
