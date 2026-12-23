@@ -27,6 +27,8 @@ search_primary_queries: [선방활명음, 선방활명음 구성]
 
 | 비교 처방 | 구성·증후의 차이 |
 |---|---|
+| [배농산급탕](baenongsan-geup-tang.md) | 길경·지실·작약의 배농·산결·완급을 중심으로 하는 6미 배합 |
+| [오미소독음](wuwei-xiaodu-yin.md) | 금은화 등 다섯 청열해독약으로 열독·정창을 살피는 구조 |
 | [탁리소독산](tuoli-xiaodu-san.md) | 인삼·황기·백출의 보익 비중이 큰 회복 배합 |
 | [십육미유기음](shiliuwei-liuqi-yin.md) | 기혈의 울체와 허실을 살피는 16미 |
 

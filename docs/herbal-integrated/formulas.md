@@ -115,6 +115,10 @@ description: 방제 찾기 — 민성 한의학 아카이브의 관련 전문 �
 - [형개연교탕](../formulas/jingjie-lianqiao-tang.md) — 풍열·울열성 이비인후
 - [연교패독산](../formulas/lianqiao-baidu-san.md) — 풍열독·창양
 
+- [배농산급탕](../formulas/baenongsan-geup-tang.md) — 창옹의 경결·종통, 배농산과 배농탕의 합방
+- [오미소독음](../formulas/wuwei-xiaodu-yin.md) · [선방활명음](../formulas/xianfang-huoming-yin.md) — 정창·옹종의 청열해독과 기혈 소통
+- [십미패독탕](../formulas/shiwei-baidu-tang.md) · [탁리소독산](../formulas/tuoli-xiaodu-san.md) — 초기 피부반응과 기혈허 회복의 배합 비교
+
 ## 수습·부종·소변
 
 - [오령산](../formulas/wuling-san.md) — 수습·기화불리

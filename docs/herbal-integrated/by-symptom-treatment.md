@@ -99,7 +99,8 @@ description: 증상·치법으로 본초·방제 찾기 — 민성 한의학 아
 |---|---|---|
 | 풍열표증 + 인후종통·갈증 | 소산풍열·청열해독 | [은교산](../formulas/yinqiao-san.md) |
 | 초기 종창·열독 + 오한·두통·몸살 | 청열해독·소풍산결 | [연교패독산](../formulas/lianqiao-baidu-san.md) |
-| 옹종·정창의 홍종열통 | 청열해독·소종 | [오미소독음의 구성과 포공영](../herbs/dandelion.md#wuwei-xiaodu-yin) |
+| 옹종·정창의 홍종열통 | 청열해독·소종 | [오미소독음](../formulas/wuwei-xiaodu-yin.md) · [선방활명음](../formulas/xianfang-huoming-yin.md) |
+| 경결·종통과 농성 병변 | 행기산결·배농·완급 | [배농산급탕](../formulas/baenongsan-geup-tang.md) 및 [농양 감별](../conditions/skin-abscess.md) |
 | 영분열 + 진액 손상 | 청영·양음·투열 | [청영탕](../formulas/qingying-tang.md) |
 | 삼초 실열·화독 | 청열해독·사화 | [황련해독탕](../formulas/huanglian-jiedu-tang.md) |
 | 간담실화·간경습열 | 청간사화·청리습열 | [용담사간탕](../formulas/longdan-xiegan-tang.md) |

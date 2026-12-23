@@ -68,7 +68,8 @@ last_reviewed: 2026-09-21
 |---|---|---|
 | 얼굴·두피의 반복 염증과 풍열·울열 | [형개연교탕](../formulas/jingjie-lianqiao-tang.md) | 두면부의 열감·붉음과 반복성 |
 | 붉고 화끈거리며 번조·입마름이 뚜렷함 | [황련해독탕](../formulas/huanglian-jiedu-tang.md) | 실열 단서와 소화력·대변 상태 |
-| 붉고 붓고 아픈 초기 화농성 병변 | [연교패독산](../formulas/lianqiao-baidu-san.md) | 피부감염·농양 여부를 먼저 구분 |
+| 붉고 붓고 아픈 초기 화농성 병변 | [연교패독산](../formulas/lianqiao-baidu-san.md) · [오미소독음](../formulas/wuwei-xiaodu-yin.md) · [십미패독탕](../formulas/shiwei-baidu-tang.md) | 피부감염·농양 여부를 먼저 구분 |
+| 깊고 단단하며 아픈 결절이 있는 경우 | [배농산급탕](../formulas/baenongsan-geup-tang.md#comparison)의 행기산결·배농 배합 | [피부농양·종기](skin-abscess.md)와 여드름성 결절을 감별. 이 처방군의 일반 여드름 효과를 청상방풍탕 시험으로 판단하지 않음 |
 | 스트레스·월경 전 악화와 간울·울열 | [가미소요산](../formulas/jiawei-xiaoyao-san.md) | 월경·흉민·수면과 열감의 조합 |
 | 습열·담습과 변비·복부 불편이 겹침 | [방풍통성산](../formulas/fangfeng-tongsheng-san.md) 계열 | 체중감량 목적과 구분하고 허실 확인 |
 | 오래된 결절·자국과 어혈 양상 | [혈부축어탕](../formulas/xuefu-zhuyu-tang.md) 계열 | 활동성 염증과 색소·흉터를 나누어 평가 |

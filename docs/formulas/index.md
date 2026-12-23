@@ -146,6 +146,13 @@ last_reviewed: '2026-09-21'
 
 - [청상방풍탕](qingshang-fangfeng-tang.md) — 심씨존생서 12미와 상부 풍열·열독 배합
 
+### 창옹·화농성 병변 {#suppurative-formulas}
+
+- [배농산급탕 · 배농산·배농탕](baenongsan-geup-tang.md) — 금궤요략 원방 3미·4미와 후대 합방 6미, 국내외 제제 비교
+- [오미소독음](wuwei-xiaodu-yin.md) · [선방활명음](xianfang-huoming-yin.md) — 열독·홍종열통과 기혈울체
+- [십미패독탕](shiwei-baidu-tang.md) · [탁리소독산](tuoli-xiaodu-san.md) — 피부의 초기 염증과 회복기의 기혈허를 비교
+- [피부농양·종기](../conditions/skin-abscess.md) · [치주농양](../conditions/periodontal-abscess.md) · [인후통·편도염](../conditions/sore-throat.md#suppurative-throat)
+
 ### 눈피로·더위 뒤 기음소모 {#_12}
 
 - [기국지황환·기국지황탕](qiju-dihuang-wan.md) — 육미지황환 계열 + 구기자·국화의 명목 배합

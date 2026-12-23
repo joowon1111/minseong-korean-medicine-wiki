@@ -27,6 +27,7 @@ last_reviewed: 2026-09-06
 |---|---|---|
 | 실열·화독: 홍조·번조·갈증·붉고 뜨거운 피부 | 청열해독·사화 | [황련해독탕](../formulas/huanglian-jiedu-tang.md): 황련·황금·황백·치자 |
 | 간담실화·습열: 열감과 간담·하초 관련 증후 | 청간담화·이습열 | [용담사간탕](../formulas/longdan-xiegan-tang.md): 병위와 습열의 비중 비교 |
+| 국소 홍종열통·경결·화농 | 청열해독·소종과 배농·산결 | [오미소독음](../formulas/wuwei-xiaodu-yin.md) · [배농산급탕](../formulas/baenongsan-geup-tang.md) — 열독과 맺힘, 농집 여부를 구분 |
 | 외감 풍열과 인후·표부 증상 | 신량해표·청열 | [은교산](../formulas/yinqiao-san.md): 급성 외감의 시기·증상 확인 |
 | 음식 정체: 과식 뒤 트림·신물·복만 | 소식화적·화위 | [보화환](../formulas/baohe-wan.md): 청열해독과 다른 치료 방향 |
 | 습체중초: 그득함·무거움·소화불편 | 조습운비·행기화위 | [평위산](../formulas/pingwei-san.md) |

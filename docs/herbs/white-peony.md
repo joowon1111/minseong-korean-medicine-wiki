@@ -56,6 +56,7 @@ last_reviewed: 2026-10-23
 | [사물탕](../formulas/siwu-tang.md)·[팔물탕](../formulas/bazhen-tang.md) | 숙지황·당귀·천궁, 또는 사군자탕 축 | 보혈·양혈·행혈의 균형. 보기약이 더해지면 기혈양허 구조로 확장 |
 | [계지탕](../formulas/guizhi-tang.md) | 계지·생강·대조·감초 | 계지의 발산과 작약의 수렴을 배합해 영위불화를 조화 |
 | [소건중탕](../formulas/xiaojianzhong-tang.md) | 계지·교이·감초·생강·대조 | 계지탕보다 작약 비중을 높이고 교이를 더해 중초허한·허로성 복통의 완급을 강화 |
+| [배농산·배농산급탕](../formulas/baenongsan-geup-tang.md#painong-san) | 지실·길경, 합방의 감초 | 지실의 파기산결과 작약의 화혈·완급지통을 함께 살핌. 원문 芍藥 표기를 유지 |
 | [작약감초탕](../formulas/shaoyao-gancao-tang.md) | 감초 | 작약의 산렴·완급과 감초의 완급조화를 결합한 경련성 통증 배합 |
 | [당귀작약산](../formulas/danggui-shaoyao-san.md) | 당귀·천궁·복령·백출·택사 | 혈허와 수습이 함께 나타나는 부인과·복통 병증에서 양혈완급과 이수건비를 연결 |
 | [대시호탕](../formulas/dachaihu-tang.md) | 시호·황금·지실·대황·반하·생강·대조 | 소양·양명 병증에서 복부 긴장과 통증을 조절하고 공하·행기의 강성을 보완 |
