@@ -98,9 +98,9 @@
 <meta name="twitter:title" content="AI·검색엔진용 사이트 구조">
 <meta name="twitter:description" content="민성 한의학 아카이브의 AI 탐색 안내. 페이지 색인·본문 JSON·한의학 온톨로지의 역할과 실제 관계 탐색, 출처 앵커·문서 버전·임상근거를 확인하는 방법을 설명합니다.">
 <meta name="archive:document-id" content="MSA-9561CC9BC7568575">
-<meta name="archive:text-sha256" content="bd77d5897bae5f771cdcb3f3bd5ceb6d727b6624a2aa56f63e9186e26413d39f">
-<meta name="archive:source-sha256" content="a29f210ca0699a5d84489043d178a40d73f5f01698b3709ac900b89b77987aca">
-<meta name="archive:commit" content="bae30bb2043e5413e8ff3054092fb38e594d068e">
+<meta name="archive:text-sha256" content="39253b50143b8683a034a0fdc5b35e579323b96f6b271c18f31eff6de39170b8">
+<meta name="archive:source-sha256" content="e6b550653b878af0f9215e040f9a14250284fa34a452e1d8ca2747d38c6b7408">
+<meta name="archive:commit" content="c862047b07d724116dd7d5b7c47dcb1803f5a5f8">
 </head>
   
   
@@ -1862,6 +1862,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="한의학 지식지도에서 관계와 출처 확인하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#knowledge-map-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI가 지도에서 본 관계를 확인하는 방법
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -5391,6 +5408,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="한의학 지식지도에서 관계와 출처 확인하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#knowledge-map-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI가 지도에서 본 관계를 확인하는 방법
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
           <li class="md-nav__item">
@@ -6030,7 +6064,7 @@
 <tbody>
 <tr>
 <td id="ms-p-ce5c14165444"><a href="../../network/map.html">한의학 지식지도</a></td>
-<td id="ms-p-00b55b3d3f9b">처방 두 가지를 골라 공통 본초와 한쪽에만 있는 본초를 비교하고, <a href="#knowledge-map">관계별 근거와 출처</a>를 확인합니다.</td>
+<td id="ms-p-81c10a133242" data-ms-previous="ms-p-00b55b3d3f9b">증상에서 변증을 찾고 처방의 계보와 고전 조문을 살펴봅니다. 두 개념을 잇는 경로에서 <a href="#knowledge-map">관계별 근거와 출처</a>를 확인합니다.</td>
 </tr>
 <tr>
 <td id="ms-p-f321cda52ed3"><a href="../../acupoint-network/standard-atlas/">361경혈 임상 아틀라스</a> · <a href="../../acupoint-network/3d-map/">3D 경혈 지도</a></td>
@@ -6224,7 +6258,42 @@
 <p id="ms-p-b694d7b44e39"><a href="../../network/map.html">한의학 지식지도</a>에서 사군자탕을 찾아 인삼을 선택하면 인삼이 들어간 다른 처방으로 이어집니다. <strong>처방 비교</strong>에서 두 처방을 고르면 공통 본초와 각 처방에만 있는 본초가 나뉘어 표시됩니다. 유사도는 두 처방에 들어간 전체 본초의 종류 중 공통 본초가 차지하는 비율입니다. 약재별 용량과 포제는 각 수록형의 본문에서 확인합니다.</p>
 <p id="ms-p-0b9b276828d1"><strong>증상·고전</strong>에서 불면을 고르면 함께 나타나는 증상을 변증별로 살피고 《금궤요략》의 허번불면 조문과 우리말 풀이를 읽을 수 있습니다. <strong>경로·계보</strong>에서는 두 개념을 잇는 최단 경로와 문헌에 가감·증량이 명시된 처방 계보를 따로 제공합니다. 최단 경로를 찾을 때는 양방향으로 탐색하므로 각 진술의 주어와 목적어는 화살표 방향으로 확인하세요.</p>
 <p><a href="/network/map-index.html">한의학 지식지도 개념 색인</a>에는 개념별 정의와 고유 주소, 관계별 출처가 있습니다. 예를 들어 <a href="/network/map-index.html#st36">족삼리의 정의와 소속 경맥</a>에서 지도로 이동하거나 해당 경혈 문서를 열 수 있습니다. 색인의 자료 버전은 지도 데이터가 바뀔 때 갱신됩니다.</p>
-<p id="ms-p-e8bd412383eb">AI가 같은 질문을 처리할 때는 <a href="../../assets/ai/ontology.jsonld">온톨로지 JSON-LD</a>에서 출전별 처방을 구분한 뒤, 각 처방의 <code>km:containsHerb</code> 관계에 연결된 본초 ID를 비교합니다. 각 진술의 <code>skos:scopeNote</code>에서 적용 범위를 읽고, <code>dcterms:description</code>의 발췌문을 <code>dcterms:source</code>가 가리키는 본문과 대조합니다. 답변에는 해당 본문의 절 주소를 인용합니다. <a href="#ontology-retrieval">온톨로지 관계 조회 예시</a></p>
+<p id="ms-p-3886f6bfbfce">다음은 지도의 네 탭에서 직접 확인할 수 있는 예입니다.</p>
+<ul>
+<li id="ms-p-10d9878b0fd1"><strong>증상</strong>에서 만성피로를 고른 뒤 심비양허 항목에서 <strong>변증의 근거와 출처</strong>를 펼쳐 보세요. <a href="../../conditions/insomnia/#_5">불면의 변증</a>에서는 쉽게 지치는 분의 입맛과 수면은 어떤지, 가슴이 두근거리거나 자주 잊어버리는 일이 있는지도 함께 살핍니다.</li>
+<li id="ms-p-f02935276ce8"><strong>연결 경로</strong>에서 인삼을 출발점으로, 《국방》 사군자탕을 도착점으로 골라 보세요. 길은 양쪽에서 찾을 수 있습니다. 화살표는 인삼을 구성 약재로 둔 사군자탕에서 인삼 쪽을 가리킵니다.</li>
+<li id="ms-p-6ee104015dd4"><strong>처방 계보</strong>에서 《시방가괄》 사군자탕을 고르면 <a href="../../formula-architecture/core-100/#texts">진피 1전과 반하 2전을 더한 육군자탕, 여기에 목향과 사인을 각 8분씩 더한 향사육군자탕</a>으로 이어집니다. 두 처방의 쓰임이 궁금하시면 <strong>처방 비교</strong>에서 <a href="../../formula-architecture/core-100/#pair-xiangsha-liujunzi-shifang-xiangsha-yangwei-tang-sinchuk-soeumin">향사육군자탕과 향사양위탕의 감별 기록</a>을 골라 보세요. 신축본 소음인 향사양위탕의 ‘향’은 향부자를 가리킵니다.</li>
+<li id="ms-p-e2bf318c3c1a"><strong>고전</strong>에서 《금궤요략》 혈비허로 6.13조와 <a href="../../classics/jinkui-yaolue/chapters/blood-bi-deficiency/#clause-06-014">6.14조</a>를 차례로 읽어 보세요. 두 조문에 공통으로 나오는 裏急은 배 속이 팽팽하게 당기는 느낌입니다. 6.14조의 “虛勞裏急、諸不足，黃耆建中湯主之”는 허로로 배 속이 당기고 여러 허증이 겹칠 때 황기건중탕을 쓴다는 뜻입니다.</li>
+</ul>
+<h4 id="knowledge-map-queries">AI가 지도에서 본 관계를 확인하는 방법<a class="headerlink" href="#knowledge-map-queries" title="Permanent link">&para;</a></h4>
+<p id="ms-p-5068984da19a"><a href="../../assets/ai/ontology.jsonld">온톨로지 JSON-LD</a>의 각 진술은 주체에서 대상으로 향합니다. 지도에서 여러 단계를 거쳐 만난 두 개념은 중간 관계를 하나씩 확인합니다. 아래 예시는 <a href="#ontology-retrieval">관계 조회 코드</a>의 <code>select</code> 함수를 사용합니다.</p>
+<table>
+<thead>
+<tr>
+<th id="ms-p-3eff28d017d9">확인할 내용</th>
+<th id="ms-p-0e37d2773062">조회와 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="ms-p-4355fd7e2c93">피로와 함께 살피는 변증</td>
+<td id="ms-p-a89abeff7211"><code>select("hasSymptomContext", object_="symptom-fatigue")</code>의 주체 중 <code>heart-spleen-deficiency</code>가 있습니다. 이 진술의 범위는 불면에 동반되는 증상입니다.</td>
+</tr>
+<tr>
+<td id="ms-p-283ee5b591ed">인삼이 들어간 처방</td>
+<td id="ms-p-b25755ebaf9c" data-ms-previous="ms-p-e8bd412383eb"><code>select("containsHerb", object_="ginseng")</code>에서 《국방》 사군자탕(<code>sijunzi-guofang</code>)을 찾습니다. 두 처방을 비교할 때는 수록형별로 본초 ID를 모아 공통 약재를 확인합니다.</td>
+</tr>
+<tr>
+<td id="ms-p-d3f3d6b5538d">가감과 임상 감별</td>
+<td id="ms-p-86c2bf9a2d5b"><code>select("explicitAddition", "sijunzi-shifang")</code>의 대상인 <code>liujunzi-shifang</code>을 다시 주체로 조회하면 <code>xiangsha-liujunzi-shifang</code>이 나옵니다. 이 수록형과 <code>xiangsha-yangwei-tang-sinchuk-soeumin</code>의 감별은 <code>differentiatesFormula</code>로 따로 확인합니다. 계보에는 원서에 명시된 가미·감미·증량 기록을 사용합니다.</td>
+</tr>
+<tr>
+<td id="ms-p-7c1d663ba792">조문에 실린 처방</td>
+<td id="ms-p-216d772e56ee"><code>select("recordsFormula", "jinkui-06-014")</code>의 대상은 <code>huangqi-jianzhong-jinkui</code>입니다. 원문을 인용할 때는 조문 본문과 대조하고, 지도에 실린 우리말 풀이와 해설은 구분해 표시합니다.</td>
+</tr>
+</tbody>
+</table>
+<p id="ms-p-4a2130097228">각 진술의 <code>skos:scopeNote</code>에서 적용 범위를 읽고, <code>dcterms:description</code>의 발췌문을 <code>dcterms:source</code>가 가리키는 본문과 대조합니다. 답변에는 해당 본문의 절 주소를 인용합니다.</p>
 <h3 id="herbal-formula-axis">본초·방제 지식축<a class="headerlink" href="#herbal-formula-axis" title="Permanent link">&para;</a></h3>
 <p id="ms-p-58f8a51778f8">본초·방제 영역은 <strong>증상과 변증에서 처방을 찾아가는 경로</strong>와 <strong>약재의 구성·배합에서 처방을 비교하는 경로</strong>를 함께 제공합니다. 보기·보혈·이기·화담·청열·이수 등 본초의 효능별 분류를 처방의 전체 치법과 연결하고, 고전의 수록 맥락과 현대 임상근거까지 이어 읽도록 구성합니다.</p>
 <h4 id="herbal-formula-hubs">핵심 허브<a class="headerlink" href="#herbal-formula-hubs" title="Permanent link">&para;</a></h4>
@@ -7095,7 +7164,7 @@
 <h3 id="crawler-discovery">검색·수집 도구가 찾는 공개 경로<a class="headerlink" href="#crawler-discovery" title="Permanent link">&para;</a></h3>
 <p id="ms-p-e789efe14b1f"><a href="../../robots.txt">robots.txt</a>는 공개 경로의 수집 설정과 <a href="https://wiki.minseong.co.kr/sitemap.xml">sitemap.xml</a> 주소를 제공합니다. <a href="../../llms.txt">llms.txt</a>는 주제별 대표 자료와 기계 판독용 파일의 역할을 안내하며, 본문 HTML의 JSON 대체 링크와 온톨로지 설명 링크를 통해 실제 자료로 이어집니다. 출처 표기와 자료 활용 범위는 <a href="../../guide/content-use/">콘텐츠 이용 안내</a>에서 확인할 수 있습니다.</p>
 <h2 id="_3">최종 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p id="ms-p-539f56a31194"><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="bd77d5897bae" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
+<p id="ms-p-539f56a31194"><strong>사람에게는 탐색하기 쉬운 임상 지식망, 검색엔진에는 주제가 명확한 내부링크 구조, AI에는 증상·질환·치료·근거 관계가 명시적인 아카이브</strong>를 목표로 합니다.</p><aside class="archive-provenance" data-search-exclude data-archive-provenance data-provenance-url="https://wiki.minseong.co.kr/ai/site-structure/" data-provenance-title="AI·검색엔진용 사이트 구조" data-provenance-id="MSA-9561CC9BC7568575" data-provenance-version="39253b50143b" aria-label="콘텐츠 이용 안내"><p><a href="https://wiki.minseong.co.kr/guide/content-use/">콘텐츠 이용 안내</a></p></aside>
 
 
 
