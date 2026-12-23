@@ -1167,6 +1167,8 @@
     if (metaBits.length) parts.push(`<div class="insp-alts">${escapeHtml(metaBits.join(" | "))}</div>`);
     if (node.def) parts.push(`<p class="insp-def">${escapeHtml(node.def)}</p>`);
 
+    parts.push(readingActions(node));
+
     // Primary Actions
     parts.push(`<div class="insp-actions">`);
     if (node.id !== state.rootId || state.compareMode) {
@@ -1554,17 +1556,164 @@
   familySelect.onchange = () => {
     studyEl("family-tree").innerHTML = `<div class="study-card">${studyNode(familySelect.value)}${familyTree(familySelect.value)}</div>`;
   };
-  function studyView(family) {
-    studyEl("routes").hidden = family;
-    studyEl("families").hidden = !family;
-    studyEl("route-tab").setAttribute("aria-pressed", String(!family));
-    studyEl("family-tab").setAttribute("aria-pressed", String(family));
+  // Quotations for graph passages come from the same recordsFormula statements
+  // as the inspector. The Korean readings and cross-references are editorial.
+  const readings = new Map(Object.entries({
+    "jinkui-06-002": ["혈비와 감각 저하", "혈비로 맥이 전반적으로 약하고 몸의 감각이 둔해 풍비와 비슷한 경우에 황기계지오물탕을 들었습니다.", "不仁은 손발이 차다는 뜻과 달리 살갗의 감각이 무뎌진 상태를 가리킵니다."],
+    "jinkui-06-013": ["허로와 복통", "허로로 배 안이 당기고 아프며 가슴이 뛰거나 코피가 나고, 꿈에 정액을 흘리며 팔다리가 쑤시고 손발이 달아오르며 목과 입이 마를 때 소건중탕을 들었습니다.", "裏急은 배 속이 팽팽하게 당기는 느낌입니다. 바로 다음 조문에도 이 표현이 나옵니다."],
+    "jinkui-06-014": ["허로와 여러 허증", "허로로 배 속이 당기고 여러 허증이 겹친 경우에 황기건중탕을 들었습니다.", "소건중탕에 황기를 더한 까닭을 諸不足에서 읽을 수 있습니다. 괄호에는 숨참과 복부 팽만에 따라 약재를 달리한 기록도 있습니다."],
+    "jinkui-06-015": ["요통과 배뇨 곤란", "허로로 허리가 아프고 아랫배가 당기며 소변이 잘 나오지 않는 경우에 팔미신기환을 들었습니다.", "小便不利는 소변을 보기 어려운 상태입니다. 횟수가 잦다는 小便數와 구별해 읽습니다."],
+    "jinkui-06-017": ["허번과 불면", "허로로 마음이 들떠 편치 않고 잠을 이루지 못할 때 산조인탕을 들었습니다.", "虛煩 앞에 虛勞가 놓였습니다. 오래 지친 뒤에도 마음이 가라앉지 않아 잠들기 어려운 경과를 함께 봅니다."],
+    "jinkui-07-010": ["기운이 치밀고 목이 불편할 때", "기운이 거세게 위로 치밀고 목구멍이 불편할 때 역기를 가라앉히는 처방으로 맥문동탕을 들었습니다.", "咽喉不利 앞에 大逆上氣가 나옵니다. 목에 무엇이 걸린 듯하다는 부인잡병편의 표현과 비교해 보세요."],
+    "jinkui-20-005": ["임신 중 복통", "임신 중에 배가 오그라들듯 아픈 경우에 당귀작약산을 들었습니다.", "懷妊은 임신 중이라는 시점을 분명히 합니다. 산후 복통은 다음 편에서 따로 다룹니다."],
+    "jinkui-22-005": ["목에 걸린 듯한 느낌", "여성의 목 안에 구운 고기 한 점이 걸린 듯한 경우에 반하후박탕을 들었습니다.", "如有는 ‘있는 듯하다’는 뜻입니다. 목 안에서 느끼는 감각을 음식에 빗대어 적었습니다."],
+    "sasang-sinchuk-13-29": ["식후 더부룩함과 다리 힘", "태음인이 식사 뒤 명치가 막히고 그득하며 다리에 힘이 없는 경우에 공진흑원단·녹용대보탕·태음조위탕·조위승청탕을 들었습니다.", "痞滿은 여기서 식후의 그득한 느낌을 가리킵니다. 腿脚無力까지 한 문장에 담았습니다."],
+    "sasang-sinchuk-13-30": ["설사와 한열", "태음인의 설사를 표한증과 표열증으로 나누어 각각 태음조위탕과 갈근나복자탕을 들었습니다.", "같은 설사라도 表寒과 表熱을 구분합니다. 앞 조문의 식후비만과는 살피는 기준이 다릅니다."],
+    "shanghan-012": ["땀이 나며 바람이 싫을 때", "태양중풍에서 양맥은 뜨고 음맥은 약하며 열과 땀이 저절로 나고, 추위와 바람을 싫어하며 코에서 소리가 나고 헛구역질할 때 계지탕을 들었습니다.", "汗自出과 惡風이 함께 나옵니다. 제31조에서는 바람이 싫어도 땀이 나지 않습니다."],
+    "shanghan-029": ["다리 당김과 회복 순서", "땀이 저절로 나고 소변이 잦으며 다리가 당긴 환자에게 발한을 시도한 뒤 손발이 차가워진 상황입니다. 양기를 회복해 발이 따뜻해진 뒤 작약감초탕으로 다리의 당김을 푸는 순서를 적었습니다.", "若는 조건을 나타냅니다. 이어지는 위기불화와 거듭 땀을 낸 경우에도 각기 다른 경과를 설명합니다."],
+    "shanghan-031": ["목덜미와 등이 뻣뻣할 때", "태양병에 목덜미와 등이 뻣뻣하고 땀이 나지 않으며 바람을 싫어할 때 갈근탕을 들었습니다.", "項背는 목덜미에서 등으로 이어지는 부위입니다. 땀이 나는지까지 짚어 보세요."],
+    "shanghan-040": ["헛구역질과 기침", "겉의 병이 풀리지 않고 명치 아래 수기가 있어 헛구역질하고 열이 나며 기침하는 경우에 소청룡탕을 들었습니다.", "或 뒤의 갈증·설사·목메임·배뇨 곤란·숨참은 경우에 따라 달리 나타나는 증상입니다."],
+    "shanghan-096": ["한열의 왕래와 식욕", "추웠다 더웠다 하고 가슴과 옆구리가 그득하며 말없이 음식을 꺼리고 가슴이 답답해 자주 구역질할 때 소시호탕을 들었습니다.", "식욕이 떨어진 시점과 한열이 오가는 경과를 함께 적었습니다. 或 아래에는 구역질이 없는 경우도 나옵니다."],
+    "shanghan-100": ["배가 당기며 아플 때", "상한에 양맥이 껄끄럽고 음맥이 팽팽하며 배가 당기고 아플 때 소건중탕을 먼저 쓰고 낫지 않으면 소시호탕을 쓴다고 했습니다.", "先과 不差者가 앞뒤를 정합니다. 두 처방 사이에 먼저 쓴 처방에 대한 반응을 살피는 과정이 있습니다."],
+    "shanghan-149": ["명치가 그득할 때의 통증", "구토와 발열이 있는 환자에게 하법을 쓴 뒤의 경과입니다. 명치가 그득하고 단단하며 아픈 경우는 결흉으로, 그득하기만 하고 아프지 않은 경우는 비로 나누어 후자에 반하사심탕을 들었습니다.", "但滿而不痛의 但은 ‘다만’이라는 뜻입니다. 같은 그득함에서 통증의 유무를 가려 읽습니다."]
+  }));
+  const extraTexts = {
+    rest: ["《황제내경》 소문 · 역조론", "胃不和則臥不安", "위가 조화롭지 못하면 편안히 눕지 못합니다.", "臥는 눕는 동작입니다. 이 대목은 기운이 거슬러 오르고 누우면 불편한 상황을 다룹니다. 잠을 이루지 못한다는 不得眠과 나란히 읽어 보세요.", "/classics/huangdi-neijing/#selected-clinical-passages"],
+    labor: ["《비위론》 비위승쇠론", "形體勞役則脾病，脾病則怠惰嗜臥，四肢不收，大便泄瀉。", "몸을 지나치게 쓰면 비가 병들고, 나른해 자꾸 눕고 싶으며 팔다리에 힘이 빠지고 설사를 한다고 했습니다.", "嗜臥는 자꾸 눕고 싶은 상태입니다. 일하는 양이 늘어난 뒤 팔다리의 힘과 대변이 함께 달라졌는지 살펴봅니다.", "/classics/piwei-lun/#intake-and-function"],
+    back: ["《동의보감》 외형편 · 요통유십", "有腎虛有痰飮有食積有挫閃有瘀血有風有寒有濕有濕熱有氣凡十種", "요통을 신허·담음·식적·좌섬·어혈·풍·한·습·습열·기의 열 가지로 나누었습니다.", "허리를 삐끗한 계기에 주목한 좌섬과 허약해진 경과를 살핀 신허를 비교해 보세요.", "/conditions/low-back-pain/#ten-types-low-back-pain"],
+    cold: ["《상한론》 궐음병 · 제351조", "手足厥寒，脈細欲絕者，當歸四逆湯主之。", "손발이 몹시 차고 맥이 가늘어 끊어질 듯한 경우에 당귀사역탕을 들었습니다.", "厥寒과 細欲絕을 함께 기록했습니다. 손발의 온도와 진찰에서 살핀 맥의 양상이 한 쌍입니다.", "/classics/shanghanlun/clauses/jueyin/#clause-351"],
+    birth: ["《금궤요략》 부인산후병 · 21.1 발췌", "亡津液，胃燥，故大便難。", "진액을 잃어 위가 건조해지므로 대변을 보기 어렵다고 했습니다.", "산후에 생기는 세 가지 병을 묻고 답하는 대목입니다. 출혈과 땀에 관한 앞 문장에 이어 배변의 변화를 설명합니다.", "/classics/jinkui-yaolue/chapters/postpartum/#clause-21-001"],
+    urine: ["《금궤요략》 폐위폐옹해수상기 · 7.5 발췌", "其人不渴，必遺尿，小便數。", "그 사람은 갈증이 없고 소변이 새며 소변을 자주 본다고 했습니다.", "폐위에 거품 섞인 침을 뱉으면서 기침은 하지 않는 경우입니다. 遺尿는 새는 현상, 數는 횟수를 가리킵니다.", "/classics/jinkui-yaolue/chapters/lung-cough/#clause-07-005"]
+  };
+  const passages = new Map();
+  for (const [id,[theme,meaning,note]] of readings) {
+    const node = nodeById.get(id);
+    if (!node) continue;
+    const records = DATA.edges.filter(e => e.s === id && e.p === "recordsFormula");
+    if (!records.length) continue;
+    const book = id.startsWith("sasang") ? "《동의수세보원》 " : "";
+    passages.set(id, {title:book + node.label + " · " + theme, meaning, note,
+      quote:getDesc(records[0]).replace(/^>\s*/, ""), url:node.page, records});
+  }
+  for (const [id,[title,quote,meaning,note,url]] of Object.entries(extraTexts)) {
+    passages.set(id, {title,quote,meaning,note,url,records:[]});
+  }
+  function passageContent(id) {
+    const p = passages.get(id);
+    if (!p) return "";
+    return `<blockquote lang="zh-Hant">${escapeHtml(p.quote)}</blockquote>
+      <strong>우리말 풀이</strong><p>${escapeHtml(p.meaning)}</p>
+      <strong>읽을 대목</strong><p>${escapeHtml(p.note)}</p>
+      ${studyLink(p.url, "출전과 앞뒤 문맥")}
+      ${p.records.length ? `<div class="clinical-links">지도에서 보기 ${p.records.map(e => studyNode(e.o)).join("")}</div>` : ""}`;
+  }
+  const themes = [
+    ["fatigue","만성피로","평소 하던 일을 마친 뒤 기운이 돌아오기까지 얼마나 걸리시나요? 입맛과 수면, 팔다리에 힘이 빠지는 때를 함께 살펴봅니다.", "labor jinkui-06-013 jinkui-06-014", "/clinical-reasoning/fatigue/", "/network/fatigue-acupoints/"],
+    ["epigastric-fullness","소화불량","식후 명치가 그득한가요? 누를 때 아픈지, 트림이나 메스꺼움이 함께 오는지에 따라 살펴볼 대목이 달라집니다.", "shanghan-149 sasang-sinchuk-13-29 rest", "/clinical-reasoning/dyspepsia/", "/network/dyspepsia-acupoints/"],
+    ["insomnia","불면","잠들기까지 오래 걸리시나요, 잠이 든 뒤 자주 깨시나요? 눕기 전 속이 불편한 날과 몸이 지쳐도 잠이 오지 않는 날을 구분해 봅니다.", "jinkui-06-017 rest", "/clinical-reasoning/insomnia/", "/network/insomnia-acupoints/"],
+    ["back","허리통증","무거운 물건을 든 직후부터 아팠는지, 오래 서 있으면 서서히 아파지는지 떠올려 보세요. 십종요통에서 발병 계기와 동반 증상을 비교할 수 있습니다.", "back jinkui-06-015", "/clinical-reasoning/low-back-pain/", "/network/low-back-pain-acupoints/"],
+    ["cold-sensation","손발냉증","추울 때만 손발이 차가운지, 따뜻한 곳에서도 냉감이 남는지 살핍니다. 피부색이 변하는 때와 감각이 둔해지는 때도 구분해 보세요.", "cold jinkui-06-002", "/conditions/cold-hands-feet/"],
+    ["birth","산후피로","출산 뒤 잠을 나누어 자면서 더 피곤해졌는지, 땀과 식사량, 배변은 어떻게 달라졌는지 출산 전과 비교해 봅니다.", "birth labor", "/symptom-integrated/postpartum-fatigue-pain/"],
+    ["urine","잦은 소변","한 번에 보는 소변량과 하루 횟수를 나누어 기록해 보세요. 밤에 소변이 마려워 깬 때와 잠에서 깬 김에 화장실에 간 때도 구별합니다.", "urine jinkui-06-015 shanghan-029", "/conditions/frequent-urination/", "/acupuncture-integrated/points-for-urinary/"]
+  ];
+  const relatedReading = {
+    agitation:"jinkui-06-017 shanghan-029", anxiety:"jinkui-06-017", belching:"rest",
+    "chest-oppression":"shanghan-096", dizziness:"urine", "dry-mouth":"jinkui-06-013",
+    globus:"jinkui-22-005 jinkui-07-010", "heat-sensation":"shanghan-012",
+    "loose-stool":"labor sasang-sinchuk-13-30", nausea:"shanghan-096 shanghan-040",
+    palpitation:"jinkui-06-013 shanghan-096", "poor-appetite":"labor shanghan-096",
+    "sour-regurgitation":"rest"
+  };
+  const followUp = {
+    back: [["신허요통과 청아원","/formulas/cheongawon/"],["좌섬요통과 여신탕","/formulas/yeosin-tang/"],["어혈요통과 파혈산동탕","/formulas/pahyeol-sandong-tang/"]],
+    birth: [["출산 후 회복과 출혈","/conditions/postpartum-recovery/#symptoms"],["산후에 땀이 날 때","/conditions/postpartum-sweating/"],["아기를 들 때 손목이 아프다면","/conditions/postpartum-wrist-pain/"]],
+    urine: [["갑자기 참기 어려울 때","/conditions/overactive-bladder/"],["밤에 자주 깰 때","/conditions/nocturia/"],["배뇨량 기록법","/conditions/frequent-urination/#frequency-volume"],["먼저 진료가 필요한 신호","/conditions/frequent-urination/#_4"]]
+  };
+  const clinicalSelect = studyEl("symptom-select");
+  const readingSelect = studyEl("reading-select");
+  const symptoms = concepts.filter(n => n.type === "Symptom");
+  for (const n of symptoms) clinicalSelect.add(new Option(n.label, n.id.slice(8)));
+  for (const [id,title] of themes) {
+    if (!nodeById.has("symptom-" + id)) clinicalSelect.add(new Option(title,id));
+  }
+  clinicalSelect.value = "fatigue";
+  const topicButtons = studyEl("clinical-topics");
+  topicButtons.innerHTML = themes.map(([id,title]) =>
+    `<button type="button" data-theme-id="${id}">${title}</button>`).join("");
+  function patternPanel(edge) {
+    const id = edge.s;
+    const edges = adj.get(id).map(r => DATA.edges[r.edgeIdx]);
+    const peers = edges.filter(e => e.p === "hasSymptomContext" && e.o !== edge.o);
+    const principles = edges.filter(e => e.p === "hasTraditionalTreatmentPrinciple");
+    const formulas = edges.filter(e => e.p === "hasTraditionalPatternContext" && e.o === id);
+    const rows = formulas.map(e => {
+      const herbs = [...(herbsByFormula.get(e.s)?.keys() || [])];
+      return `<details><summary>${labelOf(e.s)}</summary>
+        ${sourceNote(e)}<div class="clinical-links">${studyNode(e.s)}</div>
+        ${herbs.length ? `<p>구성 본초 · ${herbs.length}미</p><div class="clinical-links">${herbs.map(studyNode).join("")}</div>` : ""}
+      </details>`;
+    });
+    return `<article class="study-card">
+      <div class="clinical-links">${studyNode(id)}</div>
+      ${peers.length ? `<p>함께 살피는 증상 · ${peers.map(e => labelOf(e.o)).join(" · ")}</p>` : ""}
+      <details><summary>변증의 근거와 출처</summary>${sourceNote(edge)}</details>
+      ${principles.map(e => `<div class="clinical-links">치법 ${studyNode(e.o)}</div>`).join("")}
+      ${rows.length ? "<p>처방별 배합과 출전</p>" + rows.join("") : studyLink(nodeById.get(id).page,"변증 해설")}
+    </article>`;
+  }
+  function showClinical(key) {
+    clinicalSelect.value = key;
+    for (const b of topicButtons.children) b.setAttribute("aria-pressed",String(b.dataset.themeId === key));
+    const node = nodeById.get("symptom-" + key);
+    const theme = themes.find(t => t[0] === key);
+    const edges = node ? adj.get(node.id).map(r => DATA.edges[r.edgeIdx])
+      .filter(e => e.p === "hasSymptomContext" && e.o === node.id) : [];
+    const readingIds = (theme?.[3] || relatedReading[key] || "").split(" ").filter(id => passages.has(id));
+    const source = theme?.[4] || node?.page;
+    studyEl("clinical-result").innerHTML = `
+      ${theme ? `<p>${escapeHtml(theme[2])}</p>` : ""}
+      <div class="clinical-links">${node ? studyNode(node.id) : ""} ${studyLink(source,"증상 해설")} ${studyLink(theme?.[5],"경혈과 배혈")}</div>
+      ${followUp[key] ? `<h3>증상에 따라 이어 읽기</h3><div class="clinical-links">${followUp[key].map(([title,url]) => studyLink(url,title)).join("")}</div>` : ""}
+      ${readingIds.length ? `<h3>함께 읽는 고전</h3>${readingIds.map(id =>
+        `<details class="reading"><summary>${escapeHtml(passages.get(id).title)}</summary>${passageContent(id)}</details>`).join("")}` : ""}
+      ${edges.length ? `<h3>변증별로 살펴보기</h3>${edges.map(patternPanel).join("")}` : ""}`;
     study.scrollTop = 0;
   }
-  studyEl("route-tab").onclick = () => studyView(false);
-  studyEl("family-tab").onclick = () => studyView(true);
+  clinicalSelect.onchange = () => showClinical(clinicalSelect.value);
+  topicButtons.onclick = event => {
+    if (event.target.dataset.themeId) showClinical(event.target.dataset.themeId);
+  };
+  for (const [id,p] of passages) readingSelect.add(new Option(p.title,id));
+  function showReading(id) {
+    readingSelect.value = id;
+    const p = passages.get(id);
+    studyEl("reading-result").innerHTML = `<article class="study-card reading"><strong>${escapeHtml(p.title)}</strong>
+      ${passageContent(id)}</article>`;
+    study.scrollTop = 0;
+  }
+  readingSelect.onchange = () => showReading(readingSelect.value);
+  function readingActions(node) {
+    const ids = node.type === "ClassicalPassage" ? [node.id] :
+      (adj.get(node.id) || []).map(r => DATA.edges[r.edgeIdx]).filter(e => e.p === "recordsFormula").map(e => e.s);
+    if (node.type === "Symptom") return '<button class="btn-secondary" data-clinical>증상에서 살펴보기</button>';
+    return ids.filter(id => passages.has(id)).map(id =>
+      `<button class="btn-secondary" data-reading="${escapeHtml(id)}">원문과 풀이 · ${labelOf(id)}</button>`).join("");
+  }
+
+  const views = {clinical:"clinical", reading:"reading", route:"routes", family:"families"};
+  function studyView(active) {
+    for (const [key,id] of Object.entries(views)) {
+      studyEl(id).hidden = active !== key;
+      studyEl(key + "-tab").setAttribute("aria-pressed", String(active === key));
+    }
+    if (active === "clinical") showClinical(clinicalSelect.value || "fatigue");
+    if (active === "reading") showReading(readingSelect.value);
+    if (active === "route" || active === "family") prepareRoutes();
+    study.scrollTop = 0;
+  }
+  for (const key of Object.keys(views)) studyEl(key + "-tab").onclick = () => studyView(key);
   studyEl("study-close").onclick = () => study.close();
-  studyEl("study-open").onclick = () => {
+  function prepareRoutes() {
     if (!endpoints[0].select.length) {
       endpoints.forEach(item => item.fill());
       endpoints[0].select.value = state.selectedNodeId || state.rootId;
@@ -1572,8 +1721,25 @@
       familySelect.onchange();
       findRoutes();
     }
+  }
+  function openStudy(view) {
+    studyView(view);
     study.showModal();
-  };
+    studyEl(view + "-tab").focus();
+  }
+  studyEl("study-open").onclick = () => openStudy("route");
+  studyEl("clinical-open").onclick = () => openStudy("clinical");
+  inspBody.addEventListener("click", event => {
+    const btn = event.target.closest("[data-clinical],[data-reading]");
+    if (!btn) return;
+    if (btn.dataset.reading) {
+      readingSelect.value = btn.dataset.reading;
+      openStudy("reading");
+    } else {
+      clinicalSelect.value = state.selectedNodeId.slice(8);
+      openStudy("clinical");
+    }
+  });
   function showPair(e) {
     state.cmpDraftA = e.s;
     state.cmpDraftB = e.o;
