@@ -243,5 +243,67 @@ def write_map_data(raw, destination):
     if len(node_ids) != len(nodes) or len({e["id"] for e in edges}) != len(edges):
         raise ValueError("Duplicate graph identifier")
     destination.parent.mkdir(parents=True, exist_ok=True)
+    write_term_index(payload, destination.with_name("map-index.html"))
     destination.write_text("window.MINSEONG_ONTOLOGY = " + json.dumps(
         payload, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+
+
+def write_term_index(payload, destination):
+    """Generate the text alternative from the same nodes and source-qualified edges."""
+    from datetime import datetime, timezone
+    from hashlib import sha256
+    from html import escape
+
+    nodes = {n['id']: n for n in payload['nodes']}
+    groups = collections.defaultdict(list)
+    relations = collections.defaultdict(list)
+    for node in nodes.values():
+        if not node['page'] or not node['def']:
+            raise ValueError('Missing concept page or definition: ' + node['id'])
+        groups[node['type']].append(node)
+    for edge in payload['edges']:
+        if edge['u'] < 0 or not payload['pools']['u'][edge['u']]:
+            raise ValueError('Missing statement source: ' + edge['id'])
+        relations[edge['s']].append((edge, edge['o'], '→'))
+        relations[edge['o']].append((edge, edge['s'], '←'))
+    isolated = nodes.keys() - relations.keys()
+    if isolated:
+        raise ValueError('Isolated concepts: ' + ', '.join(sorted(isolated)))
+
+    base = WIKI_PREFIX + 'network/'
+    url = base + 'map-index.html'
+    version = sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:12]
+    date = datetime.now(timezone.utc).date().isoformat()
+    title = '한의학 지식지도 개념 색인'
+    schema = {'@context': 'https://schema.org', '@type': 'DefinedTermSet',
+              '@id': url, 'name': title, 'inLanguage': 'ko', 'version': version,
+              'isBasedOn': payload['meta']['sourceUrl'], 'hasDefinedTerm': []}
+    nav, body = [], []
+    for kind, entries in sorted(groups.items()):
+        label = escape(payload['classes'][kind])
+        nav.append(f'<a href="#group-{kind}">{label} {len(entries)}</a>')
+        body.append(f'<h2 id="group-{kind}">{label} <a href="#top">처음으로 ↑</a></h2>')
+        for n in sorted(entries, key=lambda x: (x['label'], x['id'])):
+            key = n['id']
+            schema['hasDefinedTerm'].append({
+                '@type': 'DefinedTerm', '@id': url + '#' + key, 'name': n['label'],
+                'termCode': key, 'sameAs': ONT_PREFIX + key, 'description': n['def'],
+                'url': base + 'map.html?concept=' + key})
+            body.append(f'<article id="{key}"><h3>{escape(n["label"])}</h3>'
+                        f'<a href="map.html?concept={key}">지도에서 보기</a> · '
+                        f'<a href="{escape(n["page"])}">본문</a> · <a href="#{key}">고유 주소</a>'
+                        f'<p>{escape(n["def"])}</p><details><summary>관계와 출처 {len(relations[key])}건</summary><ul>')
+            for e, peer, arrow in relations[key]:
+                src = escape(payload['pools']['u'][e['u']])
+                predicate = escape(payload['predicates'][e['p']])
+                body.append(f'<li>{arrow} {predicate} · <a href="#{peer}">{escape(nodes[peer]["label"])}</a>'
+                            f' · <a href="{src}">출처</a></li>')
+            body.append('</ul></details></article>')
+    ld = json.dumps(schema, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+    from pathlib import Path
+    from string import Template
+    template = Path(__file__).resolve().parents[1] / 'docs/network/map-index.html'
+    page = Template(template.read_text(encoding='utf-8')).substitute(
+        url=url, title=title, ld=ld, count=f'{len(nodes):,}', edges=f'{len(payload["edges"]):,}',
+        date=date, version=version, nav=' '.join(nav), body=''.join(body))
+    destination.write_text(page, encoding='utf-8')
