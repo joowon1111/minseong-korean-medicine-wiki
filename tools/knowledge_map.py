@@ -300,16 +300,10 @@ def write_term_index(payload, destination):
                             f' · <a href="{src}">출처</a></li>')
             body.append('</ul></details></article>')
     ld = json.dumps(schema, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
-    destination.write_text(f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | 민성 한의학 아카이브</title>
-<link rel="canonical" href="{url}"><meta name="description" content="한의학 개념의 정의와 처방·본초·변증·경혈의 관계를 출처별로 살펴봅니다.">
-<link rel="alternate" type="application/ld+json" href="/assets/ai/ontology.jsonld">
-<script type="application/ld+json">{ld}</script>
-<style>body{{margin:auto;max-width:48rem;padding:1rem;color:#213c34;background:#fcf9f2;font:1rem/1.7 system-ui;overflow-wrap:anywhere}}
-a,summary{{color:#116252;text-underline-offset:4px;cursor:pointer}}nav a{{display:inline-block;margin:.25rem .75rem .25rem 0}}
-article{{border-top:1px solid #ccc;padding:1rem 0}}article:target{{background:#e4eee6}}h3{{margin:0}}h2 a{{font-size:.85rem}}li{{margin:.4rem 0}}</style>
-</head><body id="top"><a href="./">민성 한의학 아카이브</a> · <a href="map.html">지식지도 열기</a>
-<h1>{title}</h1><p>개념 {len(nodes):,}개 · 관계 {len(payload['edges']):,}건 · 생성일 {date} UTC · 자료 버전 {version}</p>
-<p>화살표는 문헌에 기록된 관계의 방향입니다. 출처에서 해당 문장과 적용 범위를 확인하세요.</p>
-<a href="/assets/ai/ontology.jsonld">원자료 JSON-LD</a> · <a href="/ai/site-structure/#knowledge-map">AI 이용 안내</a>
-<nav>{' '.join(nav)}</nav><main>{''.join(body)}</main></body></html>""", encoding='utf-8')
+    from pathlib import Path
+    from string import Template
+    template = Path(__file__).resolve().parents[1] / 'docs/network/map-index.html'
+    page = Template(template.read_text(encoding='utf-8')).substitute(
+        url=url, title=title, ld=ld, count=f'{len(nodes):,}', edges=f'{len(payload["edges"]):,}',
+        date=date, version=version, nav=' '.join(nav), body=''.join(body))
+    destination.write_text(page, encoding='utf-8')
