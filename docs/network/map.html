@@ -43,7 +43,8 @@
       </div>
 
       <div class="topbar-actions">
-        <button id="btn-open-compare" class="pill-action pill-compare" type="button" title="두 처방의 공통 본초와 차이를 비교합니다">
+        <button id="study-open" class="pill-action" type="button" aria-haspopup="dialog">경로·계보</button>
+        <button id="btn-open-compare" class="pill-action pill-compare" type="button" title="두 처방의 구성과 임상 감별을 살펴봅니다">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg>
           <span>처방 비교</span>
         </button>
@@ -215,7 +216,7 @@
         <div class="modal-header">
           <div>
             <div class="brand-eyebrow">방제 구조 · 본초 교집합</div>
-            <h2 id="compare-title" class="modal-title">처방 간 공통 본초 비교</h2>
+            <h2 id="compare-title" class="modal-title">처방 구성과 임상 감별</h2>
           </div>
           <button id="btn-close-compare" class="icon-btn" type="button" aria-label="비교 창 닫기">×</button>
         </div>
@@ -252,6 +253,9 @@
             </div>
           </div>
 
+          <label class="study-label">임상 감별 기록에서 고르기
+            <select id="clinical-pairs" class="study-field"></select>
+          </label>
           <div id="compare-result" class="compare-result"></div>
         </div>
 
@@ -270,12 +274,30 @@
       <div class="loading-card">
         <div class="loading-seal">民聲</div>
         <div class="loading-title">한의학 온톨로지 불러오는 중</div>
-        <div class="loading-sub">1,247개 개념 · 3,551개 출처 연결을 준비하고 있습니다</div>
+        <div class="loading-sub">개념과 출처를 연결하고 있습니다</div>
       </div>
     </div>
   </div>
 
   <!-- Zero-CORS local ontology bundle generated from live ontology.jsonld -->
+  <dialog id="study" aria-label="연결 경로와 처방 계보">
+    <div class="study-head">
+      <button type="button" id="route-tab" aria-pressed="true">연결 경로</button>
+      <button type="button" id="family-tab" aria-pressed="false">처방 계보</button>
+      <button type="button" id="study-close" aria-label="닫기">×</button>
+    </div>
+    <section id="routes">
+      <p>두 개념을 잇는 가장 짧은 길을 찾습니다. 양방향으로 탐색하며 화살표는 문헌에 기록된 관계의 방향입니다.</p>
+      <div class="study-grid" id="endpoints"></div>
+      <button type="button" class="study-primary" id="find-route">경로 찾기</button>
+      <div id="routes-result" aria-live="polite"></div>
+    </section>
+    <section id="families" hidden>
+      <p>원서에서 약재를 더하거나 빼고 분량을 바꾼 기록입니다. 같은 이름의 처방도 출전별로 나누었습니다.</p>
+      <label>원방과 수록 문헌<select id="family-select" class="study-field"></select></label>
+      <div id="family-tree"></div>
+    </section>
+  </dialog>
   <script src="map-data.js"></script>
   <script src="map.js"></script>
 </body>

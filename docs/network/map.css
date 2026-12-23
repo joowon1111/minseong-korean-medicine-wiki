@@ -1654,3 +1654,51 @@ html[data-theme="dark"] #search-input {
   color: #f5f2e8;
 }
 html[data-theme="dark"] #search-input::placeholder { color: #bbcac4; }
+
+/* Study views share the map's paper and ink tokens. */
+#study {
+  margin: auto; width: min(690px, 95vw); max-height: 88dvh;
+  padding: 0 20px 20px; border: 1px solid var(--border-strong);
+  background: var(--bg-panel-solid); color: var(--text-primary);
+  border-radius: 20px; font-size: 14px; line-height: 1.7;
+  overflow-wrap: anywhere; overscroll-behavior: contain;
+}
+#study::backdrop { background: rgba(10,28,25,.45); }
+.study-head { position: sticky; top: 0; background: var(--bg-panel-solid);
+  padding: 14px 0; display: flex; gap: 6px; z-index: 1; }
+#study button, .study-field {
+  background: var(--bg-surface); border: 1px solid var(--border-hair);
+  color: var(--accent); font: inherit; border-radius: 10px;
+  padding: 7px 10px; cursor: pointer; min-height: 40px; max-width: 100%;
+}
+#study button:hover { border-color: var(--accent); }
+#study [aria-pressed=true], #study .study-primary {
+  background: var(--accent); color: var(--bg-panel-solid);
+}
+#study-close { margin-left: auto; width: 42px; }
+.study-field { display: block; width: 100%; margin: 5px 0; text-overflow: ellipsis; }
+.study-field option { background: var(--bg-panel-solid); }
+.study-label { display: block; font-size: 13px; margin: 12px 0; }
+.study-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 12px 0; }
+.study-card { padding: 14px; background: var(--bg-surface); border-radius: 12px;
+  margin-top: 12px; font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; min-width: 0; }
+.study-card strong, .study-card a, #study a { color: var(--accent); }
+.study-card summary, #study summary { cursor: pointer; padding: 7px 0; }
+.study-card p, #study p { margin: 8px 0; color: var(--text-secondary); }
+.study-branch { border-left: 2px solid var(--border-strong); padding-left: 14px; margin: 10px 0; }
+.study-step { color: var(--accent); font-weight: 600; padding: 6px 0; }
+#study .study-node { text-align: left; font-weight: 600; background: var(--bg-panel-solid); }
+#study table, .study-card table { display: block; overflow: auto; }
+@media(max-width: 640px) {
+  .study-grid { grid-template-columns: minmax(0,1fr); gap: 4px; }
+  #study { padding: 0 12px 14px; }
+  .study-field { font-size: 16px; }
+  .topbar-actions { gap: 4px; }
+  #study-open { font-size: 12px; padding: 0 8px; }
+  .brand-group { gap: 4px; }
+  .brand-title { font-size: 13px; }
+}
+@media(max-width: 370px) {
+  .brand-title { max-width: 85px; white-space: normal; line-height: 1.3; }
+  .topbar .icon-btn, .topbar .pill-compare { width: 32px; }
+}
