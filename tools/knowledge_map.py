@@ -253,6 +253,7 @@ def write_term_index(payload, destination):
     from datetime import datetime, timezone
     from hashlib import sha256
     from html import escape
+    from urllib.parse import urljoin
 
     nodes = {n['id']: n for n in payload['nodes']}
     groups = collections.defaultdict(list)
@@ -288,7 +289,8 @@ def write_term_index(payload, destination):
             schema['hasDefinedTerm'].append({
                 '@type': 'DefinedTerm', '@id': url + '#' + key, 'name': n['label'],
                 'termCode': key, 'sameAs': ONT_PREFIX + key, 'description': n['def'],
-                'url': base + 'map.html?concept=' + key})
+                'url': url + '#' + key, 'inDefinedTermSet': {'@id': url},
+                'subjectOf': {'@type': 'WebPage', 'url': urljoin(base, n['page'])}})
             body.append(f'<article id="{key}"><h3>{escape(n["label"])}</h3>'
                         f'<a href="map.html?concept={key}">지도에서 보기</a> · '
                         f'<a href="{escape(n["page"])}">본문</a> · <a href="#{key}">고유 주소</a>'
