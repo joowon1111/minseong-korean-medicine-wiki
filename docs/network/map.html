@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="증상에서 변증과 처방을 탐색하고 한의학 고전 원문, 본초 구성, 처방 계보와 경혈의 관계를 출처별로 살펴봅니다.">
+  <link rel="canonical" href="https://wiki.minseong.co.kr/network/map.html">
+  <link rel="alternate" type="application/ld+json" href="/assets/ai/ontology.jsonld">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"민성 한의학 지식지도","inLanguage":"ko","url":"https://wiki.minseong.co.kr/network/map.html","about":{"@id":"https://wiki.minseong.co.kr/network/map-index.html"},"isBasedOn":"https://wiki.minseong.co.kr/assets/ai/ontology.jsonld"}</script>
   <title>민성 한의학 지식지도</title>
   <link rel="stylesheet" href="map.css" />
 </head>
@@ -37,7 +41,7 @@
 
       <div class="search-wrap" role="search">
         <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="search-input" type="search" autocomplete="off" placeholder="처방·본초·변증·경혈 검색 (예: ST36)" aria-label="개념 검색" />
+        <input id="search-input" type="search" autocomplete="off" placeholder="이름·한자·초성·경혈 코드" aria-label="개념 검색" />
         <button id="search-clear" class="search-clear" type="button" title="검색어 지우기" aria-label="검색어 지우기" hidden>×</button>
         <div id="search-results" class="search-results" role="listbox" hidden></div>
       </div>
@@ -59,6 +63,19 @@
     <!-- Left Floating Control Sidebar (Hop Depth, Evidence Layers, Quick Seeds, Legend) -->
     <aside id="left-panel" class="panel left-panel" aria-label="그래프 탐색 및 필터">
       <div class="panel-scroll">
+        <section class="panel-section map-tools">
+          <details id="map-tools"><summary>내 지도 · 저장과 공유</summary>
+            <div class="map-actions">
+              <button type="button" id="restore-map">이전 탐색 복원</button>
+              <button type="button" id="simple-map">핵심 연결만</button>
+              <button type="button" id="save-png">PNG 저장</button>
+              <button type="button" id="save-svg">SVG 저장</button>
+              <button type="button" id="clear-map">최근 기록 삭제</button>
+              <a href="map-index.html">개념 색인 ↗</a>
+            </div>
+            <div id="saved-map"></div>
+          </details>
+        </section>
         <!-- Quick Seeds -->
         <section class="panel-section">
           <div class="section-head">
@@ -194,6 +211,7 @@
 
     <!-- Bottom Floating Canvas Controls & Status Bar -->
     <div class="bottom-dock" role="toolbar" aria-label="캔버스 제어">
+      <button id="map-full" type="button" class="dock-btn" title="전체 화면" aria-label="전체 화면" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></button>
       <button id="btn-zoom-out" class="dock-btn" type="button" title="축소 (-)" aria-label="축소">−</button>
       <span id="zoom-readout" class="dock-zoom mono-meta">100%</span>
       <button id="btn-zoom-in" class="dock-btn" type="button" title="확대 (+)" aria-label="확대">+</button>
@@ -263,6 +281,7 @@
         <div class="modal-footer">
           <p class="footer-note">유사도는 공통 본초 수를 두 처방의 전체 본초 수(중복 제외)로 나눈 값입니다. 용량과 효능은 계산에 포함하지 않습니다.</p>
           <div class="modal-footer-btns">
+            <button id="copy-pair" type="button" class="btn-secondary">링크 복사</button>
             <button id="btn-compare-cancel" class="btn-secondary" type="button">닫기</button>
             <button id="btn-apply-compare-graph" class="btn-primary" type="button">그래프에서 비교 보기 →</button>
           </div>
@@ -313,6 +332,8 @@
       <div id="family-tree"></div>
     </section>
   </dialog>
+  <div id="map-notice" role="status" hidden></div>
+  <noscript><a style="position:fixed;inset:0;z-index:10000;background:white;padding:2rem" href="map-index.html">한의학 지식지도 개념 색인과 출처 읽기</a></noscript>
   <script src="map-data.js"></script>
   <script src="map.js"></script>
 </body>

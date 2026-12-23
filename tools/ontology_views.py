@@ -307,6 +307,7 @@ def render_for_docs(docs_dir):
 def on_pre_build(config, **kwargs):
     render_for_docs.cache_clear()
     herb_payload.cache_clear()
+    map_backlinks.cache_clear()
 
 
 def on_page_markdown(markdown, *, page, config, files):
@@ -343,3 +344,23 @@ def on_post_build(config, **kwargs):
     """Use the same source-qualified statements as the network tables."""
     write_map_data(herb_payload(str(config['docs_dir'])),
                    Path(config['site_dir']) / 'network' / 'map-data.js')
+
+
+@lru_cache(maxsize=1)
+def map_backlinks(docs_dir):
+    from knowledge_map import short_id, short_wiki_url, val
+    pages = defaultdict(list)
+    for item in herb_payload(docs_dir)['@graph']:
+        if isinstance(item.get('@type'), list) and item.get('foaf:page'):
+            path = short_wiki_url(val(item['foaf:page'])).split('#')[0].strip('/')
+            key = short_id(item['@id'])
+            pages[path].append(link(val(item['skos:prefLabel']), '/network/map.html?concept=' + key))
+    return pages
+
+
+def on_page_content(html, *, page, config, **kwargs):
+    entries = map_backlinks(str(config['docs_dir'])).get(page.url.strip('/'))
+    if not entries:
+        return html
+    return html + ('<details class="map-references"><summary>지식지도에서 이어 보기 · '
+                   + str(len(entries)) + '</summary><p>' + ' · '.join(entries) + '</p></details>')
