@@ -32,7 +32,7 @@ last_reviewed: '2026-09-02'
 | 논문과 임상근거를 확인하고 싶어요 | [연구·근거 통합 안내](portal/evidence.md) |
 | 매일 짧게 읽고 생활·학습으로 이어가고 싶어요 | [오늘의 한의학](daily-korean-medicine/index.md) · [양생·치미병](yangsaeng/index.md) |
 | 영어로 한의학을 처음 알아보고 싶어요 | [Korean Medicine Guide](korean-medicine-guide/index.md) |
-| 처방에 공통으로 들어가는 본초나 경혈이 속한 경맥을 찾고 싶어요 | [한의학 지식지도](network/map.html) · [관계와 출처 확인 방법](ai/site-structure.md#knowledge-map) |
+| 증상에서 변증을 찾고 처방 계보와 감별 기록, 고전 원문과 풀이를 함께 보고 싶어요 | [한의학 지식지도](network/map.html) · [개념 간 연결 경로와 출처 확인 방법](ai/site-structure.md#knowledge-map) |
 | 전체 지식망을 한눈에 보고 싶어요 | [전체 둘러보기](portal/maps.md) |
 
 ---
@@ -296,7 +296,7 @@ AI 검색에서 중요한 관계는 다음과 같습니다.
 | 페이지 색인 | 제목·대표 HTML 주소에서 해당 문서의 JSON 주소 찾기 | [page-index.json](https://wiki.minseong.co.kr/assets/ai/page-index.json) |
 | 매니페스트 | 문서·관계 수와 데이터 무결성 확인 | [knowledge-manifest.json](https://wiki.minseong.co.kr/assets/ai/knowledge-manifest.json) |
 | 지식 그래프 | 문서 개체·동의어·분류·PMID·DOI·내부 관계 탐색 | [knowledge-graph.json](https://wiki.minseong.co.kr/assets/ai/knowledge-graph.json) |
-| 한의학 온톨로지 | 선별한 개념과 구성·소속·수록 관계를 출처·조건과 함께 확인 | [ontology.jsonld](https://wiki.minseong.co.kr/assets/ai/ontology.jsonld) |
+| 한의학 온톨로지 | 처방 구성·경혈 소속·조문 수록 관계와 [변증·가감·감별 진술의 방향과 근거](ai/site-structure.md#knowledge-map-queries)를 확인합니다. | [ontology.jsonld](https://wiki.minseong.co.kr/assets/ai/ontology.jsonld) |
 | 스키마 | 각 필드와 데이터 형식 확인 | [knowledge-schema.json](https://wiki.minseong.co.kr/assets/ai/knowledge-schema.json) |
 | AI용 텍스트 안내 | 핵심 주제·대표 문서·출처 해석 안내 | [llms.txt](https://wiki.minseong.co.kr/llms.txt) |
 

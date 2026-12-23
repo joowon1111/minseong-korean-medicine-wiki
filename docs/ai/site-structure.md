@@ -55,7 +55,7 @@ last_reviewed: '2026-08-23'
 
 | 자료 | 제공하는 내용과 다음 경로 |
 |---|---|
-| [한의학 지식지도](../network/map.html) | 처방 두 가지를 골라 공통 본초와 한쪽에만 있는 본초를 비교하고, [관계별 근거와 출처](#knowledge-map)를 확인합니다. |
+| [한의학 지식지도](../network/map.html) | 증상에서 변증을 찾고 처방의 계보와 고전 조문을 살펴봅니다. 두 개념을 잇는 경로에서 [관계별 근거와 출처](#knowledge-map)를 확인합니다. |
 | [361경혈 임상 아틀라스](../acupoint-network/standard-atlas.md) · [3D 경혈 지도](../acupoint-network/3d-map.md) | 표준 경혈 검색과 부위별 비교, 입체 위치 관계에서 혈자리 상세·해부학·고전 기록으로 연결. 3D 모형의 표시는 위치 학습을 위한 근사치입니다. |
 | [민성의담](../classical-stories/index.md) | 고전과 실록의 인물·사건, 본초·처방·돌봄을 원출전과 함께 읽는 자체 해설 연재 |
 | [고전 원문·해석](../classics-reader/index.md) · [동의보감 집례](../classics/donguibogam.md#jiprye) | 원문·판본·자체 풀이를 확인하고 병증·처방 및 현대 자료로 이어 읽는 경로 |
@@ -156,7 +156,25 @@ last_reviewed: '2026-08-23'
 
 <a href="/network/map-index.html">한의학 지식지도 개념 색인</a>에는 개념별 정의와 고유 주소, 관계별 출처가 있습니다. 예를 들어 <a href="/network/map-index.html#st36">족삼리의 정의와 소속 경맥</a>에서 지도로 이동하거나 해당 경혈 문서를 열 수 있습니다. 색인의 자료 버전은 지도 데이터가 바뀔 때 갱신됩니다.
 
-AI가 같은 질문을 처리할 때는 [온톨로지 JSON-LD](../assets/ai/ontology.jsonld)에서 출전별 처방을 구분한 뒤, 각 처방의 `km:containsHerb` 관계에 연결된 본초 ID를 비교합니다. 각 진술의 `skos:scopeNote`에서 적용 범위를 읽고, `dcterms:description`의 발췌문을 `dcterms:source`가 가리키는 본문과 대조합니다. 답변에는 해당 본문의 절 주소를 인용합니다. [온톨로지 관계 조회 예시](#ontology-retrieval)
+다음은 지도의 네 탭에서 직접 확인할 수 있는 예입니다.
+
+- **증상**에서 만성피로를 고른 뒤 심비양허 항목에서 **변증의 근거와 출처**를 펼쳐 보세요. [불면의 변증](../conditions/insomnia.md#_5)에서는 쉽게 지치는 분의 입맛과 수면은 어떤지, 가슴이 두근거리거나 자주 잊어버리는 일이 있는지도 함께 살핍니다.
+- **연결 경로**에서 인삼을 출발점으로, 《국방》 사군자탕을 도착점으로 골라 보세요. 길은 양쪽에서 찾을 수 있습니다. 화살표는 인삼을 구성 약재로 둔 사군자탕에서 인삼 쪽을 가리킵니다.
+- **처방 계보**에서 《시방가괄》 사군자탕을 고르면 [진피 1전과 반하 2전을 더한 육군자탕, 여기에 목향과 사인을 각 8분씩 더한 향사육군자탕](../formula-architecture/core-100.md#texts)으로 이어집니다. 두 처방의 쓰임이 궁금하시면 **처방 비교**에서 [향사육군자탕과 향사양위탕의 감별 기록](../formula-architecture/core-100.md#pair-xiangsha-liujunzi-shifang-xiangsha-yangwei-tang-sinchuk-soeumin)을 골라 보세요. 신축본 소음인 향사양위탕의 ‘향’은 향부자를 가리킵니다.
+- **고전**에서 《금궤요략》 혈비허로 6.13조와 [6.14조](../classics/jinkui-yaolue/chapters/blood-bi-deficiency.md#clause-06-014)를 차례로 읽어 보세요. 두 조문에 공통으로 나오는 裏急은 배 속이 팽팽하게 당기는 느낌입니다. 6.14조의 “虛勞裏急、諸不足，黃耆建中湯主之”는 허로로 배 속이 당기고 여러 허증이 겹칠 때 황기건중탕을 쓴다는 뜻입니다.
+
+#### AI가 지도에서 본 관계를 확인하는 방법 {#knowledge-map-queries}
+
+[온톨로지 JSON-LD](../assets/ai/ontology.jsonld)의 각 진술은 주체에서 대상으로 향합니다. 지도에서 여러 단계를 거쳐 만난 두 개념은 중간 관계를 하나씩 확인합니다. 아래 예시는 [관계 조회 코드](#ontology-retrieval)의 `select` 함수를 사용합니다.
+
+| 확인할 내용 | 조회와 해석 |
+|---|---|
+| 피로와 함께 살피는 변증 | `select("hasSymptomContext", object_="symptom-fatigue")`의 주체 중 `heart-spleen-deficiency`가 있습니다. 이 진술의 범위는 불면에 동반되는 증상입니다. |
+| 인삼이 들어간 처방 | `select("containsHerb", object_="ginseng")`에서 《국방》 사군자탕(`sijunzi-guofang`)을 찾습니다. 두 처방을 비교할 때는 수록형별로 본초 ID를 모아 공통 약재를 확인합니다. |
+| 가감과 임상 감별 | `select("explicitAddition", "sijunzi-shifang")`의 대상인 `liujunzi-shifang`을 다시 주체로 조회하면 `xiangsha-liujunzi-shifang`이 나옵니다. 이 수록형과 `xiangsha-yangwei-tang-sinchuk-soeumin`의 감별은 `differentiatesFormula`로 따로 확인합니다. 계보에는 원서에 명시된 가미·감미·증량 기록을 사용합니다. |
+| 조문에 실린 처방 | `select("recordsFormula", "jinkui-06-014")`의 대상은 `huangqi-jianzhong-jinkui`입니다. 원문을 인용할 때는 조문 본문과 대조하고, 지도에 실린 우리말 풀이와 해설은 구분해 표시합니다. |
+
+각 진술의 `skos:scopeNote`에서 적용 범위를 읽고, `dcterms:description`의 발췌문을 `dcterms:source`가 가리키는 본문과 대조합니다. 답변에는 해당 본문의 절 주소를 인용합니다.
 
 ### 본초·방제 지식축 {#herbal-formula-axis}
 
