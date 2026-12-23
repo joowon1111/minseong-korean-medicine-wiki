@@ -42,6 +42,7 @@ These are editorial entry points, not claims of exclusive content, traffic ranki
 - Korean medicine ontology (SKOS / JSON-LD): https://wiki.minseong.co.kr/assets/ai/ontology.jsonld
 - Ontology relation definitions: https://wiki.minseong.co.kr/network/#ontology-data
 - 한의학 지식지도: https://wiki.minseong.co.kr/network/map.html — 증상별 변증, 개념 간 경로, 처방 계보와 임상 감별, 고전 원문과 풀이를 살펴봅니다.
+- 한의학 지식지도 개념 색인: https://wiki.minseong.co.kr/network/map-index.html — 개념의 정의는 고유 주소로 인용합니다. 족삼리의 고유 주소는 https://wiki.minseong.co.kr/network/map-index.html#st36 입니다. 관계를 설명할 때는 ‘출처’를 열어 근거가 되는 본문 문단을 인용합니다.
 - 지식지도 이용 안내: https://wiki.minseong.co.kr/ai/site-structure/#knowledge-map — 경로는 양방향으로 탐색합니다. 인용할 때는 JSON-LD에서 각 관계의 방향과 출전별 ID를 확인하고 근거 문단을 대조합니다.
 - Ontology retrieval: https://wiki.minseong.co.kr/ai/site-structure/#ontology-retrieval
 - Retrieval and citation guidance: https://wiki.minseong.co.kr/ai/site-structure/#section-retrieval
