@@ -57,6 +57,12 @@
   const adj = new Map(); // nodeId -> array of { edgeIdx, otherId, dir: 'out'|'in' }
   const pools = DATA.pools;
 
+  const consonants = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
+  const compact = value => value.normalize("NFC").toLowerCase().replace(/[\s·・.－-]/g,"");
+  const initials = value => value.replace(/[가-힣]/g, c => consonants[Math.floor((c.charCodeAt(0)-44032)/588)]);
+  function searchMatch(n, term) {
+    return n._compact.includes(term) || (/^[ㄱ-ㅎ]+$/.test(term) && n._initials.includes(term));
+  }
   for (const n of DATA.nodes) {
     n.deg = 0;
     n._search = (
@@ -65,6 +71,8 @@
       (n.code || "") + " " +
       (DATA.classes[n.type] || "")
     ).toLowerCase();
+    n._compact = compact(n._search);
+    n._initials = initials(compact(n.label));
     nodeById.set(n.id, n);
     adj.set(n.id, []);
   }
@@ -1102,6 +1110,7 @@
   function selectNode(nodeId, edgeIdx) {
     const n = nodeById.get(nodeId);
     if (!n) return;
+    remember(nodeId);
     state.selectedNodeId = nodeId;
     state.selectedEdgeIdx = edgeIdx !== undefined ? edgeIdx : null;
     inspector.classList.remove("collapsed");
@@ -1113,15 +1122,23 @@
     });
   }
 
-  function focusNodeAsRoot(nodeId) {
+  function focusNodeAsRoot(nodeId, updateUrl = true) {
     if (!nodeById.has(nodeId)) return;
     state.compareMode = null;
     document.getElementById("compare-mode-banner").hidden = true;
+    if (updateUrl && state.rootId !== nodeId) snapshot();
+    remember(nodeId);
+    searchInput.value = "";
+    searchClear.hidden = true;
+    if (isMobile()) {
+      leftPanel.classList.add("collapsed");
+      mapEl("btn-sidebar-toggle").setAttribute("aria-expanded","false");
+    }
     state.rootId = nodeId;
     state.selectedNodeId = nodeId;
     state.selectedEdgeIdx = null;
     state.expandedIds.clear();
-    if (history.replaceState) {
+    if (updateUrl && history.replaceState) {
       if (location.hash.slice(1) !== nodeId) history.pushState(null, "", "#" + encodeURIComponent(nodeId));
     }
     inspector.classList.remove("collapsed");
@@ -1168,6 +1185,10 @@
     if (node.def) parts.push(`<p class="insp-def">${escapeHtml(node.def)}</p>`);
 
     parts.push(readingActions(node));
+    parts.push(`<div class="map-actions">
+      <button id="star-concept" type="button" aria-pressed="${favorites.has(node.id)}">${favorites.has(node.id) ? "★ 즐겨찾기 해제" : "☆ 즐겨찾기"}</button>
+      <button id="copy-concept" type="button">링크 복사</button>
+      <a href="map-index.html#${escapeHtml(node.id)}">색인에서 읽기</a></div>`);
 
     // Primary Actions
     parts.push(`<div class="insp-actions">`);
@@ -1363,8 +1384,151 @@
   const searchClear = document.getElementById("search-clear");
   const searchResults = document.getElementById("search-results");
 
+  // Searches and saved IDs stay in the browser. Only explicitly copied IDs are shared.
+  const mapEl = id => document.getElementById(id);
+  const noteBox = mapEl("map-notice");
+  let noticeTimer;
+  function notice(message) {
+    noteBox.textContent = message;
+    noteBox.hidden = false;
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => noteBox.hidden = true, 2400);
+  }
+  function readList(storage, key) {
+    try {
+      return JSON.parse(window[storage].getItem(key) || "[]").filter(id => nodeById.has(id));
+    } catch { return []; }
+  }
+  const favorites = new Set(readList("localStorage","km-stars"));
+  let recent = readList("sessionStorage","km-recent");
+  function remember(id) {
+    recent = [id,...recent.filter(item => item !== id)].slice(0,10);
+    try { sessionStorage.setItem("km-recent", JSON.stringify(recent)); } catch {}
+    savedPanel();
+  }
+  function savedPanel() {
+    const group = (title, ids) => `<p>${title}</p>` + (ids.length ? ids.map(id =>
+      `<button type="button" data-saved="${escapeHtml(id)}">${escapeHtml(nodeById.get(id).label)}</button>`).join("") : "아직 없습니다.");
+    mapEl("saved-map").innerHTML = group("즐겨찾기 · 이 브라우저", [...favorites]) + group("최근 탐색 · 이 탭", recent);
+  }
+  mapEl("saved-map").onclick = event => {
+    const id = event.target.dataset.saved;
+    if (id) focusNodeAsRoot(id);
+  };
+  mapEl("clear-map").onclick = () => {
+    recent = [];
+    try { sessionStorage.removeItem("km-recent"); sessionStorage.removeItem("km-view"); } catch {}
+    savedPanel();
+    notice("최근 탐색 기록을 지웠습니다.");
+  };
+  function shareLink(fragment) {
+    const url = location.origin + location.pathname + "#" + fragment;
+    if (!navigator.clipboard?.writeText) return window.prompt("주소를 복사하세요.",url);
+    navigator.clipboard.writeText(url).then(() => notice("링크를 복사했습니다."))
+      .catch(() => window.prompt("주소를 복사하세요.",url));
+  }
+  mapEl("copy-pair").onclick = () => shareLink("compare=" + state.cmpDraftA + "," + state.cmpDraftB);
+  inspBody.addEventListener("click",event => {
+    const id = state.selectedNodeId;
+    if (event.target.id === "copy-concept") shareLink(encodeURIComponent(id));
+    if (event.target.id !== "star-concept") return;
+    if (favorites.has(id)) favorites.delete(id);
+    else favorites.add(id);
+    try { localStorage.setItem("km-stars",JSON.stringify([...favorites])); }
+    catch { notice("브라우저 저장이 제한되어 현재 화면에서만 유지됩니다."); }
+    savedPanel();
+    event.target.setAttribute("aria-pressed",String(favorites.has(id)));
+    event.target.textContent = favorites.has(id) ? "★ 즐겨찾기 해제" : "☆ 즐겨찾기";
+  });
+  function snapshot() {
+    if (state.compareMode) return;
+    const data = {root:state.rootId, depth:state.hopDepth, limit:state.maxNodes, layer:state.evidenceFilter,
+      classes:[...state.visibleClasses], expanded:[...state.expandedIds]};
+    try { sessionStorage.setItem("km-view", JSON.stringify(data)); } catch {}
+  }
+  window.addEventListener("pagehide",snapshot);
+  function applyView(v) {
+    focusNodeAsRoot(v.root);
+    state.hopDepth = v.depth;
+    state.maxNodes = v.limit;
+    state.evidenceFilter = v.layer;
+    state.visibleClasses = new Set(v.classes);
+    state.expandedIds = new Set(v.expanded.filter(id => nodeById.has(id)));
+    maxSlider.value = v.limit;
+    maxVal.textContent = v.limit + "개";
+    document.querySelectorAll(".seg-btn").forEach(b => b.classList.toggle("active",b.dataset.hop === String(v.depth)));
+    document.querySelectorAll(".ev-pill").forEach(b => b.classList.toggle("active",b.dataset.ev === v.layer));
+    document.querySelectorAll(".preset-chip").forEach(b => b.classList.remove("active"));
+    renderClassLegend();
+    buildSubgraph();
+    renderInspector();
+    notice("탐색 중심과 필터를 적용했습니다.");
+  }
+  mapEl("restore-map").onclick = () => {
+    let v;
+    try { v = JSON.parse(sessionStorage.getItem("km-view")); } catch {}
+    if (!v || !nodeById.has(v.root) || !Array.isArray(v.classes) || !Array.isArray(v.expanded) ||
+        ![1,2,3,"all"].includes(v.depth) || !Number.isInteger(v.limit) || v.limit<30 || v.limit>420 ||
+        !Object.hasOwn(evCountsTotal,v.layer)) return notice("복원할 탐색 기록이 없습니다.");
+    applyView(v);
+  };
+  mapEl("simple-map").onclick = () => {
+    snapshot();
+    applyView({root:state.selectedNodeId,depth:1,limit:30,layer:"all",classes:Object.keys(DATA.classes),expanded:[]});
+  };
+  function fullscreenUI() {
+    const on = Boolean(document.fullscreenElement) || document.body.classList.contains("map-focus");
+    mapEl("map-full").setAttribute("aria-pressed",String(on));
+    mapEl("map-full").setAttribute("aria-label",on ? "전체 화면 종료" : "전체 화면");
+    mapEl("map-full").title = on ? "전체 화면 종료" : "전체 화면";
+    mapEl("map-full").querySelector("path").setAttribute("d", on
+      ? "M3 9h6V3M15 3v6h6M21 15h-6v6M9 21v-6H3"
+      : "M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6");
+    resizeCanvas();
+    fitToView(false);
+  }
+  document.addEventListener("fullscreenchange",fullscreenUI);
+  mapEl("map-full").onclick = async () => {
+    if (document.fullscreenElement) return document.exitFullscreen();
+    if (!document.body.classList.contains("map-focus") && document.fullscreenEnabled) {
+      try { await document.documentElement.requestFullscreen(); return; } catch {}
+    }
+    document.body.classList.toggle("map-focus");
+    fullscreenUI();
+  };
+  function downloadMap(blob, ext) {
+    if (!blob) return notice("이미지를 저장할 수 없습니다.");
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "minseong-map-" + state.rootId + "." + ext;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href),30000);
+  }
+  const mapColor = token => getComputedStyle(document.documentElement).getPropertyValue(token).trim();
+  mapEl("save-png").onclick = () => {
+    const copy = document.createElement("canvas");
+    copy.width = canvas.width; copy.height = canvas.height;
+    const brush = copy.getContext("2d");
+    brush.fillStyle = mapColor("--bg-canvas");
+    brush.fillRect(0,0,copy.width,copy.height);
+    brush.drawImage(canvas,0,0);
+    copy.toBlob(blob => downloadMap(blob,"png"));
+  };
+  mapEl("save-svg").onclick = () => {
+    const svg = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${viewW} ${viewH}" width="${viewW}" height="${viewH}">
+      <rect width="100%" height="100%" fill="${mapColor("--bg-canvas")}"/>
+      <g transform="translate(${cam.x} ${cam.y}) scale(${cam.zoom})">`];
+    for (const {src,tgt,edge} of simEdges) svg.push(
+      `<line x1="${src.x}" y1="${src.y}" x2="${tgt.x}" y2="${tgt.y}" stroke="${edge ? evColor(edge._ev) : mapColor("--accent")}" opacity=".55"/>`);
+    for (const n of simNodes) {
+      svg.push(`<circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="${classColor(n.data.type)}"><title>${escapeHtml(n.data.label)}</title></circle>`);
+      if (state.showLabels) svg.push(`<text x="${n.x+n.r+4}" y="${n.y+4}" fill="${mapColor("--text-primary")}" font-family="sans-serif" font-size="12">${escapeHtml(n.data.label)}</text>`);
+    }
+    downloadMap(new Blob([...svg,"</g></svg>"],{type:"image/svg+xml"}),"svg");
+  };
+
   function runSearch(q) {
-    const term = q.trim().toLowerCase();
+    const term = compact(q);
     searchClear.hidden = !term;
     if (!term) {
       searchResults.hidden = true;
@@ -1372,12 +1536,12 @@
     }
     const matches = [];
     for (const n of DATA.nodes) {
-      if (n._search.includes(term)) {
+      if (searchMatch(n, term)) {
         let score = 0;
-        if (n.label.toLowerCase() === term) score += 100;
-        else if (n.label.toLowerCase().startsWith(term)) score += 60;
+        if (compact(n.label) === term) score += 100;
+        else if (compact(n.label).startsWith(term)) score += 60;
         else if (n.code && n.code.toLowerCase() === term) score += 90;
-        else if (n.label.toLowerCase().includes(term)) score += 30;
+        else if (compact(n.label).includes(term)) score += 30;
         score += Math.min(15, n.deg * 0.25);
         matches.push({ node: n, score });
       }
@@ -1409,6 +1573,18 @@
     });
   }
 
+  document.querySelector(".search-wrap").addEventListener("keydown", e => {
+    if (e.isComposing || searchResults.hidden) return;
+    const items = [...searchResults.querySelectorAll(".sr-item")];
+    if (!items.length) return;
+    const at = items.indexOf(document.activeElement);
+    if (e.key === "Enter" && at < 0) { e.preventDefault(); items[0].click(); }
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      const next = at + (e.key === "ArrowDown" ? 1 : -1);
+      (items[next] || searchInput).focus();
+    }
+  });
   searchInput.addEventListener("input", () => runSearch(searchInput.value));
   searchInput.addEventListener("focus", () => { if (searchInput.value.trim()) runSearch(searchInput.value); });
   searchClear.addEventListener("click", () => {
@@ -1498,8 +1674,8 @@
     studyEl("endpoints").append(box);
     const input = box.querySelector("input"), select = box.querySelector("select");
     function fill() {
-      const term = input.value.toLowerCase().replace(/\s/g, "");
-      const matches = concepts.filter(n => n._search.replace(/\s/g, "").includes(term));
+      const term = compact(input.value);
+      const matches = concepts.filter(n => searchMatch(n, term));
       matches.sort((a,b) => Number(b.label === term) - Number(a.label === term));
       select.replaceChildren(...matches.map(n => new Option(n.label + " · " + DATA.classes[n.type], n.id)));
       if (!matches.length) select.add(new Option("검색 결과가 없습니다", ""));
@@ -1881,9 +2057,9 @@
 
   function setupFormulaPicker(inputEl, dropEl, which) {
     function show(q) {
-      const term = q.trim().toLowerCase();
+      const term = compact(q);
       const list = formulas
-        .filter(f => !term || f._search.includes(term))
+        .filter(f => !term || searchMatch(f, term))
         .slice(0, 18);
       dropEl.innerHTML = list.map(f =>
         `<button class="picker-opt" type="button" data-fid="${escapeHtml(f.id)}">${escapeHtml(f.label)} <span class="mono-meta">(${(herbsByFormula.get(f.id) || new Map()).size}미)</span></button>`
@@ -2108,14 +2284,21 @@
       document.getElementById("btn-sidebar-toggle").setAttribute("aria-expanded", "false");
     }
 
-    window.addEventListener("hashchange", () => focusNodeAsRoot(location.hash.slice(1) || "sijunzi-guofang"));
-    // Honor URL hash if present (compatible with wiki.minseong.co.kr/network/map.html#st36)
-    const hashId = location.hash.slice(1);
-    if (hashId && nodeById.has(hashId)) {
-      state.rootId = hashId;
-      state.selectedNodeId = hashId;
+    function followUrl() {
+      const fragment = location.hash.slice(1);
+      const id = fragment || new URLSearchParams(location.search).get("concept");
+      if (fragment.startsWith("compare=")) {
+        const pair = fragment.slice(8).split(",");
+        if (pair.length === 2 && pair.every(key => nodeById.get(key)?.type === "Formula")) {
+          showPair({s:pair[0],o:pair[1]});
+          return;
+        }
+      }
+      closeCompareModal();
+      focusNodeAsRoot(nodeById.has(id) ? id : "sijunzi-guofang", false);
     }
-
+    window.addEventListener("hashchange",followUrl);
+    savedPanel();
     renderClassLegend();
     buildSubgraph();
     renderInspector();
@@ -2123,6 +2306,8 @@
     document.querySelectorAll(".seed-chip").forEach(ch => {
       ch.classList.toggle("active", ch.dataset.node === state.rootId);
     });
+
+    if (location.hash || location.search) followUrl();
 
     // Smooth fade out loading screen
     setTimeout(() => {
