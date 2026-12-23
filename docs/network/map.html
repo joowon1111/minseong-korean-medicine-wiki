@@ -42,6 +42,7 @@
         <div id="search-results" class="search-results" role="listbox" hidden></div>
       </div>
 
+      <button id="clinical-open" class="pill-action" type="button" aria-haspopup="dialog">증상·고전</button>
       <div class="topbar-actions">
         <button id="study-open" class="pill-action" type="button" aria-haspopup="dialog">경로·계보</button>
         <button id="btn-open-compare" class="pill-action pill-compare" type="button" title="두 처방의 구성과 임상 감별을 살펴봅니다">
@@ -280,12 +281,26 @@
   </div>
 
   <!-- Zero-CORS local ontology bundle generated from live ontology.jsonld -->
-  <dialog id="study" aria-label="연결 경로와 처방 계보">
+  <dialog id="study" aria-label="증상과 고전, 연결 경로와 처방 계보">
     <div class="study-head">
+      <button type="button" id="clinical-tab" aria-pressed="false">증상</button>
+      <button type="button" id="reading-tab" aria-pressed="false">고전</button>
       <button type="button" id="route-tab" aria-pressed="true">연결 경로</button>
       <button type="button" id="family-tab" aria-pressed="false">처방 계보</button>
       <button type="button" id="study-close" aria-label="닫기">×</button>
     </div>
+    <section id="clinical" hidden>
+      <h2>어떤 증상이 궁금하신가요?</h2>
+      <div id="clinical-topics" class="clinical-links"></div>
+      <label>증상 전체 보기<select id="symptom-select" class="study-field"></select></label>
+      <p class="clinical-help">함께 나타나는 증상과 문헌 속 처방을 공부하는 자료입니다. 개인별 진단과 처방은 진찰을 거쳐 결정합니다.</p>
+      <div id="clinical-result"></div>
+    </section>
+    <section id="reading" hidden>
+      <h2>고전 원문과 우리말 풀이</h2>
+      <label>책과 조문 선택<select id="reading-select" class="study-field"></select></label>
+      <div id="reading-result"></div>
+    </section>
     <section id="routes">
       <p>두 개념을 잇는 가장 짧은 길을 찾습니다. 양방향으로 탐색하며 화살표는 문헌에 기록된 관계의 방향입니다.</p>
       <div class="study-grid" id="endpoints"></div>
