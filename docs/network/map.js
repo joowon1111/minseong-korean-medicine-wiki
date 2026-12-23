@@ -1450,12 +1450,193 @@
     return { aId, bId, shared, onlyA, onlyB, jaccard, mapA, mapB, directEdges };
   }
 
+  // Find up to three shortest concept paths. Keep parallel citations together.
+  function shortestPaths(start, end) {
+    const queue = [start], distance = new Map([[start, 0]]), parents = new Map();
+    for (let i = 0; i < queue.length; i++) {
+      const here = queue[i], depth = distance.get(here);
+      if (depth >= distance.get(end)) break;
+      for (const { otherId: next } of adj.get(here)) {
+        if (!distance.has(next)) {
+          distance.set(next, depth + 1);
+          parents.set(next, new Set());
+          queue.push(next);
+        }
+        if (distance.get(next) === depth + 1) parents.get(next).add(here);
+      }
+    }
+    const paths = [];
+    function trace(id, tail) {
+      if (paths.length >= 3) return;
+      if (id === start) paths.push([id, ...tail]);
+      else for (const prev of parents.get(id) || []) trace(prev, [id, ...tail]);
+    }
+    trace(end, []);
+    return paths;
+  }
+
+  const study = document.getElementById("study");
+  const studyEl = id => document.getElementById(id);
+  const labelOf = id => escapeHtml(nodeById.get(id).label);
+  const studyLink = (url, title) => url
+    ? `<a href="${escapeHtml(resolveWikiUrl(url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)} ↗</a>` : "";
+  const studyNode = id => `<button type="button" class="study-node" data-focus="${escapeHtml(id)}">${labelOf(id)}</button>`;
+  const comparePair = e => `<button type="button" data-pair="${e._idx}">두 처방 비교</button>`;
+  function sourceNote(e) {
+    const url = getSrcUrl(e);
+    const base = e.loc ? "/" + getPath(e.loc).replace(/^docs\//, "") : url;
+    return `<div>${renderMarkdown(getDesc(e) || getScope(e), base)}</div>${studyLink(url, "출처 보기")}`;
+  }
+
+  const concepts = [...DATA.nodes].sort((a,b) => a.label.localeCompare(b.label, "ko"));
+  const endpoints = ["출발", "도착"].map((title, i) => {
+    const box = document.createElement("div");
+    box.innerHTML = `<label>${title} 개념<input class="study-field" type="search" placeholder="이름이나 경혈 코드로 검색"></label>
+      <select class="study-field" aria-label="${title} 개념 선택"></select>`;
+    studyEl("endpoints").append(box);
+    const input = box.querySelector("input"), select = box.querySelector("select");
+    function fill() {
+      const term = input.value.toLowerCase().replace(/\s/g, "");
+      const matches = concepts.filter(n => n._search.replace(/\s/g, "").includes(term));
+      matches.sort((a,b) => Number(b.label === term) - Number(a.label === term));
+      select.replaceChildren(...matches.map(n => new Option(n.label + " · " + DATA.classes[n.type], n.id)));
+      if (!matches.length) select.add(new Option("검색 결과가 없습니다", ""));
+      studyEl("routes-result").replaceChildren();
+    }
+    input.oninput = fill;
+    select.onchange = () => studyEl("routes-result").replaceChildren();
+    return { select, fill };
+  });
+  function findRoutes() {
+    const [a,b] = endpoints.map(item => item.select.value);
+    const result = studyEl("routes-result");
+    if (!a || !b || a === b) {
+      result.textContent = "서로 다른 개념 두 가지를 골라 주세요.";
+      return;
+    }
+    const paths = shortestPaths(a,b);
+    if (!paths.length) {
+      result.textContent = "현재 자료에서 두 개념을 잇는 경로를 찾지 못했습니다.";
+      return;
+    }
+    result.innerHTML = `<p>최단 거리 ${paths[0].length-1}단계 · 최대 세 경로를 보여드립니다. 개념을 누르면 지도로 돌아갑니다.</p>` +
+      paths.map((path, i) => `<article class="study-card"><strong>경로 ${i+1}</strong><br>` +
+        path.map((id,j) => {
+          const steps = adj.get(id).filter(r => r.otherId === path[j+1]).map(r => {
+            const e = DATA.edges[r.edgeIdx];
+            return `<details><summary>${e.s === id ? "↓" : "↑"} ${escapeHtml(DATA.predicates[e.p])} · ${EV_META[e._ev].label}</summary>
+              ${sourceNote(e)} ${nodeById.get(e.s).type === "Formula" && nodeById.get(e.o).type === "Formula" ? comparePair(e) : ""}</details>`;
+          });
+          return studyNode(id) + steps.join("");
+        }).join("") + "</article>").join("");
+  }
+  studyEl("find-route").onclick = findRoutes;
+
+  // Only explicit changes in the text define a lineage, never herb overlap.
+  const changes = {explicitAddition:"가미", explicitRemoval:"약재를 뺌", explicitDoseIncrease:"증량"};
+  const lineage = DATA.edges.filter(e => Object.hasOwn(changes,e.p));
+  const roots = [...new Set(lineage.map(e => e.s))].filter(id => !lineage.some(e => e.o === id));
+  const familySelect = studyEl("family-select");
+  roots.sort((a,b) => nodeById.get(a).label.localeCompare(nodeById.get(b).label, "ko"));
+  for (const id of roots) familySelect.add(new Option(nodeById.get(id).label, id));
+  if (roots.includes("sijunzi-shifang")) familySelect.value = "sijunzi-shifang";
+  function familyTree(id, seen = []) {
+    if (seen.includes(id)) return "";
+    const branches = lineage.filter(e => e.s === id);
+    const siblings = branches.length === 2 ?
+      `<button type="button" data-siblings="${escapeHtml(id)}">두 갈래 비교</button>` : "";
+    return branches.map(e =>
+      `<div class="study-branch"><div class="study-step">↓ ${changes[e.p]} · ${studyNode(e.o)}</div>
+        ${seen.some(parent => lineage.some(r => r.s === parent && r.o === id && r.d === e.d))
+          ? studyLink(getSrcUrl(e), "출처 보기") : sourceNote(e)}
+        ${comparePair(e)}${familyTree(e.o, [...seen,id])}</div>`).join("") + siblings;
+  }
+  familySelect.onchange = () => {
+    studyEl("family-tree").innerHTML = `<div class="study-card">${studyNode(familySelect.value)}${familyTree(familySelect.value)}</div>`;
+  };
+  function studyView(family) {
+    studyEl("routes").hidden = family;
+    studyEl("families").hidden = !family;
+    studyEl("route-tab").setAttribute("aria-pressed", String(!family));
+    studyEl("family-tab").setAttribute("aria-pressed", String(family));
+    study.scrollTop = 0;
+  }
+  studyEl("route-tab").onclick = () => studyView(false);
+  studyEl("family-tab").onclick = () => studyView(true);
+  studyEl("study-close").onclick = () => study.close();
+  studyEl("study-open").onclick = () => {
+    if (!endpoints[0].select.length) {
+      endpoints.forEach(item => item.fill());
+      endpoints[0].select.value = state.selectedNodeId || state.rootId;
+      endpoints[1].select.value = endpoints[0].select.value === "ginseng" ? "sinking-middle-qi" : "ginseng";
+      familySelect.onchange();
+      findRoutes();
+    }
+    study.showModal();
+  };
+  function showPair(e) {
+    state.cmpDraftA = e.s;
+    state.cmpDraftB = e.o;
+    openCompareModal();
+  }
+  study.onclick = event => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    if (button.dataset.focus) {
+      study.close();
+      focusNodeAsRoot(button.dataset.focus);
+    } else if (button.dataset.siblings) {
+      const [a,b] = lineage.filter(e => e.s === button.dataset.siblings);
+      study.close();
+      showPair({s:a.o, o:b.o});
+    } else if (button.dataset.pair) {
+      study.close();
+      showPair(DATA.edges[button.dataset.pair]);
+    }
+  };
+
+  const pairSelect = studyEl("clinical-pairs");
+  pairSelect.add(new Option("처방 두 가지를 직접 고르거나 감별 기록을 선택하세요", ""));
+  DATA.edges.filter(e => e.p === "differentiatesFormula")
+    .map(e => new Option(nodeById.get(e.s).label + " ↔ " + nodeById.get(e.o).label, e._idx))
+    .sort((a,b) => a.text.localeCompare(b.text,"ko")).forEach(option => pairSelect.add(option));
+  pairSelect.onchange = () => {
+    if (pairSelect.value) {
+      showPair(DATA.edges[pairSelect.value]);
+      cmpResult.scrollIntoView({block:"start"});
+    }
+  };
+  let doseProfiles;
+  function clinicalCard(node) {
+    const records = adj.get(node.id).map(r => DATA.edges[r.edgeIdx]).filter(e =>
+      e.s === node.id && ["hasTraditionalPatternContext","recordsHerbAdjustment","formulaOfConstitution"].includes(e.p));
+    return `<article class="study-card"><strong>${labelOf(node.id)}</strong>
+      <p>${escapeHtml(node.def || "")}</p>
+      ${records.map(e => `<details><summary>${escapeHtml(DATA.predicates[e.p])} · ${labelOf(e.o)}</summary>${sourceNote(e)}</details>`).join("")}
+      <div data-dose="${escapeHtml(node.id)}"></div>${studyLink(node.page, "관련 문서")}</article>`;
+  }
+  async function fillDoses() {
+    try {
+      doseProfiles ||= fetch("../assets/ai/formula-dose-profiles.json").then(r => r.json());
+      const {profiles} = await doseProfiles;
+      for (const slot of cmpResult.querySelectorAll("[data-dose]")) {
+        const record = profiles.find(p => p.record.formula_id === slot.dataset.dose)?.record;
+        if (record) slot.innerHTML = `<details><summary>원문 약량 · ${escapeHtml(record.edition)}</summary>
+          <p>${escapeHtml(record.quote)}</p>원서에 적힌 한 제의 분량입니다. ${studyLink(record.primary_source,"원문")}</details>`;
+      }
+    } catch { doseProfiles = null; } // Optional supplement; keep local comparison usable offline.
+  }
+
   function renderCompareModal() {
     const nA = nodeById.get(state.cmpDraftA);
     const nB = nodeById.get(state.cmpDraftB);
     if (!nA || !nB) return;
-    cmpSelA.textContent = `${nA.label} (본초 ${(herbsByFormula.get(nA.id) || new Map()).size}미)`;
-    cmpSelB.textContent = `${nB.label} (본초 ${(herbsByFormula.get(nB.id) || new Map()).size}미)`;
+    function selectedLabel(n) {
+      const count = herbsByFormula.get(n.id)?.size;
+      return n.label + (count ? ` (본초 ${count}미)` : " (구성 미등록)");
+    }
+    cmpSelA.textContent = selectedLabel(nA);
+    cmpSelB.textContent = selectedLabel(nB);
 
     const cmp = computeComparison(nA.id, nB.id);
     const herbChip = id => {
@@ -1467,55 +1648,63 @@
     const nameB = nB.label.split("—")[0].trim();
 
     const html = [];
-    html.push(`<div class="cmp-metrics">
-      <div class="cmp-metric-card shared"><div class="cmp-metric-val">${cmp.shared.size}</div><div class="cmp-metric-lbl">공통 본초</div></div>
-      <div class="cmp-metric-card only-a"><div class="cmp-metric-val">${cmp.onlyA.size}</div><div class="cmp-metric-lbl">${escapeHtml(nameA)} 단독</div></div>
-      <div class="cmp-metric-card only-b"><div class="cmp-metric-val">${cmp.onlyB.size}</div><div class="cmp-metric-lbl">${escapeHtml(nameB)} 단독</div></div>
-      <div class="cmp-metric-card"><div class="cmp-metric-val">${cmp.jaccard}%</div><div class="cmp-metric-lbl">본초 유사도 (Jaccard)</div></div>
-    </div>`);
-
-    // Subtle Elegant Venn SVG (generous center lens)
-    html.push(`<div class="cmp-venn-wrap">
-      <svg viewBox="0 0 360 132" width="350" height="128" aria-label="두 처방 본초 교집합 다이어그램">
-        <circle cx="144" cy="66" r="56" fill="var(--cmp-a)" fill-opacity="0.16" stroke="var(--cmp-a)" stroke-width="1.8" />
-        <circle cx="216" cy="66" r="56" fill="var(--cmp-b)" fill-opacity="0.16" stroke="var(--cmp-b)" stroke-width="1.8" />
-        <text x="116" y="62" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="18" font-weight="700" fill="var(--cmp-a)">${cmp.onlyA.size}</text>
-        <text x="116" y="80" text-anchor="middle" font-size="10" fill="var(--text-muted)">A 단독</text>
-        <text x="180" y="62" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="22" font-weight="700" fill="var(--cmp-shared)">${cmp.shared.size}</text>
-        <text x="180" y="81" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--cmp-shared)">공통</text>
-        <text x="244" y="62" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="18" font-weight="700" fill="var(--cmp-b)">${cmp.onlyB.size}</text>
-        <text x="244" y="80" text-anchor="middle" font-size="10" fill="var(--text-muted)">B 단독</text>
-      </svg>
-    </div>`);
-
-    html.push(`<div class="cmp-cols">
-      <div class="cmp-col only-a"><h3><span>${escapeHtml(nameA)} 단독</span><span class="mono-meta">${cmp.onlyA.size}</span></h3>
-        <div class="herb-tag-list">${cmp.onlyA.size ? Array.from(cmp.onlyA).map(herbChip).join("") : '<span class="mono-meta">없음</span>'}</div>
-      </div>
-      <div class="cmp-col shared"><h3><span>공통 본초</span><span class="mono-meta">${cmp.shared.size}</span></h3>
-        <div class="herb-tag-list">${cmp.shared.size ? Array.from(cmp.shared).map(herbChip).join("") : '<span class="mono-meta">공통 약미 없음</span>'}</div>
-      </div>
-      <div class="cmp-col only-b"><h3><span>${escapeHtml(nameB)} 단독</span><span class="mono-meta">${cmp.onlyB.size}</span></h3>
-        <div class="herb-tag-list">${cmp.onlyB.size ? Array.from(cmp.onlyB).map(herbChip).join("") : '<span class="mono-meta">없음</span>'}</div>
-      </div>
-    </div>`);
-
-    if (cmp.directEdges.length) {
-      for (const de of cmp.directEdges) {
-        const desc = getDesc(de);
-        const src = getSrcUrl(de);
-        html.push(`<div class="cmp-note-box">
-          <strong>온톨로지 직접 비교 · ${escapeHtml(DATA.predicates[de.p] || de.p)}</strong>
-          <div>${desc ? renderMarkdown(desc, de.loc ? "/" + getPath(de.loc).replace(/^docs\//, "") : src) : escapeHtml(getScope(de))}</div>
-        </div>`);
-      }
+    const pair = cmp.directEdges.find(e => e.p === "differentiatesFormula");
+    pairSelect.value = pair ? String(pair._idx) : "";
+    for (const de of cmp.directEdges) {
+      html.push(`<div class="study-card"><strong>${de.p === "differentiatesFormula" ? "임상 감별" : escapeHtml(DATA.predicates[de.p])}</strong>
+        ${sourceNote(de)}</div>`);
     }
-
-    if (cmp.shared.size === 0 && cmp.onlyA.size === 0 && cmp.onlyB.size === 0) {
-      html.push(`<div class="cmp-note-box"><strong>구성 정보 안내</strong>선택한 두 수록형에는 현재 온톨로지에 개별 <code>구성 본초</code> 연결이 등록되어 있지 않습니다 (명칭 언급형 등).</div>`);
+    const common = lineage.find(e => e.o === nA.id && nA !== nB &&
+      lineage.some(other => other.s === e.s && other.o === nB.id));
+    if (common) {
+      const notes = [nA,nB].map(n => {
+        const edge = lineage.find(e => e.s === common.s && e.o === n.id);
+        return `<div><strong>${labelOf(n.id)}</strong>${sourceNote(edge)}</div>`;
+      });
+      html.push(`<div class="study-card"><strong>같은 원방에서 갈라진 두 처방 · ${labelOf(common.s)}</strong>
+        <div class="study-grid">${notes.join("")}</div></div>`);
     }
+    if (!common && !cmp.directEdges.length) html.push("<p class='study-label'>두 수록형을 직접 감별한 기록은 없습니다. 각 처방의 출전과 병증을 함께 살펴보세요.</p>");
+    html.push(`<div class="study-grid">${clinicalCard(nA)}${clinicalCard(nB)}</div>`);
+    if (!cmp.mapA.size || !cmp.mapB.size) {
+      html.push('<p class="cmp-note-box">구성 본초가 등록되지 않은 수록형이 있어 유사도와 약재 차이를 계산할 수 없습니다.</p>');
+    } else {
+      html.push(`<div class="cmp-metrics">
+        <div class="cmp-metric-card shared"><div class="cmp-metric-val">${cmp.shared.size}</div><div class="cmp-metric-lbl">공통 본초</div></div>
+        <div class="cmp-metric-card only-a"><div class="cmp-metric-val">${cmp.onlyA.size}</div><div class="cmp-metric-lbl">${escapeHtml(nameA)} 단독</div></div>
+        <div class="cmp-metric-card only-b"><div class="cmp-metric-val">${cmp.onlyB.size}</div><div class="cmp-metric-lbl">${escapeHtml(nameB)} 단독</div></div>
+        <div class="cmp-metric-card"><div class="cmp-metric-val">${cmp.jaccard}%</div><div class="cmp-metric-lbl">본초 유사도 (Jaccard)</div></div>
+      </div>`);
 
+      // Subtle Elegant Venn SVG (generous center lens)
+      html.push(`<div class="cmp-venn-wrap">
+        <svg viewBox="0 0 360 132" width="350" height="128" aria-label="두 처방 본초 교집합 다이어그램">
+          <circle cx="144" cy="66" r="56" fill="var(--cmp-a)" fill-opacity="0.16" stroke="var(--cmp-a)" stroke-width="1.8" />
+          <circle cx="216" cy="66" r="56" fill="var(--cmp-b)" fill-opacity="0.16" stroke="var(--cmp-b)" stroke-width="1.8" />
+          <text x="116" y="62" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="18" font-weight="700" fill="var(--cmp-a)">${cmp.onlyA.size}</text>
+          <text x="116" y="80" text-anchor="middle" font-size="10" fill="var(--text-muted)">A 단독</text>
+          <text x="180" y="62" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="22" font-weight="700" fill="var(--cmp-shared)">${cmp.shared.size}</text>
+          <text x="180" y="81" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--cmp-shared)">공통</text>
+          <text x="244" y="62" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="18" font-weight="700" fill="var(--cmp-b)">${cmp.onlyB.size}</text>
+          <text x="244" y="80" text-anchor="middle" font-size="10" fill="var(--text-muted)">B 단독</text>
+        </svg>
+      </div>`);
+
+      html.push(`<div class="cmp-cols">
+        <div class="cmp-col only-a"><h3><span>${escapeHtml(nameA)} 단독</span><span class="mono-meta">${cmp.onlyA.size}</span></h3>
+          <div class="herb-tag-list">${cmp.onlyA.size ? Array.from(cmp.onlyA).map(herbChip).join("") : '<span class="mono-meta">없음</span>'}</div>
+        </div>
+        <div class="cmp-col shared"><h3><span>공통 본초</span><span class="mono-meta">${cmp.shared.size}</span></h3>
+          <div class="herb-tag-list">${cmp.shared.size ? Array.from(cmp.shared).map(herbChip).join("") : '<span class="mono-meta">공통 약미 없음</span>'}</div>
+        </div>
+        <div class="cmp-col only-b"><h3><span>${escapeHtml(nameB)} 단독</span><span class="mono-meta">${cmp.onlyB.size}</span></h3>
+          <div class="herb-tag-list">${cmp.onlyB.size ? Array.from(cmp.onlyB).map(herbChip).join("") : '<span class="mono-meta">없음</span>'}</div>
+        </div>
+      </div>`);
+
+    }
     cmpResult.innerHTML = html.join("");
+    fillDoses();
     cmpResult.querySelectorAll("[data-jump-herb]").forEach(btn => {
       btn.addEventListener("click", () => {
         closeCompareModal();
@@ -1553,6 +1742,7 @@
 
   function openCompareModal() {
     compareModal.hidden = false;
+    compareModal.querySelector(".compare-body").scrollTop = 0;
     renderCompareModal();
   }
   function closeCompareModal() { compareModal.hidden = true; }
@@ -1589,7 +1779,8 @@
     banner.hidden = false;
     const nA = nodeById.get(cmp.aId), nB = nodeById.get(cmp.bId);
     document.getElementById("compare-mode-summary").textContent =
-      `${nA.label.split("—")[0].trim()} ↔ ${nB.label.split("—")[0].trim()} · 공통 ${cmp.shared.size}미 (${cmp.jaccard}%)`;
+      `${nA.label.split("—")[0].trim()} ↔ ${nB.label.split("—")[0].trim()} · ` +
+      (cmp.mapA.size && cmp.mapB.size ? `공통 ${cmp.shared.size}미 (${cmp.jaccard}%)` : "구성 자료 부족");
     buildSubgraph();
     renderInspector();
   });
@@ -1726,6 +1917,7 @@
 
   // Keyboard shortcuts
   window.addEventListener("keydown", e => {
+    if (study.open) return;
     if (e.key === "Escape") {
       if (!compareModal.hidden) closeCompareModal();
       else searchResults.hidden = true;
