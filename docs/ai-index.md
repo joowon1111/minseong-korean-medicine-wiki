@@ -32,6 +32,8 @@ last_reviewed: '2026-09-02'
 | 논문과 임상근거를 확인하고 싶어요 | [연구·근거 통합 안내](portal/evidence.md) |
 | 매일 짧게 읽고 생활·학습으로 이어가고 싶어요 | [오늘의 한의학](daily-korean-medicine/index.md) · [양생·치미병](yangsaeng/index.md) |
 | 영어로 한의학을 처음 알아보고 싶어요 | [Korean Medicine Guide](korean-medicine-guide/index.md) |
+| 한의학 용어의 뜻과 출처를 확인하고 싶어요 | [한의학 지식지도 개념 색인](network/map-index.html)에서 [족삼리](network/map-index.html#st36)처럼 각 항목의 고유 주소를 복사할 수 있습니다. ‘관계와 출처’를 펼치면 근거가 되는 본문으로 이어집니다. |
+| 같은 이름의 처방은 어떻게 구분하나요? | [《국방》 사군자탕](network/map-index.html#sijunzi-guofang)과 [《시방가괄》 사군자탕](network/map-index.html#sijunzi-shifang)처럼 출전별로 항목을 나눴습니다. 구성과 분량을 인용할 때는 해당 수록형의 본문을 확인하세요. |
 | 증상에서 변증을 찾고 처방 계보와 감별 기록, 고전 원문과 풀이를 함께 보고 싶어요 | [한의학 지식지도](network/map.html) · [개념 간 연결 경로와 출처 확인 방법](ai/site-structure.md#knowledge-map) |
 | 전체 지식망을 한눈에 보고 싶어요 | [전체 둘러보기](portal/maps.md) |
 
