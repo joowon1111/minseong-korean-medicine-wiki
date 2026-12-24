@@ -893,7 +893,7 @@
         },
         {
           "label": "배합 예",
-          "value": "대승기탕 — 대황·망초·후박 — 공하·연견과 행기제만을 결합해 양명부실의 비만조실을 다룸 / 소승기탕 — 대황·후박 — 망초 없이 대황·후박·지실로 복만과 열결을 다루는 구조"
+          "value": "배농산·배농산급탕 — 작약·길경 — 파기산결을 창옹의 경결과 종통에 배합; 고전의 16枚와 후대 제제량을 구분 / 대승기탕 — 대황·망초·후박 — 공하·연견과 행기제만을 결합해 양명부실의 비만조실을 다룸"
         }
       ],
       "source": "/herbs/citrus-immature/",
@@ -2561,7 +2561,7 @@
         },
         {
           "label": "배합 예",
-          "value": "은교산 — 금은화·연교·우방자·박하 — 풍열 초기의 인후 불편에서 선폐이인 / 상국음 — 상엽·국화·행인 — 비교적 가벼운 풍온의 기침에서 폐기를 펴고 담 배출을 보조"
+          "value": "배농산급탕 — 지실·작약 및 감초·생강류·대조 — 배농산과 배농탕의 공통 약미로, 창옹에서 배농·소통을 맡는 핵심 / 십미패독탕 — 시호·방풍·복령 등 — 초기 피부의 종통·풍습을 함께 살피는 배합"
         }
       ],
       "source": "/herbs/platycodon/",
@@ -8566,16 +8566,16 @@
           "source": "/herbs/polygala/"
         },
         {
-          "text": "시호(柴胡)",
-          "owner": "시호(柴胡)",
-          "ownerId": "herb-bupleurum",
-          "source": "/herbs/bupleurum/"
-        },
-        {
           "text": "길경(桔梗)",
           "owner": "길경(桔梗)",
           "ownerId": "herb-platycodon",
           "source": "/herbs/platycodon/"
+        },
+        {
+          "text": "시호(柴胡)",
+          "owner": "시호(柴胡)",
+          "ownerId": "herb-bupleurum",
+          "source": "/herbs/bupleurum/"
         }
       ],
       "answer": 0,
@@ -9427,16 +9427,16 @@
       "context": "생약명: Bupleuri Radix",
       "options": [
         {
-          "text": "길경(桔梗)",
-          "owner": "길경(桔梗)",
-          "ownerId": "herb-platycodon",
-          "source": "/herbs/platycodon/"
-        },
-        {
           "text": "목향(木香)",
           "owner": "목향(木香)",
           "ownerId": "herb-aucklandia",
           "source": "/herbs/aucklandia/"
+        },
+        {
+          "text": "길경(桔梗)",
+          "owner": "길경(桔梗)",
+          "ownerId": "herb-platycodon",
+          "source": "/herbs/platycodon/"
         },
         {
           "text": "시호(柴胡)",
@@ -10821,19 +10821,19 @@
           "source": "/herbs/bombyx-batryticatus/"
         },
         {
-          "text": "지실(枳實)",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
-        },
-        {
           "text": "자소자·소자(紫蘇子)",
           "owner": "자소자·소자(紫蘇子)",
           "ownerId": "herb-perilla-fruit",
           "source": "/herbs/perilla-fruit/"
+        },
+        {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "지실(枳實) — 전통 효능: 파기소적, 화담산비",
       "source": "/herbs/citrus-immature/"
     },
@@ -16330,6 +16330,12 @@
       "context": "전통 효능: 소간파기·소적화체",
       "options": [
         {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
           "text": "청피(靑皮)",
           "owner": "청피(靑皮)",
           "ownerId": "herb-green-citrus-peel",
@@ -16346,15 +16352,9 @@
           "owner": "향부자(香附子)",
           "ownerId": "herb-cyperus",
           "source": "/herbs/cyperus/"
-        },
-        {
-          "text": "지실(枳實)",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "청피(靑皮) — 전통 효능: 소간파기·소적화체",
       "source": "/herbs/green-citrus-peel/"
     },
@@ -16923,19 +16923,19 @@
           "source": "/herbs/amomum/"
         },
         {
-          "text": "지실(枳實)",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
-        },
-        {
           "text": "산사(山楂)",
           "owner": "산사(山楂)",
           "ownerId": "herb-hawthorn",
           "source": "/herbs/hawthorn/"
+        },
+        {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "산사(山楂) — 생약명: Crataegi Fructus",
       "source": "/herbs/hawthorn/"
     },
@@ -21564,6 +21564,12 @@
       "context": "전통 효능: 강기소담·평천·윤장",
       "options": [
         {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
           "text": "자소자·소자(紫蘇子)",
           "owner": "자소자·소자(紫蘇子)",
           "ownerId": "herb-perilla-fruit",
@@ -21576,19 +21582,13 @@
           "source": "/herbs/raphanus-seed/"
         },
         {
-          "text": "지실(枳實)",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
-        },
-        {
           "text": "후박(厚朴)",
           "owner": "후박(厚朴)",
           "ownerId": "herb-magnolia-bark",
           "source": "/herbs/magnolia-bark/"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "자소자·소자(紫蘇子) — 전통 효능: 강기소담·평천·윤장",
       "source": "/herbs/perilla-fruit/"
     },
@@ -22848,19 +22848,19 @@
           "source": "/herbs/green-citrus-peel/"
         },
         {
-          "text": "길경(桔梗)",
-          "owner": "길경(桔梗)",
-          "ownerId": "herb-platycodon",
-          "source": "/herbs/platycodon/"
-        },
-        {
           "text": "진피(陳皮)",
           "owner": "진피(陳皮)",
           "ownerId": "herb-citrus-peel",
           "source": "/herbs/citrus-peel/"
+        },
+        {
+          "text": "길경(桔梗)",
+          "owner": "길경(桔梗)",
+          "ownerId": "herb-platycodon",
+          "source": "/herbs/platycodon/"
         }
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "길경(桔梗) — 전통 효능: 선폐(宣肺) · 이인(利咽) · 거담(祛痰) · 배농(排膿)",
       "source": "/herbs/platycodon/"
     },
@@ -22987,6 +22987,12 @@
           "source": "/herbs/polygala/"
         },
         {
+          "text": "길경(桔梗)",
+          "owner": "길경(桔梗)",
+          "ownerId": "herb-platycodon",
+          "source": "/herbs/platycodon/"
+        },
+        {
           "text": "목향(木香)",
           "owner": "목향(木香)",
           "ownerId": "herb-aucklandia",
@@ -22997,12 +23003,6 @@
           "owner": "시호(柴胡)",
           "ownerId": "herb-bupleurum",
           "source": "/herbs/bupleurum/"
-        },
-        {
-          "text": "길경(桔梗)",
-          "owner": "길경(桔梗)",
-          "ownerId": "herb-platycodon",
-          "source": "/herbs/platycodon/"
         }
       ],
       "answer": 0,
@@ -23060,16 +23060,16 @@
           "source": "/herbs/massa-medicata-fermentata/"
         },
         {
-          "text": "반하(半夏)",
-          "owner": "반하(半夏)",
-          "ownerId": "herb-pinellia",
-          "source": "/herbs/pinellia/"
-        },
-        {
           "text": "길경(桔梗)",
           "owner": "길경(桔梗)",
           "ownerId": "herb-platycodon",
           "source": "/herbs/platycodon/"
+        },
+        {
+          "text": "반하(半夏)",
+          "owner": "반하(半夏)",
+          "ownerId": "herb-pinellia",
+          "source": "/herbs/pinellia/"
         },
         {
           "text": "원지(遠志)",
@@ -24261,6 +24261,12 @@
           "source": "/herbs/polygala/"
         },
         {
+          "text": "지실(枳實)",
+          "owner": "지실(枳實)",
+          "ownerId": "herb-citrus-immature",
+          "source": "/herbs/citrus-immature/"
+        },
+        {
           "text": "나복자(萊菔子·蘿蔔子)",
           "owner": "나복자(萊菔子·蘿蔔子)",
           "ownerId": "herb-raphanus-seed",
@@ -24271,15 +24277,9 @@
           "owner": "산사(山楂)",
           "ownerId": "herb-hawthorn",
           "source": "/herbs/hawthorn/"
-        },
-        {
-          "text": "지실(枳實)",
-          "owner": "지실(枳實)",
-          "ownerId": "herb-citrus-immature",
-          "source": "/herbs/citrus-immature/"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "나복자(萊菔子·蘿蔔子) — 생약명: Raphani Semen",
       "source": "/herbs/raphanus-seed/"
     },
