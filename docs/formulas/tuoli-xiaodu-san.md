@@ -30,6 +30,8 @@ search_primary_queries: [탁리소독산, 탁리소독음, 탁리소독산 구�
 
 | 비교 처방 | 구성·증후의 차이 |
 |---|---|
+| [배농산급탕](baenongsan-geup-tang.md) | 길경·지실·작약으로 국소 경결·종통과 배농을 살피며 탁리소독산의 보기양혈 구조와 구분 |
+| [오미소독음](wuwei-xiaodu-yin.md) · [선방활명음](xianfang-huoming-yin.md) | 열독과 기혈 울체가 뚜렷한 초기 창양의 배합을 비교 |
 | [십전대보탕](shi-quan-da-bu-tang.md) | 기혈 회복을 중심으로 하며 국소 소독 약미의 구성이 다름 |
 | [소풍산](xiaofeng-san.md) | 가려움·피부 풍습열의 처방군과 옹저 회복의 문맥을 구분 |
 

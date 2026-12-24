@@ -13088,6 +13088,97 @@
         "지백지황환",
         "知柏八味丸"
       ]
+    },
+    {
+      "id": "painong-san-jinkui",
+      "type": "Formula",
+      "label": "배농산 — 금궤요략 3미 수록형",
+      "page": "formulas/baenongsan-geup-tang.md#painong-san",
+      "definition": "지실 十六枚·작약 六分·길경 二分의 산제와 계자황 조복 기록. 분량의 비교는 출전·단위·포제를 구분한다.",
+      "aliases": [
+        "배농산",
+        "排膿散"
+      ]
+    },
+    {
+      "id": "painong-tang-jinkui",
+      "type": "Formula",
+      "label": "배농탕 — 금궤요략 4미 수록형",
+      "page": "formulas/baenongsan-geup-tang.md#painong-tang",
+      "definition": "감초·길경·생강·대조를 달이는 4미 처방.",
+      "aliases": [
+        "배농탕",
+        "排膿湯"
+      ]
+    },
+    {
+      "id": "baenongsan-geup-tang-combination",
+      "type": "Formula",
+      "label": "배농산급탕 — 후대 합방 계보",
+      "page": "formulas/baenongsan-geup-tang.md#lineage",
+      "definition": "금궤요략 배농산과 배농탕의 후대 합방. 현대 제품별 원료·약량은 각각 확인한다.",
+      "aliases": [
+        "배농산급탕",
+        "排膿散及湯",
+        "배농산 급탕"
+      ]
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947",
+      "type": "Formula",
+      "label": "배농산급탕 — 국내 품목 200804947",
+      "page": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "definition": "식약처 배노신캡슐의 추출 원료 6미 수록형, 건강 표기.",
+      "aliases": [
+        "배농산급탕",
+        "배노신캡슐"
+      ]
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122",
+      "type": "Formula",
+      "label": "배농산급탕 — 일본 TJ-122",
+      "page": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "definition": "PMDA 첨부문서의 6미 추출 원료와 쇼쿄 규격.",
+      "aliases": [
+        "배농산급탕",
+        "Hainosankyuto",
+        "TJ-122"
+      ]
+    },
+    {
+      "id": "ginger-jp-shokyo",
+      "type": "Herb",
+      "label": "쇼쿄 — 일본 약전 생강",
+      "page": "herbs/dried-ginger.md#processing-identity",
+      "definition": "일본 약전의 건조 생강 근경. 신선 생강 및 열처리한 칸쿄와 구분.",
+      "aliases": [
+        "ショウキョウ",
+        "生姜"
+      ]
+    },
+    {
+      "id": "jinkui-18-006",
+      "type": "ClassicalPassage",
+      "label": "금궤요략 18.6 배농산·배농탕",
+      "page": "classics/jinkui-yaolue/chapters/sores-abscess.md#clause-18-006",
+      "definition": "창옹 편에 두 처방과 조제법이 기록된 조문.",
+      "aliases": [
+        "排膿散方",
+        "排膿湯方"
+      ]
+    },
+    {
+      "id": "pattern-suppurative-congealing",
+      "type": "Pattern",
+      "label": "창옹의 옹농내결·기혈울체",
+      "page": "conditions/skin-abscess.md#patterns",
+      "definition": "창옹에서 국소 경결·종통·농의 형성을 살피는 전통 변증 맥락. 실제 농집 여부는 진찰로 확인.",
+      "aliases": [
+        "옹농내결",
+        "癰膿內結",
+        "기혈울체"
+      ]
     }
   ],
   "predicates": {
@@ -48578,6 +48669,222 @@
       "source": "formulas/liuwei-dihuang-wan.md#zhibai-branches",
       "scope": "자음강화 문헌 대조. 상화가 성할 때 지모 가미.",
       "quote": "《만병회춘》 육미지황환은 음이 상해 상화가 성한 경우 황백과 지모를 각 三兩 더합니다."
+    },
+    {
+      "id": "painong-san-jinkui--containsHerb--citrus-immature",
+      "subject": "painong-san-jinkui",
+      "predicate": "containsHerb",
+      "object": "citrus-immature",
+      "source": "formulas/baenongsan-geup-tang.md#painong-san",
+      "scope": "금궤요략 18편 3미 산제. 지실 十六枚, 작약 六分, 길경 二分. 천금요방 규칙을 적용한 8:6:2는 후대 문헌을 대조한 제조 비율 해석이며 계자황 조복은 별도이다.",
+      "quote": "| [지실](../herbs/citrus-immature.md) · 枳實 | 十六枚 | 파기산결(破氣散結), 국소의 경결과 긴장을 살핌 |"
+    },
+    {
+      "id": "painong-san-jinkui--containsHerb--shaoyao-source-name",
+      "subject": "painong-san-jinkui",
+      "predicate": "containsHerb",
+      "object": "shaoyao-source-name",
+      "source": "formulas/baenongsan-geup-tang.md#painong-san",
+      "scope": "금궤요략 18편 3미 산제. 지실 十六枚, 작약 六分, 길경 二分. 천금요방 규칙을 적용한 8:6:2는 후대 문헌을 대조한 제조 비율 해석이며 계자황 조복은 별도이다.",
+      "quote": "| [작약](../herbs/white-peony.md#processing) · 芍藥 | 六分 | 화혈·완급지통, 기혈의 울체와 당기는 통증을 살핌 |"
+    },
+    {
+      "id": "painong-san-jinkui--containsHerb--platycodon",
+      "subject": "painong-san-jinkui",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/baenongsan-geup-tang.md#painong-san",
+      "scope": "금궤요략 18편 3미 산제. 지실 十六枚, 작약 六分, 길경 二分. 천금요방 규칙을 적용한 8:6:2는 후대 문헌을 대조한 제조 비율 해석이며 계자황 조복은 별도이다.",
+      "quote": "| [길경](../herbs/platycodon.md) · 桔梗 | 二分 | 선폐·배농, 기의 소통과 농성 병변의 배출 방향 |"
+    },
+    {
+      "id": "painong-tang-jinkui--containsHerb--licorice",
+      "subject": "painong-tang-jinkui",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/baenongsan-geup-tang.md#painong-tang",
+      "scope": "금궤요략 18편 4미 탕제. 감초 二兩, 길경 三兩, 생강 一兩, 대조 十枚의 수록량.",
+      "quote": "| [감초](../herbs/licorice.md) · 甘草 | 二兩 | 완급·조화제약 |"
+    },
+    {
+      "id": "painong-tang-jinkui--containsHerb--platycodon",
+      "subject": "painong-tang-jinkui",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/baenongsan-geup-tang.md#painong-tang",
+      "scope": "금궤요략 18편 4미 탕제. 감초 二兩, 길경 三兩, 생강 一兩, 대조 十枚의 수록량.",
+      "quote": "| [길경](../herbs/platycodon.md) · 桔梗 | 三兩 | 배농·선폐이인 |"
+    },
+    {
+      "id": "painong-tang-jinkui--containsHerb--fresh-ginger",
+      "subject": "painong-tang-jinkui",
+      "predicate": "containsHerb",
+      "object": "fresh-ginger",
+      "source": "formulas/baenongsan-geup-tang.md#painong-tang",
+      "scope": "금궤요략 18편 4미 탕제. 감초 二兩, 길경 三兩, 생강 一兩, 대조 十枚의 수록량.",
+      "quote": "| [생강](../herbs/fresh-ginger.md) · 生薑 | 一兩 | 화위·중초 조화 |"
+    },
+    {
+      "id": "painong-tang-jinkui--containsHerb--jujube-fruit",
+      "subject": "painong-tang-jinkui",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/baenongsan-geup-tang.md#painong-tang",
+      "scope": "금궤요략 18편 4미 탕제. 감초 二兩, 길경 三兩, 생강 一兩, 대조 十枚의 수록량.",
+      "quote": "| [대조](../herbs/jujube-fruit.md) · 大棗 | 十枚 | 보중·영위 조화 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947--containsHerb--platycodon",
+      "subject": "baenongsan-geup-tang-mfds-200804947",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "scope": "국내 식약처 품목 200804947의 1캡슐당 원료 생약량(g). 건조엑스 405mg과 구별. 건강 표기.",
+      "quote": "| [길경](../herbs/platycodon.md) | 0.67 | 선폐배농, 상부와 국소 종통에서 기의 소통을 돕는 약미 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947--containsHerb--citrus-immature",
+      "subject": "baenongsan-geup-tang-mfds-200804947",
+      "predicate": "containsHerb",
+      "object": "citrus-immature",
+      "source": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "scope": "국내 식약처 품목 200804947의 1캡슐당 원료 생약량(g). 건조엑스 405mg과 구별. 건강 표기.",
+      "quote": "| [지실](../herbs/citrus-immature.md) | 0.50 | 파기산결, 단단하게 맺힌 병변의 배합 축 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947--containsHerb--shaoyao-source-name",
+      "subject": "baenongsan-geup-tang-mfds-200804947",
+      "predicate": "containsHerb",
+      "object": "shaoyao-source-name",
+      "source": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "scope": "국내 식약처 품목 200804947의 1캡슐당 원료 생약량(g). 건조엑스 405mg과 구별. 건강 표기.",
+      "quote": "| [작약](../herbs/white-peony.md#processing) | 0.50 | 화혈·완급지통, 국소 긴장과 압통의 감별 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947--containsHerb--licorice",
+      "subject": "baenongsan-geup-tang-mfds-200804947",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "scope": "국내 식약처 품목 200804947의 1캡슐당 원료 생약량(g). 건조엑스 405mg과 구별. 건강 표기.",
+      "quote": "| [감초](../herbs/licorice.md) | 0.50 | 완급 및 제약 조화 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947--containsHerb--jujube-fruit",
+      "subject": "baenongsan-geup-tang-mfds-200804947",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "scope": "국내 식약처 품목 200804947의 1캡슐당 원료 생약량(g). 건조엑스 405mg과 구별. 건강 표기.",
+      "quote": "| [대조(대추)](../herbs/jujube-fruit.md) | 0.50 | 보중·조화영위 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-mfds-200804947--containsHerb--dried-ginger",
+      "subject": "baenongsan-geup-tang-mfds-200804947",
+      "predicate": "containsHerb",
+      "object": "dried-ginger",
+      "source": "formulas/baenongsan-geup-tang.md#korean-extract",
+      "scope": "국내 식약처 품목 200804947의 1캡슐당 원료 생약량(g). 건조엑스 405mg과 구별. 건강 표기.",
+      "quote": "| [건강](../herbs/dried-ginger.md) | 0.165 | 중초·생강류 배합을 보완하는 국내 제제 표기 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122--containsHerb--platycodon",
+      "subject": "baenongsan-geup-tang-tj122",
+      "predicate": "containsHerb",
+      "object": "platycodon",
+      "source": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "scope": "일본 PMDA TJ-122 과립 7.5g 중 건조엑스 4.5g의 추출 원료 비율. 일본 약전 쇼쿄는 건조 생강.",
+      "quote": "| 길경(キキョウ) | 4.0 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122--containsHerb--shaoyao-source-name",
+      "subject": "baenongsan-geup-tang-tj122",
+      "predicate": "containsHerb",
+      "object": "shaoyao-source-name",
+      "source": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "scope": "일본 PMDA TJ-122 과립 7.5g 중 건조엑스 4.5g의 추출 원료 비율. 일본 약전 쇼쿄는 건조 생강.",
+      "quote": "| 작약(シャクヤク) | 3.0 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122--containsHerb--licorice",
+      "subject": "baenongsan-geup-tang-tj122",
+      "predicate": "containsHerb",
+      "object": "licorice",
+      "source": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "scope": "일본 PMDA TJ-122 과립 7.5g 중 건조엑스 4.5g의 추출 원료 비율. 일본 약전 쇼쿄는 건조 생강.",
+      "quote": "| 감초(カンゾウ) | 3.0 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122--containsHerb--jujube-fruit",
+      "subject": "baenongsan-geup-tang-tj122",
+      "predicate": "containsHerb",
+      "object": "jujube-fruit",
+      "source": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "scope": "일본 PMDA TJ-122 과립 7.5g 중 건조엑스 4.5g의 추출 원료 비율. 일본 약전 쇼쿄는 건조 생강.",
+      "quote": "| 대조(タイソウ) | 3.0 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122--containsHerb--citrus-immature",
+      "subject": "baenongsan-geup-tang-tj122",
+      "predicate": "containsHerb",
+      "object": "citrus-immature",
+      "source": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "scope": "일본 PMDA TJ-122 과립 7.5g 중 건조엑스 4.5g의 추출 원료 비율. 일본 약전 쇼쿄는 건조 생강.",
+      "quote": "| 지실(キジツ) | 3.0 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-tj122--containsHerb--ginger-jp-shokyo",
+      "subject": "baenongsan-geup-tang-tj122",
+      "predicate": "containsHerb",
+      "object": "ginger-jp-shokyo",
+      "source": "formulas/baenongsan-geup-tang.md#japanese-extract",
+      "scope": "일본 PMDA TJ-122 과립 7.5g 중 건조엑스 4.5g의 추출 원료 비율. 일본 약전 쇼쿄는 건조 생강.",
+      "quote": "| 쇼쿄(ショウキョウ) | 1.0 |"
+    },
+    {
+      "id": "baenongsan-geup-tang-combination--describesCombinationWith--painong-san-jinkui",
+      "subject": "baenongsan-geup-tang-combination",
+      "predicate": "describesCombinationWith",
+      "object": "painong-san-jinkui",
+      "source": "formulas/baenongsan-geup-tang.md#lineage",
+      "scope": "두 금궤 처방을 후대에 결합한 것으로 전해지는 계보. 원량 단순 합산이나 현대 제제의 동일성 주장이 아니다.",
+      "quote": "《금궤요략》 제18편 [창옹·장옹·침음병맥증병치](../classics/jinkui-yaolue/chapters/sores-abscess.md#clause-18-006)에 배농산과 배농탕이 각각 실려 있습니다. 두 방제의 구체적인 적용 조문은 전승된 처방문에 따로 남아 있지 않습니다. 이후 일본 에도 시대의 의가 요시마스 도도(吉益東洞, 1702–1773)가 두 처방을 합방하여 배농산급탕이라 이름 붙인 것으로 전합니다."
+    },
+    {
+      "id": "baenongsan-geup-tang-combination--describesCombinationWith--painong-tang-jinkui",
+      "subject": "baenongsan-geup-tang-combination",
+      "predicate": "describesCombinationWith",
+      "object": "painong-tang-jinkui",
+      "source": "formulas/baenongsan-geup-tang.md#lineage",
+      "scope": "두 금궤 처방을 후대에 결합한 것으로 전해지는 계보. 원량 단순 합산이나 현대 제제의 동일성 주장이 아니다.",
+      "quote": "《금궤요략》 제18편 [창옹·장옹·침음병맥증병치](../classics/jinkui-yaolue/chapters/sores-abscess.md#clause-18-006)에 배농산과 배농탕이 각각 실려 있습니다. 두 방제의 구체적인 적용 조문은 전승된 처방문에 따로 남아 있지 않습니다. 이후 일본 에도 시대의 의가 요시마스 도도(吉益東洞, 1702–1773)가 두 처방을 합방하여 배농산급탕이라 이름 붙인 것으로 전합니다."
+    },
+    {
+      "id": "jinkui-18-006--recordsFormula--painong-san-jinkui",
+      "subject": "jinkui-18-006",
+      "predicate": "recordsFormula",
+      "object": "painong-san-jinkui",
+      "source": "classics/jinkui-yaolue/chapters/sores-abscess.md#clause-18-006",
+      "scope": "금궤요략 18.6의 독립된 처방 구성 기록. 후대 합방과 구분.",
+      "quote": "배농산은 지실 十六枚·작약 六分·길경 二分의 산제이며, 계자황과 섞는 조복법이 기록되어 있습니다."
+    },
+    {
+      "id": "jinkui-18-006--recordsFormula--painong-tang-jinkui",
+      "subject": "jinkui-18-006",
+      "predicate": "recordsFormula",
+      "object": "painong-tang-jinkui",
+      "source": "classics/jinkui-yaolue/chapters/sores-abscess.md#clause-18-006",
+      "scope": "금궤요략 18.6의 독립된 처방 구성 기록. 후대 합방과 구분.",
+      "quote": "배농탕은 감초 二兩·길경 三兩·생강 一兩·대조 十枚의 탕제입니다."
+    },
+    {
+      "id": "baenongsan-geup-tang-combination--hasTraditionalPatternContext--pattern-suppurative-congealing",
+      "subject": "baenongsan-geup-tang-combination",
+      "predicate": "hasTraditionalPatternContext",
+      "object": "pattern-suppurative-congealing",
+      "source": "formulas/baenongsan-geup-tang.md#pattern",
+      "scope": "전통 창옹의 경결·농 형성·통증 맥락. 농집은 진찰로 확인하고 실제 필요한 배농 등 원인 치료와 함께 평가.",
+      "quote": "| 옹농내결(癰膿內結) | 국소가 단단하다가 가운데가 물렁해지거나 농이 관찰됨 | 배농·산결의 전통 맥락. 실제 농양의 깊이와 배농 필요성 평가 |"
     }
   ]
 }

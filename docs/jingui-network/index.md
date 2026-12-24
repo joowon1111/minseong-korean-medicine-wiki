@@ -49,7 +49,7 @@ last_reviewed: 2026-08-22
 | 15편 · 1–22항 | [황달](../classics/jinkui-yaolue/chapters/jaundice.md) | 곡달·주달·여로달과 한열·허실에 따른 여러 치법을 다룹니다 |
 | 16편 · 1–17항 | [경계·출혈·어혈](../classics/jinkui-yaolue/chapters/bleeding-stasis.md) | 놀람과 두근거림, 코피·토혈·하혈, 어혈의 갈증·안색·복부 소견을 읽습니다 |
 | 17편 · 1–47항 | [구토·얼·하리](../classics/jinkui-yaolue/chapters/vomiting-diarrhea.md) | 구토와 갈증의 선후, 위반·심하비·얼역, 한리·열리·실리·허번을 구별합니다 |
-| 18편 · 1–8항 | [창옹·장옹·침음](../classics/jinkui-yaolue/chapters/sores-abscess.md) | 국소 통증·열감·농의 형성, 복진과 출혈을 통해 옹·금창·침음창을 읽습니다 |
+| 18편 · 1–8항 | [창옹·장옹·침음](../classics/jinkui-yaolue/chapters/sores-abscess.md) | 국소 통증·열감·농의 형성, 복진과 출혈을 살피고 [배농산·배농탕·배농산급탕](../formulas/baenongsan-geup-tang.md#lineage)의 구조와 계보를 비교합니다 |
 | 19편 · 1–8항 | [부궐·전근·산증·회충](../classics/jinkui-yaolue/chapters/limbs-hernia-worms.md) | 보행·사지의 이상, 전근, 음호산, 회충과 회궐을 모은 편입니다 |
 | 20편 · 1–11항 | [부인 임신병](../classics/jinkui-yaolue/chapters/pregnancy.md) | 임신 중 출혈·복통·구토·소변불리·수기를 나누어 읽습니다 |
 | 21편 · 1–11항 | [부인 산후병](../classics/jinkui-yaolue/chapters/postpartum.md) | 산후의 혈·진액 손상에서 경·울모·변비를 이해하고 복통·어혈·외감·하리로 이어갑니다 |

@@ -43,6 +43,8 @@ description: 생강의 해표산한·온중지구와 처방 배합, 건강과의
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
+[금궤요략 배농탕](../formulas/baenongsan-geup-tang.md#painong-tang)은 길경·감초에 생강과 대조를 넣어 중초·영위를 조화하는 배합입니다. 일본 쇼쿄(生姜)의 건조 근경 규격과 국내 배농산급탕 엑스제의 건강 표기는 신선 생강의 사용량과 구분합니다.
+
 ## 함께 구분할 점
 
 생강즙·말린 분말·추출물·탕약은 농도와 제형이 다릅니다. [건강](dried-ginger.md)과 [대조](jujube-fruit.md)를 함께 비교합니다. [홍콩침례대 본초 자료](https://sys01.lib.hkbu.edu.hk/cmed/mmid/detail.php?pid=B00012)

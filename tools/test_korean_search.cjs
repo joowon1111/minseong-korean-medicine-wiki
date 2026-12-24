@@ -263,6 +263,11 @@ test('the complete current archive ranks representative pages first for authored
       ['/conditions/belching/', ['트림', '트름', '잦은트림', '식후 트림', '신트림', '트림이 자주 나오는 이유', '위상부 트림', '위상부트림']],
       ['/formulas/liuwei-dihuang-wan/', ['육미지황환', '육미지황탕', '육미 지황탕', '육미']],
       ['/formulas/bawei-dihuang-wan/', ['팔미지황환', '팔미지황탕', '팔미 지황탕', '팔미', '팔미지화탕']],
+      ['/formulas/baenongsan-geup-tang/', ['배농산급탕', '배농산 급탕', '배농산', '배농탕', '排膿散及湯']],
+      ['/formulas/wuwei-xiaodu-yin/', ['오미소독음', '오미 소독음']],
+      ['/formulas/shiwei-baidu-tang/', ['십미패독탕', '십미 패독탕']],
+      ['/conditions/skin-abscess/', ['피부농양', '피부 농양', '종기', '모낭염', '조갑주위염']],
+      ['/conditions/periodontal-abscess/', ['치주농양', '치주 농양', '잇몸 고름']],
     ]) {
       for (const query of queries) {
         await b.enter(query);

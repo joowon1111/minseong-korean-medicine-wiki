@@ -596,6 +596,8 @@ last_reviewed: 2026-09-21
 - [한포진·손발 물집](dyshidrotic-eczema.md)
 - [손습진·주부습진](eczema-hands.md)
 - [습진·가려움](eczema.md)
+- [피부농양·종기·모낭염·조갑주위염](skin-abscess.md)
+- [치주농양·잇몸 고름](periodontal-abscess.md)
 - [성인 잦은 감기·반복 감기](frequent-colds-adult.md)
 - [목이 자주 붓고 아파요](recurrent-sore-throat.md)
 - [재채기·맑은콧물](rhinitis.md#sneezing-runny-nose)

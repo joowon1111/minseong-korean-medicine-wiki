@@ -19,6 +19,7 @@ last_reviewed: 2026-10-12
 | 주된 불편 | 먼저 볼 문서 | 함께 구분할 것 |
 |---|---|---|
 | 얼굴·등의 면포와 염증 | [여드름](../conditions/acne.md) | 약물·화장품, 월경, 흉터 위험 |
+| 붉고 단단하며 아픈 혹·고름, 손톱 주위 염증 | [피부농양·종기·모낭염·조갑주위염](../conditions/skin-abscess.md) | 농집·연조직염·감염 진행 여부 |
 | 접히는 부위의 만성 가려움 | [아토피피부염](../conditions/atopic-dermatitis.md) | 접촉피부염, 감염, 수면장애 |
 | 손의 균열·물집·진물 | [손습진](../conditions/eczema-hands.md) · [한포진](../conditions/dyshidrotic-eczema.md) | 직업 노출, 곰팡이, 감염 |
 | 두피 유분·각질·가려움 | [지루성피부염](../conditions/seborrheic-dermatitis.md) | 두피건선, 접촉반응 |
@@ -146,6 +147,7 @@ last_reviewed: 2026-10-12
 | 진물은 적고 건조·각질·균열이 중심 | [당귀음자](../formulas/danggui-yinzi.md) | 양혈윤조에 소풍을 겸하는 비교축. 건조만으로 혈허를 확정하지 않음 | 당김·균열과 야간 가려움, 소화·전신 증후 |
 | 건조하면서 붉음·열감도 지속 | [온청음](../formulas/wenqing-yin.md) | 사물탕과 황련해독탕의 양혈·청열 구조를 함께 검토 | 열감과 건조의 비중, 설사·복부 불편 같은 새 증상 |
 | 얼굴의 염증성 구진·농포가 반복 | [청상방풍탕의 여드름 시험](../conditions/acne.md#herbal-evidence) · [형개연교탕](../formulas/jingjie-lianqiao-tang.md) | 서로 다른 처방임. 새 염증과 두면부 풍열·울열의 맥락을 나누어 봄 | 염증성 병변 수·통증·면포·흉터 발생과 월경·수면 |
+| 국소 홍종·경결·압통과 농성 변화 | [배농산급탕](../formulas/baenongsan-geup-tang.md) · [오미소독음](../formulas/wuwei-xiaodu-yin.md) · [십미패독탕](../formulas/shiwei-baidu-tang.md) | 배농·행기산결, 청열해독, 표부 풍습열의 배합 비교 | 농양 여부·발적 범위·체온·통증 및 배농·항균치료 필요성 |
 | 붉고 화끈거리며 번조·열성 증후가 겹침 | [황련해독탕](../formulas/huanglian-jiedu-tang.md) | 청열사화의 비중이 큰 배합. 단순한 피부 붉음만으로 선택하지 않음 | 열감·수면과 소화·대변, 감염·약물발진 감별 |
 
 당귀음자와 온청음의 일본 제제 자료는 각각 **습윤하지 않은 건조성 가려움**, **건조한 피부와 열감**을 구분하는 참고 자료입니다. 일본 제제의 허가·구성·용량을 국내 가감 탕약의 허가나 복용법으로 옮기지 않습니다. [당귀음자의 원방·제제·소양증 연구](../formulas/danggui-yinzi.md#formulation) · [온청음의 의료용·일반용 허가와 피부 연구 구분](../formulas/wenqing-yin.md#formulation)

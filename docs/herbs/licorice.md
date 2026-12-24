@@ -77,6 +77,8 @@ glycyrrhizin과 flavonoids를 중심으로 염증·산화스트레스·점막 �
 
 <!-- MINSEONG_ONTOLOGY_HERB_FORMULAS -->
 
+[배농탕·배농산급탕](../formulas/baenongsan-geup-tang.md#lineage)의 감초는 길경과 함께 완급·배농 배합을 조화합니다. 국내외 6미 제제에도 감초가 포함되므로 작약감초탕이나 이뇨제 등과 병용할 때 감초 총 노출량, 혈압·부종·혈청 칼륨을 확인합니다.
+
 ## 함께 구분할 점
 
 여러 탕약·보험한약·건강제품의 감초가 겹치면 총 노출량이 달라집니다. 혈압·부종·근력저하·저칼륨혈증을 확인하고, 이뇨제·스테로이드·digoxin 등 병용약을 살핍니다. [미국 NCCIH 감초 안내](https://www.nccih.nih.gov/health/licorice-root)에서 관련 안전 정보를 확인할 수 있습니다.

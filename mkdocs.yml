@@ -746,6 +746,9 @@ nav:
     - 청열·피부·풍열:
       - 해독·청열해독 안내: herbal-integrated/detoxification.md
       - 황련해독탕: formulas/huanglian-jiedu-tang.md
+      - 배농산급탕 · 배농산·배농탕: formulas/baenongsan-geup-tang.md
+      - 오미소독음: formulas/wuwei-xiaodu-yin.md
+      - 십미패독탕: formulas/shiwei-baidu-tang.md
       - 삼황사심탕: formulas/samhwang-sasim-tang.md
       - 시호청간탕: formulas/siho-cheonggan-tang.md
       - 회춘양격산: formulas/hoechun-yanggyeok-san.md
@@ -1004,6 +1007,7 @@ nav:
       - 쇼그렌증후군: conditions/sjogrens-syndrome.md
       - 노인 입마름: conditions/elderly-dry-mouth.md
       - 구내염·아프타성 구내염: conditions/mouth-ulcer.md
+      - 치주농양·잇몸 고름: conditions/periodontal-abscess.md
       - 구강작열감증후군·설통: conditions/tongue-burning.md
       - 입냄새·구취: conditions/bad-breath.md
       - 미각장애·미각저하: conditions/taste-change.md
@@ -1060,6 +1064,8 @@ nav:
       - 두드러기: conditions/urticaria.md
       - 아토피피부염: conditions/atopic-dermatitis.md
       - 습진·접촉피부염: conditions/eczema.md
+      - 피부농양·종기·모낭염·조갑주위염: conditions/skin-abscess.md
+      - 인후통·편도염: conditions/sore-throat.md
       - 가려움증·소양증: conditions/pruritus.md
       - 항문가려움증·항문소양증: conditions/pruritus-ani.md
       - 대상포진: conditions/shingles.md
