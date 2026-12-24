@@ -176,7 +176,9 @@ class OntologyViews(unittest.TestCase):
                       and n['rdf:predicate']['@id'] == 'km:recordsFormula')
         record['skos:scopeNote']['@value'] = 'left | right\nnew <tag>'
         text = views.classical_formula_table(payload)
-        self.assertEqual(text.count('class="ontology-clause-context"'), 19)
+        self.assertEqual(text.count('class="ontology-clause-context"'), 21)
+        self.assertIn('배농산 — 금궤요략 3미 수록형', text)
+        self.assertIn('배농탕 — 금궤요략 4미 수록형', text)
         self.assertIn('left &#124; right<br> new &lt;tag&gt;', text)
         self.assertIn('先與小建中湯', text)
         self.assertIn('不差者，與小柴胡湯', text)
@@ -364,9 +366,9 @@ class OntologyViews(unittest.TestCase):
                     self.assertEqual(link in table, anchor in sources)
 
     def test_priority_herb_pages_expose_every_registered_membership(self):
-        expected = {'fresh-ginger': 86, 'jujube-fruit': 66, 'cinnamon-twig': 30,
+        expected = {'fresh-ginger': 87, 'jujube-fruit': 69, 'cinnamon-twig': 30,
                     'pinellia': 47, 'moschus': 5, 'cervi-parvum-cornu': 3,
-                    'cornus-fructus': 12, 'dried-ginger': 28}
+                    'cornus-fructus': 12, 'dried-ginger': 30}
         for slug, count in expected.items():
             with self.subTest(herb=slug):
                 source = 'herbs/' + slug + '.md'
@@ -387,6 +389,10 @@ class OntologyViews(unittest.TestCase):
         self.assertIn('생강 三片·대추 二枚', fresh)
         self.assertNotIn('반하사심탕 — 상한론 송본 수록형', fresh)
         self.assertIn('반하사심탕 — 상한론 송본 수록형', dried)
+        self.assertIn('배농탕 — 금궤요략 4미 수록형', fresh)
+        self.assertNotIn('배농산급탕 — 일본 TJ-122', fresh)
+        self.assertIn('배농산급탕 — 국내 품목 200804947', dried)
+        self.assertIn('배농산급탕 — 일본 TJ-122', dried)
         dates = views.herb_formula_table(self.payload, 'herbs/jujube-fruit.md')
         shanghan = next(line for line in dates.splitlines() if '소건중탕 — 상한론 송본 수록형</a>' in line)
         jinkui = next(line for line in dates.splitlines() if '소건중탕 — 금궤요략 수록형</a>' in line)
@@ -426,7 +432,8 @@ class OntologyViews(unittest.TestCase):
         text = views.herb_formula_table(payload, 'herbs/fresh-ginger.md')
         self.assertIn(statement['skos:scopeNote']['@value'], text)
         self.assertIn('추가 조건 기록', text)
-        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()), 86)
+        self.assertEqual(sum(line.startswith('| <a') for line in text.splitlines()),
+                         sum(line.startswith('| <a') for line in original.splitlines()))
         extra['rdf:predicate']['@id'] = 'km:links_to_herb'
         self.assertEqual(views.herb_formula_table(payload, 'herbs/fresh-ginger.md'), original)
 
