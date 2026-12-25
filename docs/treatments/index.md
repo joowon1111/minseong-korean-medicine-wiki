@@ -78,6 +78,7 @@ last_reviewed: 2026-09-06
 | [근막이완치료(MFR)](myofascial-release.md) | 근육과 근막에 가하는 압력과 방향 | 팔을 들거나 몸통을 기울일 때의 당김 |
 | [근에너지기법(MET)](muscle-energy-technique.md) | 환자가 스스로 내는 힘에 맞춘 저항 | 힘을 풀고 다시 움직일 때의 범위 |
 | [자세이완기법(PRT)](positional-release.md) | 팔과 몸통을 편하게 받쳐 주는 위치 | 압통과 원래 자세로 돌아온 뒤의 움직임 |
+| [관절가동화기법(Joint Mobilization)](joint-mobilization.md) | 관절면을 움직이는 방향과 힘의 크기 | 팔을 들고 돌릴 때의 통증과 운동 범위 |
 
 ## 치료를 조합하는 이유 {#_2}
 
