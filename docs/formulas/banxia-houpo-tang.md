@@ -196,6 +196,14 @@ Kawago 등은 2019년 *Annals of Thoracic and Cardiovascular Surgery*에 일본 
 
 [역류성식도염](../conditions/gerd.md) · [매핵기](../conditions/globus.md) · [스트레스성 소화불량](../autonomic/stress-digestion.md)
 
+## 반하후박탕과 사칠탕의 주치 문장을 나란히 읽기 {#globus-texts}
+
+《금궤요략》의 **咽中如有炙臠**은 목에 구운 고기 한 점이 있는 듯한 감각을 짚습니다. 《국방》 사칠탕의 **狀如破絮，或如梅核**은 그 감각을 헝클어진 솜과 매실 씨에 비유합니다. 사칠탕 조문은 앞에서 칠정과 담연이 맺히는 과정을 설명하고 뒤에서 중완의 그득함과 구역을 덧붙입니다.
+
+목에 무엇이 걸린 듯하다고 할 때 “삼키고 나서도 그 느낌이 남나요?”라고 물으면 첫 문장의 뜻이 분명해집니다. “그럴 때 가슴이나 명치도 함께 답답한가요?”라고 이어 물으면 처방을 고를 때 살필 동반 증상이 드러납니다.
+
+[원문·우리말 풀이와 《천금》 부기](../conditions/globus.md#globus-classics) · [흉민과 오심에 따른 경혈 선택](../conditions/globus.md#globus-points)
+
 ## 사칠탕과 기요통의 칠기탕 {#chilgi-reading}
 
 《동의보감》 기문의 사칠탕은 반하·적복령·후박·자소엽을 중심으로 목의 이물감을 설명합니다. 바로 앞 칠기탕은 반하·인삼·육계·자감초로 구성됩니다. [요문에서 말하는 복령 가감의 판독 문제](chilgi-tang.md#fuling-reading)를 살필 때 두 이름을 구별해야 합니다.
