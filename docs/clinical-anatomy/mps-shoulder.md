@@ -108,6 +108,8 @@ tags: [MPS, 근막통증증후군, 근육, 근막, 해부학, 침구]
 
 근육을 대상으로 침치료를 계획할 때는 [조직층·안전](mps-atlas.md#treatment)과 [치료 전후 재평가](../acupuncture-integrated/followup.md)를 함께 읽습니다.
 
+팔을 들어 올릴 때 견갑골이 일찍 들리면 팔의 무게를 받쳐 같은 동작을 살펴봅니다. [어깨통증 진료](../conditions/shoulder-pain.md#sleeve-check)에서는 팔을 올릴 때와 천천히 내릴 때의 통증, 바깥으로 돌리는 힘도 함께 비교합니다.
+
 ## 해부 출처와 도해 기준 {#sources}
 
 [UAMS 상지 근육 해부표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-upper-limb/) · [UAMS 등 근육 해부표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-back-region/).

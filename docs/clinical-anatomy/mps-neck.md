@@ -92,6 +92,8 @@ tags: [MPS, 근막통증증후군, 근육, 근막, 해부학, 침구]
 
 근육을 대상으로 침치료를 계획할 때는 [조직층·안전](mps-atlas.md#treatment)과 [치료 전후 재평가](../acupuncture-integrated/followup.md)를 함께 읽습니다.
 
+고개를 돌릴 때 견갑골 위쪽이 당기면 팔꿈치를 받치기 전후를 비교합니다. 받쳤을 때 목이 편해지면 [목통증 진료에서 확인하는 회전 동작](../conditions/neck-pain.md#rotation-check)을 따라 어깨가 들리는 시점과 통증이 시작되는 각도를 따로 살핍니다.
+
 ## 해부 출처와 도해 기준 {#sources}
 
 [UAMS 등 근육 해부표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-back-region/).
