@@ -76,6 +76,8 @@ tags: [MPS, 근막통증증후군, 근육, 근막, 해부학, 침구]
 
 근육을 대상으로 침치료를 계획할 때는 [조직층·안전](mps-atlas.md#treatment)과 [치료 전후 재평가](../acupuncture-integrated/followup.md)를 함께 읽습니다.
 
+몸통을 옆으로 기울일 때 옆구리가 당기는 분께는 일어설 때 한쪽으로 체중을 싣는 습관이 있는지도 여쭤봅니다. [의자에서 일어서는 동작](../conditions/low-back-pain.md#chair-check)을 살펴보면 허리를 펴는 순간과 첫걸음을 뗄 때 중 언제 불편한지 구분하기 좋습니다.
+
 ## 해부 출처와 도해 기준 {#sources}
 
 [UAMS 복부 근육 해부표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-abdominal-region/) · [UAMS 등 근육 해부표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-back-region/).

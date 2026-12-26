@@ -8,7 +8,7 @@ title: "교통사고 후유증 — 목·허리통증·두통과 회복"
 description: "교통사고 후 지연 통증·두통·어지럼·수면을 손상 평가와 연결하고 어혈·한습의 한약·침치료 및 일상 복귀를 안내합니다."
 tags: ["교통사고후유증", "교통사고 한약", "교통사고 약침", "교통사고 목통증", "교통사고 허리통증"]
 status: 검토완료
-last_reviewed: 2026-09-06
+last_reviewed: 2026-12-26
 ---
 # 교통사고 후유증 — 목·허리통증·두통과 회복 {#_1}
 
@@ -67,6 +67,8 @@ last_reviewed: 2026-09-06
 
 급성 편타성 손상에서 활동 유지와 저부하 목 운동은 회복 계획의 중심입니다. SIRA 지침은 침 등 보조치료를 사용할 때 통증과 NDI 기능 변화를 측정하며 지속 여부를 판단하도록 제안합니다. 이 지침의 급성 편타성 손상 권고와 만성 목통증의 침·약침 연구는 대상과 비교 조건이 다릅니다. [급성 편타성 손상 치료·재평가](https://www.sira.nsw.gov.au/resources-library/motor-accident-resources/publications/for-professionals/whiplash-resources/quick-reference-guide-for-the-management-of-whiplash-associated-disorders) · [목통증의 치료별 근거](neck-pain.md#_25)
 
+예를 들어 호주 SIRA 지침에서는 급성 편타성 손상에 침이나 수기치료를 병행할 때, 경과를 평가할 때마다 통증(VAS)과 목장애지수(NDI)가 각각 10% 이상 개선된 경우에 해당 보조치료를 이어가도록 권합니다. 이때는 고개를 돌릴 때의 통증뿐 아니라 독서나 수면 등 생활의 불편이 얼마나 줄었는지도 함께 확인합니다.
+
 ## 사고 직후 괜찮았는데 뒤늦게 아플 수 있나요? {#delayed-symptoms}
 
 목이 갑자기 흔들리는 편타성 손상에서는 통증·뻣뻣함·두통 등이 수시간 뒤 나타날 수 있습니다. 다만 지연된 통증을 모두 어혈이나 단순 염좌로 판단하지 않고 사고 양상·충격 부위·신경학적 상태를 확인합니다. [NHS 편타성 손상 안내](https://www.nhs.uk/conditions/whiplash/)
@@ -85,6 +87,14 @@ last_reviewed: 2026-09-06
 외상 후 멍·종창·고정된 압통은 [당귀수산](../formulas/danggui-susan.md)의 어혈 맥락, 여러 부위 통증과 풍습·어혈이 겹치면 [소경활혈탕](../formulas/shujing-huoxue-tang.md), 냉감·무거움·경직은 [오적산](../formulas/wuji-san.md)의 한습 맥락을 비교합니다.
 
 두근거림·오심·잠의 불편이 함께 있으면 [온담탕](../formulas/wendan-tang.md) 등 담음·긴장 관련 처방군을 따로 살핍니다. [회수산](../formulas/huishou-san.md)은 풍한·기체의 급성 목 굳음과 연결되는 처방으로, 외상성 어혈의 대표 처방과 같은 뜻으로 묶지 않습니다.
+
+## 사고 뒤 고개를 돌릴 때 어깨까지 따라 움직인다면 {#guarding}
+
+옆을 보려고 할 때 목보다 어깨와 몸통이 먼저 돌아가는 분이 계십니다. 목을 움직일 때 아팠던 경험 때문에 자신도 모르게 주변 근육에 힘을 주는 보호성 근긴장이 생길 수 있습니다. 우선 골절이나 불안정성, 신경 손상이 의심되면 수기치료를 미루고 필요한 검사와 의뢰를 진행합니다.
+
+안전하게 움직일 수 있다면 의자에 앉아 양팔을 받친 뒤 고개를 천천히 돌려 봅니다. 이때 훨씬 편해진다면 [자세이완기법](../treatments/positional-release.md)으로 목과 어깨에 힘이 덜 들어가는 위치를 찾습니다. 움직일 때 견갑골 안쪽까지 당기면 [근막이완치료](../treatments/myofascial-release.md)를, 가볍게 힘을 주고 풀 수 있으면 [근에너지기법](../treatments/muscle-energy-technique.md)을 고려합니다.
+
+치료를 마치고는 팔을 받치지 않은 상태에서 다시 고개를 돌려 봅니다. 다음 진료 때는 밤에 뒤척일 때 덜 아팠는지, 책상 앞에서 얼마나 오래 일할 수 있었는지도 여쭤봅니다. [치료를 병행할 때 확인할 사항](../treatments/integrated-treatment.md#functional-measures)을 참고해 운동량과 치료 강도를 조절합니다.
 
 ## 치료와 일상 복귀를 함께 확인합니다 {#recovery-function}
 
