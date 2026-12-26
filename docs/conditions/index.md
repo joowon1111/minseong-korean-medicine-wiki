@@ -586,6 +586,7 @@ last_reviewed: 2026-09-21
 - [아이 손발냉증·추위를 많이 타요](child-cold-hands-feet.md)
 - [소아 코피·반복 코피](child-nosebleed.md)
 - [만성기침·오래가는 기침](chronic-cough.md)
+- [인후두역류·목 잠김과 헛기침](laryngopharyngeal-reflux.md)
 - [발이 차고 시려요·말초냉감](cold-feet-circulation.md)
 - [냉증·아랫배냉증](cold-sensitivity.md)
 - [손발은 찬데 땀이 나요](cold-sweaty-hands.md)
