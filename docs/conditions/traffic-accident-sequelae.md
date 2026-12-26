@@ -65,7 +65,9 @@ last_reviewed: 2026-12-26
 
 침·전침은 목·견갑대 압통과 방어성 근긴장, 약침은 제제와 목표 부위를 확인한 국소 통증 관리에 활용합니다. 부항은 피부·출혈 위험을 확인해 넓은 연부조직 긴장에 적용하고, 한약은 외상 뒤 고정통·멍, 냉감·무거움, 수면·소화·피로 등 동반 양상에 맞춰 검토합니다. 각 치료 뒤 **통증이 덜한 시간에 목 돌리기·걷기·업무가 실제로 늘어나는지**를 확인합니다.
 
-급성 편타성 손상에서 활동 유지와 저부하 목 운동은 회복 계획의 중심입니다. 호주 SIRA 지침은 침이나 수기치료를 보조적으로 병행할 때 매번 경과를 평가해 통증(VAS)과 목장애지수(NDI)가 각각 10% 이상 개선되는 경우에만 해당 치료를 이어가도록 권합니다. 이 지침의 급성 편타성 손상 권고와 만성 목통증의 침·약침 연구는 대상과 비교 조건이 다릅니다. [급성 편타성 손상 치료·재평가](https://www.sira.nsw.gov.au/resources-library/motor-accident-resources/publications/for-professionals/whiplash-resources/quick-reference-guide-for-the-management-of-whiplash-associated-disorders) · [목통증의 치료별 근거](neck-pain.md#_25)
+급성 편타성 손상에서 활동 유지와 저부하 목 운동은 회복 계획의 중심입니다. SIRA 지침은 침 등 보조치료를 사용할 때 통증과 NDI 기능 변화를 측정하며 지속 여부를 판단하도록 제안합니다. 이 지침의 급성 편타성 손상 권고와 만성 목통증의 침·약침 연구는 대상과 비교 조건이 다릅니다. [급성 편타성 손상 치료·재평가](https://www.sira.nsw.gov.au/resources-library/motor-accident-resources/publications/for-professionals/whiplash-resources/quick-reference-guide-for-the-management-of-whiplash-associated-disorders) · [목통증의 치료별 근거](neck-pain.md#_25)
+
+예를 들어 호주 SIRA 지침에서는 급성 편타성 손상에 침이나 수기치료를 병행할 때, 경과를 평가할 때마다 통증(VAS)과 목장애지수(NDI)가 각각 10% 이상 개선된 경우에 해당 보조치료를 이어가도록 권합니다. 이때는 고개를 돌릴 때의 통증뿐 아니라 독서나 수면 등 생활의 불편이 얼마나 줄었는지도 함께 확인합니다.
 
 ## 사고 직후 괜찮았는데 뒤늦게 아플 수 있나요? {#delayed-symptoms}
 
