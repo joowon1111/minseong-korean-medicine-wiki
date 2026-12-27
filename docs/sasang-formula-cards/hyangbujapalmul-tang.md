@@ -31,6 +31,12 @@ last_reviewed: 2026-10-02
 <span id="later-edition"></span>
 [『동의사상신편』 P0018144](https://koreantk.com/ktkp2014/prescription/prescription-view.view?preCd=P0018144&tempLang=ko)는 8미를 각 7.5 g과 3.75 g으로 수록합니다. 이 자료의 중량 합계는 41.25 g입니다.
 
+### 원전에 붙은 여성의 진료 기록 {#classical-case-note}
+
+『동의수세보원』 신축본 계열 권2 「新定少陰人病應用要藥二十四方」의 향부자팔물탕에는 사려상비·인건설조·은은한 두통을 치료했다는 짧은 메모가 붙어 있습니다. 약재별 분량과 그 기록은 [공개 한문 전사](https://www.meridian.ai.kr/classic/東醫壽世保元/東醫壽世保元卷之二)에서 확인할 수 있습니다. 치료 기간·첩수·소증·세부 병증 단계는 생략되어 있으므로, 아래의 현대 진료지침에 따른 병증 분류와 구별합니다.
+
+[민성의담 「향부자와 일곱 약재, 은근한 두통을 돌본 약첩」](../classical-stories/sasang/cyperus-eight-herbs.md)은 이 메모와 원전의 전(錢) 분량을 따라 팔물군자탕과의 구성 차이를 설명합니다.
+
 ## 한눈에 보기 {#_3}
 
 | 항목 | 핵심 |
