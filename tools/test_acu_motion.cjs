@@ -1,0 +1,82 @@
+/* Exercise the published skin and face, without a browser or synthetic joints. */
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const root=path.join(__dirname,'../docs/assets/acupoint-3d');
+const THREE=require(path.join(root,'three.min.js'));
+const model=require(path.join(root,'model.json'));
+const window={};
+for(const file of ['study-data.js','motion-rig.js']){
+  vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),{window,THREE});
+}
+function unpack(b) {
+  const raw=Buffer.from(b.d,'base64');
+  const positions=new Float32Array(b.n*3);
+  for(let i=0;i<positions.length;i++){
+    positions[i]=b.lo[i%3]+raw.readUInt16LE(2*i)/65535*b.rng[i%3];
+  }
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(positions,3));
+  g.setIndex(new THREE.BufferAttribute(new Uint16Array(raw.buffer,raw.byteOffset+raw.byteLength-b.m*6,b.m*3),1));
+  g.computeVertexNormals();
+  return new THREE.Mesh(g);
+}
+const api={scene:new THREE.Scene(),bodyMeshes:model.skin.map(unpack),faceMeshes:model.face.map(unpack)};
+const body=api.bodyMeshes[0],face=api.faceMeshes[0],rest=body.geometry,head=face.geometry;
+const snapshot=rest.attributes.position.array.slice();
+const rig=window.AcuRig.init(api);
+function displacement(a,b) {
+  let max=0;
+  for(let i=0;i<a.length;i++) max=Math.max(max,Math.abs(a[i]-b[i]));
+  return max;
+}
+test('every posture and muscle clip deforms the reference mesh and is reversible',()=>{
+  const keys=new Set();
+  for(const region of Object.values(window.AcuStudyData)){
+    for(const point of region.points)keys.add(point[1]);
+    for(const muscle of region.muscles)keys.add(muscle[4]);
+  }
+  for(const key of keys){
+    rig.set(key,0);
+    const start=body.geometry.attributes.position.array.slice();
+    rig.set(key,0.5);
+    const middle=body.geometry.attributes.position.array.slice();
+    assert.ok(displacement(start,middle)>0.5,key+' start');
+    rig.set(key,1);
+    assert.ok(displacement(middle,body.geometry.attributes.position.array)>0.5,key+' end');
+    assert.ok(body.geometry.attributes.normal.array.every(Number.isFinite),key+' normals');
+    assert.strictEqual(body.geometry.attributes.restSkin,rest.attributes.position);
+    rig.set(key,0);
+    assert.deepEqual(body.geometry.attributes.position.array,start,key+' scrub');
+  }
+  rig.reset();
+  assert.strictEqual(body.geometry,rest);
+  assert.strictEqual(face.geometry,head);
+  assert.deepEqual(rest.attributes.position.array,snapshot);
+  assert.equal(api.scene.children.some(m=>m.visible),false);
+});
+test('selected side raises its hand while the feet and opposite hand remain still',()=>{
+  const palm=rig.anchor(new THREE.Vector3(27,81,6));
+  const other=rig.anchor(new THREE.Vector3(-27,81,6));
+  const foot=rig.anchor(new THREE.Vector3(8,4,10));
+  rig.set('abduct',0);
+  const [a,b,c]=[palm(),other(),foot()];
+  rig.set('abduct',1);
+  assert.ok(palm().y>a.y+35 && palm().x>a.x+30);
+  assert.ok(other().distanceTo(b)<0.01 && foot().distanceTo(c)<0.01);
+  rig.reset();
+});
+test('head follows cervical rotation, lower leg extends from a seated knee',()=>{
+  rig.set('same',0);
+  const before=face.geometry.attributes.position.array.slice();
+  rig.set('same',1);
+  assert.ok(displacement(before,face.geometry.attributes.position.array)>3);
+  const ankle=rig.anchor(new THREE.Vector3(8,7,-3));
+  rig.set('straight',0);
+  const flexed=ankle();
+  rig.set('straight',1);
+  assert.ok(ankle().y>flexed.y+24 && ankle().z>flexed.z+24);
+  rig.reset();
+});

@@ -21,7 +21,7 @@
 @media(min-width:1100px){.app{grid-template-columns:minmax(0,1fr) 12px var(--pw,400px);gap:0}.split{display:block;position:relative;cursor:col-resize;touch-action:none;user-select:none}.split::after{content:"";position:absolute;left:50%;top:50%;width:2px;height:40px;margin:-20px 0 0 -1px;background:var(--line)}.split:hover::after,.split:focus-visible::after,.split.drag::after{background:var(--accent)}body.splitting{cursor:col-resize;user-select:none}body.splitting canvas{pointer-events:none}}
 @media(max-width:860px){html,body{height:auto}.app{height:auto;grid-template-columns:1fr;padding:8px;gap:8px}.stage{height:66svh;min-height:440px}.panel{overflow:visible;padding:18px 16px}.views{top:8px;left:8px;right:8px;gap:3px}.views .pill{padding:5px 7px;font-size:11px}.toggles{left:8px;right:8px;bottom:8px}.toggles .pill{padding:5px 8px;font-size:11px}.hint{display:none}.d-name .ko{font-size:26px}}
 @media(max-width:420px){.list ol{grid-template-columns:1fr}.pill svg{width:12px;height:12px}}
-</style><link rel="stylesheet" href="./pain.css?v=20261214-tos"><link rel="stylesheet" href="./study.css?v=20261228"></head><body>
+</style><link rel="stylesheet" href="./pain.css?v=20261214-tos"><link rel="stylesheet" href="./study.css?v=20261228-motion"></head><body>
 <nav class="mode-switch" aria-label="지도 탐색 모드"><button type="button" data-mode="acu" aria-pressed="true">경혈 찾기</button><button type="button" data-mode="pain" aria-pressed="false">통증 부위로 찾기</button><button hidden type="button" data-mode="study" aria-pressed="false">자세·근육·증상</button></nav>
 
 <div class="app">
@@ -30,6 +30,11 @@
     <div id="labels"></div><div id="study-label" hidden></div><p id="pain-stage-hint" hidden>아픈 부위를 누르세요 · 드래그하면 몸이 돌아갑니다</p>
     <div class="loading" id="loading">모형을 불러오는 중…<noscript><br>JavaScript를 켜거나 <a href="/acupoint-network/standard-atlas/" target="_top">2D 아틀라스</a>를 이용하세요.</noscript></div>
     <div class="bar views" role="group" aria-label="보기 방향">
+      <div id="motion-views" role="group" aria-label="동작 시점" hidden>
+        <button class="pill" type="button" value="0">동작 보기</button>
+        <button class="pill" type="button" value="1">부위 확대</button>
+        <button class="pill" type="button" value="2">전신</button>
+      </div>
       <button class="pill" data-view="full">전신</button>
       <button class="pill" data-view="front">정면</button>
       <button class="pill" data-view="back">후면</button>
@@ -37,6 +42,16 @@
       <button class="pill" data-view="right">우측면</button>
       <button class="pill" data-view="head">두면부</button>
       <button class="pill theme" id="tTheme" type="button"></button>
+    </div>
+    <div id="motion-dock" hidden>
+      <div class="motion-caption"><strong id="motion-title"></strong><span id="motion-legend"></span></div>
+      <div class="motion-transport">
+        <button type="button" id="motion-play">재생</button>
+        <button type="button" id="motion-restart" aria-label="시작 자세로" title="시작 자세로"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M4 3h2v14H4zM16 3L7 10l9 7z"/></svg></button>
+        <input id="motion-seek" type="range" min="0" max="100" step="1" value="0" aria-label="동작 진행률">
+        <span id="motion-progress" aria-hidden="true">0%</span>
+        <button type="button" id="motion-speed" aria-label="절반 속도로 재생" aria-pressed="false">1×</button>
+      </div>
     </div>
     <div class="bar toggles" role="group" aria-label="표시 옵션"><div class="trow"><button class="pill" id="tLines" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19c5-1 5-9 9-9s3-6 9-6"/><circle cx="3" cy="19" r="1.6"/><circle cx="12" cy="10" r="1.6"/><circle cx="21" cy="4" r="1.6"/></svg>경락선</button><button class="pill" id="tLabels" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>혈명</button><button class="pill" id="tXray" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>투시</button></div><div class="trow"><button class="pill" id="tBones" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7a2.5 2.5 0 1 1-3.5-3.5A2.5 2.5 0 0 1 8 3l8 8a2.5 2.5 0 1 1 3.5 3.5A2.5 2.5 0 1 1 21 20l-8-8"/><path d="M8 8l8 8" transform="translate(0 0)"/></svg>골격</button><button class="pill" id="tMuscle" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14c0-5 4-9 9-9 4 0 7 3 7 6 0 4-4 8-9 8-4 0-7-2-7-5z"/><path d="M9 9c2 2 3 5 3 8M14 7c1 3 1 6 0 9"/></svg>근육</button><button class="pill" id="tOrgans" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg>장기</button><button class="pill" id="tHair" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20c-1-9 2-16 7-16s8 7 7 16"/><path d="M9 20c0-6 1-10 3-12M15 20c0-5-1-9-3-12"/></svg>두발</button></div><span class="hint">회전: 드래그 · 확대: 휠 · 이동: 우클릭 드래그</span></div>
   </section>
@@ -79,5 +94,7 @@
 
 <script src="./three.min.js"></script><script src="./pain.js?v=20261228-study"></script><script src="./study-data.js?v=20261228"></script>
 <script src="./study-figures.js?v=20261228"></script>
-<script src="./study.js?v=20261228"></script>
-<script src="./viewer.js?v=20261228-study"></script></body></html>
+<script src="./motion-rig.js?v=20261228"></script>
+<script src="./motion-player.js?v=20261228"></script>
+<script src="./study.js?v=20261228-motion"></script>
+<script src="./viewer.js?v=20261228-motion"></script></body></html>

@@ -57,9 +57,11 @@ hide:
 
 ## 자세와 움직임을 비교할 때
 
-**취혈 자세**에서 입체 모형은 기본 자세를 유지합니다. 그림의 자세를 취하면 어떤 뼈나 주름이 잘 드러나는지 위치 설명과 함께 살펴보세요. 촌은 각자의 신체 비례를 기준으로 합니다. [WHO 표준 경혈 위치](https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf)와 [경혈 아틀라스](standard-atlas.md)에서 위치를 대조할 수 있습니다.
+**취혈 자세**나 **근육 작용**을 고르면 3D 모형이 한 번 움직입니다. ‘다시 재생’으로 반복하거나 진행 막대를 움직여 원하는 자세에서 멈출 수 있습니다. ‘부위 확대’로 경혈과 근육을 가까이 보고, ‘전신’으로 몸의 다른 부분도 함께 살펴보세요. 기기에서 동작 줄이기를 사용하면 재생 버튼을 누를 때 시작합니다.
 
-**근육 작용**에서 띠는 근육이 지나는 방향을 체표에 옮긴 개략도입니다. 깊은 근육도 표면에 표시합니다. 화살표는 대표 동작을 보여 줍니다. 고정된 부위와 관절 각도에 따라 작용이 달라집니다. [아칸소 의과대학 근육표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/)에서 기시·정지와 다른 작용을 확인할 수 있습니다.
+견우와 견료를 비교할 때는 팔을 올리는 동안 어깨봉우리 앞뒤의 오목을 살펴보세요. 모형의 점은 피부를 따라 움직이는 참고 표시입니다. 실제 취혈 시에는 자세에 따라 달라지는 뼈와 주름의 위치를 확인합니다. 촌은 각자의 신체 비례를 기준으로 합니다. [WHO 표준 경혈 위치](https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf)와 [경혈 아틀라스](standard-atlas.md)에서 위치를 대조할 수 있습니다.
+
+**근육 작용**에서 띠는 근육이 지나는 방향을 체표에 옮긴 개략도입니다. 깊은 근육도 표면에 표시합니다. 동작은 한쪽을 중심으로 보여 주며, 그림의 화살표는 관절이 움직이는 방향입니다. 모형의 움직임은 학습을 위한 예시입니다. 고정된 부위와 관절 각도에 따라 작용이 달라집니다. [아칸소 의과대학 근육표](https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/)에서 기시·정지와 다른 작용을 확인할 수 있습니다.
 
 **증상 영역**은 통증과 저림을 느끼는 곳, 통증이 뻗어 가는 방향을 설명하는 예시입니다. 같은 부위에서도 증상 범위가 서로 겹칠 수 있습니다. 원인을 살필 때는 [신경뿌리별 증상과 진찰 소견](https://www.msdmanuals.com/professional/multimedia/table/symptoms-of-common-radiculopathies-by-dermatomal-level)을 참고해 근력·감각·반사도 함께 확인합니다.
 
