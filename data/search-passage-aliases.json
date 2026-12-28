@@ -453,7 +453,13 @@
     "2f461c89b2c4": "2251afe746b8"
   },
   "/acupuncture/points/gb33/": {
-    "50c51149fe33": "06b8ccce1337"
+    "50c51149fe33": "06b8ccce1337",
+    "298d32964830": "7b7ec5cc9f4d",
+    "2a7f3ce54d01": "bea0c7f13845",
+    "7a08bc9425c8": "63e7b6a50c6e",
+    "89d16c08cda5": null,
+    "eed9b029de1e": null,
+    "fcc6c1957ebc": null
   },
   "/acupuncture/points/gb34-yanglingquan/": {
     "ac33e25db66c": "199ee64973d7",
@@ -823,7 +829,14 @@
     "07c36af52bef": "3d03fb836010"
   },
   "/acupuncture/points/lr7/": {
-    "312fefeaf209": "0fe85bd0e6f4"
+    "312fefeaf209": "0fe85bd0e6f4",
+    "17e8e25fcd00": "85d48ac4b3c3",
+    "2a7f3ce54d01": "dfe3825ce478",
+    "459869e07090": "74376951169e",
+    "595d2f8f47de": null,
+    "729ec2e529a5": null,
+    "7a08bc9425c8": "c9bb4d7ddf7d",
+    "eed9b029de1e": null
   },
   "/acupuncture/points/lr8-ququan/": {
     "9a6a5fb9e67f": "bfecf7eb1f93"
