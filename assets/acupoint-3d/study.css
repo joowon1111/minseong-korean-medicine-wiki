@@ -45,3 +45,36 @@ body[data-mode="study"] .panel{gap:14px}
 @media(max-width:370px){
   .mode-switch button{font-size:12px;padding:4px}
 }
+
+/* Animation controls stay outside the WebGL viewport and gesture area. */
+.stage.moving {--controls:88px}
+.moving #gl{top:42px;height:calc(100% - var(--controls) - 42px)}
+.moving [data-view],.moving #study-label{display:none}
+#motion-views{display:flex;gap:4px}
+#motion-dock{position:absolute;inset:auto 0 0;height:var(--controls);background:var(--panel);border-top:1px solid var(--line);padding:8px 14px;color:var(--ink)}
+.motion-caption,.motion-transport{display:flex;align-items:center;gap:8px;max-width:680px;margin:auto;font-size:13px}
+.motion-caption{min-height:26px;justify-content:space-between}
+#motion-legend{font-size:12px;color:var(--muted)}
+.motion-transport{min-height:44px}
+.motion-transport button{display:grid;place-items:center;min-width:40px;min-height:38px;border-radius:4px;background:var(--chip);border:1px solid var(--line);font-weight:600;font-size:12px;padding:4px}
+#motion-play{min-width:90px;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
+#motion-play::before{content:"";width:0;height:0;border-left:9px solid currentColor;border-block:6px solid transparent}
+#motion-play[data-running="true"]::before{height:11px;width:4px;border:0;border-inline:3px solid currentColor;box-sizing:content-box}
+#motion-seek{min-width:0;flex:1;height:38px;accent-color:var(--accent);margin:0;cursor:pointer;touch-action:pan-y}
+#motion-progress{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;min-width:35px;text-align:right}
+#motion-speed[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+@media(max-width:860px){
+  body[data-mode="study"] .stage.moving{height:49svh;min-height:339px;max-height:530px;--controls:84px}
+  .moving .views .pill{min-height:32px;padding:4px 8px}
+  #motion-dock{padding:5px 10px}
+  .motion-caption{font-size:12px;gap:4px}
+  #motion-legend{font-size:11px;white-space:nowrap}
+  .motion-transport{gap:5px}
+  #motion-play{min-width:77px}
+  .motion-transport button{min-width:38px;min-height:40px}
+}
+@media(max-width:400px){
+  #motion-legend{display:none}
+  #motion-progress{min-width:31px;font-size:11px}
+  .moving .views .pill{padding-inline:6px}
+}

@@ -8,16 +8,17 @@ window.AcuStudy = (() => {
   const inks = ['#9a4821','#156b70','#bd392f','#225fb2','#b65808'];
   function skin() {
     const u = {
+      landmark:{value:new THREE.Vector3()},
       trace: {value: Array.from({length:7},()=>new THREE.Vector3())},
       radius: {value:1}, kind: {value:0}, span: {value:0}, ink: {value:new THREE.Color()}
     };
     const mat = new THREE.MeshStandardMaterial({color:0xd8d5cb,roughness:0.92,side:THREE.DoubleSide});
     mat.onBeforeCompile = shader => {
       Object.assign(shader.uniforms,u);
-      shader.vertexShader = 'varying vec3 skinPos;\n'+shader.vertexShader.replace('#include <begin_vertex>',
-        '#include <begin_vertex>\n skinPos = position;');
-      shader.fragmentShader = `varying vec3 skinPos;
-        uniform vec3 trace[7],ink;
+      shader.vertexShader = 'attribute vec3 restSkin; varying vec3 skinPos, posed;\n'+shader.vertexShader.replace('#include <begin_vertex>',
+        '#include <begin_vertex>\n skinPos = restSkin; posed = position;');
+      shader.fragmentShader = `varying vec3 skinPos, posed;
+        uniform vec3 trace[7],ink,landmark;
         uniform float radius,kind,span;
         `+shader.fragmentShader.replace('#include <color_fragment>',`
         #include <color_fragment>
@@ -30,7 +31,7 @@ window.AcuStudy = (() => {
           if(dist<nearest){ nearest=dist; arc=running+t*length(v); }
           running+=length(v);
         }
-        float d = nearest/radius;
+        float d = (kind < 0.5 ? distance(posed,landmark) : nearest)/radius;
         float strength = 1.0-smoothstep(0.1,1.0,d);
         vec3 paint = ink;
         if(kind<0.5){
@@ -58,6 +59,9 @@ window.AcuStudy = (() => {
     const byCode = new Map(points.map(p=>[p.code,p]));
     const original = api.bodyMeshes[0].material;
     const {mat,u} = skin();
+    const faceMat=new THREE.MeshStandardMaterial({color:0xaaa9a5,roughness:0.92,side:THREE.DoubleSide});
+    api.bodyMeshes.forEach(m=>m.geometry.setAttribute('restSkin',m.geometry.attributes.position));
+    const motion=window.AcuRig && window.AcuMotion?.init(api,u.landmark.value);
     const label = $('#study-label'), info = $('#study-info'), items = $('#study-items');
     let region='shoulder', tab=0, item=0, goal, previousView;
     const control = (k,v,title) => `<button type="button" data-${k}="${v}">${title}</button>`;
@@ -65,8 +69,9 @@ window.AcuStudy = (() => {
       b.setAttribute('aria-pressed',String(b.dataset[key]===String(value))));
     $('#study-regions').innerHTML=Object.keys(regions).map(k=>control('area',k,regions[k].name)).join('');
     $('#study-tabs').innerHTML=tabs.map((s,i)=>control('topic',i,s)).join('');
-    function mark(kind, path, r, degrees, title, legend, normal) {
+    function mark(kind, path, r, degrees, title, legend, normal, key) {
       const trace=path.map(a=>new THREE.Vector3(...a));
+      u.landmark.value.copy(trace[0]);
       const box=new THREE.Box3().setFromPoints(trace), size=box.getSize(new THREE.Vector3());
       u.trace.value.forEach((v,i)=>v.copy(trace[Math.min(i,trace.length-1)]));
       u.radius.value=r; u.kind.value=kind; u.ink.value.set(inks[kind]);
@@ -81,7 +86,14 @@ window.AcuStudy = (() => {
         goal.theta=Math.atan2(normal.x,z);
         goal.phi=Math.acos(THREE.MathUtils.clamp(normal.y*0.75,-1,1));
       }
-      api.goTo(goal);
+      mat.color.setHex(key ? 0xaaa9a5 : 0xd8d5cb);
+      api.faceMeshes.forEach(m=>{m.material=key?faceMat:original;});
+      if (motion && key) {
+        motion.show(key,trace[Math.floor((trace.length-1)/2)],title,goal.theta,Math.PI/2-goal.phi,kind===0);
+      } else {
+        motion?.stop();
+        api.goTo(goal);
+      }
       label.style.setProperty('--swatch',inks[kind]);
       label.innerHTML=`<span><b>${title}</b> · ${legend}</span><button type="button">다시 보기</button>`;
       $('#stage').setAttribute('aria-label',title+' · '+legend+' · 회전 및 확대 가능');
@@ -98,14 +110,14 @@ window.AcuStudy = (() => {
         const [code,key,note]=group.points[item], p=byCode.get(code);
         const loc=api.INST[api.PINST[p.i][0]];
         const title=esc(p.ko)+' '+code;
-        mark(0,[loc.pos.toArray()],1.35,0,title,'기본 자세의 위치',loc.nrm);
+        mark(0,[loc.pos.toArray()],1.85,0,title,'경혈 위치',loc.nrm,key);
         info.innerHTML=`<h2>${esc(p.ko)} <small>${esc(p.hz)} · ${code}</small></h2>${figure(key)}
           <p class="study-cue">${note}</p>
-          <p class="study-fine">모형은 기본 자세입니다. 그림은 위치를 확인하는 자세의 예입니다. 불편하면 동작을 멈추세요.</p>
+          <p class="study-fine">표시된 점은 자세에 따라 피부와 함께 움직입니다. 실제 위치는 뼈와 주름을 기준으로 확인하세요. 불편하면 동작을 멈추세요.</p>
           <a href="${esc(p.href)}" target="_top">${esc(p.ko)} 위치와 해설 →</a>`;
       } else if (tab===1) {
         const [name,start,end,action,key,angle,path]=group.muscles[item];
-        mark(1,path,2.85,angle,name,'청록 기시 → 갈색 정지');
+        mark(1,path,2.85,angle,name,'청록 기시 → 갈색 정지',null,key);
         info.innerHTML=`<h2>${name}</h2><p class="study-cue">${action}</p>${figure(key,action)}
           <dl><dt>기시</dt><dd>${start}</dd><dt>정지</dt><dd>${end}</dd></dl>
           <p class="study-fine">띠는 근육의 주행을 피부에 옮긴 예시입니다. 그림의 화살표는 관절이 움직이는 방향입니다.</p>`;
@@ -128,7 +140,7 @@ window.AcuStudy = (() => {
         $('#pain-detail h2').scrollIntoView({block:'nearest'});
         return;
       }
-      if (b.getAttribute('aria-pressed')==='true') { api.goTo(goal); return; }
+      if (b.getAttribute('aria-pressed')==='true') { if(motion && tab!==2) motion.refocus(); else api.goTo(goal); return; }
       if (area) region=area;
       if (topic!==undefined) tab=Number(topic);
       item=Number(entry||0);
@@ -136,6 +148,7 @@ window.AcuStudy = (() => {
     });
     $('button[data-mode="study"]').hidden=false;
     return {
+      frame(now) { motion?.frame(now); },
       open(prior,painId) {
         const fromPain=prior==='pain';
         const code=points[api.state.sel]?.code;
@@ -152,8 +165,9 @@ window.AcuStudy = (() => {
         render(true);
       },
       close() {
+        motion?.stop();
         label.hidden=true;
-        api.bodyMeshes.forEach(m=>{m.material=original;});
+        [...api.faceMeshes,...api.bodyMeshes].forEach(m=>{m.material=original;});
         api.goTo(previousView);
       }
     };
