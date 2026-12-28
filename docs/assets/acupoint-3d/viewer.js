@@ -213,7 +213,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
   }
   function stepTween(now) {
     if (!tween) return;
-    let k = Math.min(1, (now - tween.t0) / tween.ms); const e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+    let k = Math.max(0, Math.min(1, (now - tween.t0) / tween.ms)); const e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
     const { from, g } = tween;
     cam.t.lerpVectors(from.t, g.t, e); cam.dist = from.dist + (g.dist - from.dist) * e;
     cam.theta = from.theta + (g.theta - from.theta) * e; cam.phi = from.phi + (g.phi - from.phi) * e;
@@ -361,12 +361,13 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
 
   // ---------- 루프 ----------
   function resize() {
-    const w = stage.clientWidth, h = stage.clientHeight;
+    const w = canvas.clientWidth, h = canvas.clientHeight;
     renderer.setSize(w, h, false); camera.aspect = w / Math.max(1, h); camera.updateProjectionMatrix();
   }
-  new ResizeObserver(resize).observe(stage); resize();
+  new ResizeObserver(resize).observe(canvas); resize();
   cam.dist = fitDist();
   function frame(now) {
+    if (state.mode === 'study') window.__acu.study?.frame(now);
     stepTween(now); applyCam();
     const sc = Math.min(2.3, Math.max(1, Math.sqrt(300 / cam.dist)));
     ptMat.uniforms.uScale.value = sc; ringMat.uniforms.uScale.value = sc;
@@ -563,6 +564,10 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     try { await navigator.clipboard.writeText(url.href); status.textContent='선택한 화면의 주소를 복사했습니다.'; }
     catch (_) { const input=document.getElementById('share-fallback'); input.hidden=false; input.value=url.href; input.select(); status.textContent='아래 주소를 복사하세요.'; }
   });
+  window.__acu.track = delta => {
+    cam.t.add(delta);
+    if (tween) { tween.from.t.add(delta); tween.g.t.add(delta); }
+  };
   window.__acu.study = window.AcuStudy?.init(window.__acu, POINTS);
   window.PainExplorer.init(window.__acu);
   $('#loading').remove();
