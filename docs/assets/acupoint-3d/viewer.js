@@ -172,7 +172,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
   const seeThrough = () => state.xray || internalOn();
   const grey = new THREE.Color('#9aa39f');
   function paintPoints() {
-    ptObj.visible = ringObj.visible = hlObj.visible = state.mode !== 'pain';
+    ptObj.visible = ringObj.visible = hlObj.visible = state.mode === 'acu';
     const c = new THREE.Color();
     INST.forEach((t, k) => {
       const p = POINTS[t.i], m = MER[p.mer];
@@ -186,7 +186,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     MERIDIANS.forEach(m => {
       const on = !state.filter || state.filter === m.c;
       lineMats[m.c].opacity = state.filter ? (on ? 0.95 : 0.1) : 0.72;
-      lineObjs[m.c].forEach(o => { o.visible = state.lines && state.mode !== 'pain'; });
+      lineObjs[m.c].forEach(o => { o.visible = state.lines && state.mode === 'acu'; });
     });
     if (state.sel !== null) {
       const ids = PINST[state.sel];
@@ -292,6 +292,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     return hit && hit.distance < d - 0.7;
   }
   function pick(cx, cy) {
+    if (state.mode === 'study') return;
     const r = canvas.getBoundingClientRect(), x = cx - r.left, y = cy - r.top;
     if (state.mode === 'pain') {
       ray.setFromCamera(new THREE.Vector2(x / r.width * 2 - 1, 1 - y / r.height * 2), camera);
@@ -319,7 +320,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     return labelPool[k];
   }
   function updateLabels() {
-    if (state.mode === 'pain') { labelPool.forEach(el => { el.hidden = true; }); return; }
+    if (state.mode !== 'acu') { labelPool.forEach(el => { el.hidden = true; }); return; }
     const W = stage.clientWidth, H = stage.clientHeight, placed = [];
     const list = [];
     const hlTag = {}; HL.forEach(h => { hlTag[h.id] = h; list.push(h.id); });
@@ -562,6 +563,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
     try { await navigator.clipboard.writeText(url.href); status.textContent='선택한 화면의 주소를 복사했습니다.'; }
     catch (_) { const input=document.getElementById('share-fallback'); input.hidden=false; input.value=url.href; input.select(); status.textContent='아래 주소를 복사하세요.'; }
   });
+  window.__acu.study = window.AcuStudy?.init(window.__acu, POINTS);
   window.PainExplorer.init(window.__acu);
   $('#loading').remove();
   requestAnimationFrame(frame);
