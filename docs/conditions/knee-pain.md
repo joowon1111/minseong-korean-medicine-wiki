@@ -190,6 +190,8 @@ Tu 등의 *Arthritis & Rheumatology* 2021년 다기관 시험은 **무릎 골관
 
 통증 감소와 일상 기능 개선을 함께 평가한 점, 가짜침 비교와 추적을 시행한 점이 강점입니다. 480명 전체가 유효성 분석에 포함된 것은 아니므로 탈락·분석 기준도 함께 확인합니다. 이 시험은 **전침의 통증·기능 개선과 지속성**을 뒷받침하며, 연구의 주 3회·8주 치료 조건을 개인별 치료계획과 대조해 활용합니다. [PMID 33174383](https://pubmed.ncbi.nlm.nih.gov/33174383/) · [DOI 10.1002/art.41584](https://doi.org/10.1002/art.41584) · [등록 NCT03366363](https://clinicaltrials.gov/study/NCT03366363)
 
+배혈표에는 무릎 바깥쪽의 [슬양관 GB33](../acupuncture/points/gb33.md)이 기본혈에, 정강뼈 안쪽의 [슬관 LR7](../acupuncture/points/lr7.md)이 무릎 안쪽 통증에 따라 고르는 추가혈 후보에 실려 있습니다. [시험 계획의 배혈표](https://pmc.ncbi.nlm.nih.gov/articles/PMC6347816/#Tab1)
+
 ##### 미국 570명: 26주 통증·기능 평가 {#berman-knee-trial}
 
 **Berman 등의 2004년 Annals of Internal Medicine 시험**은 미국의 무릎 골관절염 환자 **570명**을 침·가짜침·교육 대조군으로 무작위 배정했습니다. 침·가짜침은 26주 동안 23회 시행했고, WOMAC 통증과 기능 변화를 주평가로 삼았습니다.
