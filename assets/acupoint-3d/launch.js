@@ -37,7 +37,7 @@
         frame.dataset.painSymptom=String(symptom);
       }
       function target() {
-        const url=new URL('/assets/acupoint-3d/index.html?v=20261207-regions',location.origin);
+        const url=new URL('/assets/acupoint-3d/index.html?v=20261228-study',location.origin);
         if(pain) { url.searchParams.set('mode','pain'); if(region) url.searchParams.set('region',region); if(symptom>=0) url.searchParams.set('symptom',String(symptom)); }
         else if(code) url.searchParams.set('point',code);
         return url;

@@ -222,16 +222,24 @@
       if (fromBody && innerWidth <= 860) $('#pain-detail').scrollIntoView({block:'start',behavior:'auto'});
     }
     function setMode(mode, initialLoad = false) {
-      if (mode !== 'pain' && mode !== 'acu') return;
-      if (mode === 'pain' && api.state.mode !== 'pain') {
+      if (mode !== 'pain' && mode !== 'acu' && !(mode === 'study' && api.study)) return;
+      const prior = api.state.mode;
+      if (prior === 'study' && mode === prior) return;
+      if (prior === 'study') api.study.close();
+      if (mode !== 'acu' && api.state.mode === 'acu') {
         layers = Object.fromEntries(['xray','bones','muscle','organs','hair'].map(k => [k,api.state[k]]));
         Object.keys(layers).forEach(k => { api.state[k]=false; }); api.updateSkin();
       } else if (mode === 'acu' && layers) { Object.assign(api.state,layers); api.updateSkin(); }
       api.setMode(mode); document.body.dataset.mode=mode;
       document.querySelectorAll('[data-mode]').forEach(b => { if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed',b.dataset.mode===mode); });
-      $('#pane-acu').hidden=mode==='pain'; $('#pane-pain').hidden=mode!=='pain'; $('#pain-stage-hint').hidden=mode!=='pain';
+      $('#pane-study').hidden=mode!=='study';
+      $('#pane-acu').hidden=mode!=='acu'; $('#pane-pain').hidden=mode!=='pain'; $('#pain-stage-hint').hidden=mode!=='pain';
       $('#stage').setAttribute('aria-label',mode==='pain' ? '3D 인체 통증 부위 선택' : '3D 경혈 모형');
       tint(); render();
+      if (mode === 'study') {
+        api.study.open(prior, selected?.id);
+        return;
+      }
       if (!initialLoad || mode === 'pain') syncRoute();
       if (mode === 'pain') api.goTo(api.VIEWS.full());
     }
