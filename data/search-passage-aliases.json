@@ -75,13 +75,28 @@
     "835bdbd40a92": "3e8839ac1646"
   },
   "/acupuncture/points/bl10-tianzhu/": {
-    "e1778c957602": "730192ba49cc"
+    "e1778c957602": "730192ba49cc",
+    "cea03c8f533d": "ebdc7cf82a75",
+    "066ad81ec058": "0e809ca482ae",
+    "19c32284a9f4": "dd4a438da90e",
+    "8c9ade92d709": "8a7c43972449",
+    "48759698815b": "c209e53fbf27"
   },
   "/acupuncture/points/bl11/": {
-    "8739fc4e3ba3": "cbbd77f13350"
+    "8739fc4e3ba3": "cbbd77f13350",
+    "d5603c70f6ae": "12f323e06ea9",
+    "def666ee6eab": "c0d8da0ef2aa",
+    "22f17fdfbee3": "33458b428efe",
+    "6f23e95bb509": "1d4d3db5b2bb",
+    "4f6231044eac": "3d4e8190a753"
   },
   "/acupuncture/points/bl12/": {
-    "c74ef0377ba4": "7931a13306f0"
+    "c74ef0377ba4": "7931a13306f0",
+    "e285480fd0a4": "dbbc10ca3428",
+    "9ba3c0318323": "761d243394d8",
+    "404457f1f741": "337edb59ccb3",
+    "b38642bf9310": "e620cad471ed",
+    "031e1c60437e": "5d29501ddf6f"
   },
   "/acupuncture/points/bl13-feishu/": {
     "10a347fb25fa": "5aeefc2ac3ae"
@@ -91,13 +106,19 @@
   },
   "/acupuncture/points/bl15/": {
     "1a356ea16b6b": "e3e150c453ad",
-    "8cdc4382dba0": "bc33a0261da9"
+    "8cdc4382dba0": "bc33a0261da9",
+    "fe025da53ad4": "4c9fe7e1116d",
+    "cae129248950": "cab83550b2c6",
+    "a308d9742209": "253f08dad42a",
+    "43046df18f0a": "0ceb188db8b9",
+    "d795ae0135c0": "16ce3dd2c0e6"
   },
   "/acupuncture/points/bl16/": {
     "f56ad3560f74": "c34730a39850"
   },
   "/acupuncture/points/bl17-geshu/": {
-    "8dc3f681a1e3": "ebeacdff5d41"
+    "8dc3f681a1e3": "ebeacdff5d41",
+    "69fda66a35a2": "61f8e23999c4"
   },
   "/acupuncture/points/bl18-ganshu/": {
     "52ae8021fa00": "17b1de9da81d",
@@ -108,11 +129,17 @@
     "d9188ce3de09": "62be0a9cd495"
   },
   "/acupuncture/points/bl2/": {
-    "e5435cc0cc6b": "bd83e787dd1d"
+    "e5435cc0cc6b": "bd83e787dd1d",
+    "4d45e589cdd2": "b81b9876c150",
+    "c9e2f1c8647a": "d1cd903e63b0",
+    "e83047819dd5": "2e66efc88d03",
+    "3da298f83ea4": "382e025ea185",
+    "e4bce5870eaa": "9473a3f36e90"
   },
   "/acupuncture/points/bl20-pishu/": {
     "38df512b52e5": "76ac800d2d82",
-    "adb1ee87e35f": "e9d96762074f"
+    "adb1ee87e35f": "e9d96762074f",
+    "fe8e4b0aa3f8": "5fedd1ceaa5e"
   },
   "/acupuncture/points/bl21/": {
     "1a356ea16b6b": "e3e150c453ad",
@@ -125,7 +152,8 @@
     "ac33e25db66c": "199ee64973d7",
     "b18fd2d10f13": "0a6f8de62126",
     "e984c64c1da3": "64494767002f",
-    "f7865d26b8f9": "e9aaa4d27e9d"
+    "f7865d26b8f9": "e9aaa4d27e9d",
+    "02548b1406c2": "3dd380165799"
   },
   "/acupuncture/points/bl24/": {
     "38c6413f7f71": "84f87efa42fa"
@@ -133,7 +161,12 @@
   "/acupuncture/points/bl25-dachangshu/": {
     "1a356ea16b6b": "e3e150c453ad",
     "91b53b927907": "d5250a1692a9",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "e9287e4d13c6": "e14ef91d06f2",
+    "62efff23ae5d": "66a42a361a95",
+    "c8afec1d3242": "99d353e9467b",
+    "bd0b446b75c8": "da1cd34e8c71",
+    "2cc4201cb79d": "78d25329b64d"
   },
   "/acupuncture/points/bl26/": {
     "d29479d0c8c5": "2de74cebd1b4"
@@ -142,7 +175,12 @@
     "0b252d969590": "502451d2962e"
   },
   "/acupuncture/points/bl28-pangguangshu/": {
-    "04ae01fec66e": "008af14a4926"
+    "04ae01fec66e": "008af14a4926",
+    "5d1497d10f58": "ad2c4897d510",
+    "e9aca7122f9d": "ac92c055e425",
+    "72669a96885b": "b7efe36a2501",
+    "ae717dee6986": "d302ad4a51e0",
+    "37834d18dee1": "742e6cd46965"
   },
   "/acupuncture/points/bl29/": {
     "640c962c923c": "48aa58e1b996"
@@ -175,7 +213,12 @@
     "2a7f3ce54d01": "fb5d148b451b"
   },
   "/acupuncture/points/bl36/": {
-    "4140529d98ce": "bf22983915f1"
+    "4140529d98ce": "bf22983915f1",
+    "a1deeaa525a5": "68b1cd97af67",
+    "21765ac8a649": "3d8defdb3d30",
+    "efbee12d4412": "e0f72e83cec9",
+    "3b79f7c7f015": "7f64fbe3762c",
+    "be5983572561": "58f36171caee"
   },
   "/acupuncture/points/bl37/": {
     "dcf8e84f4208": "ceb69ae41892"
@@ -184,7 +227,12 @@
     "85b8ceba6623": "60ca075d8c33"
   },
   "/acupuncture/points/bl39/": {
-    "f4f57a0d5f2b": "c26749b23401"
+    "f4f57a0d5f2b": "c26749b23401",
+    "0d34402a2240": "89aa91ec3591",
+    "72c7516c75f1": "23353f4d4610",
+    "eb4c520a72d6": "b0f77576673d",
+    "7667e0e5e2ee": "f613f80c7b9a",
+    "1013e4455f25": "e0197165b4db"
   },
   "/acupuncture/points/bl4/": {
     "3bea99d3090e": "aa99cff6b879"
@@ -249,7 +297,12 @@
     "73b9555f71e5": "7bb31feec1e7"
   },
   "/acupuncture/points/bl58/": {
-    "059d54ca6927": "317bb5634e52"
+    "059d54ca6927": "317bb5634e52",
+    "656d2082b827": "3aafcf81b236",
+    "0a2f0317f4fc": "c1f8e7476f75",
+    "098930a9a639": "b8a96b4ea765",
+    "dc14877bfaf2": "431d3c718b94",
+    "ab132b814f81": "2a6ad78a3a22"
   },
   "/acupuncture/points/bl59/": {
     "16be6de7198e": "5c43ba8e3443"
@@ -267,7 +320,9 @@
   },
   "/acupuncture/points/bl62-shenmai/": {
     "6e8817d3fcbe": "dcdaa422cb39",
-    "adb1ee87e35f": "e9d96762074f"
+    "adb1ee87e35f": "e9d96762074f",
+    "3bbbbdb9dbae": "56f345e9c815",
+    "850c3e7a924d": "fd2e23160a53"
   },
   "/acupuncture/points/bl63/": {
     "807f62b84399": "65755ccca874"
@@ -279,10 +334,12 @@
     "a79bd94d2cb1": "33121dab0a19"
   },
   "/acupuncture/points/bl66/": {
-    "26c4db9a6b74": "860b68a2825b"
+    "26c4db9a6b74": "860b68a2825b",
+    "a303bdac4e6c": "9de9c44ae89a"
   },
   "/acupuncture/points/bl67/": {
-    "1b9bc4f13844": "516cb1a065be"
+    "1b9bc4f13844": "516cb1a065be",
+    "13f0da142f31": "3663ae98e430"
   },
   "/acupuncture/points/bl7/": {
     "3fae79e0e7c8": "fa903a4743ef"
@@ -298,7 +355,12 @@
   },
   "/acupuncture/points/cv10/": {
     "1a356ea16b6b": "e3e150c453ad",
-    "49166d15ff43": "ae6b6d91bfea"
+    "49166d15ff43": "ae6b6d91bfea",
+    "827b90d93ebc": "c741d5892822",
+    "363438d41a9e": "77361c85a8cf",
+    "2623af2ec05b": "e5994f6fa625",
+    "f36c0e249efe": "f89527ede109",
+    "82f02f39cc48": "47ac75c92060"
   },
   "/acupuncture/points/cv11/": {
     "63955999caae": "7e7a98c608f2"
@@ -307,13 +369,24 @@
     "1a356ea16b6b": "e3e150c453ad",
     "76b21b2ce7cd": "cf3a63eee52f",
     "8998823db071": "f9d4a47946cc",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "b8ee51b3b773": "d8d3beee38e3"
   },
   "/acupuncture/points/cv13/": {
-    "e6339dd9190e": "0c23aaa032a2"
+    "e6339dd9190e": "0c23aaa032a2",
+    "7849062ea76c": "11c3af436560",
+    "faaa8cb91d31": "5e337edc397c",
+    "16be52be6263": "4d8ae389f4ad",
+    "d7d530cb23c1": "8f42e9554419",
+    "e205a0fbb469": "1bc75d38ffbb"
   },
   "/acupuncture/points/cv14/": {
-    "9f54e6515cc0": "991bb6c5aeb8"
+    "9f54e6515cc0": "991bb6c5aeb8",
+    "941cb72ba40e": "570bc971a0a6",
+    "004e8e693cd0": "1c0391bf7d5b",
+    "86f0940f93c1": "76d5c47767f3",
+    "bb12caebc80f": "48a55eca9468",
+    "5418d30396db": "86452fb25c0a"
   },
   "/acupuncture/points/cv15/": {
     "a489379bf299": "fea6bd61320c"
@@ -342,17 +415,26 @@
   },
   "/acupuncture/points/cv22/": {
     "84ba5a2f2d4a": "d27da243baa3",
-    "baa4a69a0528": "f52d5e6164d3"
+    "baa4a69a0528": "f52d5e6164d3",
+    "125a9ca18ed8": "5d2d6fd81c62",
+    "fff9d7f42ee3": "e52b01925d85",
+    "6c90967baf56": "0b1ea80321c8"
   },
   "/acupuncture/points/cv23/": {
     "83678976691e": "c33a22ffd2ec"
   },
   "/acupuncture/points/cv24/": {
-    "78ebc62d6bb2": "493358de1044"
+    "78ebc62d6bb2": "493358de1044",
+    "d303a5387f6f": "c604ef76494a",
+    "408ac7c25bac": "f85f115cfc28",
+    "5caed3d7a947": "592015d9a86c",
+    "2f5afa8cf164": "9c09facf43f2",
+    "0f45e4062967": "11d621b470ed"
   },
   "/acupuncture/points/cv3/": {
     "d19dd3a8d36b": "10cc4fdd6c2f",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "cf367ee17200": "2bf0b4beaac2"
   },
   "/acupuncture/points/cv4-guanyuan/": {
     "35513515baa0": "a59196928f3a",
@@ -364,13 +446,19 @@
   },
   "/acupuncture/points/cv6-qihai/": {
     "1a356ea16b6b": "e3e150c453ad",
-    "c37710ccbbbf": "9f502c8350bb"
+    "c37710ccbbbf": "9f502c8350bb",
+    "4b0a44aee1bc": "2cad4ff6b8da"
   },
   "/acupuncture/points/cv7/": {
     "eec6437e42de": "8967c4a58639"
   },
   "/acupuncture/points/cv8/": {
-    "0573bfca0951": "1631f0d1da7d"
+    "0573bfca0951": "1631f0d1da7d",
+    "e0d107d2e552": "4c47e030d5e8",
+    "13d04cc99ae0": "fbd84e6c331a",
+    "90dc3b2474dd": "67493f9a6c68",
+    "9bfb3fd80301": "b911f777123b",
+    "1167ed21148f": "9e29d1e2b0d7"
   },
   "/acupuncture/points/cv9/": {
     "76c292dcd43e": "f9a7abb5c448"
@@ -409,14 +497,16 @@
     "726c2a010d40": "1c8f6b1dfc6d"
   },
   "/acupuncture/points/gb2/": {
-    "7f6115d0adec": "0dc09264e897"
+    "7f6115d0adec": "0dc09264e897",
+    "ddfcc4c2b9e6": "6671abc2301f"
   },
   "/acupuncture/points/gb20-fengchi/": {
     "79b8b71c90db": "22c133ac8022",
     "df027075d41d": "dbf39a6b4858"
   },
   "/acupuncture/points/gb21-jianjing/": {
-    "da31bf8366b9": "b4da1e38074e"
+    "da31bf8366b9": "b4da1e38074e",
+    "75fbb4809a57": "8825a45fda25"
   },
   "/acupuncture/points/gb22/": {
     "9c133bad43fe": "5f2245f14f32"
@@ -425,7 +515,8 @@
     "dee323712d63": "fc7f31d4039c"
   },
   "/acupuncture/points/gb24/": {
-    "fb15f170aa5b": "58f5d86d49bb"
+    "fb15f170aa5b": "58f5d86d49bb",
+    "b99b16b6fc9d": "3bd3a52fce26"
   },
   "/acupuncture/points/gb25/": {
     "3cec6f03e1e0": "83a65b21f8e3"
@@ -443,17 +534,29 @@
     "591f19ab841e": "2173b1288b0d"
   },
   "/acupuncture/points/gb3/": {
-    "46004cc7cce6": "4fae4a1913d6"
+    "46004cc7cce6": "4fae4a1913d6",
+    "24f42c517b98": "9c58067d0101",
+    "152fd20b6c2d": "c2b8f63b7d63",
+    "85f37ea70e20": "92afee354928",
+    "05679d997dee": "3664ea016b48",
+    "ee0f66ff3bf1": "f6f98b2544fe"
   },
   "/acupuncture/points/gb30-huantiao/": {
     "25dcbc03c653": "39ec81008866",
-    "b18fd2d10f13": "0a6f8de62126"
+    "b18fd2d10f13": "0a6f8de62126",
+    "332767e79b5d": "569b7e4945a9"
   },
   "/acupuncture/points/gb31/": {
-    "8e4947f44f2d": "a80bad3d124e"
+    "8e4947f44f2d": "a80bad3d124e",
+    "d87994ce133a": "b9c7732a8d5c"
   },
   "/acupuncture/points/gb32/": {
-    "2f461c89b2c4": "2251afe746b8"
+    "2f461c89b2c4": "2251afe746b8",
+    "0894e8af4b7e": "cb329fa900dd",
+    "e62792943d79": "99c4a379cbc0",
+    "56ed815b08ee": "546641d4a261",
+    "43e7b751798f": "d992931c3319",
+    "713156edf6cc": "627eff9dcdad"
   },
   "/acupuncture/points/gb33/": {
     "50c51149fe33": "06b8ccce1337",
@@ -471,7 +574,8 @@
   "/acupuncture/points/gb34-yanglingquan/": {
     "ac33e25db66c": "199ee64973d7",
     "b18fd2d10f13": "0a6f8de62126",
-    "d0ab81a6a84b": "4f4341b7af60"
+    "d0ab81a6a84b": "4f4341b7af60",
+    "390f23fac4ad": "2b459c6f51b6"
   },
   "/acupuncture/points/gb35/": {
     "3e3f066db939": "3d1f8cce116e"
@@ -480,7 +584,12 @@
     "33660654f083": "ca8137786b65"
   },
   "/acupuncture/points/gb37/": {
-    "a518a18ad98e": "35ab6c7d32b2"
+    "a518a18ad98e": "35ab6c7d32b2",
+    "a098319b106b": "85227b1ef947",
+    "185e87024c7a": "74916401815a",
+    "253e197508a2": "910276fd5744",
+    "96ed78e40511": "86fea2842760",
+    "944153d07957": "736a4853b5a6"
   },
   "/acupuncture/points/gb38/": {
     "80c4e89275f5": "c1f41f1db9bd"
@@ -494,7 +603,8 @@
   "/acupuncture/points/gb40-qiuxu/": {
     "5b57dd165dab": "540adf4b0198",
     "b18fd2d10f13": "0a6f8de62126",
-    "eebb9303ab70": "109697a86f5c"
+    "eebb9303ab70": "109697a86f5c",
+    "836bfc8f4b6c": "e7f9a2612502"
   },
   "/acupuncture/points/gb41/": {
     "b5f031ca2036": "0c3d63ca0f46"
@@ -503,10 +613,12 @@
     "752588610c1b": "7aa24e38130a"
   },
   "/acupuncture/points/gb43/": {
-    "f4b1163146e0": "9750444cee99"
+    "f4b1163146e0": "9750444cee99",
+    "4fc1c4ed9593": "db253be94fcd"
   },
   "/acupuncture/points/gb44/": {
-    "0a041cc2b8b1": "18054bd20895"
+    "0a041cc2b8b1": "18054bd20895",
+    "8010c72176cc": "884d97bb548b"
   },
   "/acupuncture/points/gb5/": {
     "e12d3d1827cf": "bee68be4ca5b"
@@ -539,7 +651,8 @@
     "b3253aab729f": "7f40ecf0665d"
   },
   "/acupuncture/points/gv14-dazhui/": {
-    "032c648f18c1": "860334fd18e1"
+    "032c648f18c1": "860334fd18e1",
+    "ed7ea8fadfcc": "5343c870dbcf"
   },
   "/acupuncture/points/gv15/": {
     "49470ba95449": "a6d86b85ea78"
@@ -621,10 +734,16 @@
     "478cf4e13aa4": "bc673a135181"
   },
   "/acupuncture/points/ht4/": {
-    "4346a1ecb7d2": "aea15e0a693d"
+    "4346a1ecb7d2": "aea15e0a693d",
+    "c32b7da9a217": "1b8461a523dc"
   },
   "/acupuncture/points/ht5-tongli/": {
-    "4625b1c9f096": "6fe7869bc531"
+    "4625b1c9f096": "6fe7869bc531",
+    "289719873df4": "0250e0e60f8e",
+    "939e3273310d": "9de6184d2a25",
+    "7b6363c18c31": "b0085b7fcb82",
+    "607859d67fc7": "3b8a80972dc6",
+    "daf22e91cff6": "ae6d6e7037c2"
   },
   "/acupuncture/points/ht6/": {
     "1a356ea16b6b": "e3e150c453ad",
@@ -639,7 +758,8 @@
     "ad341b35c049": "b6387152cf34"
   },
   "/acupuncture/points/ht9/": {
-    "eae0ea3465b5": "f0a18ff5d61b"
+    "eae0ea3465b5": "f0a18ff5d61b",
+    "e727e8993ad4": "894094702b05"
   },
   "/acupuncture/points/ki1-yongquan/": {
     "07b3467817a0": "24ba18013fd9",
@@ -701,19 +821,31 @@
     "83f682b3290b": "0df28f3ac442"
   },
   "/acupuncture/points/ki27/": {
-    "091b68c52a9f": "c0858c311868"
+    "091b68c52a9f": "c0858c311868",
+    "bdb27eb99e50": "50b057074540",
+    "ae2714f33b22": "7dc17444facb",
+    "d16f17ba0484": "063f7ff8b6c9",
+    "7930ec76adac": "5d04be63792e",
+    "6d57f5ff101d": "84ee4614608c"
   },
   "/acupuncture/points/ki3-taixi/": {
     "5a81a05084f0": "9e7576b09021",
     "a62da93d5496": "4b83bdb25ea1",
     "ac33e25db66c": "199ee64973d7",
-    "b18fd2d10f13": "0a6f8de62126"
+    "b18fd2d10f13": "0a6f8de62126",
+    "9e7576b09021": "9bfb381d3209"
   },
   "/acupuncture/points/ki4/": {
-    "944a6bd8b82c": "b45b88ebbe2d"
+    "944a6bd8b82c": "b45b88ebbe2d",
+    "00a7779e7cea": "7e499db9d3ed",
+    "48903cfd7d94": "49779073c1e8",
+    "2420386f5dc5": "0d09ca2b79e6",
+    "12b02ac710d2": "be323105c569",
+    "65d39a5a1966": "2e220fd407cd"
   },
   "/acupuncture/points/ki5/": {
-    "0db6364554bf": "6359c2dc1343"
+    "0db6364554bf": "6359c2dc1343",
+    "964d5ab786e4": "6a7ee5fdeee0"
   },
   "/acupuncture/points/ki6-zhaohai/": {
     "1a356ea16b6b": "e3e150c453ad",
@@ -729,16 +861,24 @@
     "20139d840fcf": "539d40f31506"
   },
   "/acupuncture/points/li1/": {
-    "26c58779d648": "0fac024476f7"
+    "26c58779d648": "0fac024476f7",
+    "10ebaa40194f": "4a48a328bf90",
+    "dcf656b4a657": "9ea1b0bdfbc4"
   },
   "/acupuncture/points/li10-shousanli/": {
     "64bb86a744bb": "dcf5733463b2",
     "b18fd2d10f13": "0a6f8de62126",
-    "f3da167104d5": "88255a77b2a7"
+    "f3da167104d5": "88255a77b2a7",
+    "3ecd4ba592aa": "2b35fa36f9eb",
+    "68785cbfb131": "43a4a58b59b5",
+    "6b23494494ec": "fd9392394fa9",
+    "8ad9c99db71c": "c65cabc7d50a",
+    "4bbf70490b83": "7f75b37a1f3e"
   },
   "/acupuncture/points/li11-quchi/": {
     "7b005301e642": "a92c66165ffb",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "5c960324c897": "e53e5c524ac5"
   },
   "/acupuncture/points/li12/": {
     "0f03ad73cfcf": "0ce2f7217de6"
@@ -747,13 +887,21 @@
     "225104203c83": "e1c36db5cef0"
   },
   "/acupuncture/points/li14/": {
-    "e16dc20577e1": "eefa4c6b63b2"
+    "e16dc20577e1": "eefa4c6b63b2",
+    "4d0b47966030": "33dc14af9086",
+    "ff4dd11dbaf5": "21a460cc50dd",
+    "a3a52b7db3d1": "bc407711a0d3",
+    "6b0a26fc5294": "7f10020e495d"
   },
   "/acupuncture/points/li15-jianyu/": {
     "b4ab702ddbc6": "180b71bbf8ff"
   },
   "/acupuncture/points/li16/": {
-    "9df8c31ab449": "56452b793ebd"
+    "9df8c31ab449": "56452b793ebd",
+    "80135fdfe8ac": "05bb62e1ec0b",
+    "91746a635878": "46f7fbe9055a",
+    "a6a9f251cfed": "ca7fbe2ead18",
+    "9069a4036696": "c627444f0094"
   },
   "/acupuncture/points/li17/": {
     "119c874f5557": "010c5d048233",
@@ -767,38 +915,67 @@
     "1b8f7e3cd141": "cd7b50f24654"
   },
   "/acupuncture/points/li2/": {
-    "4f830bac10cb": "880b2e624955"
+    "4f830bac10cb": "880b2e624955",
+    "0c455a7986b9": "1be2c269e20e"
   },
   "/acupuncture/points/li20-yingxiang/": {
-    "4966490503b1": "25ed0f7c9ab4"
+    "4966490503b1": "25ed0f7c9ab4",
+    "d0a5b4ef545b": "8ad7073bf1ca",
+    "be4a4cbc4a62": "66dd6080b3e1",
+    "7c848631dee7": "1705bbfa02d7",
+    "c65daf36f2cc": "9a1b5ab5cba1",
+    "2b61eba21153": "c8db24c379dc"
   },
   "/acupuncture/points/li3/": {
-    "29d5411604b7": "2a650deac12d"
+    "29d5411604b7": "2a650deac12d",
+    "83cfcad959a9": "d87ebe2f68ba"
   },
   "/acupuncture/points/li4-hegu/": {
     "06ed84a3e228": "298fbe89f66b",
     "20292422a7a7": "ba32ebe92e0f",
     "987f9d51dcad": "5a74a9850246",
     "c46e4ec3f53d": "e0621ca04a68",
-    "d77488df3438": "c131459116b7"
+    "d77488df3438": "c131459116b7",
+    "9d80a8fd2740": "53c5781c0841"
   },
   "/acupuncture/points/li5/": {
     "b6b603c58f4a": "288f33fdcd2e"
   },
   "/acupuncture/points/li6/": {
-    "754f80bc5ed3": "8cabcc4448a3"
+    "754f80bc5ed3": "8cabcc4448a3",
+    "ebcebc7b93d6": "1466bd749600",
+    "c9b6edc971d0": "bcf87e6c1305",
+    "94c1a156b58b": "7ca2a8a72ef5",
+    "e2d0f8146b1c": "9a85ec015962",
+    "2560f9162f81": "8cf89edb5e25"
   },
   "/acupuncture/points/li7/": {
-    "64a05806af80": "5b07769ac280"
+    "64a05806af80": "5b07769ac280",
+    "22ee6311339b": "e44e9be1fefe",
+    "08e741c8f24c": "e9f2e2ec2e2f",
+    "33e1e1de842a": "b94db27fcca9",
+    "b22a97303bad": "96f7e668f276"
   },
   "/acupuncture/points/li8/": {
-    "88fa980908bf": "f4ef877ecb72"
+    "88fa980908bf": "f4ef877ecb72",
+    "41c96bf57412": "a89b4b229ad9",
+    "60342b6bf094": "6883d6ddc739",
+    "a098cbf4adad": "f3c6613cf9c8",
+    "b615c2e3554c": "27b254782cdd",
+    "c4bc80c546e8": "f6d38338712d"
   },
   "/acupuncture/points/li9/": {
-    "8dc5bf1b0002": "d97d71a0fb8f"
+    "8dc5bf1b0002": "d97d71a0fb8f",
+    "6cd5f8a7647d": "158b3b9fd135",
+    "900588866e12": "164c31882b2e",
+    "005324869731": "712b6d27997d",
+    "23299e3e2882": "419c5e0738c0",
+    "dc0b83997df4": "a275ffe46c22"
   },
   "/acupuncture/points/lr1/": {
-    "7194b91bac4d": "921c15b75eec"
+    "7194b91bac4d": "921c15b75eec",
+    "57f791c270e3": "91cf31d5036c",
+    "ac0e6850899b": "cc595810d1a7"
   },
   "/acupuncture/points/lr10/": {
     "18ec54cf3bcf": "c22c0106e13d"
@@ -810,7 +987,12 @@
     "a8d458275b9f": "8a3185b5336a"
   },
   "/acupuncture/points/lr13-zhangmen/": {
-    "6fad38cda607": "c62bbad6b8f0"
+    "6fad38cda607": "c62bbad6b8f0",
+    "140bd214ae04": "9587796eb9db",
+    "d987c5b989b9": "6ffaf9b09514",
+    "2d9cbbaef416": "0d7a44302212",
+    "c3c5703cee0f": "e35fffea22ea",
+    "40a3e19677ac": "5a21f9d74f65"
   },
   "/acupuncture/points/lr14-qimen/": {
     "5de611d158f9": "3940c9d639d0"
@@ -818,7 +1000,9 @@
   "/acupuncture/points/lr2/": {
     "1a356ea16b6b": "e3e150c453ad",
     "c1e60fffadc2": "f1f9d6215bb5",
-    "edb90fb3b479": "ad3594230ec0"
+    "edb90fb3b479": "ad3594230ec0",
+    "8c5af110b6f3": "934e47e939ef",
+    "07473cbc5ebe": "bb7d0e3f1ae1"
   },
   "/acupuncture/points/lr3-taichong/": {
     "ac33e25db66c": "199ee64973d7",
@@ -827,10 +1011,15 @@
   },
   "/acupuncture/points/lr4/": {
     "1a356ea16b6b": "e3e150c453ad",
-    "e04c23bcd3c7": "d657f63e388b"
+    "e04c23bcd3c7": "d657f63e388b",
+    "21576ee3a080": "44ac9beb0a98"
   },
   "/acupuncture/points/lr5/": {
-    "159b0c101146": "d6fe92bbebdb"
+    "159b0c101146": "d6fe92bbebdb",
+    "f8ff7eecece9": "53d0a06daac0",
+    "0e5898febe2d": "2f71623de5b1",
+    "9e2b132c8df9": "24d96f5588be",
+    "2232a432c04d": "748c9a3d91a5"
   },
   "/acupuncture/points/lr6/": {
     "07c36af52bef": "3d03fb836010"
@@ -850,7 +1039,8 @@
     "f78a97dfc4e7": "25a7f550b03f"
   },
   "/acupuncture/points/lr8-ququan/": {
-    "9a6a5fb9e67f": "bfecf7eb1f93"
+    "9a6a5fb9e67f": "bfecf7eb1f93",
+    "c0e4b22c6cbd": "667d9d795ed2"
   },
   "/acupuncture/points/lr9/": {
     "e6ec60c3c845": "971bf5b25cbd"
@@ -867,26 +1057,43 @@
     "79deacb18a71": "f1f7894674e0"
   },
   "/acupuncture/points/lu2/": {
-    "c8ff16da2990": "eacffccec068"
+    "c8ff16da2990": "eacffccec068",
+    "246496236314": "39d5a870c20c",
+    "2f9a78228618": "dfb2bbaf654a",
+    "18263abec5e0": "544253388872",
+    "902b839e2b61": "95d85d6de94d",
+    "32ad93347819": "bdbe75e3b0e7"
   },
   "/acupuncture/points/lu3/": {
-    "ceeabc1d691a": "f091c8c0a8b9"
+    "ceeabc1d691a": "f091c8c0a8b9",
+    "f78e5bf76b49": "b8f0ade94f21",
+    "c48e2b15fea9": "408101615317",
+    "856507b2c795": "fcdcf6627b1f",
+    "bf7eb015b73e": "9afefbc42d06"
   },
   "/acupuncture/points/lu4/": {
-    "ae0f6d222ce1": "c2d0d7838d6d"
+    "ae0f6d222ce1": "c2d0d7838d6d",
+    "b073a1873d08": "7c5ede449918",
+    "3f4ecd146687": "5dbe3f561070",
+    "f0b70263bc66": "8643384a07ec",
+    "518393d8120c": "db4f17f68de8"
   },
   "/acupuncture/points/lu5-chize/": {
     "ee0117612e95": "f5c5fd702317"
   },
   "/acupuncture/points/lu6/": {
-    "8dfe8fe378cf": "b927fc728e21"
+    "8dfe8fe378cf": "b927fc728e21",
+    "b8e22379402b": "e099daad271d",
+    "8f0516e46014": "8c3c91b36dc0"
   },
   "/acupuncture/points/lu7-lieque/": {
     "b18fd2d10f13": "0a6f8de62126",
-    "dd0ff4e814e6": "021ca910e6d3"
+    "dd0ff4e814e6": "021ca910e6d3",
+    "a0e2dfa8d8ad": "e41f5dff024f"
   },
   "/acupuncture/points/lu8/": {
-    "6da62969c29d": "0831e1c30619"
+    "6da62969c29d": "0831e1c30619",
+    "3cafa319bd6c": "34dbad97541e"
   },
   "/acupuncture/points/lu9-taiyuan/": {
     "540e7ef2be14": "d71b89fa549b",
@@ -899,7 +1106,9 @@
     "72fb3a9d69c6": "22f297876a42"
   },
   "/acupuncture/points/pc3/": {
-    "78c16404d0b9": "6ef68ef5292e"
+    "78c16404d0b9": "6ef68ef5292e",
+    "912fba6678a0": "9ac8e0e9a9e5",
+    "495a9313dea9": "5b04897f5bcb"
   },
   "/acupuncture/points/pc4-ximen/": {
     "2cd7866dba1d": "ba6504852af3"
@@ -915,7 +1124,8 @@
   "/acupuncture/points/pc7-daling/": {
     "1a356ea16b6b": "e3e150c453ad",
     "c29020230794": "7bc032283c92",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "65e04780da92": "ca3194855be0"
   },
   "/acupuncture/points/pc8/": {
     "920220743142": "9aa193172422"
@@ -927,16 +1137,31 @@
     "718eb4a5bad9": "ccceb2d02994"
   },
   "/acupuncture/points/si10/": {
-    "e331bc344033": "13c9ce39e998"
+    "e331bc344033": "13c9ce39e998",
+    "940c94ab31da": "71e258eb266f",
+    "a61f04e37e2d": "6ed81ec23d09",
+    "71e5ef688b12": "9baa79c504a6",
+    "91232997f2bb": "fad132e4db0d",
+    "b9e703d9f412": "be204713679a"
   },
   "/acupuncture/points/si11-tianzong/": {
     "695557936720": "f5474a9ab79e"
   },
   "/acupuncture/points/si12/": {
-    "11617f339a10": "a3113732e700"
+    "11617f339a10": "a3113732e700",
+    "f85a4aff7409": "3b44f39b8e24",
+    "db56f92241bd": "de92e5eb7197",
+    "76cdd57242ca": "08cddf14e8df",
+    "0024d209cae6": "760750b6ec84",
+    "89522d537f02": "040f0fc6ae81"
   },
   "/acupuncture/points/si13/": {
-    "9c2b65cadb53": "581192a37480"
+    "9c2b65cadb53": "581192a37480",
+    "300eb3f8af67": "dc9bc44cd18e",
+    "41a1a8da6fd3": "7cf3d83024f3",
+    "4fb13cbd2197": "3a69d755f5a5",
+    "4a269ede0692": "c87f5a279000",
+    "8cb875bc84f4": "80483103dc7c"
   },
   "/acupuncture/points/si14/": {
     "698c1413d0cd": "6168e172b925"
@@ -952,7 +1177,12 @@
     "812091ff8b62": "f25fb32c1a19"
   },
   "/acupuncture/points/si18/": {
-    "b72cd14adae9": "634039086b8f"
+    "b72cd14adae9": "634039086b8f",
+    "6e7beae6a4da": "ce5b696c949d",
+    "aabe7d629068": "b982f46e8495",
+    "056a8d2dc485": "a717ebf02be1",
+    "9af30fb55751": "130cd52712ba",
+    "46fcb4575872": "8087b4425486"
   },
   "/acupuncture/points/si19/": {
     "0a1e5a089041": "3ea2b8225061"
@@ -965,22 +1195,39 @@
   },
   "/acupuncture/points/si4/": {
     "502d016bc61b": "5a615c002e66",
-    "8eee970d7ed6": "ce15a5fae942"
+    "8eee970d7ed6": "ce15a5fae942",
+    "bd107a61e3c2": "02818b39d1f4"
   },
   "/acupuncture/points/si5/": {
     "021b1ea0ba4e": "5fdd41fe7718"
   },
   "/acupuncture/points/si6-yanglao/": {
-    "7b67de328e37": "edf8b5f5c832"
+    "7b67de328e37": "edf8b5f5c832",
+    "25ec450cc63f": "6dbbf51a142d",
+    "08e6ca43f709": "4f217fe0867a",
+    "0565cae99f28": "ca4d5c5986ec",
+    "5d28a694cab1": "e4f5564ed4ec",
+    "3532b28a8acf": "fe6c85e561ba"
   },
   "/acupuncture/points/si7/": {
-    "365ab9a05206": "a8849eed5686"
+    "365ab9a05206": "a8849eed5686",
+    "653fd669a361": "9f6e67c5ae12",
+    "9cd9b89b6de0": "ecf2b44c8f4f",
+    "1f7e5d04e101": "961ea2594968",
+    "32c7f6b8355f": "4b30f22983b6",
+    "26104ae9e004": "c6bf450ffa4e"
   },
   "/acupuncture/points/si8/": {
-    "eb16b0963eb3": "37d4b146ec2d"
+    "eb16b0963eb3": "37d4b146ec2d",
+    "87ba70467fdd": "621bc437daa0"
   },
   "/acupuncture/points/si9/": {
-    "9e6638440a34": "a271d64b884e"
+    "9e6638440a34": "a271d64b884e",
+    "634a215e613e": "4608d46cd51d",
+    "95fc810d03bb": "992b6d8adbde",
+    "4d7fbcb33c1a": "53f7ebbb9cf6",
+    "08f35826249f": "0e67bf344c88",
+    "126d6fda4984": "564818142c0f"
   },
   "/acupuncture/points/sp1/": {
     "06ff2361b114": "aa8b8614a62e"
@@ -1016,13 +1263,19 @@
     "57003933a318": "2b360a2a8c7a"
   },
   "/acupuncture/points/sp2/": {
-    "bca5f281d343": "2b237288331e"
+    "bca5f281d343": "2b237288331e",
+    "da2592b89a1a": "56f48ecff826"
   },
   "/acupuncture/points/sp20/": {
     "b1ab9f1a0a93": "2e2f4935b2f1"
   },
   "/acupuncture/points/sp21/": {
-    "92131ddb4dbd": "c2bf2f90faeb"
+    "92131ddb4dbd": "c2bf2f90faeb",
+    "91e07085731b": "e77c749b4e31",
+    "99a1f51857ec": "674e5696e016",
+    "dd2c81d8809f": "092aab2d3194",
+    "f58f6fcbab8a": "533d6d7c917d",
+    "23798e36a848": "0fd2b4285501"
   },
   "/acupuncture/points/sp3/": {
     "f1172a4a3be7": "17cd4e9784bf"
@@ -1032,18 +1285,22 @@
     "db541a83f73b": "64114ec98091"
   },
   "/acupuncture/points/sp5/": {
-    "a20017a584a3": "aa4384524bd3"
+    "a20017a584a3": "aa4384524bd3",
+    "cb300bc3f14f": "74a4cdb0b863",
+    "766150def3d4": "a0ea2fb30867"
   },
   "/acupuncture/points/sp6-sanyinjiao/": {
     "3946a1214b06": "e1f1f100f190",
-    "68605d550479": "7f252355830b"
+    "68605d550479": "7f252355830b",
+    "a52617e5c148": "11356afc59a1"
   },
   "/acupuncture/points/sp7/": {
     "b273c7ae6aad": "5a576217e44e"
   },
   "/acupuncture/points/sp8/": {
     "5c2fffab10d7": "79e7257a2ddc",
-    "df027075d41d": "dbf39a6b4858"
+    "df027075d41d": "dbf39a6b4858",
+    "26dee3bf9cc8": "d6ca889c9a13"
   },
   "/acupuncture/points/sp9-yinlingquan/": {
     "3cea35687224": "81a23d982f73",
@@ -1087,7 +1344,12 @@
     "d66eb68a854d": "ba6657a9ac3f"
   },
   "/acupuncture/points/st2/": {
-    "8e6bb7952af4": "562213eaeefe"
+    "8e6bb7952af4": "562213eaeefe",
+    "908b2e23d0ba": "0a986bf45cdb",
+    "a0b1fe5eb7a5": "185a25b63ea7",
+    "ee5b4afff0ce": "0056667672e1",
+    "a75804f77d2d": "3519e3d8efec",
+    "e92c60cab1b6": "75db9f6a3f37"
   },
   "/acupuncture/points/st20/": {
     "ae7f531e934a": "cb7781f74025"
@@ -1129,25 +1391,47 @@
     "2a7f3ce54d01": "4def9fdfd330"
   },
   "/acupuncture/points/st3/": {
-    "8be75750acd4": "ef096155905d"
+    "8be75750acd4": "ef096155905d",
+    "5ba07f721ff8": "cff0133d8c02",
+    "fcf9f8c5e191": "be98062fee0b",
+    "e4d0a9b7b40e": "df48cf0bc38f",
+    "fda3250e6c90": "967f61291679",
+    "cb47488b50b6": "ba2e77bd5304"
   },
   "/acupuncture/points/st30/": {
     "f0b0d6c99ffe": "2474dec74235"
   },
   "/acupuncture/points/st31/": {
-    "a7464f0bc0c3": "8c88fe235417"
+    "a7464f0bc0c3": "8c88fe235417",
+    "edcbc19596eb": "30f51fff9e6b",
+    "ad5e461b7fd9": "3a9a79951be0",
+    "7ed10cd8e7a0": "5f3e267de85a",
+    "f50cf3a6b273": "b1075ae0ba83",
+    "06738b75842e": "87a459828024"
   },
   "/acupuncture/points/st32/": {
-    "67377af77aa3": "9451d593be08"
+    "67377af77aa3": "9451d593be08",
+    "0dd1511d04bd": "87f455c6120e",
+    "d8216cfd8e88": "eea2527edc6c",
+    "3f0883415462": "935f5d8c22cd",
+    "f66e3e87aed7": "3e2aa1f2d132",
+    "857c2a1a9a96": "e36f5eb4b653"
   },
   "/acupuncture/points/st33/": {
-    "ba9d60d99cd9": "519aff53db86"
+    "ba9d60d99cd9": "519aff53db86",
+    "c874c21d4433": "e8f7ae8c41b6",
+    "3f925e56630a": "9220cc4e8487",
+    "75e82e4bb092": "9c01922d18be",
+    "4fe52ecbc946": "374852314cfa",
+    "6bb3fb238dea": "12c78d2afda2"
   },
   "/acupuncture/points/st34/": {
     "5a4b09a930c2": "99dc9b4d26c8"
   },
   "/acupuncture/points/st35-dubi/": {
-    "6e27b133d714": "c48e95ceca01"
+    "6e27b133d714": "c48e95ceca01",
+    "a59c6926b336": "e158fb2da003",
+    "3c5a9b75d93f": "606114205ae7"
   },
   "/acupuncture/points/st36-zusanli/": {
     "8601f8f4112d": "0f8a846026e0",
@@ -1155,14 +1439,24 @@
   },
   "/acupuncture/points/st37-shangjuxu/": {
     "cad221dcc51f": "9b571a552c32",
-    "cc77c16c2895": "a4e908a18b3f"
+    "cc77c16c2895": "a4e908a18b3f",
+    "cfdcb4c2656b": "3a7c43adf607",
+    "2a878f538027": "bb8f6f58f1b9",
+    "8980b8b76289": "818e10ab2adf",
+    "7ab48e600973": "21be88f2a826",
+    "1cb11b6275c4": "2cb8cddc757f"
   },
   "/acupuncture/points/st38/": {
     "2a172b4071dc": "de510247bef0",
     "9d7f3ecf2a5c": "f829538901fd"
   },
   "/acupuncture/points/st39/": {
-    "1a68416b0f0f": "f28e737d98d3"
+    "1a68416b0f0f": "f28e737d98d3",
+    "045fbaf5f8bc": "506be689fafc",
+    "0024b5e1b249": "8737e9a1cafd",
+    "b3ee106d5dad": "b0874a0c4bcb",
+    "00602aad6f8b": "1a07329b0487",
+    "da90ff850734": "aabd000ecc7d"
   },
   "/acupuncture/points/st4/": {
     "e4fe1f96a9b3": "8e8441d6f929"
@@ -1179,7 +1473,8 @@
     "a4cab5e06e5d": "87173e714e7f"
   },
   "/acupuncture/points/st43/": {
-    "062fbff00aac": "673f75add5c2"
+    "062fbff00aac": "673f75add5c2",
+    "dbe4e477d3d1": "5a941e8dff26"
   },
   "/acupuncture/points/st44-neiting/": {
     "0afc465cf053": "f9738604ac7f"
@@ -1191,22 +1486,35 @@
     "bf54eefc7402": "2dcf6e587a1d"
   },
   "/acupuncture/points/st6/": {
-    "ea038b8d799b": "07940de3a7ab"
+    "ea038b8d799b": "07940de3a7ab",
+    "2d919d4ca0a8": "97bb0ce18765"
   },
   "/acupuncture/points/st7/": {
-    "51ad349a8c23": "6217b0adca75"
+    "51ad349a8c23": "6217b0adca75",
+    "96aae68465c6": "3aaecddcbb57"
   },
   "/acupuncture/points/st8/": {
-    "cc2debd4ae3b": "520330b30510"
+    "cc2debd4ae3b": "520330b30510",
+    "1d24ba12d0e1": "62123cf4acc4",
+    "0b99a5247413": "877c8b5c45d7",
+    "9dc472406ac5": "1c3775f731d5",
+    "896d774c6776": "a1084bb3c07f",
+    "a8469dedf163": "d1d99e27e252"
   },
   "/acupuncture/points/st9/": {
-    "1f22966a9789": "79668cdf4d94"
+    "1f22966a9789": "79668cdf4d94",
+    "8aeb1731370a": "8801b487b115",
+    "b552e7451ae8": "08106e0e4c6a",
+    "51946df7b34f": "de1ce63769d1",
+    "97c37ff620c4": "8f91e696c7fd",
+    "2602cf98b40e": "068b9965c21a"
   },
   "/acupuncture/points/te1/": {
     "034cb3226fbd": "70a7d164f314"
   },
   "/acupuncture/points/te10/": {
-    "fbcdac2ce6fe": "3afcad1567d9"
+    "fbcdac2ce6fe": "3afcad1567d9",
+    "78be59555e05": "e0fa64c4415e"
   },
   "/acupuncture/points/te11/": {
     "003c7e3e8984": "d676046d8cbf"
@@ -1242,7 +1550,8 @@
     "1e21b888255e": "d1f33fbdfab9"
   },
   "/acupuncture/points/te21/": {
-    "6ca29580f823": "67b7699a8b00"
+    "6ca29580f823": "67b7699a8b00",
+    "4e5a59ba4716": "b210f8286765"
   },
   "/acupuncture/points/te22/": {
     "64bb69358cef": "653a5d6ba289"
@@ -1263,13 +1572,28 @@
     "ffb38abc1714": "358ae75c2e89"
   },
   "/acupuncture/points/te7/": {
-    "162189983af2": "bdf954275c2d"
+    "162189983af2": "bdf954275c2d",
+    "ae8f92ce6d6e": "655dfa51fa8f",
+    "09a4388248b5": "301a0d41ebf8",
+    "b9247adc8bb3": "44ab5e3b19d4",
+    "5d6c1379e24d": "7d352b818d3b",
+    "296e37ae542a": "62f4bf44590e"
   },
   "/acupuncture/points/te8/": {
-    "fa432e39c8d2": "d7ec4e078bbd"
+    "fa432e39c8d2": "d7ec4e078bbd",
+    "02933e7a8ce0": "97a72a98ad74",
+    "6e763e57f697": "1958ba065dad",
+    "f65874f9dc3a": "07db8801e3f2",
+    "23dfa940b869": "31c7d3469dfd",
+    "7ccde028484d": "e04b65e7d8f3"
   },
   "/acupuncture/points/te9/": {
-    "8b59894cb669": "4d46ff2e819d"
+    "8b59894cb669": "4d46ff2e819d",
+    "71e988f36e19": "e51f8818bc6b",
+    "26e06cc2747f": "45f055f11de5",
+    "a3b67134a07f": "55f0e51f8d2c",
+    "371ec9706f78": "d967a1b360a5",
+    "c3825ba1629f": "6fdf9f754ef0"
   },
   "/ai-index/": {
     "c20486f8b1f3": "9059e2efc4c8",
@@ -1473,11 +1797,34 @@
     "ef01f1b5eb61": "d6f1e3b63428"
   },
   "/classical-stories/ginger-fresh-dried/": {
-    "06319f756dc7": "2bfcbf22c2c7"
+    "06319f756dc7": "2bfcbf22c2c7",
+    "eb53866ac7e0": "a1843f65d1b8",
+    "ca2929d626d3": "ef5081dfe7ab",
+    "0672bd4c289d": "cba2dc2b5025",
+    "ac1b278cef3a": "555c64c71f94",
+    "3b33dcd63043": "cc93ee1f84a5",
+    "e0b38278138e": "cac91996de9e",
+    "593dca5bb44a": "a367581c29a1",
+    "36e62e40ed0a": "6b696bff9202",
+    "2bfcbf22c2c7": "838d5c736605",
+    "1a8520101810": "902b65d3d716",
+    "b447634b68ee": "a2d9faa5a7ac",
+    "473bbcf8fed0": "02ae20be9ef1",
+    "21c39f6092e3": "b7b37eaa7cc5",
+    "198e26dc727a": "bebfaa1c80b5",
+    "0792ed6e94bf": "07785d498725",
+    "c662d40bf5df": "6fa8a1c95e2e",
+    "6eda461a1e07": "d04f1bdce582",
+    "109850f77720": "8879f670cceb",
+    "f924bbc25e2e": "944306aa8d64",
+    "92f485a7f51e": "02f2fb44f4f6",
+    "347033fc5728": "6f161947f8c2",
+    "5fec2c05c868": "4c8d8d3f66db"
   },
   "/classical-stories/sasang/four-minds/": {
     "bb688654c49a": "e3599eb81452",
-    "e810c09f6a20": "c4fa8f56764d"
+    "e810c09f6a20": "c4fa8f56764d",
+    "3b025109c931": "ea52d45f18f9"
   },
   "/classics-network/comparison/": {
     "d8de6d964408": "d978a3c74a79"
@@ -3789,5 +4136,1121 @@
     "e474bcf8d4e6": "c228f1a24d79",
     "6d92501dd698": "e8e79353dffd",
     "f2427a3bb647": "5034dca040a6"
+  },
+  "/classical-stories/abdominal-pain-malt-syrup/": {
+    "76f09cb9882a": "fe8c8aa3f120",
+    "88511833ba62": "980dd8af42a6",
+    "4e95187fdbaf": "9a981b0f0f74",
+    "624306739844": "73ec1fd2dab1",
+    "f7c98541b1c6": "df4c5a4d8c13",
+    "737f523cde37": "44c525f549be",
+    "71252de60c38": "cae29ddfa8ae",
+    "32f5fe994583": "f557edb7c704",
+    "00582eb3af67": "28bd7542ffea",
+    "d6a940afd257": "fa7a518dea62",
+    "fe5337cb1053": "c6aa4c682bfb",
+    "b2e4f76224f9": "0c4bfc9954a4",
+    "2d9270857722": "31886b57efee",
+    "2ae811e74310": "bebf25a7d924",
+    "dfd547830b38": "682a3479a0ac",
+    "ea4b2235fae7": "83ca473f67b7",
+    "e31af2af3be5": "900be9477d15",
+    "b5c49565a697": "037145aa6111",
+    "7767fde69ae1": "31b9279aa339",
+    "2d5f6b441e44": "7b22be0d084f",
+    "3544a726a9cb": "bbfd6322a7b3",
+    "247aec1b85a4": "68c6e26495ac",
+    "0d10daac487f": "4507a4b9752e"
+  },
+  "/classical-stories/angelica-ginger-mutton/": {
+    "fc3ec91ce4dc": "526467688517",
+    "4606694ae19c": "2d217e06cb06",
+    "59d880fd0526": "c4cfa62c00d4",
+    "bcec1949b4ce": "9274ae94c3c2",
+    "4731c97cb2c1": "8fb65b15f36c",
+    "5983277ff5d5": "701eda427eb6",
+    "bef5892d2580": "d0b98c499a7c",
+    "968bb035421f": "39f63f1d9839",
+    "ae2f5862b684": "fd33467ef430",
+    "fcdfccc52504": "0a0a74815c3a",
+    "27b71d914f2a": "679f211e06f9",
+    "2a4094810621": "e0e9499ad7c7",
+    "d7ae9e7eb04d": "68a71e3fa96c",
+    "b98a8fb4f29c": "8d1111d90c24",
+    "1fc944412580": "dca70510cb03",
+    "7770f38c40b0": "12aad498aee1",
+    "b8f1148ecdab": "744c74add567",
+    "971b23bde58b": "56213c9643ef",
+    "029cf75d9bf9": "4ef72ed107e5",
+    "f8c8c5aa0cdb": "63c1cbd90df8",
+    "ae9650d6ff9e": "d14d3fb11468",
+    "b92a6ff38f22": "875424d805a2",
+    "e07ed10586fa": "949c23a7399b",
+    "c12d1dc9b997": "79e0c2e65638",
+    "04058374b4d0": "db9e6e74d9fa",
+    "f1e1811395ef": "ccb3d767e571",
+    "578bfe7a4c82": "daf3017f56ce",
+    "a3f8143ac108": "0988bbb4c1b5",
+    "80ccdb1f87f5": "5b287714279b",
+    "e393acf096d7": "6f991f4d85a3",
+    "76be1fca97f1": "426270cd3e96",
+    "ba644122a4ce": "bd0523545335",
+    "d1740d0a5c58": "22e35afca295",
+    "ce9939b27804": "4ad7b9f6e18d",
+    "7a77959bf6f2": "df2494c54c72",
+    "e27fe9166a42": "4768293f21fe",
+    "a9c2dbfb72f4": "b1dc92c8382d",
+    "077c1d3165f1": "224d0e66c113",
+    "2815a94c2bbf": "a4e97b7f98bf"
+  },
+  "/classical-stories/angelica-returning-name/": {
+    "359c629601b0": "1526f232a5b3",
+    "c10f86ec1c97": "1b7b100066cb",
+    "8746b52c54d0": "d22da75687e3",
+    "e52f77350e80": "a1afdbc7b563",
+    "86459a53d6cc": "201484e6bbe9",
+    "b694e8e9820e": "c16a4eafd891",
+    "8516532c8b1c": "e07954fc2164",
+    "77cec311a2cc": "602fd36964b5",
+    "489ffded0d56": "281cfa5f9063",
+    "0ff6ced56c50": "8392a7e30306",
+    "0a2deab8db29": "4d7a2edc5825",
+    "8bb02035d3b1": "d0c313e278a3",
+    "ab08fccbb3fb": "cc646a4a04ce",
+    "75934eabc491": "c576327a8c9d",
+    "db4f4aece99f": "1cc746befb5b",
+    "6b5926e67a25": "258ef8414ea3",
+    "8380b2b28aaa": "287d0132fa46",
+    "d4ddf19d8f0b": "516a8bbd34c8",
+    "da20a62ea833": "9ca8f01c29b7",
+    "62560cc6aba0": "0499b3d95f3f"
+  },
+  "/classical-stories/autumn-evening-rest/": {
+    "72e918e8650c": "54b18e26d76b",
+    "030d59c5292d": "1d7f502c3a68",
+    "17ba3432b2ef": "c82f360f54fe",
+    "de36e0d7f7fc": "e6f7cd99f442",
+    "3083dd5d26c0": "e0a7abca84ff",
+    "d15a00588da8": "2d78613ffe1b",
+    "a9475266f5c6": "1f39c063b00b",
+    "3fee1b4c5fd3": "6d65d5e25676",
+    "53197c155461": "b71206f75bb6",
+    "66504b97ef4a": "8f58843bc974",
+    "71847e3e60fc": "a3d96a49d884",
+    "3c6b0eaaf780": "df4f2583f3ab",
+    "35e53f8bb420": "572fe5aef114",
+    "ae0aca39d5c5": "b91303460f97",
+    "b4aea1afea1a": "8e61b23d8c00",
+    "a6301260dcb4": "385d110d3b05",
+    "0c81b8ceabc9": "567770a67994",
+    "951744ea5287": "f8634b50b2ab"
+  },
+  "/classical-stories/childhood-care-book/": {
+    "101c2379b12f": "76bef9bf036a",
+    "09d948a78340": "370a11a1b514",
+    "89c8dd020059": "62fd4f7097ed",
+    "4cb405e3454e": "7b15f2cdc9ae",
+    "1334fdca32e9": "958e8f7ad9cc",
+    "e57062932663": "1cd6e05d7aa6",
+    "d369c237669f": "b369d6d4ba0b",
+    "29cfb35179ab": "8693f7d61d9d",
+    "d0c7f3382bb4": "a33eaceaa39d",
+    "f0a32fd074be": "133b1353999e",
+    "cdc8bd5e912e": "64781a6463b6",
+    "20c7b47fabcc": "55e7e494c465",
+    "c3d01aa4f203": "7df0d3016dfe",
+    "b2948deec6dd": "35ba5dd3af97",
+    "6237816e9450": "4fcf13f93705",
+    "205539b11921": "7c61827bd5bf",
+    "4176fd47e175": "2876ae9d6d35",
+    "6ac8bb779f0d": "829b1f5af41c",
+    "e5467b58b51a": "2a138343f29c",
+    "10fb82c29039": "cf1d096fbba9",
+    "aceb5f14cfaf": "f07a2f5811f6"
+  },
+  "/classical-stories/constipation-seeds/": {
+    "c2f956d5f443": "760c3d331f73",
+    "711b40c459b7": "a9f31d5158de",
+    "83f3e0d95070": "57bb7b510924",
+    "681d05d6b915": "3c0c47a66f5b",
+    "1560be268d5f": "4069961d4253",
+    "626838eb3140": "4b2732c00d5c",
+    "42885dc1c300": "e0b9634f8342",
+    "ac8a26a9bf4e": "0b98fe9e204b",
+    "ed059dff1847": "f7cbf81e872b",
+    "192e41a6e948": "44e7e5826d57",
+    "836fe450901c": "c26128e59238",
+    "18451916e2ba": "d0e3889e5318",
+    "28491ee906b9": "ac8b9ee8dc09",
+    "b7f9736653c7": "02f403bddba5",
+    "3440c084d070": "9a3d4454c208",
+    "8d2d0378a847": "b83c4ab77345",
+    "5b998d9c331c": "75994d531350",
+    "e09859b90bc1": "981df8bbb728",
+    "6dac663f0506": "ab5c0bd08957"
+  },
+  "/classical-stories/cough-formulas/": {
+    "ac7683063ddf": "ad62d6d8c15b",
+    "d6c128695160": "259299c44ade",
+    "ee393f370f63": "73e22a41d1b9",
+    "837b50352ae5": "7c60b5977a79",
+    "e4f6cd0303ab": "1e96137d996e",
+    "5c3dc30067c7": "02fe25f6e457",
+    "22cb97d16cc0": "9478263b29fa",
+    "3f83288f05a4": "70ac8cff7942",
+    "1dc2f2a87c54": "54fce7949574",
+    "4eaaf2c67a6f": "12342aa65a27",
+    "2cef11f4bc7d": "7a0a5e0da2e2",
+    "98e7bd155b28": "56287773d61c",
+    "1b07ebcc6724": "26b216260ffc",
+    "aca9aaa1ea79": "27d4a7d3dfd8",
+    "e2d9fa2706f2": "29bf79c8c845",
+    "a33474ca498b": "3008541d022b",
+    "5121cbd87b12": "abea787ff4fe",
+    "277b0b6e8592": "822d2278fe10",
+    "66d6c2f6f0a8": "ea3c0eb281fe",
+    "7460274b4c32": "138ca51720e6",
+    "81c7d548b5ce": "9a16fd2b2a0f",
+    "f8ade959de36": "5a4d6e5a5617",
+    "4cecbacec5f1": "c2750cb55a28"
+  },
+  "/classical-stories/cramps-treatment-order/": {
+    "e0dcb6cbfd5b": "18575a3dde7f",
+    "84851eeb5a81": "c21f35529db7",
+    "c3e0b046726f": "9343e723e185",
+    "5f254ef35621": "5c7c0a4b7732",
+    "62e67248779d": "ce7ecfccce4c",
+    "fe426463f4b5": "c7c28dab0efd",
+    "9cfff24c8ee7": "82ebc1887ac9",
+    "5d6d827aabc2": "6f6d7513c427",
+    "acde0f6b8fd0": "6ed47e283ea8",
+    "2174ba9282a3": "dcc349d12bf7",
+    "885b7746e21b": "530f5133f60f",
+    "a9bc543fbea4": "1759c7045533",
+    "050d7182c5da": "5797274e4a08",
+    "a4ea72d8a895": "ab7b16ee41f3",
+    "ebfba349d0fa": "b2d54d01f729",
+    "53cacb724266": "4186de8aa094",
+    "3f0134b5e54c": "da134a9ce312",
+    "70026d87cf57": "096deb8de57d",
+    "7c53691de42e": "8fcb0fd12569"
+  },
+  "/classical-stories/deer-antler-tonic-digestion/": {
+    "9da9755e852b": "5ab72dbf9bac",
+    "cd7e5032a75e": "ebdedb6fad04",
+    "aecf65c4b844": "82e8aea1aca5",
+    "76ae8dfed5c2": "1a0f036c0603",
+    "1bdcb30fb520": "42346e1dbda1",
+    "47806d2e645a": "dccd07148f08",
+    "09a8b49c84b5": "1871e6e37882",
+    "34a81a70e25e": "45a54cd835ce",
+    "7d6a2d79f1c4": "e2c474887d0f",
+    "09698c443ba8": "32552456fdf1",
+    "b775043b5326": "d139a21ff68f",
+    "32674351159f": "71d8e910c735",
+    "38ed94ca9a32": "e34c80c5569e",
+    "cf2e9edc833c": "5de9c06d3193",
+    "a93cbdc451a7": "bd8c477f4ac9",
+    "e7e63dbfd115": "a4051bc6e8f3",
+    "fa8e2f83ec91": "66485086ca9a",
+    "b2c244833d52": "0111ffcb1d98",
+    "854cca56d980": "7b2040797c64",
+    "a36a7a9b0bc5": "b9b78401f534",
+    "f03b877bf7a4": "c57f163d1b69",
+    "025ae1939355": "91718d00a36f",
+    "f51278252200": "714be696e1a2",
+    "a2fb6657674b": "03db57af0826",
+    "b12369a6d6fa": "18bfffdd1834"
+  },
+  "/classical-stories/digestive-cold-warm-pairing/": {
+    "a68c4b12743d": "76b5c5596463",
+    "2e430d7188d9": "b15d7a737133",
+    "f587ccedb7c7": "a33ec7486e93",
+    "db193f7b8542": "61efcec985fb",
+    "2f18d0dbe9cd": "8b1e7052f01a",
+    "f629ec1d8185": "519b824ea979",
+    "f0c46150dba0": "8d2eee59226a",
+    "aece84f070a8": "71d4fc540beb",
+    "542bc016ffaa": "263faf221637",
+    "c5b2f0045f1e": "a0eea6f13a8e",
+    "55590664f1d7": "dff60dccceed",
+    "747aa786d696": "ea2f9207b47c",
+    "52ca4f46ef4f": "cc36bb72d955",
+    "660a25219f34": "53d6635db596",
+    "f3688506ae3b": "9e1c56308163",
+    "fdc032d505e5": "9d40b36712a3",
+    "207fd02cf3aa": "249081eba66d",
+    "526fabb29faa": "8b9055e63944",
+    "8ab1bb4ae60f": "2c863a3ff067",
+    "9a9a0deca184": "912c39ee3538",
+    "097c24a4bb5e": "493037b09a4c"
+  },
+  "/classical-stories/first-cold-extra-layer/": {
+    "19644af8af05": "1a90c2409e6b",
+    "b45bc5582472": "c59fbe033e3c",
+    "d7738578fb57": "59848849c1a3",
+    "88151250aed0": "dd1ac2797752",
+    "103cdbf53843": "d2aacff66f8b",
+    "406420cb2791": "3e1c7708138d",
+    "5c729d7817a8": "a04a68c53798",
+    "5ae18ae17f1a": "6774881b2ca7",
+    "4a54803534ae": "937fea6eb965",
+    "1ddecbf81f98": "f6b8c40a016f",
+    "ebfd3aa41b2d": "1b24c6433035",
+    "1c29974a0574": "9d8792d65149",
+    "97d043a7e6b6": "704ea7daffd6",
+    "ba78c9e999dc": "3bcb1a953bb3",
+    "6589f6375327": "b0b6bc070214",
+    "603e91380a22": "9145c22c237a",
+    "49a3fc898033": "4b509fad2fec",
+    "3b0fdf207f6c": "9da0c89083b0",
+    "1a8a62038695": "fc91549e6572",
+    "2ff7e3b22ee1": "4e6e4dc53c39",
+    "8aa52a40ee43": "a62fd406ead0",
+    "73ff9330a428": "7f56e5bb19b1",
+    "66abee64841b": "8e8f1cd1ca42",
+    "f83ac6e0837e": "84c0d99a5050",
+    "28993db9957f": "89250cf01827",
+    "3027d8b26c27": "0e1ff83ba32a",
+    "b6d100c4db5e": "77feb3328283",
+    "159dc9d5c4da": "0a57335cba38",
+    "81587ac8d35d": "6d0d8b7e26d9",
+    "9a5db3d3190d": "dfd5968e9d07",
+    "bfe7da888949": "b892aa9fb8b5",
+    "73eda3da9339": "0df665b859ad",
+    "b58497a72a91": "5d2d2e32b8fb",
+    "bb4572411727": "c2587b922472",
+    "8f2601f7cf37": "9a22b3bc0c33",
+    "9ea7607c24fe": "72218531d5fa"
+  },
+  "/classical-stories/gongjindan-four-directions/": {
+    "58dbd3ed1453": "18b75ce3ca6d",
+    "ebe6d73888aa": "3122010d584c",
+    "da1c2c546cb8": "23224b171bc2",
+    "6547d8646b68": "4e63216f07ac",
+    "3b1be32df12d": "7b9f762d8452",
+    "a9483342a107": "c93ecc2d5d46",
+    "f34fb659cb34": "a90c7e074465",
+    "d521ccf10b7c": "5abe65d027d5",
+    "682ac5883c06": "8a192224af10",
+    "720c13c0d752": "d4336362eb46",
+    "7ff0c41b7835": "75148e0461bf",
+    "64020a53f338": "2874abf4facd",
+    "9d1d7a25dca4": "55e9a3264795",
+    "421db4dcce7f": "dc188b58dfdd",
+    "4a92c10de8ef": "9396b6c1ab9a",
+    "5ef4479ec69d": "fd36b4830807",
+    "2a0dd789c514": "82b8e50a61d6",
+    "a65f0be21179": "019eafa816cf",
+    "cba69f66dff8": "8d8bf3d88491",
+    "9b662e8e8290": "f237433c84d7",
+    "0a7a795d18f5": "207349f68874",
+    "eb1e5fcca3b7": "8889fd892698",
+    "28d0316f3b1a": "ae918d264448",
+    "ea47ca2807c6": "666da19cf98b",
+    "acd2c0a26328": "4407a6e39168",
+    "795629ed008a": "850db11aa827",
+    "e86f2401853c": "18837a8a7c72",
+    "a6b0eb12c863": "da7f2a34c640",
+    "2d4e15d1c35d": "a1f3c462772c",
+    "5e35d4454086": "da8628d22005",
+    "4b50d9a66205": "225041dbadbd",
+    "2bd4c3d37a39": "3c795c4e1bc3",
+    "e3404f143daa": "ecf53e7bd963"
+  },
+  "/classical-stories/guizhi-warm-rice-gruel/": {
+    "038e4f996b25": "7cdeb1047fb3",
+    "ddf73f979934": "e24c775c35a2",
+    "81f711407900": "adf06d1e9a6f",
+    "cc3c84cb6b53": "cdfceb29eb03",
+    "24a7b946ffa0": "d68cc7c7df6b",
+    "29b8c745aadb": "0cb6ab9be4ed",
+    "9a3022928662": "d657bbb008bf",
+    "5025096ec632": "94ead151c8bb",
+    "0db34dc6f2de": "1845de0e24d4",
+    "93512156d007": "8ab8cc314ab5",
+    "38c98318200b": "53e68b80b608",
+    "25685378085c": "d1a8f99385e1",
+    "0a206063fba5": "29cb776ba2c9",
+    "26b8cf89298e": "942eeaa9c4fb",
+    "2dfbedb58006": "eeb0f1c8335d",
+    "b3a85d0e9cc1": "00e353703a52",
+    "5585a61a5c1e": "5f004daa246d",
+    "790dd53bdf6f": "63c125f5671c",
+    "e03f91e34d4f": "634e8d0d692f",
+    "4b1a5d0ec836": "191d5a93687e",
+    "a75c5a912e9f": "a41d591735bd",
+    "53f971d6d13e": "10fbca32e0a5"
+  },
+  "/classical-stories/gyeongokgo-slow-preparation/": {
+    "86b9984ff2de": "ed971703ea16",
+    "0cfbb97151f3": "56cd6475543d",
+    "b06b00a0d85f": "83b89da35a96",
+    "a5e903eecd58": "fa1966c8a28f",
+    "3686179b3c9e": "38cee534ca14",
+    "a375d08f2553": "671cdfa80ae7",
+    "a4ffdb55e066": "3b09f021a7b5",
+    "62258fd6c377": "8a5b09e086c5",
+    "d143c301f784": "cdcb19dac3e2",
+    "fbb22672f1c3": "b8ba7316991a",
+    "fb23f31dde7e": "fa26b16c4378",
+    "7ad53c117665": "af6f25d27090",
+    "c538a5ddada5": "883b3a3c737c",
+    "e79f86e25274": "cb72a2d5ef6b",
+    "01805b4dfd4b": "7e8bc5e9df49",
+    "3a056b9452c6": "4c1e274cc900",
+    "8024bb76ac4f": "70c0396dc23a",
+    "91b5a5d57c0a": "5f812e5da66a",
+    "2da0d7769d68": "f38e5b0051fc",
+    "71ffe3eece2c": "36955e52b5a2",
+    "8ca0268eeb0d": "608e67d0747d"
+  },
+  "/classical-stories/heo-im-royal-acupuncture/": {
+    "5db4ca6a2459": "ebfbda8d572b",
+    "da382d9eae5b": "fa87cf2e5b13",
+    "4f677b26dcca": "cffa42f74365",
+    "da8eda9a8de4": "538166f72059",
+    "cf2188d4058a": "3ec3b667cf0a",
+    "d50c0c8fed6f": "153918c7fcf8",
+    "f9b1c098d302": "3d8b7dca1cfa",
+    "955725b63c47": "51324e0d683f",
+    "614e7c1f2712": "d1bdde54be9f",
+    "7292e491393d": "1db5acce8b79",
+    "ecdc875a074a": "e4bf0a2050e8",
+    "13c3364ae3ca": "793a61e35bb3",
+    "607115f8736a": "1b5f0a4fe55f",
+    "cbcedd5adff4": "8c98073c5c4f",
+    "455032766dc8": "4b7c8fa5b426",
+    "1405f9769337": "a990333fec58",
+    "073a47acde1a": "a55ddb4c9e5f",
+    "8f8baea157ff": "1884eb2631db",
+    "2d82f3a76994": "498ebe47ddaa",
+    "c1fb764299ea": "0f900f3125d7",
+    "5ebe0deea6cb": "01ad854a7134",
+    "a4fbdae82828": "471af23067fb",
+    "61c335b2370b": "b03cb4d9c834",
+    "62c0bad2eaa0": "b86e19a8a4d7",
+    "bc55826712b1": "6552ba6a66cf",
+    "04ab205c1e0a": "015f99365e76"
+  },
+  "/classical-stories/heo-jun-book-and-reader/": {
+    "709d1704e28b": "fcd86ddcc358",
+    "648fc270c353": "df3fc9f7f083",
+    "bdb9090b9c32": "4d5234f12271",
+    "824c6f3415ee": "60d633098e92",
+    "f390db7d7595": "86a5c8496fd4",
+    "bd9c7329f076": "cad8a1b4049d",
+    "b9b5c8296b88": "90942f3d2e9e",
+    "829880a27565": "bd63591a5918",
+    "ac2f7e696edf": "70849a560aa5",
+    "441118fd2fb4": "76493432655d",
+    "cb7ab6d9c0e6": "abb7acf29e48",
+    "cbb8d2c8f857": "387e1eca3c69",
+    "ee6b94234ab2": "e8ba876472c2",
+    "956a102b81a5": "3e05326b36ce",
+    "1a70f583e9a9": "dcaf872175ac",
+    "b45f41885301": "b530567cbbd8",
+    "ec6bb7dfa8ee": "e17ac419620e"
+  },
+  "/classical-stories/hwang-jahu-physician-house-call/": {
+    "75764117de2d": "c318e6b5e379",
+    "4c8ef99fd58f": "9cb865383aae",
+    "693b45acaac5": "180f8bc17320",
+    "d644662aba09": "92ad864bb9e1",
+    "6fd40a75bd79": "db745ffe1f0a",
+    "f3372903bb85": "756dc691a4f1",
+    "fcca5295ddda": "470f1cc9cff1",
+    "f26978f4a430": "c3988a7581e6",
+    "fd3369d77ebb": "0f8dd31501ce",
+    "15e888b7eb3b": "fd3c64968f93",
+    "bf90e9bc2080": "0d36db8a82c3",
+    "45d4d7d44028": "db9b9cafcf16",
+    "eebde5dcec7b": "526a403cf75d",
+    "53691a14aef7": "9be917cc01b2",
+    "8558311018b0": "f54b20257a9a",
+    "f06ec7836f7c": "ac578c246f6e",
+    "3471bf5f3733": "0adc54410fb0",
+    "074d27ca432b": "a2406845faeb",
+    "e64aee568b10": "6387a4905182",
+    "0d4ce9fd100a": "88bc0e94596a",
+    "9b4810931c14": "3444de60945a",
+    "14300d544358": "8ef6bd348eed",
+    "ce247f1522e5": "76a13e6dd989",
+    "2a2ba6515c34": "476b380283af",
+    "563de67335a6": "11eb4a7813b8",
+    "2344a801a990": "36f9b935deb6",
+    "c91997e06d47": "b2b9a7df5957",
+    "fd6bd6c3696e": "d423b10611ee",
+    "6ecb4b7b5f70": "cdc28acdb4d1",
+    "34e225816706": "a05991932d64",
+    "8f34d8f18a2b": "f6b4f6ec5f20",
+    "2c50e013e000": "80d73340a979",
+    "390562c545a5": "93b4968a2729",
+    "6491fe5d3951": "215cd83978ad",
+    "4b10cb170469": "cdd3b768971f",
+    "bad8e6558967": "ae92ca77b611",
+    "edc6588e96fc": "46fc4079f8b5",
+    "01a7da0bc0a3": "e8a2799a44f8",
+    "2623a513d353": "debc8f867c52",
+    "3c96e9d0c4ea": "6fd7e5260fd4"
+  },
+  "/classical-stories/insomnia-egg-yolk/": {
+    "e8a7e155df4e": "c4642d2e1da1",
+    "55dbac4e7f02": "2c091787ea0f",
+    "37d22e3a59d9": "f9d1dd359163",
+    "e0b018ef773e": "d66f478f9858",
+    "0f1728eee415": "09423f8a5ea7",
+    "a120cfa98835": "6c77d6ef6ab2",
+    "7421a115d058": "0eae3b31c294",
+    "66d57eec9fd7": "571c2d9c5e3e",
+    "1c53db0dd86f": "cf9d39b9d85d",
+    "44cb6949df87": "b46174d59d94",
+    "640b7461a8f6": "48b191e8368b",
+    "d90d473b8843": "8bfaa85b8975",
+    "703c951ba242": "e225e1e68de8",
+    "2e0036b9c43f": "7d7a0d217fb5",
+    "475d88ac89e6": "08120a29964d",
+    "94bddb96cb38": "775023f5f237",
+    "4f251cb509fc": "e4bd81251990",
+    "9cb16cc87af4": "187790ce725e",
+    "ee30e5b7a711": "a444d172fdb0",
+    "d56f520cc389": "319a69f54180",
+    "fe22d840c1e9": "f992c98d3bb0",
+    "02de0017e281": "052f5c7ddd8c",
+    "392986218b62": "56f6c4d42169",
+    "fdd7672e7040": "94ac0e750d67"
+  },
+  "/classical-stories/insomnia-fatigue/": {
+    "206aef952fae": "9e730565e7f2",
+    "2d58f4f54c99": "c67c15ebd88c",
+    "df5a8efc400c": "7a074a114f2e",
+    "754361878e00": "2c7271e6e389",
+    "efe24d6741e8": "577ab6f2bef1",
+    "2cf29116758c": "2b0e45ec9ade",
+    "53a867bcd40d": "740828fc13ac",
+    "3fde79912e85": "c6e5cfc61520",
+    "3595c7dd0461": "3d59aa18dc16",
+    "32cf4932c0b0": "17711ba06790",
+    "8668383b3d1c": "97070dc1879e",
+    "a2ebce4ce1d8": "d375456671ed",
+    "080534a628db": "fc0dbbe56d8f",
+    "8cfd731999e9": "3c418efda6fe",
+    "151572ac2960": "0c5f41e8f1d9",
+    "30174f14e3a1": "c088102bdd33",
+    "bce19982106d": "c9ab0d559826",
+    "60bc0cd7ae32": "b03a1fda414d",
+    "b5d675e70cf3": "de246c1bdfdc",
+    "62b2d5038198": "dd18e8c30c82"
+  },
+  "/classical-stories/jeongjo-child-care/": {
+    "e858fec2d369": "b37f630de4ce",
+    "630543d4f7a5": "43bfd18694ea",
+    "c84e03c8f186": "4b069c1df9aa",
+    "937db5294a64": "990e343156dd",
+    "81bfaa3249aa": "55e40ccac1fc",
+    "3e6b2936bf16": "642eacecd514",
+    "844911525053": "0920d0baacbe",
+    "d936d5bd6e70": "ea748102fa63",
+    "5d7eaaffc03f": "ee81ae16dd16",
+    "9d406a113027": "a647ba81b718",
+    "d22f1be878c4": "6094fa96b4a9",
+    "198e5ab072ac": "0055fb8aaf0c",
+    "9fbd3b26f897": "cf5151cb0dc9",
+    "f1d18797b860": "2487dd74a17c",
+    "fa8e0ea277e4": "4a77a5133628",
+    "3e90f04bd784": "f4606d9b78ca"
+  },
+  "/classical-stories/musk-tribute-and-village/": {
+    "a0ba8259ebe3": "abb2f306fc86",
+    "739f94eb2817": "0869dde45a05",
+    "84c52ac0ef4f": "c52c89e76eb3",
+    "ae724dcd49b1": "e4a2499e704b",
+    "b7a8ecee5564": "8401b222585a",
+    "2af5483bc44d": "3f6106de4f3f",
+    "2e40cf9eb585": "185f951dede4",
+    "c6f6f11f4ee5": "248a471acc30",
+    "aa5730464075": "2c577d61727e",
+    "5d995b067f99": "510e6884db3d",
+    "0ec956b33f0a": "c338ab1c28a7",
+    "0d854a1eb58e": "bf153e09d59f",
+    "f517fdad1625": "81e0f7bc569a",
+    "6929e68bdc03": "bd6d4f57cddc",
+    "c1f5e85b14d5": "68136db4b27d",
+    "ad26e57b07ef": "c68539f5b2a8"
+  },
+  "/classical-stories/phlegm-citrus-peel/": {
+    "61ac906c96a7": "9a159a37061a",
+    "19afe74ae66f": "2a227394c7e9",
+    "7d268be86c98": "b94066a17bfa",
+    "d1eacebe6255": "94ee613568e6",
+    "c5f22d0d325b": "03423cac1fea",
+    "33eec1980ef1": "271dc00d9b04",
+    "3a42db55404c": "4c94512f255c",
+    "a384abcbc10e": "7bdeae7db19c",
+    "57e7fdc740d5": "8cfe6bb455e4",
+    "edd191867d04": "ba0b9e6905b8",
+    "2f1e76da65c7": "de576a19fcca",
+    "35a2b6e60c90": "3d78e5a8b288",
+    "db5a61bf308c": "033eadda5202",
+    "2bfd425f888e": "44461212731d",
+    "f11a05ee4cd0": "7ed36c2a55e4",
+    "24db9c7fcdb3": "4ca36d6232d7",
+    "08b4d7a5c343": "869defd33853",
+    "1e9cab67ac13": "e9272190bf71",
+    "b1020fcda0cb": "095758f44c3e",
+    "f4f9e60750d2": "93bf3dddb6c4",
+    "59e3eb54b038": "907df35829e1",
+    "0e7745f9c1ab": "83e8742f18c7",
+    "d68be7b7dc43": "da8ca0ef0753",
+    "794be2ec1741": "e67f1796bd83"
+  },
+  "/classical-stories/sasang/dongmu-military-life/": {
+    "5c6e5e21708b": "aa1fe6148493",
+    "bb5c3c98022f": "576dce2cca79",
+    "119fa50b8e6b": "202f2b274d15",
+    "5396a4c6b5bd": "e86079b59c7b",
+    "5e353002b531": "668f3be025a2",
+    "0b122bb13325": "53fe75e94d0d",
+    "8279a42c247c": "c71d9178e72d",
+    "5c396e3b4a6a": "78f950a44d32",
+    "e15e4e431acb": "e61a5bf4ae54",
+    "cac89292fa27": "e8a37925fe45",
+    "4290a385dbd1": "b70f8a7d1703",
+    "a94ba34160ff": "823f22c0782a",
+    "7762ffd6e85d": "0bb482603cc3",
+    "6afce52d0a91": "cc5b03cd77c6",
+    "0df3a8633138": "ef0083fbffc9",
+    "293c54c860b5": "cebcf4c169dd",
+    "511bff5aa3a8": "b1ee348dcf95",
+    "82f23a203306": "9557f6229477",
+    "120234df541a": "296d3795284e",
+    "dba2a0c80b03": "00e0d7a1f032",
+    "8ce6237c9141": "acc93a23ded5",
+    "5172df8b65fe": "9e45f6a27483",
+    "f56658406f50": "63c7fdf00f4b",
+    "6196ef213f4f": "0da69a4d6472",
+    "94bb465f352a": "7f0d4821a0d8",
+    "49bec9758519": "8335f9303f1f",
+    "0f532d9563bb": "83079e5ff1db",
+    "dd67d81b06fc": "293b9a0fcb61",
+    "55bd4525c57d": "d5dc9226f445",
+    "f1210ab10688": "d2e64a90cf6a",
+    "b074e27e6ebe": "204605159353",
+    "39e535765ff6": "bfbb6c66f2a6",
+    "3ecb15c7ea69": "5f4b9564d26a",
+    "1ab46f577ef7": "0fa5f9fbdf29",
+    "b3c1f715583d": "e181e55208cd",
+    "48e93037730c": "37eb1141f252",
+    "028ecea4dd4b": "9cf1a0c89d39",
+    "c20f8ac10523": "5f0046fe7511",
+    "2c63010c915c": "df07c78c5768",
+    "2736acf12d7a": "2c6f29f3513b",
+    "732956b6c309": "fbd320617a6d",
+    "f9489b0fbfdd": "cac9964966c5",
+    "60a763557d53": "77a04dba3bf6",
+    "0d5ec67cce55": "24fa87890366",
+    "d46cec5bc83e": "67251d2f111b",
+    "87d2fac25ebc": "8e9ce71bddde",
+    "e6db79791edc": "c4f9c5375dfc",
+    "8ec893a48b2c": "0fbf9bcda13d",
+    "e5a1f5f2cc20": "bebe5a3bfdef",
+    "7916412b0255": "04b2aa3ac105",
+    "3767e62f31ff": "1090bcf827ba",
+    "facd02d6f086": "f5eaf20e08aa",
+    "68b81d120677": "db2d3ac94fce",
+    "d6d9d850223c": "2089e5d32657",
+    "f2e1a675738f": "4af23bbf0b20",
+    "aa31706d97dc": "03adb6541907",
+    "69c910528ea8": "0c821744ceb5",
+    "f78048781655": "79abbb65330e"
+  },
+  "/classical-stories/sasang/hegu-acupuncture-speech-record/": {
+    "8534541e5d73": "6e818f741aca",
+    "5a7c584089a5": "1dfa0ae353b3",
+    "50dd5959286e": "52ee9281c956",
+    "500315831129": "c68ccd9ce0a4",
+    "722779d30efb": "bbe907c3efee",
+    "d903ac59d20c": "199e4d227879",
+    "5d3bd53b5053": "84dbf6870511",
+    "bc6d1790a29d": "049cfbc910db",
+    "a87a06bb5ddf": "22381e2b7515",
+    "58b0c6232713": "8ce28d53225f",
+    "8a1d88f5576c": "e32811814375",
+    "a05e43e4d336": "2057483df0da",
+    "4bb3ee0160bb": "49678a8ee4c8",
+    "e1b02dd86c7a": "6f8b654bfa5d",
+    "dcc8465be1c8": "5a28abd28f7e",
+    "e1149eaff096": "181be162edc3",
+    "f4362aec011f": "bb4221ab2210",
+    "29b091f28964": "c30cae8be38b",
+    "8d0e120005d0": "e32c22d30722",
+    "e01bdfb1283d": "ffb5e003f243",
+    "4539d5daeb32": "e9e5da88ca0f",
+    "09e1fadd15ce": "4d1ea560f624",
+    "a32510104aa8": "889b259648d1",
+    "97eb760b9c19": "bcebf5cc9135",
+    "1860c7ccdcda": "b9b9cbe7cd71",
+    "534bee0495f2": "f607d5192834"
+  },
+  "/classical-stories/sasang/soeumin-sweating-case/": {
+    "7344f4b761c6": "ec1a0922b77d",
+    "1239eb1d71dc": "73cfbe733780",
+    "2d43034ddd76": "e3e60344e8d6",
+    "4a86036eabd3": "3ad2dca708f1",
+    "95da277502fc": "ebd4c9d82a9d",
+    "a36bc707e0d1": "7dc05a692946",
+    "9b40eb818687": "bc343c819a48",
+    "796a6c78726c": "2450a9539578",
+    "4b776f9ffc7d": "10a33dd1bdb7",
+    "c6ceaed774d9": "a078990f7001",
+    "3492be51ae0e": "f373fa5a28c6",
+    "d7c36a7ff208": "df912b6104e2",
+    "3eb64bd82f02": "3d088a879d06",
+    "5c4df47fec94": "f9d07e4e924d",
+    "e3e571682632": "eb5f7a947c7a",
+    "2a662f053fc4": "cff66d186d69",
+    "9a04e0faa7dc": "380aa10d5eff",
+    "7c063280431c": "d3f9d5f07e32",
+    "2b28088079a7": "902a11267c92"
+  },
+  "/classical-stories/sasang/soeumin-watery-diarrhea-reassessment/": {
+    "b5f3bdf7e6dd": "01397b41922c",
+    "9fa6fd95e40e": "2853ea616861",
+    "d9029740a35b": "875793c3e6f8",
+    "6da73c3e14ab": "99184008d4d0",
+    "316924ece550": "b2d9160dab33",
+    "91e89143e4d3": "4890185abe7d",
+    "00af38008b00": "acf9c25bb7b3",
+    "351de58e0ce3": "a44eb76d76a8",
+    "8103fea22cb3": "88fb7c9644a8",
+    "1aaf8d4eb753": "108ec667d55c",
+    "b21e730749e0": "4c84c5b2528b",
+    "0b5f1f736ca6": "02a8325595f6",
+    "e861b5e76764": "63c14102496e",
+    "b9d1fe2ea7c2": "a3e7cae6b723",
+    "613666a69bd3": "f83be43cae14",
+    "b3ce3cacb10c": "680ccba741a8",
+    "143cc81d94c0": "c5338373b7f7",
+    "220fcbcf17ba": "3ad7c610c0b7",
+    "df6ee28a9c31": "84f4de67ae3e",
+    "b7bca84aa556": "8035525d61bc",
+    "36f526718572": "575c04a4d4a9",
+    "dfed9ca7163a": "4ee1d058b9ca",
+    "b5ce6ae73639": "9276dc392722"
+  },
+  "/classical-stories/sasang/soyangin-breathing-reassessment/": {
+    "be0916b6a9f3": "7790eb44a7b6",
+    "0b4a86abd05a": "8881501bae18",
+    "a79ab058fe06": "dafafa2a8d09",
+    "fbd40b0cb8d7": "19e7146a43b0",
+    "d7c2016d6874": "a2d8e4919ee1",
+    "cab36df6e781": "e757d2864c99",
+    "945db17ba42a": "2a7e21f20be8",
+    "77e0f8b57ea4": "9110f3f2e4be",
+    "56fa91e7b411": "fd832f8984ba",
+    "6c51dfe5ddaf": "82bc5c74f86d",
+    "fb685851e3d5": "1400a2c4393c",
+    "bb3181d03975": "59a6376ce125",
+    "41790ca8b85f": "26b19ad76330",
+    "ab7defa14990": "ce4cb568a6ee",
+    "a51c0e806d1b": "f7d6434521a1",
+    "d5b111ecadcd": "ca083adeb1fc",
+    "c18e33a71320": "539a3aad4fc6",
+    "ab762d413846": "213fc307a8af",
+    "d9edf0c1f42d": "a596f322fa42",
+    "9082c9d359ad": "9c457cad3fd1",
+    "c3aa9e42f632": "53497261eb71",
+    "157732cbab6e": "b5275fab322d",
+    "7b562bbacba8": "200495fac639"
+  },
+  "/classical-stories/sasang/soyangin-diarrhea-case/": {
+    "2fc56df59665": "c365d26a4b98",
+    "5527998335c4": "09006f5401f8",
+    "e30cd8b2b1e9": "7a5d4cbda49a",
+    "3c20fd249839": "870d2e59c619",
+    "47694f3737b9": "17afec524197",
+    "5b26da8aeae6": "42221c0cbdae",
+    "3088034da26d": "5caf7784240b",
+    "5792d814761a": "2e15bc475633",
+    "099d67d1bd09": "1f032a830337",
+    "bf9d9069ad44": "3be755148235",
+    "6b5ad5edc7c4": "3f918c27e924",
+    "9bd90eec04b7": "d39e9af9657c",
+    "10c19ec20bcc": "f816ed3a275d",
+    "8542678caebf": "ac4ae63cd81a",
+    "5e5de3eef3e0": "d5f93825e46b",
+    "e051d04fbeda": "6aa4d487ccf8",
+    "14ec5898b6d4": "4a2be0285330",
+    "f981a79ec855": "e0b1ad505ff4"
+  },
+  "/classical-stories/sasang/soyangin-recurring-abdominal-pain/": {
+    "e288b2a3ecd2": "862d055ae60c",
+    "dffa7fb83e5a": "cc9340483e8f",
+    "20af79c439b6": "2149d8d97e4e",
+    "5a60e5f5a5d4": "b2e9d2a72fe3",
+    "43be1563dc3c": "1fba10bf016a",
+    "0108733009ec": "db700bca4bf6",
+    "7bcb6c533493": "08483c03468a",
+    "d67fb9f92e81": "68a1e2afdc3a",
+    "2b2978d2b432": "b9f64d4c9d6e",
+    "abbcb1fdc1c6": "e4bff5f6a138",
+    "2f46fb1c7ff8": "2883836dcd5e",
+    "ddf4a685abff": "bd1d783dc0d7",
+    "5177a86bf809": "166a8e3d1d26",
+    "3266314a92fd": "a822b45dfcb0",
+    "1ce607387768": "273446e5d9a7",
+    "bf288e004193": "fd67f8724307"
+  },
+  "/classical-stories/sasang/taeeumin-baseline-recovery/": {
+    "bcd632e3a16c": "83c13d7a8712",
+    "441a093341ad": "b830f4ff39df",
+    "f07d8bbd6ccf": "eac98c749384",
+    "72f5c89f20d7": "5edac30717f9",
+    "77a169c9696a": "8a55b4ee8580",
+    "a04bd0d1448b": "4a28773f6c7c",
+    "42a5cd3245f2": "2bdc7db1be05",
+    "ebd4e8e703f1": "791ab5331757",
+    "4add5d00de57": "633059e74d8c",
+    "37379423ebe4": "17e67b33caa3",
+    "7ac9174f35ea": "01a6e2910afb",
+    "9337ef2637c0": "064aa2a5510b",
+    "ce1bb33b17b7": "01ad8b4d0db3",
+    "613526a393e5": "ddfb67b9168a",
+    "cb0eadf4ec2a": "e62ece3e2b71",
+    "8f48bfcd16ec": "edaaad821b1a",
+    "83509a17c060": "d8c7e620da3e",
+    "6c44476c3fac": "e9ea967fb24b",
+    "68d422e82ffc": "29c87554c61e"
+  },
+  "/classical-stories/sasang/taeeumin-dry-throat-long-recovery/": {
+    "74e7736b3807": "dc742ec06ce7",
+    "6f7d7c7d2714": "fd3ce1517fb9",
+    "2d64629917c0": "ddd5f708d60c",
+    "c83f8b1539f7": "c4684f3b1615",
+    "c5029f0f262b": "27a24c8cc893",
+    "b56be11ee38f": "3f50aefc1732",
+    "eeb3915f3b63": "03125e52f2a1",
+    "a3547187559b": "33ae912b095a",
+    "92dc9fde3c87": "e5e29d4902b4",
+    "dd7e76fba174": "bbaf7795e4eb",
+    "36c9e1246841": "1790e45674f3",
+    "b417ee8fe1c6": "99a11f35f91e",
+    "2a2db415b5c8": "57bb7e9778f3",
+    "b0889968b96d": "4910e4509d36",
+    "a39aa9e6925f": "786d01037ccf",
+    "f1f3bdda5e37": "cb7893b34c99",
+    "1a1b9c8975e3": "de126a103866",
+    "ae465d49ff69": "9f278581a33f",
+    "194a35721ed9": "60654b1212a4",
+    "09ee43b1473d": "b01cbd3dde23",
+    "bfdf7c8b6f2c": "fa4f4875774b",
+    "f1dc00219d0c": "ed61aced8fdd",
+    "e59db865bb17": "a3c9b18d99b8",
+    "be6d22f5666a": "a00e40fa09a2",
+    "a8e5170c3b20": "3cf8b7bc887d",
+    "2a03c718309f": "4e71f6c24c42",
+    "1e38f304410e": "d923d3c264b4",
+    "a1733d787efa": "fcb4980f0d49",
+    "02bd5a6181c7": "a8592aa4f013",
+    "19ca37158b12": "a684e93dbe52",
+    "aedcf070d6dd": "71dcdba23d26",
+    "deba87461a20": "66fe5ba43fac",
+    "c2b6a5bdd9f7": "b7b4af41b6f2",
+    "cb4782d79215": "baa400772b49",
+    "52b6fa9127f8": "cb041f3620e2",
+    "fa1652e6dd34": "d60090bdb81f",
+    "9434f8b8a812": "ba341372281b"
+  },
+  "/classical-stories/sasang/taeeumin-formula-adjustment/": {
+    "a0dc23b3d4b9": "bb91cdb41b19",
+    "0f5a1e7e8f5f": "178a02d7228a",
+    "6fa9d4ca2a0a": "81c4387871eb",
+    "0dbc51c12dd2": "987e95594104",
+    "6f64d994686b": "553d62bab877",
+    "cde5a4c9907f": "ea764d2e5f60",
+    "6fcd31d9040f": "ca051e4d2598",
+    "98ab92f78a29": "9cad4cafdc23",
+    "4d9bd7ce0eac": "d2120f0912f2",
+    "2fea63aa166c": "af5489de3af8",
+    "dcf5ac1039e2": "e87f87cf0433",
+    "ef93a6824987": "4ebd726b6b54",
+    "2cec3a9f6d57": "3a2bc52401ed",
+    "b4f8e3e6eb05": "90f2d76a0605",
+    "868ffe86e681": "1d68dc08ac2e",
+    "f157a01c51de": "691fe40be7a7",
+    "983270561739": "0c95cd9ce01a"
+  },
+  "/classical-stories/sasang/yi-jema-own-yeolgeok-record/": {
+    "ca8e21b0b719": "310f4f5a019e",
+    "00696f6e2798": "07c304a6839d",
+    "76fa017dfa56": "e72069ff22e3",
+    "ed9c97adeca2": "f9f0f59bd6b5",
+    "858136573aa5": "b25b06ddab7a",
+    "e3d23db5c0d2": "63b791353ca4",
+    "fd6165c97f22": "f9c3d38f10b9",
+    "56a59a3808c4": "6386df1696a9",
+    "9c58400fbac1": "dd35c0d03cf4",
+    "c36330eeea52": "ef79451d7957",
+    "df13fda27044": "a1b04d62d7dc",
+    "10c772cfb27d": "535bd8260b6a",
+    "d5957791280c": "77076531ee25",
+    "f7e83b0c8059": "5dfaf67ba992",
+    "59844eb1fd39": "94a21312a112",
+    "32e1ae64523e": "66b383bfbb60",
+    "768ebd2313bb": "54fa303715a1",
+    "a4fee845b957": "eafd6c05ee94",
+    "66cbd596da66": "0f464caf2078",
+    "74129fd6ed45": "6a8a00a1569b",
+    "53a3017126a9": "7c1fb9d93802",
+    "41e5474a8e12": "1da2a07a3466",
+    "0b9ee8ac4c9b": "6489a3225ab0",
+    "b290fe8549e4": "13bea011257e"
+  },
+  "/classical-stories/sejong-chosu-outcomes/": {
+    "f6158fcfa0c4": "354ad2026fc8",
+    "333e0e014796": "6a09a4780b9f",
+    "ac8ce7e15c55": "500bec5d027d",
+    "ad5e80b2b587": "f129cfec8bc0",
+    "a9da44b8ea5e": "09cac3e22d48",
+    "daacd6974da2": "ddc51679aa19",
+    "98929821fe03": "1ed277b7abf9",
+    "b39774baa456": "cdf6350ae4b1",
+    "9fdbdc293083": "b33d1b064c77",
+    "8990a453dcc1": "8e4d0c3584e5",
+    "bb0c3ccce7c6": "47979c9450e9",
+    "a978d872dfc2": "eb8d07e69b21",
+    "f54abfa20704": "3514ff840fb0",
+    "c8871a8ae2ae": "7b5c99c38224",
+    "791785553540": "4b89ec3de066",
+    "bdc1c4f31120": "80ba795345a2",
+    "937e48c38b72": "61ae87a75764",
+    "23230bda8069": "baa8514d7b79",
+    "907b8043f6d0": "46be312eb82e",
+    "76611a1750b1": "6c0985d86124"
+  },
+  "/classical-stories/sejong-herb-collectors/": {
+    "c60b5ffff70e": "ef478b2bdcf2",
+    "e0004908209c": "06ba8f1880b8",
+    "c673c6c7d15b": "0bb7bc5e4bd6",
+    "e678a9dd613e": "3a4d3a07ff75",
+    "fadb174cb530": "f30c2a5ed024",
+    "1d4cb26f3962": "30171175323d",
+    "4f9f29cd0675": "3dab9ed8bfdc",
+    "ec349f34cc4f": "e844d7fe94bb",
+    "96ba1587baf9": "22588d00b5ce",
+    "992b0906db5c": "484be090ae74",
+    "ea7c873b1288": "ea075c360cdc",
+    "885aa1c3b678": "d4e27ab6ce8f",
+    "fd1e283e2131": "56dabef04b47",
+    "d452ed306562": "53034042b172",
+    "ac43e14cc48f": "9c044f6f3d84",
+    "86ec4c050360": "02bcec70e58c"
+  },
+  "/classical-stories/ssanghwa-twofold-care/": {
+    "7e40b90b9556": "2e75fc968e0c",
+    "250f02883459": "79e5ed68fee1",
+    "8c1b657a4c21": "fe39eba2012a",
+    "6c0916b24851": "8c1040ab56da",
+    "7cd9848a042d": "a5cecec8f655",
+    "031008620893": "7914c6300831",
+    "8be029ddb937": "43a491bdf858",
+    "9b1b8bccbc4b": "7f66c264623e",
+    "3edabe065aaf": "cfbb71ef808c",
+    "0adc0d8a086c": "8d07d5f61119",
+    "6785bbb945ab": "2ef90112d007",
+    "3fe54cdfa8dd": "9a04c9cb79a2",
+    "f1342ed1f88a": "4837e48556d9",
+    "1dcdaf84f5cd": "70d1ac1ffbd1",
+    "ba0190592015": "0fd99970d5b5",
+    "9428fc541286": "f3f6fd5426ba",
+    "ec98ee5e43ea": "50892d2a2b82",
+    "2296e7d54181": "8b38fa7abda4",
+    "a0bc43ebe036": "abd9a73dfed4",
+    "2a9a35e04596": "17375b95ffb6",
+    "814839fa1ecc": "9b73d16be836",
+    "54f202d931b8": "bce879ef0894",
+    "f02a07d63b17": "b1751492d2c9",
+    "1b8ae83c71cd": "578b52708535",
+    "ab1e76183a84": "951a8f8a71ae",
+    "305711ed4814": "f55e2595233d",
+    "075c8ad947e1": "33bf7ecf54c7",
+    "8157dfaa3d12": "3ea6d501fc94",
+    "3aba6b7cd162": "088a7de903e2",
+    "b3baa7da03ce": "3b81113be408"
+  },
+  "/classical-stories/sweat-would-not-stop-guizhi-fuzi/": {
+    "e419e83adf3f": "5b2787d02729",
+    "15de74246f82": "d8f9c7f3707b",
+    "f362cd0684e1": "428c7ccad8e6",
+    "91ac967f145a": "398f8bb6ac51",
+    "9c6ee70739ab": "c53a1d2b3f25",
+    "5ab74951b8e1": "b30834ce6b4b",
+    "06a232c9001a": "f2036bf98f27",
+    "3e18bbefb8d9": "7b1bdb22e9fa",
+    "1ec02127e04f": "c673b015ec27",
+    "8049a476af0b": "509afe43052d",
+    "14ce7d4179bc": "949a8209cabb",
+    "9a61bdddeb97": "4d62938a2b76",
+    "f9638f95f030": "7686c6b02a07"
+  },
+  "/classical-stories/uhwang-cheongsim-gold-foil/": {
+    "88f57abe3f92": "0172b0cec62b",
+    "b1c05c453c85": "fa5f586b4459",
+    "f2bef44cc374": "78d6a71bd128",
+    "6987070df6ee": "f7f437367353",
+    "8f0573abf5c9": "0919502406a5",
+    "45b66733e897": "7192efd388ff",
+    "9d9da327331f": "5196bfb25f89",
+    "2356d5c650dd": "de78f3828a2d",
+    "1e31b942ca17": "17a9c18effbf",
+    "b5db41fc731e": "5ee4c99143b6",
+    "87752ad37dbe": "e7677c281230",
+    "2eb374124165": "805d6c161f63",
+    "6371c60e841f": "9619e8c7241a",
+    "a7bff16bcbac": "bfee5acd0d64",
+    "4e64b650a723": "7656d3bb9e9f",
+    "88dc83e60608": "5e3d3532c43e",
+    "16b355e702c2": "ea383daf2cc8",
+    "b834bfb2e002": "ad909a249688",
+    "fbe01316d109": "78f1d42fc632",
+    "5d05fd2ab5a5": "69aaff696bfd",
+    "4aa22cdbdbe5": "c2a6afcf8758",
+    "4eb33cdc1895": "b080c554eb1e",
+    "e1ec878d4443": "3176cc9fef50",
+    "126a722d917f": "a41ae5f48ca1",
+    "de16c1829f0c": "7bb2b88f96f7",
+    "946ca8fd385a": "c2c65e1b98b5",
+    "4ce72ea46ee3": "791673cd3527",
+    "3ecaee0e29c7": "df443cf439f0",
+    "805d47d3e8ab": "9566a9c8b56e",
+    "ee8b5124d2d5": "9230ca191e16",
+    "47713348af17": "56d51c69dbb4",
+    "66a1eaaa7555": "c8ef2913ff0b",
+    "7a7244172dbb": "dd3207896370",
+    "962494c1c115": "678d4f40fb98"
+  },
+  "/classical-stories/vomiting-diarrhea-thirst/": {
+    "3171f322cb67": "8ef41e2a84ed",
+    "7d9906f41640": "d469a9cf2d60",
+    "e52291d820c1": "3c60631328ee",
+    "77775f05e419": "8fc1d70d15dc",
+    "c9ea897e53a0": "3b381d9e6d68",
+    "ae534d97a2db": "9fbb65f70e77",
+    "5dc6f13f4230": "7379fb578d6d",
+    "c9d1068108c0": "f182fe749b48",
+    "52bdf2961f59": "40ce1eb87cb9",
+    "2c2443105bef": "a92434562041",
+    "5ab403df74a9": "faeca3ffb722",
+    "13adeee7ad90": "9e51209ba816",
+    "b7bdeb3edf73": "105902d3e521",
+    "84f2da2e019d": "5cb3a2b330b5",
+    "e69674d1944a": "6b54cc68193c",
+    "9f5f60f5a760": "2f59e1b3b66d",
+    "0a17142b12f7": "f5f1cdac811a",
+    "bce676fef667": "de0f4f1baab2",
+    "9f1f45ace153": "1c63bcec6503",
+    "fe2ffd96ad5f": "c64dece72919",
+    "deca06fb595c": "35bbd312b77b",
+    "7c7b68666e4f": "8010e16818b7"
+  },
+  "/classical-stories/water-thirst-vomiting/": {
+    "691d5635867a": "6fac738cf283",
+    "6ccf06eebbe9": "4a0a1bc54736",
+    "439392b32bc1": "446da676ff30",
+    "f469275a8309": "9d10fefc96a2",
+    "ce4454b62d03": "cffe54bf1947",
+    "ab03d22b3687": "12f25cf72701",
+    "de934d63870e": "ab262458edb3",
+    "d512a9a36270": "84498017a17b",
+    "9105f3f58203": "3f9136f30a0c",
+    "33782542989a": "d55319d12fd3",
+    "6371dcae49a6": "b688d1eea491",
+    "91f02b774d36": "387b75374c8c",
+    "2e89731df18e": "327aa5ce1769",
+    "5d40b3061abc": "395266b76c49",
+    "33ee81e7c3f2": "5ea7b1386d7c",
+    "507171934085": "2a5b132a5655",
+    "58903ab8026a": "074e76a0cb1a",
+    "cbdb33e72a2a": "cea6bacea67b",
+    "a564d6812719": "5acd76d350e9",
+    "02dd47fe8603": "697a512daa78",
+    "2fcecf4e331d": "7693c605f485"
+  },
+  "/classical-stories/wumei-wan-vinegar-rice-honey/": {
+    "61dfe234c804": "8da0a1468f6f",
+    "d18ea90d5c67": "0cb1842532ae",
+    "f4f0a20d64bb": "06a99b1146df",
+    "315e9ae202db": "0009e2723015",
+    "8fa29e06ae35": "4bfcd4e36ef6",
+    "4dde89d9fdfd": "cec9da27f2a5",
+    "367484223fbd": "255671058913",
+    "06ff60f778fe": "361b18503c9e",
+    "f3123462e71b": "829541568efd",
+    "4446febe99dd": "82a4779eabbb",
+    "5f51454e4c85": "0a92323660e7",
+    "f73248dc2ca5": "50e157b86cba",
+    "5871d21726c4": "5bb56ad73fe6",
+    "5bb921eb0fe7": "3a92de0ef1d9",
+    "5ac65ed35a11": "936dc5815dbf",
+    "0c3aa1b557e0": "da1e6ce2bf9c",
+    "55af258b317a": "37012d05f2e5",
+    "1b7c80ea8d2e": "d48c68cca429",
+    "fea839d4f312": "c86b76bc3549",
+    "40f6a228b7fb": "2e526149fd0b",
+    "dcac9097931f": "40f9f0248764",
+    "8f6deff88b11": "8a861d4c72a7",
+    "e0cf9ab2aba9": "efa36d735a46",
+    "055c80daf7c4": "1732a30fdbc0",
+    "32a898ba0e9d": "6ae5ea2b4b04",
+    "ad6ede9eef63": "0905e7a43d82",
+    "3c546be8f859": "033786cd2204",
+    "afa3e5cd5110": "b58b19b43726",
+    "3a2562a182bc": "f4a0937bd245",
+    "82bfeabdb332": "150e6eac144e",
+    "99374e3eaee0": "be1adcc3664f"
+  },
+  "/classical-stories/xiaoyao-name-and-rest/": {
+    "f3781a592bad": "9844e5e9c938",
+    "797b34a40976": "8e27a75826e2",
+    "bdc2c7a69f11": "97edbdad1560",
+    "b8342708df80": "eb551c62cb44",
+    "63e85e0f950f": "52dfa457226b",
+    "7f96f57208ee": "14ff01330dbb",
+    "2e4643935aa1": "ca9917770147",
+    "eef5ae4f1980": "ec0776891fee",
+    "cba3908892a2": "4d3c97a543ac",
+    "0c8640efd246": "2f49b0dc2972",
+    "36edd88d4d28": "e2eeb5024325",
+    "2edc5328cf94": "015fe17c3214",
+    "ab0ed5bfc9ab": "d0878b8eeca7",
+    "e6df71face29": "00f0e90bfa0c",
+    "9be6fb3a8985": "b56de8806a4c",
+    "576b1a4dbe7e": "c8b261cd9015",
+    "c9a0840a54aa": "2e85211ade8e",
+    "074e891713a0": "97b082b6e339",
+    "cbfcde0eafd5": "61da2ae20a58",
+    "c77bbef6e746": "7a9e0a3c601b",
+    "562d74d7adeb": "250dae86183f"
+  },
+  "/classical-stories/yeongjo-geongong-tang/": {
+    "398d4d1f3fd3": "aeb5b47efe1f",
+    "aafd431a8e33": "cca0a960d75a",
+    "31ef0d904e84": "531a4e6e21d2",
+    "6833e40a1fea": "96f6d61c095f",
+    "0ca3ece0f387": "b0457d9de195",
+    "e87c7cb72be0": "86d13c59fee8",
+    "3cb970b0c2d9": "2ff301f21ab4",
+    "6f8b15da3cca": "91bc40eeea9f",
+    "a2eaf6c70703": "a825d66bc72c",
+    "bd0fc21ca48d": "27fbe67ddc50",
+    "a45ba9ba632a": "1ff90a008d84",
+    "75bce4f2a749": "b24ab8eadf28",
+    "6df374ecb841": "5f68e222db18",
+    "ba98c8eb0ead": "35b889cb1f87",
+    "d1bda68d434d": "018739bd00ad",
+    "4e8fe3af5b5f": "88cace6e2bfc",
+    "ee4ec9acc1c0": "bfd0f7d87fd3",
+    "52a05fa68ba7": "cfba5bdf64c2",
+    "274bc332ce3a": "d5d28b1c2ba0"
   }
 }
