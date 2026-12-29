@@ -60,6 +60,12 @@ A failed or incomplete security check blocks publication; do not silently pass i
 - For representative clinical evidence, prioritize established peer-reviewed journals, large multicenter comparative studies, and well-designed cohorts that fit the clinical question. Check registration, primary outcomes, comparator, absolute effect and uncertainty, missing data, and whether the tested intervention matches the entry. For efficacy, prioritize clear, clinically meaningful between-group results on patient-relevant outcomes. Use cohort findings for associations, safety, or long-term outcomes as appropriate. Assess the underlying studies before highlighting a pooled sample size. Preserve material null findings, harms, and limitations when describing selected research. Apply this standard throughout the archive when adding or revising research citations, including condition pages, formulas, herbs, acupoints, evidence hubs, and public summaries. Judge studies from China and elsewhere by the same criteria. Do not promote positive secondary or subgroup results when the primary comparison is inconclusive.
 - Report the concrete completed tranche and remaining scope. Do not call a reading summary a complete translation or a connected index a completed critical edition.
 
+## 원고 작성과 발행 전 문체 검토
+
+- 민성의담(일반 칼럼·사상의학 이야기), 혈자리 이야기, 취혈·임상 설명과 용어 해설은 한의사가 독자에게 차분히 설명하는 존댓말로 씁니다. 본문과 표 안의 완결된 문장, 주석과 각주 해설까지 ‘~합니다·~입니다·~했습니다’로 자연스럽게 이어 갑니다. 고전 원문과 직접 인용·인용 번역은 그대로 두고, 제목·서지·표의 짧은 항목에는 어미를 억지로 붙이지 않습니다.
+- 민성의담은 의안에 실제로 남은 증상과 처방 선택을 중심으로 풀고, 혈자리 이야기는 혈명의 유래와 손으로 짚을 수 있는 위치, 움직임에 따른 증상을 구체적으로 설명합니다. 기록에 없는 사연이나 진료 경험을 만들지 않습니다. ‘~로 단정하기보다’, ‘~에 그치지 않고’ 같은 대조와 감상은 덜어 내고 필요한 감별점과 근거의 한계, 금기와 응급 신호는 정확히 남깁니다.
+- 발행 전 수정한 문서 전체에서 ‘한다·이다·있다·된다·했다’ 등 평서형을 찾아 앞뒤 문단과 함께 읽습니다. 인용과 필자의 해설을 구분하고 혼용이 남으면 문장 구조부터 다듬은 뒤 다시 확인합니다. 제목·앵커·인용·용량·연구 수치·링크를 원본과 대조하고 바뀐 문단의 기존 공유 주소도 검증합니다.
+
 ## Minseong Uidam editorial voice
 
 - Owner decision (2026-12-12): The SF column series is discontinued. Do not propose, write, revive or publish SF columns in Minseong Uidam or elsewhere in the archive.
