@@ -341,7 +341,8 @@
     "e9c1782c2267": "df1248fcde39"
   },
   "/acupuncture/points/cv22/": {
-    "84ba5a2f2d4a": "d27da243baa3"
+    "84ba5a2f2d4a": "d27da243baa3",
+    "baa4a69a0528": "f52d5e6164d3"
   },
   "/acupuncture/points/cv23/": {
     "83678976691e": "c33a22ffd2ec"
@@ -461,7 +462,11 @@
     "7a08bc9425c8": "63e7b6a50c6e",
     "89d16c08cda5": null,
     "eed9b029de1e": null,
-    "fcc6c1957ebc": null
+    "fcc6c1957ebc": null,
+    "447c572c2aea": "8da93bda01c6",
+    "59a56aee6cbd": "834cdfb2a190",
+    "a4e453837419": "7dc97c169822",
+    "3ff4b7107ddd": "cd7e77f8d806"
   },
   "/acupuncture/points/gb34-yanglingquan/": {
     "ac33e25db66c": "199ee64973d7",
@@ -838,7 +843,11 @@
     "595d2f8f47de": null,
     "729ec2e529a5": null,
     "7a08bc9425c8": "c9bb4d7ddf7d",
-    "eed9b029de1e": null
+    "eed9b029de1e": null,
+    "5f9120b4be62": "9afddedea2ae",
+    "d9c723255a5c": "e81441b37402",
+    "a97693551012": "0aed886a1fd5",
+    "f78a97dfc4e7": "25a7f550b03f"
   },
   "/acupuncture/points/lr8-ququan/": {
     "9a6a5fb9e67f": "bfecf7eb1f93"
@@ -853,7 +862,9 @@
     "dd568f6a663e": "1aaebb100954"
   },
   "/acupuncture/points/lu11/": {
-    "27e60889b2be": "ff4032082216"
+    "27e60889b2be": "ff4032082216",
+    "f1f79e5646c4": "53f8295fd643",
+    "79deacb18a71": "f1f7894674e0"
   },
   "/acupuncture/points/lu2/": {
     "c8ff16da2990": "eacffccec068"
@@ -3741,5 +3752,42 @@
   },
   "/conditions/eczema/": {
     "801d0a5106a3": "aff49136cbf5"
+  },
+  "/classical-stories/sasang/cyperus-eight-herbs/": {
+    "9004262d7101": "8cddbe46c9fd",
+    "99117eed64c9": "91357865687f",
+    "12129d0aa2eb": "bc71948ccfa3",
+    "dbf73ecb6f44": "53dc0217eed4",
+    "34dd7ec532a8": "bc3b3b6da541",
+    "c33236923355": "ef32edfe4ca7",
+    "ad7de1504fb2": "652b4ae8f29f",
+    "a40d02492d61": "96fdd4b58b93",
+    "f0be0f443734": "67902eee6cf2",
+    "d5becb985920": "03bbfc12416f",
+    "16eaa9d39cd2": "a0d8df8071cb",
+    "546ea125e7d0": "d96751064f3d",
+    "3fb16dd85623": "4ae4a791b2f6",
+    "ea8a68edde7e": "50ab884f60a7",
+    "1db01d7ed801": "5bf67582c3ff",
+    "ab9675888732": "2a2374313a08",
+    "a07448274179": "691ee8a1489d",
+    "b1226653e69f": "8e53c21b6e30",
+    "adcf473b4548": "31e78c549f90",
+    "3355b546b3e6": "87153df66e7f",
+    "8a66dd79fdef": "8935bd794ea7",
+    "74ddc7366d5b": "5062f31bfa5c",
+    "62bef4bd0a5e": "09ed55a63b43",
+    "e0a41f628ed5": "4e1bb1f9e5f7",
+    "562d5cef941a": "7f95ef327322",
+    "7fe720a0f1c6": "9dc3fa893b5c",
+    "86bb48c7c6ac": "ceb8992e7f62",
+    "29d61be57a99": "a48d010ffe5d",
+    "350a45517b83": "bdac4bfa74a3",
+    "917d28f8377d": "d9772e1ca2b9"
+  },
+  "/glossary/sinking-middle-qi/": {
+    "e474bcf8d4e6": "c228f1a24d79",
+    "6d92501dd698": "e8e79353dffd",
+    "f2427a3bb647": "5034dca040a6"
   }
 }
