@@ -80,3 +80,39 @@ test('head follows cervical rotation, lower leg extends from a seated knee',()=>
   assert.ok(ankle().y>flexed.y+24 && ankle().z>flexed.z+24);
   rig.reset();
 });
+
+test('left anatomy follows every shoulder and knee clip, rigid bones and reversible muscles',()=>{
+  const controls={};
+  const document={getElementById:id=>controls[id]??={
+    checked:true,value:id==='an-depth'?'all':'20',querySelector:()=>({}),addEventListener(){}
+  }};
+  vm.runInNewContext(fs.readFileSync(path.join(root,'anatomy.js'),'utf8'),{window,THREE,document});
+  api.anatomySource=k=>unpack(model[k][0]).geometry;
+  const mat=new THREE.MeshStandardMaterial();
+  const atlas=api.anatomy=window.AcuAnatomy.init(api,mat,{landmark:{value:new THREE.Vector3()}});
+  const group=api.scene.getObjectByName('motion-anatomy');
+  for(const area of ['shoulder','knee']){
+    const data=window.AcuStudyData[area];
+    for(const [name,,,,key] of data.muscles){
+      atlas.select(area,1,name);
+      assert.equal(group.visible,true);
+      const muscle=group.getObjectByName(name);
+      const read=()=>muscle.geometry.attributes.position.array.slice();
+      rig.set(key,0);
+      const rest=read();
+      for(const t of [.5,1]){
+        rig.set(key,t);
+        assert.ok(read().every(Number.isFinite));
+        assert.ok(displacement(rest,read())>.01,name);
+        for(const bone of muscle.parent.children.slice(0,5))
+          assert.ok(Math.abs(bone.matrix.determinant()-1)<1e-6,bone.name);
+      }
+      rig.set(key,0);assert.deepEqual(read(),rest);
+    }
+    for(const [,key] of data.points){
+      atlas.select(area,0,null);rig.set(key,1);assert.ok(group.visible);
+    }
+  }
+  atlas.select(null);rig.reset();
+  assert.equal(group.visible,false);assert.equal(mat.opacity,1);
+});

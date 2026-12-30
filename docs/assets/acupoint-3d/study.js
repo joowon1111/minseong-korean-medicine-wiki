@@ -59,6 +59,7 @@ window.AcuStudy = (() => {
     const byCode = new Map(points.map(p=>[p.code,p]));
     const original = api.bodyMeshes[0].material;
     const {mat,u} = skin();
+    api.anatomy=window.AcuAnatomy?.init(api,mat,u);
     const faceMat=new THREE.MeshStandardMaterial({color:0xaaa9a5,roughness:0.92,side:THREE.DoubleSide});
     api.bodyMeshes.forEach(m=>m.geometry.setAttribute('restSkin',m.geometry.attributes.position));
     const motion=window.AcuRig && window.AcuMotion?.init(api,u.landmark.value);
@@ -106,6 +107,7 @@ window.AcuStudy = (() => {
         items.innerHTML=names.map((s,i)=>control('entry',i,s)).join('');
       }
       press('area',region); press('topic',tab); press('entry',item);
+      api.anatomy?.select(region,tab,tab===1 ? group.muscles[item][0] : null);
       if (tab===0) {
         const [code,key,note]=group.points[item], p=byCode.get(code);
         const loc=api.INST[api.PINST[p.i][0]];
@@ -165,6 +167,7 @@ window.AcuStudy = (() => {
         render(true);
       },
       close() {
+        api.anatomy?.select(null);
         motion?.stop();
         label.hidden=true;
         [...api.faceMeshes,...api.bodyMeshes].forEach(m=>{m.material=original;});
