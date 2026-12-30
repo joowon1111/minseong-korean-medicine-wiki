@@ -88,3 +88,17 @@ body[data-mode="study"] .panel{gap:14px}
 #anatomy .an-check{display:flex;flex-wrap:wrap;gap:0 12px;font-size:13px}
 #anatomy p,#anatomy small{display:block;font-size:12px;line-height:1.6;margin:4px 0;color:var(--muted)}
 #anatomy p{color:var(--accent)}
+
+#clinical{margin:10px 0;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:0 12px}
+#clinical summary{cursor:pointer;color:var(--accent);font-weight:650;padding:12px 0}
+#clinical label{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;margin:8px 0;font-size:13px}
+#clinical span:before{content:"";display:inline-block;vertical-align:middle;margin-right:7px;width:10px;height:10px;background:#efaa19;border-radius:2px}
+#clinical label:nth-of-type(2) span:before{background:#487bd9}
+#clinical label:nth-of-type(3) span:before{background:transparent;border:3px solid #ca3851;border-radius:50%;box-sizing:border-box}
+#clinical select{width:100%;min-width:0;padding:7px 4px;min-height:42px;border:1px solid var(--line);border-radius:5px;background:var(--chip);color:var(--ink);font:inherit}
+#clinical p,#clinical footer{font-size:12px;color:var(--muted);margin:4px 0 10px}
+#clinical p[aria-live]{color:var(--ink);background:var(--accent-soft);border-radius:4px;padding:7px 9px;font-size:13px}
+#clinical div{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+#clinical button{padding:6px 10px;color:var(--accent)}
+#clinical button:disabled{opacity:.55;cursor:default}
+#clinical a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
