@@ -15,6 +15,9 @@ window.AcuMotion = (() => {
     bendKnee:['엎드려 무릎 굽히기',4,93,-48,118,87,78,42],
     abduct:['팔 벌리기',31,131,-1,132,110,57,19],
     adduct:['팔 모으기',31,131,-1,132,110,57,19],
+    forward:['팔 앞으로 들기',20,127,10,104,104,78,14],
+    backward:['팔 뒤로 보내기',20,127,-12,104,104,104,14],
+    inward:['위팔 안쪽돌림',20,123,7,100,99,52,24],
     out:['위팔 바깥돌림',20,123,7,100,99,126,36],
     shrug:['어깨 올리기',4,141,-2,72,76,160,14],
     same:['같은 쪽으로 고개 돌리기',0,150,1,68,67,125,19],
@@ -55,6 +58,7 @@ window.AcuMotion = (() => {
       const before=view===1?focus():null;
       rig.set(key,elapsed*elapsed*(3-2*elapsed));
       landmark.copy(focus());
+      api.anatomy?.follow();
       if(before) api.track(landmark.clone().sub(before));
       seek.value=Math.round(100*elapsed);
       percent.textContent=seek.value+'%';
@@ -108,6 +112,7 @@ window.AcuMotion = (() => {
       title.textContent=name+' · '+views[key][0];
       seek.setAttribute('aria-label',views[key][0]+' 진행률');
       $('#motion-legend').textContent=isPoint?'경혈 위치':'청록 기시 → 갈색 정지';
+      api.anatomy?.legend();
       focus=rig.anchor(anchor);
       focus.yaw=yaw/rad;focus.elev=elevation/rad;
       if(key==='prone'||key==='bendKnee') {focus.yaw=86;focus.elev=68;}

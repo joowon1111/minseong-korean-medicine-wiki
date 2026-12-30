@@ -8,7 +8,7 @@ window.AcuStudy = (() => {
   const inks = ['#9a4821','#156b70','#bd392f','#225fb2','#b65808'];
   function skin() {
     const u = {
-      landmark:{value:new THREE.Vector3()},
+      internal:{value:0},landmark:{value:new THREE.Vector3()},
       trace: {value: Array.from({length:7},()=>new THREE.Vector3())},
       radius: {value:1}, kind: {value:0}, span: {value:0}, ink: {value:new THREE.Color()}
     };
@@ -19,7 +19,7 @@ window.AcuStudy = (() => {
         '#include <begin_vertex>\n skinPos = restSkin; posed = position;');
       shader.fragmentShader = `varying vec3 skinPos, posed;
         uniform vec3 trace[7],ink,landmark;
-        uniform float radius,kind,span;
+        uniform float radius,kind,span,internal;
         `+shader.fragmentShader.replace('#include <color_fragment>',`
         #include <color_fragment>
         float nearest = 10000.0, arc = 0.0, running = 0.0;
@@ -48,7 +48,7 @@ window.AcuStudy = (() => {
           float stripe = fract((arc+nearest*0.65)/5.0);
           strength=(1.0-smoothstep(0.48,1.0,d))*(0.55+0.45*smoothstep(0.32,0.75,stripe));
         }
-        diffuseColor.rgb=mix(diffuseColor.rgb,paint,strength);
+        diffuseColor.rgb=mix(diffuseColor.rgb,paint,strength*(1.0-internal));
       `);
     };
     return {mat, u};
@@ -59,6 +59,7 @@ window.AcuStudy = (() => {
     const byCode = new Map(points.map(p=>[p.code,p]));
     const original = api.bodyMeshes[0].material;
     const {mat,u} = skin();
+    api.anatomy=window.AcuAnatomy?.init(api,mat,u);
     const faceMat=new THREE.MeshStandardMaterial({color:0xaaa9a5,roughness:0.92,side:THREE.DoubleSide});
     api.bodyMeshes.forEach(m=>m.geometry.setAttribute('restSkin',m.geometry.attributes.position));
     const motion=window.AcuRig && window.AcuMotion?.init(api,u.landmark.value);
@@ -106,6 +107,7 @@ window.AcuStudy = (() => {
         items.innerHTML=names.map((s,i)=>control('entry',i,s)).join('');
       }
       press('area',region); press('topic',tab); press('entry',item);
+      api.anatomy?.select(region,tab,tab===1 ? group.muscles[item][0] : null);
       if (tab===0) {
         const [code,key,note]=group.points[item], p=byCode.get(code);
         const loc=api.INST[api.PINST[p.i][0]];
@@ -120,7 +122,7 @@ window.AcuStudy = (() => {
         mark(1,path,2.85,angle,name,'청록 기시 → 갈색 정지',null,key);
         info.innerHTML=`<h2>${name}</h2><p class="study-cue">${action}</p>${figure(key,action)}
           <dl><dt>기시</dt><dd>${start}</dd><dt>정지</dt><dd>${end}</dd></dl>
-          <p class="study-fine">띠는 근육의 주행을 피부에 옮긴 예시입니다. 그림의 화살표는 관절이 움직이는 방향입니다.</p>`;
+          <p class="study-fine">피부만 볼 때는 근육이 지나는 길을 띠로 표시합니다. 그림의 화살표는 관절이 움직이는 방향입니다.</p>`;
       } else {
         const [name,note,angle,r,path]=group.symptoms[item];
         const legend=['붉은 번짐','파란 점무늬','주황 줄무늬'][item];
@@ -165,6 +167,7 @@ window.AcuStudy = (() => {
         render(true);
       },
       close() {
+        api.anatomy?.select(null);
         motion?.stop();
         label.hidden=true;
         [...api.faceMeshes,...api.bodyMeshes].forEach(m=>{m.material=original;});

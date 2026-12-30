@@ -188,6 +188,9 @@ window.AcuRig = (() => {
         q.spread=0; break;
       case 'abduct': q.arm=76*t;break;
       case 'adduct': q.arm=72*(1-t);break;
+      case 'inward': q.elbow=-82; q.external=49*(1-t); break;
+      case 'forward': q.swing=-50*t; break;
+      case 'backward': q.swing=26*t; break;
       case 'out': q.elbow=-82; q.external=49*t; break;
       case 'shrug': q.shrug=5*t; break;
       case 'same': q.turn=43*t; break;
@@ -255,6 +258,7 @@ window.AcuRig = (() => {
         geo.computeVertexNormals();
         norm.needsUpdate=true;
       }
+      api.anatomy?.pose(current,deform);
     }
     // Bind the landmark to a triangle in the original surface, then use
     // its barycentric coordinates to follow the deformed triangle exactly.

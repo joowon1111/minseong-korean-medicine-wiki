@@ -540,7 +540,7 @@ const V3 = THREE.Vector3, D2R = Math.PI / 180, R2D = 180 / Math.PI, wrapD = d =>
   tb.addEventListener('click', () => { root.dataset.theme = curTheme() === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('acuTheme', root.dataset.theme); } catch (e) {} paintTheme(); });
   mq.addEventListener && mq.addEventListener('change', paintTheme);
   paintTheme();
-  window.__acu = { scene, camera, bodyMeshes, faceMeshes: L.face.meshes, cam, goTo, VIEWS, select: i => select(i, { focus: true }), setMode(mode) { state.mode = mode; paintPoints(); }, setFilter, state, updateSkin, INST, resetView, emptyHtml, setHighlight, focusMany, focusAt, MER, PINST, showStage, selectRaw: select, hideSel() { state.sel = null; ringA.fill(0); ringGeo.attributes.aalpha.needsUpdate = true; paintPoints(); } };
+  window.__acu = { anatomySource: k => { const layer=ensure(k); layer.g.visible=false; return layer.meshes[0].geometry; }, scene, camera, bodyMeshes, faceMeshes: L.face.meshes, cam, goTo, VIEWS, select: i => select(i, { focus: true }), setMode(mode) { state.mode = mode; paintPoints(); }, setFilter, state, updateSkin, INST, resetView, emptyHtml, setHighlight, focusMany, focusAt, MER, PINST, showStage, selectRaw: select, hideSel() { state.sel = null; ringA.fill(0); ringGeo.attributes.aalpha.needsUpdate = true; paintPoints(); } };
 
   // 시작 상태: 족삼리 선택, 전신 정면
   renderChips();
