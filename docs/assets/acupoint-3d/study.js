@@ -65,6 +65,11 @@ window.AcuStudy = (() => {
     const motion=window.AcuRig && window.AcuMotion?.init(api,u.landmark.value);
     const label = $('#study-label'), info = $('#study-info'), items = $('#study-items');
     let region='shoulder', tab=0, item=0, goal, previousView;
+    api.clinical=window.AcuClinical?.init(api,mat,u,name=>{
+      const index=regions[region].muscles.findIndex(m=>m[0]===name);
+      if(index<0)return;
+      tab=1;item=index;render(true);
+    });
     const control = (k,v,title) => `<button type="button" data-${k}="${v}">${title}</button>`;
     const press = (key,value) => document.querySelectorAll('#pane-study [data-'+key+']').forEach(b=>
       b.setAttribute('aria-pressed',String(b.dataset[key]===String(value))));
@@ -107,6 +112,7 @@ window.AcuStudy = (() => {
         items.innerHTML=names.map((s,i)=>control('entry',i,s)).join('');
       }
       press('area',region); press('topic',tab); press('entry',item);
+      api.clinical?.select(region,tab);
       api.anatomy?.select(region,tab,tab===1 ? group.muscles[item][0] : null);
       if (tab===0) {
         const [code,key,note]=group.points[item], p=byCode.get(code);
@@ -167,6 +173,7 @@ window.AcuStudy = (() => {
         render(true);
       },
       close() {
+        api.clinical?.select(null);
         api.anatomy?.select(null);
         motion?.stop();
         label.hidden=true;

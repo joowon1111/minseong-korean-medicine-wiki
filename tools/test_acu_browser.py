@@ -15,7 +15,7 @@ if __name__ == '__main__':
       p=browser.new_page(viewport=dict(width=w,height=h),has_touch=w<500,is_mobile=w<500,reduced_motion='reduce')
       errors=[]
       p.on('pageerror',lambda e:errors.append(str(e)))
-      p.on('console',lambda m:print(m.text[:300]) if m.type=='error' else None)
+      p.on('console',lambda m:errors.append(m.text[:500]) if 'Shader Error' in m.text or 'VALIDATE_STATUS' in m.text else None)
       p.goto(f'http://127.0.0.1:{http.server_port}/')
       p.wait_for_function('window.__acu?.study')
       p.click('[data-mode=study]')
@@ -24,6 +24,13 @@ if __name__ == '__main__':
        click('#an-on');click('[data-topic="1"]');
        const step=x=>{get('#motion-seek').value=x;get('#motion-seek').dispatchEvent(new Event('input'))};
        const out=[];
+       const nerve=__acu.scene.getObjectByName('clinical-nerve');
+       click('#clinical summary');
+       function selectLayer(key,value){
+         const select=get('#cl-'+key);
+         select.value=value;
+         select.dispatchEvent(new Event('change',{bubbles:true}));
+       }
        for(const region of ['shoulder','neck','lowback','hip','knee']){
         click('[data-area="'+region+'"]');
         for(const el of document.querySelectorAll('[data-entry]')){
@@ -38,6 +45,22 @@ if __name__ == '__main__':
           if(origin.position.distanceTo(end.position)<.1||arrow.position.distanceTo(end.position)>.001)throw Error('Attachment '+m.name);
           out.push(m.name);
         }
+        for(const key of ['nerve','root','pain']){
+          const field=get('#cl-'+key);
+          if(field.options.length<2)throw Error(region+key);
+          for(let i=1;i<field.options.length;i++){
+            selectLayer(key,field.options[i].value);
+            if(get('#cl-'+key+'-note').hidden)throw Error(key);
+            if(key==='pain'){
+              click('#cl-match');
+              if(get('[data-entry][aria-pressed=true]').textContent!==field.selectedOptions[0].textContent)throw Error('muscle mismatch');
+            }
+            step(50);await new Promise(r=>requestAnimationFrame(r));
+          }
+        }
+        if(!nerve.visible||document.documentElement.scrollWidth>innerWidth)throw Error('clinical '+region);
+        click('#cl-clear');
+        if(nerve.visible||!get('#cl-match').hidden)throw Error('reset');
         if(region!=='shoulder'&&region!=='knee'){
           const depth=get('#an-depth');
           for(const value of ['surface','deep','bone','all']){
@@ -56,7 +79,8 @@ if __name__ == '__main__':
           click('[data-topic="1"]');
         }
        }
-       click('[data-entry="6"]');step(60);get('#an-depth').value='deep';get('#an-depth').dispatchEvent(new Event('input',{bubbles:true}));
+       click('[data-entry="6"]');step(60);
+       selectLayer('nerve',0);selectLayer('root',0);selectLayer('pain',0);get('#an-depth').value='deep';get('#an-depth').dispatchEvent(new Event('input',{bubbles:true}));
        return [out,root.visible,document.documentElement.scrollWidth];
       }''')
       print(w,result)
@@ -83,6 +107,9 @@ if __name__ == '__main__':
       assert stats['filled']>5
       assert p.locator('#gl').is_visible()
       assert p.evaluate('''()=>{const g=document.querySelector('#gl');return !!(g.getContext('webgl2')||g.getContext('webgl'))}''')
+      p.locator('#cl-nerve').select_option('1')
+      p.locator('#cl-clear').click()
+      assert p.locator('#cl-clear').is_disabled()
       for selector in ['#an-axis','#an-force','#an-ends']:
        p.locator(selector).click()
       p.locator('#an-depth').select_option('bone')
