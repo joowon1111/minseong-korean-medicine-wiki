@@ -145,7 +145,7 @@ window.AcuAnatomy=(()=>{
           w.shoulder=w.arm=1;w.elbow=name==='arm'?0:1;
         }
         if(['thigh','patella','shin','fibula'].includes(name)){
-          w.thigh=1;w.shin=name==='thigh'?0:name==='patella'?.55:1;
+          w.thigh=1;w.shin=name==='thigh'?0:name==='patella' ? .55 : 1;
         }
         const map=p=>deform(p,w,q);
         const o=map(new V());
@@ -153,7 +153,7 @@ window.AcuAnatomy=(()=>{
         obj.matrix.makeBasis(map(new V(1,0,0)).sub(o),map(new V(0,1,0)).sub(o),map(new V(0,0,1)).sub(o)).setPosition(o);
         if(name==='scapula'||name==='clavicle'){
           const scap=name==='scapula', pivot=scap?new V(16,140,-3):new V(1,140,5);
-          const angle=(scap?.28:.09)*q.arm*Math.PI/180;
+          const angle=(scap ? .28 : .09)*q.arm*Math.PI/180;
           obj.matrix.makeRotationZ(angle);
           tmp.copy(pivot).applyMatrix4(obj.matrix);
           obj.matrix.setPosition(pivot.sub(tmp).add(new V(0,scap?q.shrug+Math.max(0,q.arm)*2.1/78:0,0)));
@@ -198,6 +198,8 @@ window.AcuAnatomy=(()=>{
         skin.transparent=skin.opacity<1;skin.depthWrite=!skin.transparent;
         skin.side=skin.transparent?THREE.FrontSide:THREE.DoubleSide;skin.needsUpdate=true;
       }
+      if(u.internal)u.internal.value=active&&selected?1:0;
+      if(selected)$('motion-legend').textContent='청록 기시 → 갈색 정지';
       if(!active)return;
       model.root.visible=true;
       const depth=$('an-depth').value;
@@ -210,6 +212,8 @@ window.AcuAnatomy=(()=>{
       start.visible=end.visible=visible&&$('an-ends').checked;
       arrow.visible=visible&&$('an-force').checked;
       point.visible=!selected;
+      if(selected)$('motion-legend').textContent=!visible?'선택 근육 숨김':
+        [start.visible?'청록 기시 · 갈색 정지':'',arrow.visible?'노랑 당김':'',axis.visible?'파랑 축':''].filter(Boolean).join(' / ')||'근육과 골격';
       $('an-ends').disabled=$('an-force').disabled=!visible;
       $('an-note').textContent=(axis.visible?'파랑은 회전축입니다. ':'')+(!selected?'경혈은 갈색 점으로 표시합니다. 근육 작용에서 부착점을 살펴보세요.':
         visible?selected+' · '+[start.visible?'청록은 기시, 갈색은 정지':'',arrow.visible?'노란 화살표는 정지에서 기시 쪽으로 당기는 방향':''].filter(Boolean).join(' · '):
@@ -226,6 +230,7 @@ window.AcuAnatomy=(()=>{
         refresh();
       },
       pose(next,transform){q=next;deform=transform;draw();},
+      legend(){if(active)refresh();},
       follow(){if(active)point.position.copy(u.landmark.value);}
     };
   }

@@ -112,6 +112,7 @@ window.AcuMotion = (() => {
       title.textContent=name+' · '+views[key][0];
       seek.setAttribute('aria-label',views[key][0]+' 진행률');
       $('#motion-legend').textContent=isPoint?'경혈 위치':'청록 기시 → 갈색 정지';
+      api.anatomy?.legend();
       focus=rig.anchor(anchor);
       focus.yaw=yaw/rad;focus.elev=elevation/rad;
       if(key==='prone'||key==='bendKnee') {focus.yaw=86;focus.elev=68;}
