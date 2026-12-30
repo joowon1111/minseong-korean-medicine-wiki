@@ -116,3 +116,43 @@ test('left anatomy follows every regional clip, rigid bones and reversible muscl
   atlas.select(null);rig.reset();
   assert.equal(group.visible,false);assert.equal(mat.opacity,1);
 });
+
+test('clinical overlays use valid paths, skin targets and deterministic posed coordinates',()=>{
+  vm.runInNewContext(fs.readFileSync(path.join(root,'clinical.js'),'utf8'),{window,THREE});
+  const scene=new THREE.Scene(), {data,path:makePath}=window.AcuClinical;
+  api.clinical=makePath(scene);
+  const group=scene.getObjectByName('clinical-nerve');
+  const keys={shoulder:'abduct',neck:'same',lowback:'bend',hip:'hipOut',knee:'flex'};
+  const point=new THREE.Vector3();
+  function gap([x,y,z]){
+    const target=new THREE.Vector3(x,y,z);
+    let best=Infinity;
+    for(let i=0;i<rest.attributes.position.count;i++)
+      best=Math.min(best,point.fromBufferAttribute(rest.attributes.position,i).distanceToSquared(target));
+    return Math.sqrt(best);
+  }
+  for(const [area,key] of Object.entries(keys)){
+    const {nerve,root:roots,pain}=data[area];
+    for(const row of [...roots,...pain]){
+      const chain=row.at(-1);
+      assert.ok(chain.length>=2&&chain.length<=6);
+      for(const p of chain)assert.ok(gap(p)<p[3]*.65,row[0]);
+    }
+    for(const [name,,site] of pain){
+      assert.ok(window.AcuStudyData[area].muscles.some(m=>m[0]===name));
+      assert.ok(gap(site)<.2,name);
+    }
+    for(const row of nerve){
+      api.clinical.set(area,row);
+      function positions(t){
+        rig.set(key,t);
+        return group.children.filter(m=>m.visible).flatMap(m=>[...m.position.toArray(),...m.quaternion.toArray(),m.scale.y]);
+      }
+      const first=positions(0),last=positions(1);
+      assert.ok(group.visible&&last.every(Number.isFinite));
+      assert.ok(first.some((x,i)=>Math.abs(x-last[i])>.01),row[0]);
+      assert.deepEqual(positions(0),first);
+    }
+  }
+  api.clinical.set(null,null);rig.reset();assert.ok(!group.visible);
+});

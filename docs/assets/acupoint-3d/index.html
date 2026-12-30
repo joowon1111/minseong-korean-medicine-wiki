@@ -21,7 +21,7 @@
 @media(min-width:1100px){.app{grid-template-columns:minmax(0,1fr) 12px var(--pw,400px);gap:0}.split{display:block;position:relative;cursor:col-resize;touch-action:none;user-select:none}.split::after{content:"";position:absolute;left:50%;top:50%;width:2px;height:40px;margin:-20px 0 0 -1px;background:var(--line)}.split:hover::after,.split:focus-visible::after,.split.drag::after{background:var(--accent)}body.splitting{cursor:col-resize;user-select:none}body.splitting canvas{pointer-events:none}}
 @media(max-width:860px){html,body{height:auto}.app{height:auto;grid-template-columns:1fr;padding:8px;gap:8px}.stage{height:66svh;min-height:440px}.panel{overflow:visible;padding:18px 16px}.views{top:8px;left:8px;right:8px;gap:3px}.views .pill{padding:5px 7px;font-size:11px}.toggles{left:8px;right:8px;bottom:8px}.toggles .pill{padding:5px 8px;font-size:11px}.hint{display:none}.d-name .ko{font-size:26px}}
 @media(max-width:420px){.list ol{grid-template-columns:1fr}.pill svg{width:12px;height:12px}}
-</style><link rel="stylesheet" href="./pain.css?v=20261214-tos"><link rel="stylesheet" href="./study.css?v=20261230-a"></head><body>
+</style><link rel="stylesheet" href="./pain.css?v=20261214-tos"><link rel="stylesheet" href="./study.css?v=20261230-c"></head><body>
 <nav class="mode-switch" aria-label="지도 탐색 모드"><button type="button" data-mode="acu" aria-pressed="true">경혈 찾기</button><button type="button" data-mode="pain" aria-pressed="false">통증 부위로 찾기</button><button hidden type="button" data-mode="study" aria-pressed="false">자세·근육·증상</button></nav>
 
 <div class="app">
@@ -74,6 +74,20 @@
           <small>몸의 왼쪽과 척추를 중심으로 만든 교육용 모형입니다. 기시·정지점과 운동축은 대표 위치를 표시하며, 뼈의 움직임과 근육의 변형은 단순화했습니다.</small>
         </div>
       </section>
+      <details id="clinical" hidden>
+        <summary>말초신경 · 피부절 · 근막 연관통</summary>
+        <p>같은 자세에서 표시를 겹쳐 보세요. 모형을 돌리면 앞뒤를 비교할 수 있습니다.</p>
+        <label><span>말초신경</span><select id="cl-nerve"></select></label>
+        <p id="cl-nerve-note" aria-live="polite"></p>
+        <label><span>피부절</span><select id="cl-root"></select></label>
+        <p id="cl-root-note" aria-live="polite"></p>
+        <label><span>통증유발점</span><select id="cl-pain"></select></label>
+        <p id="cl-pain-note" aria-live="polite"></p>
+        <div><button type="button" id="cl-match" hidden></button><button type="button" id="cl-clear">표시 지우기</button></div>
+        <p>금색 선은 피부와 뼈를 투과해 보이는 신경 경로의 예입니다. 파란 점무늬는 신경근별 감각 영역의 일부로, 이웃 피부절과 겹칠 수 있습니다.</p>
+        <p>붉은 고리는 근막통증유발점의 예시 위치, 붉은 음영은 연관통의 예입니다. 위치와 범위는 사람마다 다릅니다. 진단이나 자침 위치·깊이 결정에는 사용하지 마세요.</p>
+        <footer><a id="cl-source" target="_blank" rel="noopener">신경 해부</a> · <a href="https://asia-spinalinjury.org/wp-content/uploads/2016/02/Key_Sensory_Points.pdf" target="_blank" rel="noopener">감각 검사점</a> · <a id="cl-study" target="_blank" rel="noopener">연관통 자료</a></footer>
+      </details>
       <article id="study-info" aria-live="polite"></article>
     </section>
     <section id="pane-pain" aria-label="통증 부위와 증상 선택" hidden>
@@ -104,8 +118,9 @@
 
 <script src="./three.min.js"></script><script src="./pain.js?v=20261228-study"></script><script src="./study-data.js?v=20261230-a"></script>
 <script src="./study-figures.js?v=20261230-a"></script>
-<script src="./motion-rig.js?v=20261230-a"></script>
+<script src="./motion-rig.js?v=20261230-c"></script>
 <script src="./motion-player.js?v=20261230-a"></script>
 <script src="./anatomy.js?v=20261230-b"></script>
-<script src="./study.js?v=20261230-a"></script>
+<script src="./clinical.js?v=20261230-c"></script>
+<script src="./study.js?v=20261230-c"></script>
 <script src="./viewer.js?v=20261230-a"></script></body></html>

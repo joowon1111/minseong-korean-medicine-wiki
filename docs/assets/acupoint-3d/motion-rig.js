@@ -259,6 +259,7 @@ window.AcuRig = (() => {
         norm.needsUpdate=true;
       }
       api.anatomy?.pose(current,deform);
+      api.clinical?.pose(current,deform);
     }
     // Bind the landmark to a triangle in the original surface, then use
     // its barycentric coordinates to follow the deformed triangle exactly.
