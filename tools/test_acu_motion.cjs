@@ -81,7 +81,7 @@ test('head follows cervical rotation, lower leg extends from a seated knee',()=>
   rig.reset();
 });
 
-test('left anatomy follows every shoulder and knee clip, rigid bones and reversible muscles',()=>{
+test('left anatomy follows every regional clip, rigid bones and reversible muscles',()=>{
   const controls={};
   const document={getElementById:id=>controls[id]??={
     checked:true,value:id==='an-depth'?'all':'20',querySelector:()=>({}),addEventListener(){}
@@ -91,7 +91,7 @@ test('left anatomy follows every shoulder and knee clip, rigid bones and reversi
   const mat=new THREE.MeshStandardMaterial();
   const atlas=api.anatomy=window.AcuAnatomy.init(api,mat,{landmark:{value:new THREE.Vector3()}});
   const group=api.scene.getObjectByName('motion-anatomy');
-  for(const area of ['shoulder','knee']){
+  for(const area of ['shoulder','neck','lowback','hip','knee']){
     const data=window.AcuStudyData[area];
     for(const [name,,,,key] of data.muscles){
       atlas.select(area,1,name);
@@ -104,7 +104,7 @@ test('left anatomy follows every shoulder and knee clip, rigid bones and reversi
         rig.set(key,t);
         assert.ok(read().every(Number.isFinite));
         assert.ok(displacement(rest,read())>.01,name);
-        for(const bone of muscle.parent.children.slice(0,5))
+        for(const bone of muscle.parent.children.filter(o=>!data.muscles.some(m=>m[0]===o.name)))
           assert.ok(Math.abs(bone.matrix.determinant()-1)<1e-6,bone.name);
       }
       rig.set(key,0);assert.deepEqual(read(),rest);

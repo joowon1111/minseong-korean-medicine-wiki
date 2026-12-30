@@ -19,12 +19,12 @@ if __name__ == '__main__':
       p.goto(f'http://127.0.0.1:{http.server_port}/')
       p.wait_for_function('window.__acu?.study')
       p.click('[data-mode=study]')
-      result=p.evaluate('''() => {
+      result=p.evaluate('''async() => {
        const click=s=>document.querySelector(s).click(),get=s=>document.querySelector(s),root=__acu.scene.getObjectByName('motion-anatomy');
        click('#an-on');click('[data-topic="1"]');
        const step=x=>{get('#motion-seek').value=x;get('#motion-seek').dispatchEvent(new Event('input'))};
        const out=[];
-       for(const region of ['shoulder','knee']){
+       for(const region of ['shoulder','neck','lowback','hip','knee']){
         click('[data-area="'+region+'"]');
         for(const el of document.querySelectorAll('[data-entry]')){
           el.click();const m=root.getObjectByName(el.textContent.trim());
@@ -32,14 +32,35 @@ if __name__ == '__main__':
           const read=()=>m.geometry.attributes.position.array.slice();
           step(0);const rest=read();step(100);const posed=read();step(0);
           if(!posed.every(Number.isFinite)||!read().every((v,i)=>v===rest[i])||!rest.some((v,i)=>Math.abs(v-posed[i])>.01))throw Error(m.name);
+          if(!m.visible||!root.visible)throw Error('Hidden '+m.name);
+          const [axis,origin,end,arrow]=['rotation-axis','origin','insertion','pull-direction'].map(n=>root.getObjectByName(n));
+          if(![axis,origin,end,arrow].every(o=>o.visible&&o.position.toArray().every(Number.isFinite)))throw Error('Markers '+m.name);
+          if(origin.position.distanceTo(end.position)<.1||arrow.position.distanceTo(end.position)>.001)throw Error('Attachment '+m.name);
           out.push(m.name);
+        }
+        if(region!=='shoulder'&&region!=='knee'){
+          const depth=get('#an-depth');
+          for(const value of ['surface','deep','bone','all']){
+            depth.value=value;depth.dispatchEvent(new Event('input',{bubbles:true}));
+            const active=root.children.find(o=>o.visible&&o.children.some(c=>c.name===out.at(-1)));
+            const names=Array.from(document.querySelectorAll('[data-entry]'),e=>e.textContent.trim());
+            const visible=active.children.filter(o=>o.visible&&names.includes(o.name));
+            if(value==='bone'?visible.length:value==='all'?visible.length!==6:!visible.length||visible.length===6)throw Error(region+value);
+            step(55);
+            await new Promise(resolve=>requestAnimationFrame(resolve));
+          }
+          click('[data-topic="0"]');
+          for(const pt of document.querySelectorAll('[data-entry]')){
+            pt.click();step(70);if(!root.visible||root.getObjectByName('origin').visible)throw Error(pt.textContent);
+          }
+          click('[data-topic="1"]');
         }
        }
        click('[data-entry="6"]');step(60);get('#an-depth').value='deep';get('#an-depth').dispatchEvent(new Event('input',{bubbles:true}));
        return [out,root.visible,document.documentElement.scrollWidth];
       }''')
       print(w,result)
-      assert len(result[0])==17 and result[1] and result[2]<=w
+      assert len(result[0])==35 and result[1] and result[2]<=w
       p.evaluate('scrollTo(0,0)')
       p.wait_for_timeout(650)
       stats=p.evaluate('''async()=>{
